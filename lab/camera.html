@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Camera lab | Depth rehearsal</title>
+<style>:root{color-scheme:dark;font:15px/1.5 system-ui;background:#152029;color:#e0efe7}main{max-width:840px;margin:2rem auto;padding:10px}h1{margin:0}small{color:#b3c4b8}canvas{display:block;width:min(100%,640px);height:auto;border:1px solid #47606a;margin:12px 0}button,select{background:#294045;color:white;padding:4px 9px;border:1px solid #69817c}pre{font-size:.8rem;white-space:pre-wrap}</style>
+<main><small>ANIMATION EXPERT / SPATIAL MOTION</small><h1>Depth rehearsal</h1><p>Two 3D actors, three focus marks, one collision-aware orbit. Optical blur below is a diagnostic approximation.</p>
+<label>Take <select id="take"><option>Wide</option><option>Zoom</option><option>Dolly</option><option>Near focus</option><option>Far focus</option><option>Obstacles</option><option>Shake</option><option>Reduced motion</option><option>Hard cut</option></select></label> <button id="play">Play / pause</button>
+<canvas id="frame" width="640" height="360"></canvas><pre id="meta" role="status"></pre><a href="index.html">← Rig editor</a></main>
+<script type="module" src="camera.mjs"></script>

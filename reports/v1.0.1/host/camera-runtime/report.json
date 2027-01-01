@@ -1,0 +1,746 @@
+{
+  "browser": "159.0.8154.112",
+  "takes": {
+    "Wide": {
+      "metadata": {
+        "take": "Wide",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0,
+          1.34,
+          3.93
+        ],
+        "focus": 3.65,
+        "fov": 0.9599310885968813,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.42341665463936473,
+          0.25931740700834105,
+          0.5999590031608145,
+          0.6753559399106577
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.3512622947366624,
+            0.5492649748627887,
+            2.3973901351220905
+          ],
+          [
+            0.5057031516980026,
+            0.2761989588992566,
+            3.7893168677232016
+          ],
+          [
+            0.587201947432682,
+            0.43973237708777535,
+            5.452207094255496
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          270,
+          88,
+          383,
+          240
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            224.25042301184433,
+            197.253807106599
+          ],
+          "width": 28,
+          "height": 28,
+          "edgePixels": 91,
+          "solidPixels": 591
+        },
+        {
+          "center": [
+            323.1758793969849,
+            98.90452261306532
+          ],
+          "width": 16,
+          "height": 16,
+          "edgePixels": 18,
+          "solidPixels": 199
+        },
+        {
+          "center": [
+            375.36752136752136,
+            157.63247863247864
+          ],
+          "width": 12,
+          "height": 12,
+          "edgePixels": 34,
+          "solidPixels": 117
+        }
+      ]
+    },
+    "Zoom": {
+      "metadata": {
+        "take": "Zoom",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0,
+          1.34,
+          3.93
+        ],
+        "focus": 3.65,
+        "fov": 0.6457718232379019,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.3808507952977369,
+          0.12554339451231322,
+          0.6555173082784127,
+          0.77282068551307
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.2685922545181004,
+            0.576646985672102,
+            2.3973901351220905
+          ],
+          [
+            0.5088730256678322,
+            0.1518078972246285,
+            3.7893168677232016
+          ],
+          [
+            0.6356697417194995,
+            0.4062349743867614,
+            5.452207094255496
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          242,
+          37,
+          418,
+          274
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            171.40554339897884,
+            207.08169219547776
+          ],
+          "width": 42,
+          "height": 42,
+          "edgePixels": 145,
+          "solidPixels": 1371
+        },
+        {
+          "center": [
+            325.17408906882594,
+            54.111336032388664
+          ],
+          "width": 25,
+          "height": 25,
+          "edgePixels": 16,
+          "solidPixels": 494
+        },
+        {
+          "center": [
+            406.4075471698113,
+            145.69056603773586
+          ],
+          "width": 18,
+          "height": 18,
+          "edgePixels": 54,
+          "solidPixels": 265
+        }
+      ]
+    },
+    "Dolly": {
+      "metadata": {
+        "take": "Dolly",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0,
+          1.2168,
+          3.1380000000000003
+        ],
+        "focus": 3.65,
+        "fov": 0.9599310885968813,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.4014613098967036,
+          0.19860057188578445,
+          0.625624566416577,
+          0.7212234387219973
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.2765586279589419,
+            0.5740083595979953,
+            1.5958651885358974
+          ],
+          [
+            0.5072331171309284,
+            0.21616060206283289,
+            2.9877919211370085
+          ],
+          [
+            0.6022308257861984,
+            0.4293455130317559,
+            4.650682147669303
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          255,
+          64,
+          399,
+          257
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            176.52905405405406,
+            206.15878378378378
+          ],
+          "width": 44,
+          "height": 43,
+          "edgePixels": 350,
+          "solidPixels": 1480
+        },
+        {
+          "center": [
+            324.1123919308357,
+            77.28242074927954
+          ],
+          "width": 21,
+          "height": 21,
+          "edgePixels": 46,
+          "solidPixels": 347
+        },
+        {
+          "center": [
+            385.0,
+            154.0
+          ],
+          "width": 13,
+          "height": 13,
+          "edgePixels": 32,
+          "solidPixels": 145
+        }
+      ]
+    },
+    "Near focus": {
+      "metadata": {
+        "take": "Near focus",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0,
+          1.34,
+          3.93
+        ],
+        "focus": 2.25,
+        "fov": 0.9599310885968813,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.42341665463936473,
+          0.25931740700834105,
+          0.5999590031608145,
+          0.6753559399106577
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.3512622947366624,
+            0.5492649748627887,
+            2.3973901351220905
+          ],
+          [
+            0.5057031516980026,
+            0.2761989588992566,
+            3.7893168677232016
+          ],
+          [
+            0.587201947432682,
+            0.43973237708777535,
+            5.452207094255496
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          268,
+          87,
+          384,
+          242
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            224.3320610687023,
+            197.2709923664122
+          ],
+          "width": 26,
+          "height": 26,
+          "edgePixels": 20,
+          "solidPixels": 524
+        },
+        {
+          "center": [
+            323.18918918918916,
+            98.87258687258688
+          ],
+          "width": 18,
+          "height": 19,
+          "edgePixels": 93,
+          "solidPixels": 259
+        },
+        {
+          "center": [
+            375.3333333333333,
+            157.83333333333334
+          ],
+          "width": 15,
+          "height": 15,
+          "edgePixels": 110,
+          "solidPixels": 168
+        }
+      ]
+    },
+    "Far focus": {
+      "metadata": {
+        "take": "Far focus",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0,
+          1.34,
+          3.93
+        ],
+        "focus": 5.45,
+        "fov": 0.9599310885968813,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.42341665463936473,
+          0.25931740700834105,
+          0.5999590031608145,
+          0.6753559399106577
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.3512622947366624,
+            0.5492649748627887,
+            2.3973901351220905
+          ],
+          [
+            0.5057031516980026,
+            0.2761989588992566,
+            3.7893168677232016
+          ],
+          [
+            0.587201947432682,
+            0.43973237708777535,
+            5.452207094255496
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          269,
+          88,
+          383,
+          240
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            224.29457364341084,
+            197.22015503875969
+          ],
+          "width": 29,
+          "height": 29,
+          "edgePixels": 166,
+          "solidPixels": 645
+        },
+        {
+          "center": [
+            323.0627802690583,
+            98.95964125560538
+          ],
+          "width": 17,
+          "height": 17,
+          "edgePixels": 46,
+          "solidPixels": 223
+        },
+        {
+          "center": [
+            375.2043010752688,
+            157.83870967741936
+          ],
+          "width": 11,
+          "height": 11,
+          "edgePixels": 5,
+          "solidPixels": 93
+        }
+      ]
+    },
+    "Obstacles": {
+      "metadata": {
+        "take": "Obstacles",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0,
+          1.0177110714801731,
+          1.8581426023725414
+        ],
+        "focus": 3.65,
+        "fov": 1.2228212751742245,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.36366611418272465,
+          0.12215027060444533,
+          0.6594431388690822,
+          0.7845556368176226
+        ],
+        "boom": 0.4244840562145948,
+        "hit": 0.4277777777777777,
+        "coordinates": [
+          [
+            -0.38083398740557983,
+            0.7917502604399937,
+            0.30061565283981967
+          ],
+          [
+            0.5094816114984912,
+            0.12792598951588563,
+            1.692542385440931
+          ],
+          [
+            0.6052194117374783,
+            0.42728002050027825,
+            3.355432611973226
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          227,
+          34,
+          422,
+          282
+        ]
+      },
+      "observed": [
+        null,
+        {
+          "center": [
+            325.60512129380055,
+            45.605121293800536
+          ],
+          "width": 31,
+          "height": 31,
+          "edgePixels": 278,
+          "solidPixels": 742
+        },
+        {
+          "center": [
+            387.24444444444447,
+            153.13333333333333
+          ],
+          "width": 13,
+          "height": 14,
+          "edgePixels": 10,
+          "solidPixels": 135
+        }
+      ]
+    },
+    "Shake": {
+      "metadata": {
+        "take": "Shake",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0.06751658854458206,
+          1.2701488342321516,
+          3.90418431702865
+        ],
+        "focus": 3.65,
+        "fov": 0.9599310885968813,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.4229548240179835,
+          0.25964170444331847,
+          0.6018825383709283,
+          0.6779347860463865
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.344379785800525,
+            0.5399615096270858,
+            2.3729163284017747
+          ],
+          [
+            0.5064902258733267,
+            0.2757534303408745,
+            3.7694102456091065
+          ],
+          [
+            0.591400102459221,
+            0.44544200262910094,
+            5.406270698450993
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          269,
+          88,
+          384,
+          241
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            219.87166666666667,
+            193.95166666666665
+          ],
+          "width": 28,
+          "height": 27,
+          "edgePixels": 100,
+          "solidPixels": 600
+        },
+        {
+          "center": [
+            323.5970149253731,
+            98.70149253731343
+          ],
+          "width": 16,
+          "height": 16,
+          "edgePixels": 11,
+          "solidPixels": 201
+        },
+        {
+          "center": [
+            378.0,
+            159.82758620689654
+          ],
+          "width": 13,
+          "height": 12,
+          "edgePixels": 30,
+          "solidPixels": 116
+        }
+      ]
+    },
+    "Reduced motion": {
+      "metadata": {
+        "take": "Reduced motion",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          0,
+          1.34,
+          3.93
+        ],
+        "focus": 3.65,
+        "fov": 0.9599310885968813,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.42341665463936473,
+          0.25931740700834105,
+          0.5999590031608145,
+          0.6753559399106577
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.3512622947366624,
+            0.5492649748627887,
+            2.3973901351220905
+          ],
+          [
+            0.5057031516980026,
+            0.2761989588992566,
+            3.7893168677232016
+          ],
+          [
+            0.587201947432682,
+            0.43973237708777535,
+            5.452207094255496
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          270,
+          88,
+          383,
+          240
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            224.25042301184433,
+            197.253807106599
+          ],
+          "width": 28,
+          "height": 28,
+          "edgePixels": 91,
+          "solidPixels": 591
+        },
+        {
+          "center": [
+            323.1758793969849,
+            98.90452261306532
+          ],
+          "width": 16,
+          "height": 16,
+          "edgePixels": 18,
+          "solidPixels": 199
+        },
+        {
+          "center": [
+            375.36752136752136,
+            157.63247863247864
+          ],
+          "width": 12,
+          "height": 12,
+          "edgePixels": 34,
+          "solidPixels": 117
+        }
+      ]
+    },
+    "Hard cut": {
+      "metadata": {
+        "take": "Hard cut",
+        "glError": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "eye": [
+          2.680484086576456,
+          1.5646972054171884,
+          1.9466654844830915
+        ],
+        "focus": 3.65,
+        "fov": 0.9599310885968813,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "actorBounds": [
+          0.444944425682498,
+          0.21024390765509487,
+          0.6591827459329545,
+          0.7061092256645581
+        ],
+        "boom": 1,
+        "hit": null,
+        "coordinates": [
+          [
+            0.2565644924330564,
+            0.4851741350903537,
+            3.132107657313463
+          ],
+          [
+            0.5449886853326248,
+            0.23854805424468056,
+            3.1274891569448537
+          ],
+          [
+            0.8222727180767075,
+            0.4700744940964337,
+            3.40336989424602
+          ]
+        ],
+        "animatedFrame": 0,
+        "actorPixelBounds": [
+          285,
+          68,
+          423,
+          251
+        ]
+      },
+      "observed": [
+        {
+          "center": [
+            163.625,
+            174.16666666666666
+          ],
+          "width": 20,
+          "height": 20,
+          "edgePixels": 30,
+          "solidPixels": 312
+        },
+        {
+          "center": [
+            348.26602564102564,
+            85.41346153846153
+          ],
+          "width": 20,
+          "height": 20,
+          "edgePixels": 31,
+          "solidPixels": 312
+        },
+        {
+          "center": [
+            525.7372549019608,
+            168.7372549019608
+          ],
+          "width": 18,
+          "height": 18,
+          "edgePixels": 18,
+          "solidPixels": 255
+        }
+      ]
+    }
+  },
+  "animatedChangedPixels": 15594,
+  "reducedMotionVsWide": 0,
+  "scope": "Actual WebGL2 on cloud SwiftShader. Depth-of-field is a finite software/GPU point-spread proxy, not a physically calibrated photographic lens."
+}

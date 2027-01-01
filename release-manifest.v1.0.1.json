@@ -382,11 +382,17 @@
     {
       "id": "T21",
       "scope": "unit",
-      "hostResult": "闭轨弧长、真实双角色透视投影、有限线段避障、硬切清历史",
-      "next": "镜头运行时集成、变焦/焦距/震动和更复杂遮挡",
+      "hostResult": "闭轨弧长、真实双角色透视投影、有限线段避障、硬切清历史；严格 TS 相机与双角色 WebGL2 回放，9 组实测含推轨/变焦/移焦、双障碍、安全框、抖动、硬切、二维视差和 100 次缓存释放。",
+      "next": "独立观感与物理移动设备待验；景深为诊断近似，非电影级散景。",
       "record": "reports/v1.0.1/host/character-camera/report.json",
       "rerun": "python -m tools.camera_character --out out/capability/T21",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/camera-runtime-2027-01-01.md",
+        "reports/v1.0.1/host/camera-runtime/takes.webp",
+        "reports/v1.0.1/host/camera-runtime/report.json",
+        "fixtures/camera/cast.json"
+      ]
     },
     {
       "id": "T22",
@@ -615,7 +621,11 @@
     "reports/v1.0.1/host/articulated-contact/report.json": "858c7ca65f76e724a448bde8ba21acf3dbb1be38470648caec725bc022a2c745",
     "reports/v1.0.1/host/articulated-contact/solver.csv": "92b505e2923fc2a91be2cbec2c14d708e6357028f6d1629df3629244cf40fb25",
     "reports/v1.0.1/host/articulated-contact/surfaces.webp": "db6abed5766e5ec8ed264debf57bd4469820c55ca00124fcc6132c928ef2a145",
-    "docs/articulated-contact-2027-01-01.md": "c5c95c3363363d62b04906340f9ff30dc3b9851fa70f2d46293511ac9dae8d34"
+    "docs/articulated-contact-2027-01-01.md": "c5c95c3363363d62b04906340f9ff30dc3b9851fa70f2d46293511ac9dae8d34",
+    "docs/camera-runtime-2027-01-01.md": "371b45df1ce8c8e7e2e81e2b4f801f0d2ec76d16e8251e777147cded113f3417",
+    "reports/v1.0.1/host/camera-runtime/takes.webp": "6708987be19083c3ce3d0aa3d214c36722ddf0371de0791fad63dd2ee84a8a99",
+    "reports/v1.0.1/host/camera-runtime/report.json": "2ebb1a165b73a5e198da1db4292c1ca1a88fbcb5c56b67f74bb57cb386730944",
+    "fixtures/camera/cast.json": "fef2c92433ec5adad868b88967563d2bde1c7f89733452b15ed236ff70ee34be"
   },
   "independent": {
     "devices": [],
