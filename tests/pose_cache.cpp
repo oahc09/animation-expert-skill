@@ -39,6 +39,18 @@ int main(){
         b=a;b.externalIK=i==0;b.physics=i==1;b.nested=i==2;b.shorterThanSample=i==3;
         auto h=c.counters().hits;CHECK(geom(b)!=geom(b));CHECK(c.counters().hits==h);
     }
+    // Two fully independent instances change dress while blending. A cached geometry from
+    // another outfit or input version must never replace the forced-native evaluation.
+    PoseCache blended(16*1024);
+    for(int i=0;i<=12;++i){
+        auto left=a;left.phaseUs=i*8333;left.blend="walk";left.blendVersion=7;left.skin=i<4||i>=9?"summer":"winter";
+        auto right=left;right.skin=left.skin=="summer"?"winter":"summer";
+        auto sample=[&](const auto& state,bool realtime){return blended.acquire(CacheLayer::Geometry,state,realtime,[&]{return buildActual(rig,state);});};
+        const auto x=sample(left,false),y=sample(right,false);
+        CHECK(*x==*sample(left,true)&&*y==*sample(right,true)&&*x!=*y);
+        CHECK(x==sample(left,false)&&y==sample(right,false));
+    }
+    CHECK(blended.counters().hits==26&&blended.counters().misses==26&&blended.counters().bypasses==26);
     CHECK(geom(a,true)!=zero);
     PoseCache small(24);auto hold=small.acquire(CacheLayer::Geometry,a,false,[&]{return buildActual(rig,a);});
     auto next=a;next.resourceGeneration=2;small.invalidateGeneration(2);

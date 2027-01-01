@@ -1,0 +1,649 @@
+{
+  "schema": "animation-full-gltf-gles-passes-v1",
+  "backend": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "size": 512,
+  "vertices": 7214,
+  "triangles": 3237,
+  "primitives": 19,
+  "paletteTexelsPerPose": 749,
+  "bakedTexelsPerPose": 7214,
+  "staticMeshBuffers": 702532,
+  "sourceClip": "Dance",
+  "sourceMorphChannels": "3 registered, authored sampled weights all zero; not an animated-face test",
+  "frameRowsAvailable": 65,
+  "records": [
+    {
+      "budget": 778960,
+      "bypassOracleReads": 8,
+      "hits": 6,
+      "layer": "palette",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 23968,
+      "payloadPeak": 23968,
+      "payloadResident": 23968,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 4.951133405484143e-07,
+        "currentMaxWorldDistance": 4.951133405484143e-07,
+        "verticesRead": 14428
+      },
+      "count": 1,
+      "stagger": false,
+      "baked": false,
+      "actorPixels": 24326,
+      "minActorPixelsPerCell": 24326,
+      "lightViewCasterPixels": 14537,
+      "receiverShadowPixels": 5425,
+      "pixelsMovingOverOneThirtySecond": 11619,
+      "maximumPixelMotion": 2.212890625,
+      "submitAndReadbackMs": 6.25,
+      "glesElapsedNsByPass": {
+        "colour": 1523330,
+        "depth": 288340,
+        "shadow": 1095257,
+        "velocity": 991827
+      },
+      "cacheHitFraction": 0.75,
+      "uniqueMatrixWrites": 374,
+      "uniqueBakedVertexWrites": 0,
+      "poseUploadBytes": 23968,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 7502560,
+      "bypassOracleReads": 8,
+      "hits": 6,
+      "layer": "geometry",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 230848,
+      "payloadPeak": 230848,
+      "payloadResident": 230848,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 0.0,
+        "currentMaxWorldDistance": 0.0,
+        "verticesRead": 14428
+      },
+      "count": 1,
+      "stagger": false,
+      "baked": true,
+      "actorPixels": 24326,
+      "minActorPixelsPerCell": 24326,
+      "lightViewCasterPixels": 14537,
+      "receiverShadowPixels": 5425,
+      "pixelsMovingOverOneThirtySecond": 11619,
+      "maximumPixelMotion": 2.212890625,
+      "submitAndReadbackMs": 5.85,
+      "glesElapsedNsByPass": {
+        "colour": 1211295,
+        "depth": 328299,
+        "shadow": 973872,
+        "velocity": 955879
+      },
+      "cacheHitFraction": 0.75,
+      "uniqueMatrixWrites": 0,
+      "uniqueBakedVertexWrites": 14428,
+      "poseUploadBytes": 230848,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 778960,
+      "bypassOracleReads": 8,
+      "hits": 6,
+      "layer": "palette",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 23968,
+      "payloadPeak": 23968,
+      "payloadResident": 23968,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 4.806057631867588e-07,
+        "currentMaxWorldDistance": 5.397430413722759e-07,
+        "verticesRead": 14428
+      },
+      "count": 1,
+      "stagger": true,
+      "baked": false,
+      "actorPixels": 24857,
+      "minActorPixelsPerCell": 24857,
+      "lightViewCasterPixels": 15799,
+      "receiverShadowPixels": 5713,
+      "pixelsMovingOverOneThirtySecond": 23573,
+      "maximumPixelMotion": 1.208984375,
+      "submitAndReadbackMs": 13.34,
+      "glesElapsedNsByPass": {
+        "colour": 2143417,
+        "depth": 235807,
+        "shadow": 1129139,
+        "velocity": 4103668
+      },
+      "cacheHitFraction": 0.75,
+      "uniqueMatrixWrites": 374,
+      "uniqueBakedVertexWrites": 0,
+      "poseUploadBytes": 23968,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 7502560,
+      "bypassOracleReads": 8,
+      "hits": 6,
+      "layer": "geometry",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 230848,
+      "payloadPeak": 230848,
+      "payloadResident": 230848,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 0.0,
+        "currentMaxWorldDistance": 0.0,
+        "verticesRead": 14428
+      },
+      "count": 1,
+      "stagger": true,
+      "baked": true,
+      "actorPixels": 24857,
+      "minActorPixelsPerCell": 24857,
+      "lightViewCasterPixels": 15799,
+      "receiverShadowPixels": 5713,
+      "pixelsMovingOverOneThirtySecond": 23573,
+      "maximumPixelMotion": 1.208984375,
+      "submitAndReadbackMs": 5.87,
+      "glesElapsedNsByPass": {
+        "colour": 1127956,
+        "depth": 218849,
+        "shadow": 1028113,
+        "velocity": 948039
+      },
+      "cacheHitFraction": 0.75,
+      "uniqueMatrixWrites": 0,
+      "uniqueBakedVertexWrites": 14428,
+      "poseUploadBytes": 230848,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 778960,
+      "bypassOracleReads": 128,
+      "hits": 126,
+      "layer": "palette",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 23968,
+      "payloadPeak": 23968,
+      "payloadResident": 23968,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 4.951133405484143e-07,
+        "currentMaxWorldDistance": 4.951133405484143e-07,
+        "verticesRead": 230848
+      },
+      "count": 16,
+      "stagger": false,
+      "baked": false,
+      "actorPixels": 24480,
+      "minActorPixelsPerCell": 1530,
+      "lightViewCasterPixels": 14576,
+      "receiverShadowPixels": 5392,
+      "pixelsMovingOverOneThirtySecond": 11552,
+      "maximumPixelMotion": 0.55712890625,
+      "submitAndReadbackMs": 48.05,
+      "glesElapsedNsByPass": {
+        "colour": 12854528,
+        "depth": 129490,
+        "shadow": 7117821,
+        "velocity": 14045322
+      },
+      "cacheHitFraction": 0.984375,
+      "uniqueMatrixWrites": 374,
+      "uniqueBakedVertexWrites": 0,
+      "poseUploadBytes": 23968,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 7502560,
+      "bypassOracleReads": 128,
+      "hits": 126,
+      "layer": "geometry",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 230848,
+      "payloadPeak": 230848,
+      "payloadResident": 230848,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 0.0,
+        "currentMaxWorldDistance": 0.0,
+        "verticesRead": 230848
+      },
+      "count": 16,
+      "stagger": false,
+      "baked": true,
+      "actorPixels": 24480,
+      "minActorPixelsPerCell": 1530,
+      "lightViewCasterPixels": 14576,
+      "receiverShadowPixels": 5392,
+      "pixelsMovingOverOneThirtySecond": 11552,
+      "maximumPixelMotion": 0.55712890625,
+      "submitAndReadbackMs": 26.6,
+      "glesElapsedNsByPass": {
+        "colour": 6700989,
+        "depth": 455359,
+        "shadow": 5259305,
+        "velocity": 6106398
+      },
+      "cacheHitFraction": 0.984375,
+      "uniqueMatrixWrites": 0,
+      "uniqueBakedVertexWrites": 14428,
+      "poseUploadBytes": 230848,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 778960,
+      "bypassOracleReads": 128,
+      "hits": 111,
+      "layer": "palette",
+      "matrixOrGeometryWrites": 17,
+      "misses": 17,
+      "packetBytes": 203728,
+      "payloadPeak": 203728,
+      "payloadResident": 203728,
+      "rows": 17,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 5.397430413722759e-07,
+        "currentMaxWorldDistance": 5.397430413722759e-07,
+        "verticesRead": 230848
+      },
+      "count": 16,
+      "stagger": true,
+      "baked": false,
+      "actorPixels": 25125,
+      "minActorPixelsPerCell": 1536,
+      "lightViewCasterPixels": 14883,
+      "receiverShadowPixels": 5510,
+      "pixelsMovingOverOneThirtySecond": 20472,
+      "maximumPixelMotion": 3.171875,
+      "submitAndReadbackMs": 31.84,
+      "glesElapsedNsByPass": {
+        "colour": 8110447,
+        "depth": 156638,
+        "shadow": 7176041,
+        "velocity": 7262021
+      },
+      "cacheHitFraction": 0.8671875,
+      "uniqueMatrixWrites": 3179,
+      "uniqueBakedVertexWrites": 0,
+      "poseUploadBytes": 203728,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 7502560,
+      "bypassOracleReads": 128,
+      "hits": 111,
+      "layer": "geometry",
+      "matrixOrGeometryWrites": 17,
+      "misses": 17,
+      "packetBytes": 1962208,
+      "payloadPeak": 1962208,
+      "payloadResident": 1962208,
+      "rows": 17,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 0.0,
+        "currentMaxWorldDistance": 0.0,
+        "verticesRead": 230848
+      },
+      "count": 16,
+      "stagger": true,
+      "baked": true,
+      "actorPixels": 25125,
+      "minActorPixelsPerCell": 1536,
+      "lightViewCasterPixels": 14883,
+      "receiverShadowPixels": 5510,
+      "pixelsMovingOverOneThirtySecond": 20472,
+      "maximumPixelMotion": 3.171875,
+      "submitAndReadbackMs": 30.4,
+      "glesElapsedNsByPass": {
+        "colour": 8070651,
+        "depth": 476891,
+        "shadow": 6823757,
+        "velocity": 3408551
+      },
+      "cacheHitFraction": 0.8671875,
+      "uniqueMatrixWrites": 0,
+      "uniqueBakedVertexWrites": 122638,
+      "poseUploadBytes": 1962208,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 778960,
+      "bypassOracleReads": 512,
+      "hits": 510,
+      "layer": "palette",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 23968,
+      "payloadPeak": 23968,
+      "payloadResident": 23968,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 4.951133405484143e-07,
+        "currentMaxWorldDistance": 4.951133405484143e-07,
+        "verticesRead": 923392
+      },
+      "count": 64,
+      "stagger": false,
+      "baked": false,
+      "actorPixels": 24448,
+      "minActorPixelsPerCell": 382,
+      "lightViewCasterPixels": 14336,
+      "receiverShadowPixels": 5056,
+      "pixelsMovingOverOneThirtySecond": 11264,
+      "maximumPixelMotion": 0.244384765625,
+      "submitAndReadbackMs": 131.68,
+      "glesElapsedNsByPass": {
+        "colour": 26875081,
+        "depth": 12298118,
+        "shadow": 31845452,
+        "velocity": 28748180
+      },
+      "cacheHitFraction": 0.99609375,
+      "uniqueMatrixWrites": 374,
+      "uniqueBakedVertexWrites": 0,
+      "poseUploadBytes": 23968,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 7502560,
+      "bypassOracleReads": 512,
+      "hits": 510,
+      "layer": "geometry",
+      "matrixOrGeometryWrites": 2,
+      "misses": 2,
+      "packetBytes": 230848,
+      "payloadPeak": 230848,
+      "payloadResident": 230848,
+      "rows": 2,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 0.0,
+        "currentMaxWorldDistance": 0.0,
+        "verticesRead": 923392
+      },
+      "count": 64,
+      "stagger": false,
+      "baked": true,
+      "actorPixels": 24448,
+      "minActorPixelsPerCell": 382,
+      "lightViewCasterPixels": 14336,
+      "receiverShadowPixels": 5056,
+      "pixelsMovingOverOneThirtySecond": 11264,
+      "maximumPixelMotion": 0.244384765625,
+      "submitAndReadbackMs": 84.23,
+      "glesElapsedNsByPass": {
+        "colour": 22179271,
+        "depth": 8703434,
+        "shadow": 19589111,
+        "velocity": 20801218
+      },
+      "cacheHitFraction": 0.99609375,
+      "uniqueMatrixWrites": 0,
+      "uniqueBakedVertexWrites": 14428,
+      "poseUploadBytes": 230848,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 778960,
+      "bypassOracleReads": 512,
+      "hits": 447,
+      "layer": "palette",
+      "matrixOrGeometryWrites": 65,
+      "misses": 65,
+      "packetBytes": 778960,
+      "payloadPeak": 778960,
+      "payloadResident": 778960,
+      "rows": 65,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 7.315620109693555e-07,
+        "currentMaxWorldDistance": 7.315620109693555e-07,
+        "verticesRead": 923392
+      },
+      "count": 64,
+      "stagger": true,
+      "baked": false,
+      "actorPixels": 25103,
+      "minActorPixelsPerCell": 382,
+      "lightViewCasterPixels": 14961,
+      "receiverShadowPixels": 5945,
+      "pixelsMovingOverOneThirtySecond": 10065,
+      "maximumPixelMotion": 5.734375,
+      "submitAndReadbackMs": 112.29,
+      "glesElapsedNsByPass": {
+        "colour": 27754262,
+        "depth": 11995216,
+        "shadow": 28361668,
+        "velocity": 27706806
+      },
+      "cacheHitFraction": 0.873046875,
+      "uniqueMatrixWrites": 12155,
+      "uniqueBakedVertexWrites": 0,
+      "poseUploadBytes": 778960,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    },
+    {
+      "budget": 7502560,
+      "bypassOracleReads": 512,
+      "hits": 447,
+      "layer": "geometry",
+      "matrixOrGeometryWrites": 65,
+      "misses": 65,
+      "packetBytes": 7502560,
+      "payloadPeak": 7502560,
+      "payloadResident": 7502560,
+      "rows": 65,
+      "transformFeedback": {
+        "previousMaxWorldDistance": 0.0,
+        "currentMaxWorldDistance": 0.0,
+        "verticesRead": 923392
+      },
+      "count": 64,
+      "stagger": true,
+      "baked": true,
+      "actorPixels": 25103,
+      "minActorPixelsPerCell": 382,
+      "lightViewCasterPixels": 14961,
+      "receiverShadowPixels": 5945,
+      "pixelsMovingOverOneThirtySecond": 10065,
+      "maximumPixelMotion": 5.734375,
+      "submitAndReadbackMs": 78.6,
+      "glesElapsedNsByPass": {
+        "colour": 19318407,
+        "depth": 9087467,
+        "shadow": 18406324,
+        "velocity": 18354257
+      },
+      "cacheHitFraction": 0.873046875,
+      "uniqueMatrixWrites": 0,
+      "uniqueBakedVertexWrites": 468910,
+      "poseUploadBytes": 7502560,
+      "nominalCurrentAttachmentBytes": 6553600,
+      "meshAndGroundBufferBytes": 702604
+    }
+  ],
+  "liveVsIndependentBaked": [
+    {
+      "count": 1,
+      "stagger": false,
+      "differences": {
+        "colour": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "depth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "lightDepth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "velocity": {
+          "overOneThirtySecondPixel": 0,
+          "maximumPixelDifference": 0.0009765625,
+          "differentCoveragePixels": 0
+        }
+      }
+    },
+    {
+      "count": 1,
+      "stagger": true,
+      "differences": {
+        "colour": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "depth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "lightDepth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "velocity": {
+          "overOneThirtySecondPixel": 0,
+          "maximumPixelDifference": 0.0009765625,
+          "differentCoveragePixels": 0
+        }
+      }
+    },
+    {
+      "count": 16,
+      "stagger": false,
+      "differences": {
+        "colour": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "depth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "lightDepth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "velocity": {
+          "overOneThirtySecondPixel": 0,
+          "maximumPixelDifference": 0.000244140625,
+          "differentCoveragePixels": 0
+        }
+      }
+    },
+    {
+      "count": 16,
+      "stagger": true,
+      "differences": {
+        "colour": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 1,
+          "meanAbsoluteCode": 9.5367431640625e-07
+        },
+        "depth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "lightDepth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 1,
+          "meanAbsoluteCode": 2.86102294921875e-06
+        },
+        "velocity": {
+          "overOneThirtySecondPixel": 0,
+          "maximumPixelDifference": 0.001953125,
+          "differentCoveragePixels": 0
+        }
+      }
+    },
+    {
+      "count": 64,
+      "stagger": false,
+      "differences": {
+        "colour": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "depth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "lightDepth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "velocity": {
+          "overOneThirtySecondPixel": 0,
+          "maximumPixelDifference": 0.0001220703125,
+          "differentCoveragePixels": 0
+        }
+      }
+    },
+    {
+      "count": 64,
+      "stagger": true,
+      "differences": {
+        "colour": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 1,
+          "meanAbsoluteCode": 9.5367431640625e-07
+        },
+        "depth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "lightDepth": {
+          "pixelsDiffGt1": 0,
+          "maxCode": 0,
+          "meanAbsoluteCode": 0.0
+        },
+        "velocity": {
+          "overOneThirtySecondPixel": 0,
+          "maximumPixelDifference": 0.001953125,
+          "differentCoveragePixels": 0
+        }
+      }
+    }
+  ],
+  "limits": [
+    "software Mesa host only; no mobile GPU/thermal/driver counters",
+    "submitAndReadbackMs includes four synchronous readbacks; per-pass elapsed query excludes readback and is a software backend measurement, not physical GPU time",
+    "attachment storage is format-derived before driver padding; no hardware VRAM claim",
+    "cache payload counters exclude allocator, graphics driver or render-target overhead"
+  ]
+}

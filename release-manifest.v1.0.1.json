@@ -296,11 +296,16 @@
     {
       "id": "SK14",
       "scope": "unit",
-      "hostResult": "四层键、在途退役代次、负载字节预算与真实 FK 检查，独立事件游标",
-      "next": "多 pass/多实例呈现闭环与实例负载实测",
+      "hostResult": "四层键、在途退役、实时旁路与独立事件游标；1/16/64 整角色四通道同相/错相，64 人 510/512 或 447/512 命中，缓存与实际上传字节分别核对。",
+      "next": "可独立复核主机门禁；软件后端计时与应用层负载字节不是物理端显存和功耗。",
       "record": "reports/v1.0.1/host/instances/report.json",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^pose_cache$'",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/full-character-passes-2027-01-01.md",
+        "reports/v1.0.1/host/full-character/pass-report.json",
+        "reports/v1.0.1/host/full-character/passes.webp"
+      ]
     },
     {
       "id": "SK15",
@@ -495,10 +500,15 @@
     {
       "id": "D",
       "scope": "case",
-      "hostResult": "实例数、相位和烘焙组合，四种软件渲染输出",
-      "next": "完整人物与真实受影面、移动 GPU 和显存",
+      "hostResult": "19 图元/3237 三角形的完整真实角色，4,674,672 个当前/历史顶点读回；12 组实例设置有真实受影地面、四通道一致性、每 pass 的 GLES 软件后端计时和字节账本。",
+      "next": "移动 GPU/驱动实际分配、物理设备与独立视觉审查仍未签收。",
       "record": "reports/v1.0.1/host/instances/report.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/full-character-passes-2027-01-01.md",
+        "reports/v1.0.1/host/full-character/pass-report.json",
+        "reports/v1.0.1/host/full-character/passes.webp"
+      ]
     },
     {
       "id": "E",
@@ -738,7 +748,10 @@
     "reports/v1.0.1/host/path-accessories/official.json": "e70d2758e6e9a0b5c475817a1ee4fe4413ff2e1a9a16c269a531bb4d79f503ae",
     "reports/v1.0.1/host/path-accessories/accessories.webp": "6cd10063ae29644b5652891187c40627741438f6c8f61c07c81381e5587b14a2",
     "reports/v1.0.1/host/path-accessories/arc-error.webp": "fcfcc4cf28c9c9166bd767b3151e8cdaeab26af3a9040f56a57245449c0ab555",
-    "reports/v1.0.1/host/path-accessories/absolute-offset.json": "d37996753bc0a302b5319b6d8fb142e652975c64f4d50f1408931235f2bbafde"
+    "reports/v1.0.1/host/path-accessories/absolute-offset.json": "d37996753bc0a302b5319b6d8fb142e652975c64f4d50f1408931235f2bbafde",
+    "docs/full-character-passes-2027-01-01.md": "1123fc0d87924a27f839f1cca3e244828ec67bddc5e631fc223bda870a705c86",
+    "reports/v1.0.1/host/full-character/pass-report.json": "56fc0fed2b5fff3df8e7c8d4d5a9efa3bb64a2450287b6bee89006b48795377b",
+    "reports/v1.0.1/host/full-character/passes.webp": "265f4dc4f5303248c956b40df711b5628defbb2fc457b7c4dbaab36e1254b3f0"
   },
   "independent": {
     "devices": [],
