@@ -42,9 +42,38 @@ int main(int argc,char** argv) try {
         q.values[i]={0,0,std::sin(a),std::cos(a)};
     }
     Clip high{"high",{t,q}};
-    auto optimized=ClipOptimizer{}.compress(rig,high);
+    auto optimized=ClipOptimizer{.001,.1,true}.compress(rig,high);
     CHECK(optimized.clip.tracks[0].times.size()==101 && optimized.packed[0] && optimized.packed[1]);
     CHECK(optimized.error.fits(.001,.1));
+    CHECK(optimized.packed[1]->rotations.size()==101*7 && optimized.packed[1]->values.empty());
+    CHECK(optimized.packed[1]->bytes()==16+101*9);
+    auto bad=*optimized.packed[1];bad.rotations[0]=4;
+    rejects([&]{bad.decode(0,Property::Rotation);},"pivot");
+    auto damaged=*optimized.packed[1];damaged.rotations.pop_back();
+    rejects([&]{damaged.decode(0,Property::Rotation);},"layout");
+    auto T=optimized.clip.tracks[1];
+    for(std::size_t i=1;i<T.values.size();++i) CHECK(glm::dot(T.values[i-1],T.values[i])>=0.);
+    // Cross component pivots, negate arbitrary key signs, then use an independent dense
+    // rotation metric and a 1 m tip. This probe is not the optimizer's own sampling grid.
+    Track spin{0,Property::Rotation,Interpolation::Linear};
+    for(int i=0;i<241;++i) {
+        double u=double(i)/240.;V3 a=glm::normalize(V3(std::cos(8*u),std::sin(6*u),.3+u));
+        auto rot=glm::angleAxis(7*u+.08*std::sin(47*u),a);V4 value(rot.x,rot.y,rot.z,rot.w);
+        spin.times.push_back(10000*i);spin.values.push_back(i%3?value:-value);
+    }
+    Clip source{"spin",{spin}};auto reduced=ClipOptimizer{.001,.1,true}.compress(rig,source);
+    CHECK(reduced.packed[0] && !reduced.packed[0]->rotations.empty());
+    PoseSampler oldSampler,newSampler;double maxTip=0,maxDegrees=0;
+    for(Time us=73;us<2400000;us+=1307) {
+        auto a=oldSampler.sample(rig,source,us),b=newSampler.sample(rig,reduced.clip,us);
+        auto tip=V3(1,0,0);maxTip=std::max(maxTip,glm::distance(a[0].r*tip,b[0].r*tip));
+        auto rel=glm::normalize(glm::inverse(a[0].r)*b[0].r);
+        maxDegrees=std::max(maxDegrees,glm::degrees(2*std::atan2(glm::length(V3(rel.x,rel.y,rel.z)),std::abs(rel.w))));
+    }
+    std::cout<<"sampled smallest-three max tip="<<maxTip<<" m, angular="<<maxDegrees
+             <<" deg, bytes="<<reduced.packed[0]->bytes()<<"\n";
+    CHECK(maxTip<=.001 && maxDegrees<=.1);
+    auto strict=ClipOptimizer{0,0,true}.compress(rig,source);CHECK(!strict.packed[0]);
     if(argc==2) {
         std::ofstream csv(argv[1]);
         csv<<"budget_mm,bytes,world_mm,angle_deg\n";

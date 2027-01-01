@@ -39,6 +39,9 @@ struct Quantized {
     V4 low,high;
     std::vector<std::uint16_t> ticks;
     std::vector<std::array<std::uint16_t,4>> values;
+    // Rotation records are actual little-endian bytes: dropped index + three uint16.
+    // Smallest-three is distinct from track min/max quantization of T/S.
+    std::vector<std::uint8_t> rotations;
     Track decode(std::size_t node,Property property) const;
     std::size_t bytes() const;
 };
@@ -50,6 +53,7 @@ struct Optimized {
 };
 struct ClipOptimizer {
     double position=.001,rotation=.1;
+    bool smallestThree=false; // Existing v1.0.0 authored/golden playback retains its codec.
     Optimized compress(const Rig& rig,const Clip& original) const;
 };
 }

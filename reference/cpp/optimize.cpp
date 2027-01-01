@@ -50,11 +50,25 @@ namespace {
 std::uint16_t encode(double u) {
     return std::uint16_t(std::llround(65535*std::clamp(u,0.,1.)));
 }
-Quantized pack(const Track& t) {
+Quantized pack(const Track& t,bool smallestThree) {
     Quantized q{t.times.front(),t.times.back()-t.times.front(),t.values[0],t.values[0]};
     for(auto v:t.values) {q.low=glm::min(q.low,v); q.high=glm::max(q.high,v);}
     for(std::size_t i=0;i<t.times.size();++i) {
         q.ticks.push_back(encode(double(t.times[i]-q.start)/q.span));
+        if(smallestThree && t.property==Property::Rotation) {
+            V4 v=t.values[i];double n=glm::length(v);
+            if(!(std::isfinite(n)&&n>1e-12)) throw std::invalid_argument("invalid rotation key");
+            v/=n;int pivot=0;
+            for(int k=1;k<4;++k) if(std::abs(v[k])>std::abs(v[pivot])) pivot=k;
+            if(v[pivot]<0.) v=-v;
+            q.rotations.push_back(static_cast<std::uint8_t>(pivot));
+            for(int k=0;k<4;++k) if(k!=pivot) {
+                auto bits=encode(.5+v[k]/std::sqrt(2.));
+                q.rotations.push_back(static_cast<std::uint8_t>(bits));
+                q.rotations.push_back(static_cast<std::uint8_t>(bits>>8));
+            }
+            continue;
+        }
         std::array<std::uint16_t,4> v{};
         for(int j=0;j<4;++j) if(q.high[j]>q.low[j])
             v[j]=encode((t.values[i][j]-q.low[j])/(q.high[j]-q.low[j]));
@@ -63,8 +77,11 @@ Quantized pack(const Track& t) {
     return q;
 }
 double angle(Quat a,Quat b) {
-    double d=std::abs(glm::dot(glm::normalize(a),glm::normalize(b)));
-    return glm::degrees(2*std::acos(std::min(1.,d)));
+    a=glm::normalize(a);b=glm::normalize(b);
+    if(glm::dot(a,b)<0.) b=-b;
+    // Half-angle chord remains well conditioned at zero. Identical originals must
+    // have exactly zero error when a zero-budget attempt falls back to raw data.
+    return glm::degrees(4*std::asin(std::min(1.,glm::length(a-b)*.5)));
 }
 struct Truth {Time t;Pose pose;std::vector<Mat> world;};
 Error compare(const Rig& rig,const Clip& candidate,const std::vector<Truth>& truth,double p,double r) {
@@ -86,19 +103,36 @@ Error compare(const Rig& rig,const Clip& candidate,const std::vector<Truth>& tru
 }
 Track Quantized::decode(std::size_t node,Property property) const {
     Track result{node,property,Interpolation::Linear};
+    if(!rotations.empty() && (property!=Property::Rotation || rotations.size()%7
+        || rotations.size()/7!=ticks.size() || !values.empty())) throw std::invalid_argument("rotation payload layout");
     for(std::size_t i=0;i<ticks.size();++i) {
         Time dt=span/65535*ticks[i]+((span%65535)*ticks[i]+32767)/65535;
         if(i && start+dt<=result.times.back()) throw std::invalid_argument("quantized time collision");
         result.times.push_back(start+dt);
+        if(!rotations.empty()) {
+            std::size_t k=7*i;auto pivot=rotations[k++];if(pivot>3) throw std::invalid_argument("rotation pivot");
+            V4 v(0);double sum=0;
+            for(int c=0;c<4;++c) if(c!=pivot) {
+                auto bits=std::uint16_t(rotations[k])|(std::uint16_t(rotations[k+1])<<8);k+=2;
+                v[c]=std::sqrt(2.)*(double(bits)/65535.-.5);sum+=v[c]*v[c];
+            }
+            if(sum>1.0001) throw std::invalid_argument("rotation payload norm");
+            v[pivot]=std::sqrt(std::max(0.,1.-sum));v=glm::normalize(v);
+            if(i && glm::dot(v,result.values.back())<0.) v=-v;
+            result.values.push_back(v);continue;
+        }
         auto v=low;
         for(int j=0;j<4;++j) v[j]+=(high[j]-low[j])*(values.at(i)[j]/65535.);
         result.values.push_back(v);
     }
     return result;
 }
-std::size_t Quantized::bytes() const {return 2*sizeof(Time)+2*sizeof(V4)+ticks.size()*10;}
+std::size_t Quantized::bytes() const {
+    return !rotations.empty()?2*sizeof(Time)+2*ticks.size()+rotations.size():
+                              2*sizeof(Time)+2*sizeof(V4)+ticks.size()*10;
+}
 Optimized ClipOptimizer::compress(const Rig& rig,const Clip& original) const {
-    if(!(position>=0 && rotation>=0)) throw std::invalid_argument("negative tolerance");
+    if(!(std::isfinite(position)&&std::isfinite(rotation)&&position>=0 && rotation>=0)) throw std::invalid_argument("negative tolerance");
     std::set<Time> times;
     for(auto& tr:original.tracks) {
         if(tr.times.empty() || tr.times.size()!=tr.values.size() || tr.times.front()<0)
@@ -108,7 +142,12 @@ Optimized ClipOptimizer::compress(const Rig& rig,const Clip& original) const {
             if(i) {
                 auto a=tr.times[i-1],b=tr.times[i];
                 if(a>=b) throw std::invalid_argument("non-increasing track");
-                times.insert(a+(b-a)/2);
+                // Check quarter points too: world-space extrema can be invisible at a
+                // middle key for mixed parent/child rotations. This is a sampled gate,
+                // not a mathematical continuous bound.
+                auto delta=b-a;
+                times.insert(a+delta/2);
+                if(smallestThree) {times.insert(a+delta/4);times.insert(b-delta/4);}
             }
         }
     }
@@ -137,7 +176,7 @@ Optimized ClipOptimizer::compress(const Rig& rig,const Clip& original) const {
         }
         auto bytes=tr.times.size()*sizeof(Time)+(tr.values.size()+tr.in.size()+tr.out.size())*sizeof(V4);
         if(tr.interpolation==Interpolation::Linear && tr.times.size()>1) {
-            auto q=pack(tr);
+            auto q=pack(tr,smallestThree);
             if(q.bytes()<bytes) {
                 auto prev=tr;
                 try {
