@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "T01",
+    "title": "自动骨骼",
+    "terms": [
+      "剪影",
+      "骨树",
+      "多肢",
+      "分叉",
+      "mask"
+    ],
+    "legacyTopics": [
+      "M05",
+      "M08"
+    ],
+    "sources": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "骨树候选先区分内外区域，分支端点映射解剖锚点再连父边。",
+        "appliesWhen": "自动骨骼输入与案例约定一致"
+      },
+      "failure": {
+        "body": "反光断肢会生成多余末端；先补单个断口再重算，不把小岛并入躯干。"
+      },
+      "verification": {
+        "body": "分别扰动连通性、轮廓和遮挡；跟踪拓扑边和被锁定关节，不仅看平均位置。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "分叉不唯一时保留人工锁定树；三维/学习候选及六类角色未齐。"
+  },
+  {
+    "id": "T02",
+    "title": "自动蒙皮",
+    "terms": [
+      "权重",
+      "串色",
+      "跨肢体",
+      "孤岛",
+      "BBW",
+      "热扩散"
+    ],
+    "legacyTopics": [
+      "M07"
+    ],
+    "sources": [
+      "S03",
+      "S07",
+      "S08",
+      "F05"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "同一网格分别沿欧式距离、网格图、热扩散和有界双调和求权重，再截断归一。",
+        "appliesWhen": "自动蒙皮输入与案例约定一致"
+      },
+      "failure": {
+        "body": "相邻却不相连的肢体吸走权重；冻结骨柄，对比图路径及连通分量。"
+      },
+      "verification": {
+        "body": "比较跨侧权重、锚点和非负分割统一性；对 2/4/8 影响分别做误差图。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "孤立分量回到人工锚点；二维结果不推广到体素。"
+  },
+  {
+    "id": "T03",
+    "title": "网格形变",
+    "terms": [
+      "ARAP",
+      "面翻转",
+      "拉伸",
+      "局部穿插",
+      "雅可比"
+    ],
+    "legacyTopics": [
+      "M12"
+    ],
+    "sources": [
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "局部估计旋转，固定锚点全局重解，用有向面积决定是否缩小步长。",
+        "appliesWhen": "网格形变输入与案例约定一致"
+      },
+      "failure": {
+        "body": "大角度调节后网格反面；仅锁单个约束再按面积扫描，不用平滑掩盖翻面。"
+      },
+      "verification": {
+        "body": "逐级加角，核验锚点残差、最小面面积和退出时的可行状态。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "不可行退到上个有效解；全局自交不能由局部面积推断。"
+  },
+  {
+    "id": "T04",
+    "title": "压缩与随机访问",
+    "terms": [
+      "透明",
+      "残影",
+      "回退",
+      "seek",
+      "关键帧",
+      "量化",
+      "压缩"
+    ],
+    "legacyTopics": [
+      "M02",
+      "M16",
+      "M03"
+    ],
+    "sources": [
+      "S14",
+      "S15",
+      "F01",
+      "F23"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "分段保存可解码检查点，倒播从最近前驱重放补丁；旋转与位置分开限误差。",
+        "appliesWhen": "压缩与随机访问输入与案例约定一致"
+      },
+      "failure": {
+        "body": "倒拖出现残影；对同一目标分别顺播、倒播、冷随机解码并逐字节对比。"
+      },
+      "verification": {
+        "body": "核算真实包体、端点位移、随机命中及擦除透明区；软件主机时间单列。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "误差超预算保留原始键，不把压缩率当视觉质量。"
+  },
+  {
+    "id": "T05",
+    "title": "物理动画",
+    "terms": [
+      "弹簧",
+      "Verlet",
+      "XPBD",
+      "伸长",
+      "瞬移",
+      "恢复"
+    ],
+    "legacyTopics": [
+      "M13"
+    ],
+    "sources": [
+      "S16",
+      "S17",
+      "F06"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "展示采样率与固定物理子步分离，比较解析跟随、Verlet 与有柔顺度的约束。",
+        "appliesWhen": "物理动画输入与案例约定一致"
+      },
+      "failure": {
+        "body": "恢复时耳链弹飞；检查积欠步、上一位置和瞬移重置是否一致。"
+      },
+      "verification": {
+        "body": "对齐 30/60/120Hz 世界时间，检查链长、镜像、暂停和回放状态。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "长暂停主动重置债务；不将单链结果视为布料自碰撞证明。"
+  },
+  {
+    "id": "T06",
+    "title": "动作衔接",
+    "terms": [
+      "动作匹配",
+      "急停",
+      "脚滑",
+      "motion",
+      "matching",
+      "索引",
+      "惯性"
+    ],
+    "legacyTopics": [
+      "M09",
+      "M10",
+      "M11"
+    ],
+    "sources": [
+      "S18",
+      "S19",
+      "F08"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "先按接触约束做候选过滤，再按相位与轨迹差选动作；用穷举校验索引。",
+        "appliesWhen": "动作衔接输入与案例约定一致"
+      },
+      "failure": {
+        "body": "急停换步后脚滑；固定根轨迹，分离搜索候选与过渡算法的误差。"
+      },
+      "verification": {
+        "body": "比较固定脚与自由脚，测试中断和筛空候选；对每个索引命中独立穷举。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "无合法候选回到当前动作，未测的大型动作库不可声称已实时。"
+  },
+  {
+    "id": "T07",
+    "title": "程序化行为",
+    "terms": [
+      "耦合",
+      "步态",
+      "四足",
+      "坡道",
+      "移动平台",
+      "视线"
+    ],
+    "legacyTopics": [
+      "M08",
+      "M14"
+    ],
+    "sources": [
+      "S20",
+      "F07"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "固定步推进相位与接触，支撑脚记录平台局部锚点，世界坐标随平台重建。",
+        "appliesWhen": "程序化行为输入与案例约定一致"
+      },
+      "failure": {
+        "body": "斜坡或移动台上脚掌漂移；对照禁用接触锁，不先调步频。"
+      },
+      "verification": {
+        "body": "比较耦合及独立相位受脉冲后恢复；抽掉显示帧仍按物理时钟消费事件。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "无法支撑时转摆动相，不声称物理平衡已验证。"
+  },
+  {
+    "id": "T08",
+    "title": "参考动画反推",
+    "terms": [
+      "遮挡",
+      "相机",
+      "前景",
+      "特征跟踪",
+      "重建",
+      "残差"
+    ],
+    "legacyTopics": [
+      "M18"
+    ],
+    "sources": [
+      "S21",
+      "F09",
+      "F10"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "用背景估计相机，再在稳定坐标中拟合前景；按连续时间切分留出段。",
+        "appliesWhen": "参考动画反推输入与案例约定一致"
+      },
+      "failure": {
+        "body": "把镜头平移拟合成角色运动；锁背景模板、遮前景后重新估计相机。"
+      },
+      "verification": {
+        "body": "跟踪可见训练及留出误差，平坦画面应拒绝、被遮挡段保持未知。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "模板不可信时要求人工锚点而不是插造轨迹。"
+  },
+  {
+    "id": "T09",
+    "title": "生成与可编辑动作",
+    "terms": [
+      "条件编辑",
+      "锁定键",
+      "蒙版",
+      "模型许可证",
+      "骨架",
+      "Clip"
+    ],
+    "legacyTopics": [
+      "M18",
+      "M12"
+    ],
+    "sources": [
+      "S22",
+      "F17",
+      "F18",
+      "F19",
+      "F20"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "锁键与可改段分开；生成候选写入有时间与坐标系的 Clip，再重读验证。",
+        "appliesWhen": "生成与可编辑动作输入与案例约定一致"
+      },
+      "failure": {
+        "body": "导出后锁定端点漂移；独立比对编辑前后轨道和重导入动作。"
+      },
+      "verification": {
+        "body": "对锁定区、未锁定区和导出图像分别验收；模型权重许可独立判断。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "无合法模型只能交可编辑样条基线，不能声称生成模型通过。"
+  },
+  {
+    "id": "SK01",
+    "title": "骨架更新顺序",
+    "terms": [
+      "脏图",
+      "依赖",
+      "DAG",
+      "重算",
+      "祖先",
+      "缓存"
+    ],
+    "legacyTopics": [
+      "M05"
+    ],
+    "sources": [
+      "R01",
+      "R19",
+      "R44",
+      "R56"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "父子与约束读写组成有向图，按拓扑依赖局部失效更新。",
+        "appliesWhen": "骨架更新顺序输入与案例约定一致"
+      },
+      "failure": {
+        "body": "局部约束落后一次更新；对脏路径和全树重算作同帧差分。"
+      },
+      "verification": {
+        "body": "改变单个祖先，比较后代世界姿态与重算次数；隔离第二实例。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "回边报依赖路径并拒绝提交，不能使用原数组顺序代替。"
+  },
+  {
+    "id": "SK02",
+    "title": "空间变换与镜像",
+    "terms": [
+      "镜像",
+      "剪切",
+      "负尺度",
+      "继承",
+      "determinant",
+      "世界局部"
+    ],
+    "legacyTopics": [
+      "M05",
+      "M07"
+    ],
+    "sources": [
+      "R02",
+      "R20",
+      "R56"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "组合二维仿射基底并显式处理反射；按继承模式区分位置、旋转与缩放。",
+        "appliesWhen": "空间变换与镜像输入与案例约定一致"
+      },
+      "failure": {
+        "body": "镜像时子骨翻转；检查矩阵行列式、剪切和非均匀父缩放，再查权重。"
+      },
+      "verification": {
+        "body": "以独立矩阵点变换核验所有本地/世界来回路径，包含近奇异父矩阵。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "不可逆时报告而非求不稳定逆。"
+  },
+  {
+    "id": "SK03",
+    "title": "插槽与绘制顺序",
+    "terms": [
+      "插槽",
+      "覆盖",
+      "误遮挡",
+      "附件顺序",
+      "slot",
+      "drawOrder"
+    ],
+    "legacyTopics": [
+      "M05"
+    ],
+    "sources": [
+      "R03",
+      "R08",
+      "R21",
+      "R23"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "逻辑 slot 保持自身标识；绘制顺序单独重排，不迁移附件所有者。",
+        "appliesWhen": "插槽与绘制顺序输入与案例约定一致"
+      },
+      "failure": {
+        "body": "围巾换装后遮住脸；只冻结绘制顺序再比对 owner，区分遮挡与错位。"
+      },
+      "verification": {
+        "body": "同帧切附件和顺序，逐 slot 比较索引与真实覆盖。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "缺附件显式空槽，不能继承上一帧纹理。"
+  },
+  {
+    "id": "SK04",
+    "title": "组合皮肤换装",
+    "terms": [
+      "围巾",
+      "换装",
+      "skin",
+      "围裙",
+      "子皮肤",
+      "装饰"
+    ],
+    "legacyTopics": [
+      "M05"
+    ],
+    "sources": [
+      "R04",
+      "R17",
+      "R22"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "按皮肤层选择 slot 对应附件，分离角色实例绑定、皮肤配色与当前动作。",
+        "appliesWhen": "组合皮肤换装输入与案例约定一致"
+      },
+      "failure": {
+        "body": "换季后旧围巾残留；冻结姿态，只改变 skin 查选中层和失效范围。"
+      },
+      "verification": {
+        "body": "对两角色和四种围巾样式交叉切换，复查徽章、空槽和彼此隔离。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "缺资产回退明确基础皮肤；配色变化不等于完整四季环境。"
+  },
+  {
+    "id": "SK05",
+    "title": "加权网格与调色板",
+    "terms": [
+      "逆绑定",
+      "骨索引",
+      "权重顶点",
+      "GPU",
+      "蒙皮",
+      "palette"
+    ],
+    "legacyTopics": [
+      "M07",
+      "M15"
+    ],
+    "sources": [
+      "R05",
+      "R33",
+      "R49",
+      "R50",
+      "R59",
+      "R60",
+      "R68"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "把骨世界矩阵乘逆绑定矩阵，按有效索引和权重累加，再转换到输出空间。",
+        "appliesWhen": "加权网格与调色板输入与案例约定一致"
+      },
+      "failure": {
+        "body": "特定动作 GPU 顶点漂移；固定同一 palette 比较 CPU 与变换反馈，不先改 shader。"
+      },
+      "verification": {
+        "body": "对 2/4/8 影响实际读回位置；检查零权重、镜像和 palette 边界。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "设备能力不足使用已验证 CPU 分支，llvmpipe 不是真机精度报告。"
+  },
+  {
+    "id": "SK06",
+    "title": "FFD 与参数网格",
+    "terms": [
+      "FFD",
+      "围巾错位",
+      "owner",
+      "稀疏形变",
+      "拓扑",
+      "deform"
+    ],
+    "legacyTopics": [
+      "M12"
+    ],
+    "sources": [
+      "R05",
+      "R07",
+      "R24",
+      "R34",
+      "R45",
+      "R46",
+      "R47",
+      "R68"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "按附件 owner 与拓扑版本定位稀疏修正，在声明的空间插值参数网格。",
+        "appliesWhen": "FFD 与参数网格输入与案例约定一致"
+      },
+      "failure": {
+        "body": "同名围巾换后局部飞点；锁皮肤分别停用 FFD 与混合，核对顶点索引和 owner。"
+      },
+      "verification": {
+        "body": "保持被控顶点正常，对错所有者、错拓扑和网格边界单列结果。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "绑定不匹配时拒用旧修正，回到当前附件基础网格。"
+  },
+  {
+    "id": "SK07",
+    "title": "逆运动学",
+    "terms": [
+      "IK",
+      "不可达",
+      "锚点",
+      "长链",
+      "双骨",
+      "膝翻"
+    ],
+    "legacyTopics": [
+      "M08"
+    ],
+    "sources": [
+      "R09",
+      "R27",
+      "R57"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "双骨使用几何可达区间和 pole，长链需在迭代后逐段恢复原长度。",
+        "appliesWhen": "逆运动学输入与案例约定一致"
+      },
+      "failure": {
+        "body": "接近伸直时膝翻；扫目标跨越可达边界并保留上一有效弯曲侧。"
+      },
+      "verification": {
+        "body": "同时记录末端残差与段长误差；不可达目标不能把拉伸误报为命中。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "奇异或不可达采用最近可行解并输出残差。"
+  },
+  {
+    "id": "SK08",
+    "title": "Transform 约束",
+    "terms": [
+      "transform",
+      "缠绕",
+      "相对",
+      "绝对",
+      "世界约束",
+      "shear"
+    ],
+    "legacyTopics": [
+      "M08"
+    ],
+    "sources": [
+      "R10",
+      "R20"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "本地/世界与相对/绝对是两条独立轴，角度混合还要区分最短路和显式绕转。",
+        "appliesWhen": "Transform 约束输入与案例约定一致"
+      },
+      "failure": {
+        "body": "跨零度跳 360 度；同输入固定影响权重比较四种空间组合。"
+      },
+      "verification": {
+        "body": "跨边界反向回放并持续一千帧，确认约束不漂移。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "非可逆父空间应拒绝，不伪造局部姿态。"
+  },
+  {
+    "id": "SK09",
+    "title": "路径链跟随",
+    "terms": [
+      "路径弧长",
+      "闭合",
+      "曲线切线",
+      "匀速",
+      "path"
+    ],
+    "legacyTopics": [
+      "M04",
+      "M08"
+    ],
+    "sources": [
+      "R11",
+      "R28"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "在多段曲线上建立弧长前缀，用距离反查参数，独立处理闭合接缝切向。",
+        "appliesWhen": "路径链跟随输入与案例约定一致"
+      },
+      "failure": {
+        "body": "路径拐点忽快忽慢；对比等参数和等弧长的世界位移。"
+      },
+      "verification": {
+        "body": "闭合首尾、零导数及短段都核对位置和方向，记录长度积分误差。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "退化段跳到相邻有效切线，全部退化保持上一朝向。"
+  },
+  {
+    "id": "SK10",
+    "title": "次级物理约束",
+    "terms": [
+      "耳朵",
+      "围巾",
+      "物理次级",
+      "服从根骨",
+      "遥移",
+      "风摆"
+    ],
+    "legacyTopics": [
+      "M13"
+    ],
+    "sources": [
+      "R12",
+      "R39",
+      "R42"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "在固定步中读取已更新根骨、执行约束、再回写末端；保存前一步状态。",
+        "appliesWhen": "次级物理约束输入与案例约定一致"
+      },
+      "failure": {
+        "body": "根骨瞬移时耳朵拖出长线；分离根位移与额外外力，重放 teleport 事件。"
+      },
+      "verification": {
+        "body": "暂停、镜像、恢复与回滚，检查有限量和链接长度是否恢复。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "时间债超限不在首帧一次追完；明确重置而非悄悄夹数值。"
+  },
+  {
+    "id": "SK11",
+    "title": "轨道曲线事件",
+    "terms": [
+      "Bezier",
+      "贝塞尔",
+      "离散事件",
+      "倒放",
+      "seek",
+      "时间轴"
+    ],
+    "legacyTopics": [
+      "M01",
+      "M04"
+    ],
+    "sources": [
+      "R06",
+      "R08",
+      "R36",
+      "R40",
+      "R41",
+      "R51"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "先求三次曲线 x 的逆再取 y；离散事件按半开时间区间发射，不按显示帧计数。",
+        "appliesWhen": "轨道曲线事件输入与案例约定一致"
+      },
+      "failure": {
+        "body": "跳帧后事件丢失或倒放重复；切分同一时间区间检查事件序列不变。"
+      },
+      "verification": {
+        "body": "对非线性控制点用独立解析采样，检查精确边界、倒播和静默 seek。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "不可逆曲线要拒绝或声明离散采样；静默定位不得触发事件。"
+  },
+  {
+    "id": "SK12",
+    "title": "轨道混合及中断",
+    "terms": [
+      "遮罩",
+      "缺属性",
+      "轨道混合",
+      "中断",
+      "位置速度",
+      "continuity"
+    ],
+    "legacyTopics": [
+      "M09",
+      "M10"
+    ],
+    "sources": [
+      "R13",
+      "R14",
+      "R25",
+      "R26",
+      "R48"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "逐属性计算权重预算，中断以当前值与速度为新段起点；显式区分缺值继承与释放。",
+        "appliesWhen": "轨道混合及中断输入与案例约定一致"
+      },
+      "failure": {
+        "body": "快速 A→B→C 时属性跳回零；禁用最高层做消融，比较缺键与零键。"
+      },
+      "verification": {
+        "body": "在中断接缝左右采样位置/速度，另测零时长循环有界退出。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "属性无定义走声明默认，不跨层绑定为隐含零。"
+  },
+  {
+    "id": "SK13",
+    "title": "嵌套骨架时钟",
+    "terms": [
+      "子骨架",
+      "嵌套",
+      "时钟",
+      "重挂",
+      "父暂停",
+      "child",
+      "armature"
+    ],
+    "legacyTopics": [
+      "M01",
+      "M05"
+    ],
+    "sources": [
+      "R21",
+      "R32",
+      "R53",
+      "R54"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "嵌套实例显式选择继承、独立或比例时钟，挂载身份与所有权分离。",
+        "appliesWhen": "嵌套骨架时钟输入与案例约定一致"
+      },
+      "failure": {
+        "body": "父暂停后独立子动画也锁死；比较同一事件在三种时钟的推进。"
+      },
+      "verification": {
+        "body": "反复重挂并保持世界姿态，验证旧父不再驱动子对象。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "环形挂载拒绝，恢复时仅补允许的时间差。"
+  },
+  {
+    "id": "SK14",
+    "title": "姿态缓存与失效",
+    "terms": [
+      "围巾",
+      "残影",
+      "缓存",
+      "cache",
+      "失效",
+      "污染",
+      "版本"
+    ],
+    "legacyTopics": [
+      "M15",
+      "M16"
+    ],
+    "sources": [
+      "R25",
+      "R29",
+      "R35",
+      "R37",
+      "R52",
+      "R54",
+      "R69",
+      "R70"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "按资源版本、拓扑、姿态、附件和绘制依赖分层建立 cache key。",
+        "appliesWhen": "姿态缓存与失效输入与案例约定一致"
+      },
+      "failure": {
+        "body": "换装时旧姿态只在第二实例出现；同帧禁用缓存与全量采样做对照。"
+      },
+      "verification": {
+        "body": "逐项变动 key 比较新鲜 FK 真值和命中统计，禁止跨实例复用可变数据。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "未识别依赖强制失效；不能以高命中率证明取值正确。"
+  },
+  {
+    "id": "SK15",
+    "title": "裁剪与批处理",
+    "terms": [
+      "裁剪",
+      "耳切",
+      "双颜色",
+      "批次",
+      "UV",
+      "blend"
+    ],
+    "legacyTopics": [
+      "M15"
+    ],
+    "sources": [
+      "R15",
+      "R55",
+      "R63",
+      "R64",
+      "R65",
+      "R66",
+      "R67",
+      "R71"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "先按凹多边形三角剖分裁片，在交点插值 UV 与颜色，再按兼容状态合批。",
+        "appliesWhen": "裁剪与批处理输入与案例约定一致"
+      },
+      "failure": {
+        "body": "镜像后遮罩漏光；禁用批次、只镜像几何并与 CPU 覆盖对比。"
+      },
+      "verification": {
+        "body": "实际读回颜色和覆盖，核对反射两侧、边界 UV 与状态切换次数。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "不合法多边形明确拒绝；不能用三角形数量替代画面核验。"
+  },
+  {
+    "id": "SK16",
+    "title": "格式与生命周期",
+    "terms": [
+      "Spine",
+      "DragonBones",
+      "DBDT",
+      "导入",
+      "回收",
+      "准入",
+      "资源版本"
+    ],
+    "legacyTopics": [
+      "M05",
+      "M17"
+    ],
+    "sources": [
+      "R16",
+      "R17",
+      "R18",
+      "R30",
+      "R31",
+      "R33",
+      "R34",
+      "R38",
+      "R43",
+      "R62"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "先判格式版本/二进制信封，再解析支持通道；保留不可还原特性与释放边界记录。",
+        "appliesWhen": "格式与生命周期输入与案例约定一致"
+      },
+      "failure": {
+        "body": "导入后外观相似但关键帧消失；对比原始通道和读回关键帧，不只看静止姿态。"
+      },
+      "verification": {
+        "body": "授权原创 JSON 与 DBDT 等价性、非法截断、重复释放及并发重载分别验证。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "不支持版本和权利不清晰的资源拒绝转换，不嵌入上游资产。"
+  },
+  {
+    "id": "T11",
+    "title": "交互转场",
+    "terms": [
+      "手势接管",
+      "滑动取消",
+      "返回",
+      "reversal",
+      "UI"
+    ],
+    "legacyTopics": [
+      "M04",
+      "M14"
+    ],
+    "sources": [
+      "D11a",
+      "D11b",
+      "D11c",
+      "D11d"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "从当前进度、方向及速度接管；取消向原状态回弹，而不是从固定 key 重启。",
+        "appliesWhen": "交互转场输入与案例约定一致"
+      },
+      "failure": {
+        "body": "拖到一半接管跳帧；分别记录释放前后位置、速度与目标。"
+      },
+      "verification": {
+        "body": "检查接管、反向、取消和可减动模式，区分连续性和体验验收。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "无连续轨迹保留最后状态，减少动态时直接淡入。"
+  },
+  {
+    "id": "T12",
+    "title": "编排时间系统",
+    "terms": [
+      "滚动",
+      "时间线",
+      "时钟",
+      "对齐",
+      "负速",
+      "时间缩放"
+    ],
+    "legacyTopics": [
+      "M01"
+    ],
+    "sources": [
+      "D12a",
+      "D12b",
+      "D12c",
+      "D12e"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "通过单调主时间映射子时间，事件沿真实跨越区间派发，seek 可静默。",
+        "appliesWhen": "编排时间系统输入与案例约定一致"
+      },
+      "failure": {
+        "body": "循环尾端重复事件；把一整步和任意切分比较，区别跨越与停留。"
+      },
+      "verification": {
+        "body": "正速、负速、零速及暂停恢复，对照事件顺序与消费次数。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "负时间或时钟错乱使用显式边界策略，不能默默丢弃。"
+  },
+  {
+    "id": "T13",
+    "title": "运动连续性数学",
+    "terms": [
+      "C2",
+      "jerk",
+      "加速度",
+      "连续",
+      "过冲",
+      "缓动",
+      "换向"
+    ],
+    "legacyTopics": [
+      "M04",
+      "M13"
+    ],
+    "sources": [
+      "D13a",
+      "D13b",
+      "D13c"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "把边界状态当作位置/速度/加速度约束拟合过渡函数，以解析导数校验。",
+        "appliesWhen": "运动连续性数学输入与案例约定一致"
+      },
+      "failure": {
+        "body": "端点位置正确但短促抖动；看导数、真实时间单位及哪一侧曲线有尖峰。"
+      },
+      "verification": {
+        "body": "多种中断位置计算同一时间步两侧导数，分开审查设计性 overshoot。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "时间不足以满足约束优先保连续，报告偏离原时长。"
+  },
+  {
+    "id": "T14",
+    "title": "矢量动效",
+    "terms": [
+      "路径插值",
+      "矢量",
+      "镂空",
+      "填充规则",
+      "trim"
+    ],
+    "legacyTopics": [
+      "M04",
+      "M12"
+    ],
+    "sources": [
+      "D14a",
+      "D14b",
+      "D14c",
+      "D14d",
+      "D14f"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "保留 cubic 子路径、方向及填充规则，裁切前计算真实路径长度。",
+        "appliesWhen": "矢量动效输入与案例约定一致"
+      },
+      "failure": {
+        "body": "导入后两个洞被填平；逐孔取像素并比较修改前、修改后和重导出。"
+      },
+      "verification": {
+        "body": "独立渲染器逐像素比对 roundtrip；同时核对动路径的裁切比例。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "不支持特性原样标注保留或明确拒绝，不能栅格化冒充可编辑。"
+  },
+  {
+    "id": "T15",
+    "title": "Animation Lab 制作工具",
+    "terms": [
+      "工具链",
+      "撤销",
+      "重做",
+      "关键帧",
+      "导出",
+      "再导入",
+      "版本"
+    ],
+    "legacyTopics": [
+      "M04",
+      "M18"
+    ],
+    "sources": [
+      "D15a",
+      "D15b",
+      "D15c"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "编辑命令写入可逆事务并合并同一拖动；导出保持原作者扩展字段。",
+        "appliesWhen": "Animation Lab 制作工具输入与案例约定一致"
+      },
+      "failure": {
+        "body": "撤销一次跳回数百步；区分 pointer 操作与单个编辑事务。"
+      },
+      "verification": {
+        "body": "连续编辑、撤销/重做及导入导出比较原始几何、扩展和像素。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "不支持的格式只读，不写坏原资产；浏览器交互不能由 Node 代签。"
+  },
+  {
+    "id": "T16",
+    "title": "质量评估与调优",
+    "terms": [
+      "画质",
+      "SSIM",
+      "定位缺陷",
+      "留出集",
+      "自动调优",
+      "误报"
+    ],
+    "legacyTopics": [
+      "M19"
+    ],
+    "sources": [
+      "D16a",
+      "D16b",
+      "D16c",
+      "D16d"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "按局部窗口和有效帧评估，分离轮廓、时间和接触误差，先锁定测量条件。",
+        "appliesWhen": "质量评估与调优输入与案例约定一致"
+      },
+      "failure": {
+        "body": "故意停顿被判卡顿；对原作者节奏建立负例，不把固定速度当真值。"
+      },
+      "verification": {
+        "body": "注入单一故障检查定位与对照，候选在留出段退化时必须回滚。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "多根因无法区分时报告不确定，不能以全局 SSIM 替代诊断。"
+  },
+  {
+    "id": "T17",
+    "title": "移动性能与功耗",
+    "terms": [
+      "功耗",
+      "发热",
+      "温控",
+      "降频",
+      "帧率",
+      "刷新率",
+      "jank"
+    ],
+    "legacyTopics": [
+      "M17"
+    ],
+    "sources": [
+      "D17a",
+      "D17b",
+      "D17c",
+      "D17d"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "按显示节奏和生命周期调度，区分出帧、重复帧、热状态与能量观测窗口。",
+        "appliesWhen": "移动性能与功耗输入与案例约定一致"
+      },
+      "failure": {
+        "body": "退后台仍绘制；切到 hidden 并统计呈现次数，再分离 OS 热限制。"
+      },
+      "verification": {
+        "body": "复跑主机策略与 API 编译，同时要求实体设备帧时间和独立功耗对照。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "无功耗传感器或真机时返回未验，不能把桌面时间换算为手机耗电。"
+  },
+  {
+    "id": "T18",
+    "title": "面部表情",
+    "terms": [
+      "眨眼",
+      "口型",
+      "BlendShape",
+      "表情镜像",
+      "嘴角",
+      "切换"
+    ],
+    "legacyTopics": [
+      "M12",
+      "M14"
+    ],
+    "sources": [
+      "D18a",
+      "D18b",
+      "D18c",
+      "D18d"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "表情通道以角色局部左右为准；按声明映射后分层混合、约束并平滑切换。",
+        "appliesWhen": "面部表情输入与案例约定一致"
+      },
+      "failure": {
+        "body": "镜像时右眼跟左眼闭合；单独驱动一侧再翻转世界变换。"
+      },
+      "verification": {
+        "body": "对多身份映射逐项核验左右镜像、冲突通道与丢帧恢复。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "身份映射不存在则禁用相应通道，不互换左右掩盖问题。"
+  },
+  {
+    "id": "T19",
+    "title": "声音与传感器",
+    "terms": [
+      "吹气",
+      "麦克风",
+      "IMU",
+      "气息",
+      "FFT",
+      "噪声",
+      "权限"
+    ],
+    "legacyTopics": [
+      "M14"
+    ],
+    "sources": [
+      "D19a",
+      "D19b",
+      "D19c"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "音频频带能量结合滞回与时间窗判别，惯性信号与触摸以同一驱动层注入。",
+        "appliesWhen": "声音与传感器输入与案例约定一致"
+      },
+      "failure": {
+        "body": "环境噪声触发吹气；固定录制输入，分别关低频与高频通道比较触发。"
+      },
+      "verification": {
+        "body": "否决无信号、权限拒绝、断续峰并测回落；人类吹气与合成回放分开。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "拒绝麦克风时用触摸等效触发，不能声称麦克风实测。"
+  },
+  {
+    "id": "T20",
+    "title": "高级角色动画",
+    "terms": [
+      "全身",
+      "IK",
+      "够手",
+      "拉格多尔",
+      "骨盆",
+      "ragdoll",
+      "蹬地"
+    ],
+    "legacyTopics": [
+      "M08",
+      "M11",
+      "M06"
+    ],
+    "sources": [
+      "D20a",
+      "D20b",
+      "D20c",
+      "D20d"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "联合骨盆与双腿/手臂约束，先满足接触再报告手不可达误差。",
+        "appliesWhen": "高级角色动画输入与案例约定一致"
+      },
+      "failure": {
+        "body": "拉远手目标后支撑脚离地；锁足只松手，检查接触和末端残差如何变化。"
+      },
+      "verification": {
+        "body": "同输入在两种身体比例上扫目标，检查最大关节增量、穿墙和落地位置。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "达不到目标接受手端误差；受限单马达不等价于全身动力学。"
+  },
+  {
+    "id": "T21",
+    "title": "镜头与空间运动",
+    "terms": [
+      "镜头",
+      "透视",
+      "硬切",
+      "抖动",
+      "安全框",
+      "遮挡",
+      "FOV"
+    ],
+    "legacyTopics": [
+      "M04",
+      "M14"
+    ],
+    "sources": [
+      "D21a",
+      "D21b",
+      "D21c"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "分离空间弧长轨道与注视目标；按当前透视投影检查全身关节安全框。",
+        "appliesWhen": "镜头与空间运动输入与案例约定一致"
+      },
+      "failure": {
+        "body": "全身镜头只检测头导致脚截断；投影全部关节并冻结运动来排除插值误差。"
+      },
+      "verification": {
+        "body": "测试硬切的速度历史清空、整人安全区、墙距及镜头弧长偏差。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "无可行安全框扩大距离或报告遮挡，不谎称镜头验证完整。"
+  },
+  {
+    "id": "T22",
+    "title": "动画专家决策",
+    "terms": [
+      "检索",
+      "诊断",
+      "证据",
+      "边界",
+      "许可",
+      "路由",
+      "经验",
+      "盲测"
+    ],
+    "legacyTopics": [
+      "M00",
+      "M20",
+      "M21"
+    ],
+    "sources": [
+      "D22a",
+      "D22b",
+      "D22c",
+      "D22d",
+      "D22e"
+    ],
+    "cards": {
+      "algorithm": {
+        "body": "过滤不适用的证据与授权，再比较词项和独立消融手段，各候选只输出可反驳假设。",
+        "appliesWhen": "动画专家决策输入与案例约定一致"
+      },
+      "failure": {
+        "body": "相同表象误判唯一起因；并列两种可能并要求不同的最小消融实验。"
+      },
+      "verification": {
+        "body": "覆盖来源存在性、无证据拒答、评测空标签和排序对照；111 独立盲题另签。",
+        "owner": "project",
+        "notBlind": true
+      }
+    },
+    "fallback": "无合规证据不输出候选。自测样例不能充当盲评成绩。"
+  }
+]

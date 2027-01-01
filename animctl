@@ -60,8 +60,11 @@ def main():
     responsive=commands.add_parser('responsive-lamb',help='render authored Case K feature-only signal and native rig replay')
     responsive.add_argument('--out',type=Path,required=True)
     from tools import rig_commands
+    from tools import capability_advisor
+    capability_advisor.register(commands)
     rig_commands.register(commands)
     args = cli.parse_args()
+    if args.command=='capability':return capability_advisor.run(args)
     if args.command in rig_commands.COMMANDS:
         if args.command in rig_commands.BINDING:
             local=ROOT/'out/venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')

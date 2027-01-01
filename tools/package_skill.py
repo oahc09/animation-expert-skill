@@ -27,6 +27,8 @@ def build(out):
 
 在本目录执行以下命令。路由、选型和诊断只用 Python 标准库。反推和验证需按 requirements.txt 准备依赖，验证输入目录各包含一份 trace.json 及对应原图。
 
+- python -m tools.advisor capability "换装后围巾错位" --limit 4
+- python -m tools.advisor capability "吹气响应时延" --scope physical
 - python -m tools.advisor select fixtures/selection.json
 - python -m tools.advisor diagnose 3d "支撑脚滑动"
 - python -m tools.runtime_sources --online --out out/runtime-sources.json
@@ -52,6 +54,8 @@ def build(out):
             'tools/rig_commands.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
             'tools/planar_binding.py','tools/silhouette.py','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
+    files += ['tools/capability_advisor.py','sources/v101-study-index.json']
+    files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge/v101').glob('*.json'))
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge').glob('*/README.md'))
     for rel in files:
         src=ROOT/rel

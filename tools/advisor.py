@@ -22,8 +22,11 @@ def main():
     for field in ('reference','actual','out'):
         check.add_argument('--'+field,type=Path,required=True)
     from tools import rig_commands
+    from tools import capability_advisor
+    capability_advisor.register(commands)
     rig_commands.register(commands)
     args=cli.parse_args()
+    if args.command=='capability':return capability_advisor.run(args)
     if args.command in rig_commands.COMMANDS:
         return rig_commands.run(args,cli)
     if args.command=='route':

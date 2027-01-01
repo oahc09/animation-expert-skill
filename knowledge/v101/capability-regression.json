@@ -1,0 +1,224 @@
+{
+  "T01": {
+    "entry": "tests/test_silhouette.py",
+    "command": "python -m unittest discover -s tests -p test_silhouette.py",
+    "check": "分别扰动连通性、轮廓和遮挡；跟踪拓扑边和被锁定关节，不仅看平均位置。",
+    "knownGap": "分叉不唯一时保留人工锁定树；三维/学习候选及六类角色未齐。"
+  },
+  "T02": {
+    "entry": "tests/test_planar_binding.py",
+    "command": "python -m unittest discover -s tests -p test_planar_binding.py",
+    "check": "比较跨侧权重、锚点和非负分割统一性；对 2/4/8 影响分别做误差图。",
+    "knownGap": "孤立分量回到人工锚点；二维结果不推广到体素。"
+  },
+  "T03": {
+    "entry": "tests/test_planar_binding.py",
+    "command": "python -m unittest discover -s tests -p test_planar_binding.py",
+    "check": "逐级加角，核验锚点残差、最小面面积和退出时的可行状态。",
+    "knownGap": "不可行退到上个有效解；全局自交不能由局部面积推断。"
+  },
+  "T04": {
+    "entry": "tools/fullscreen_stream.py",
+    "command": "python -m tools.fullscreen_stream --out out/capability/T04",
+    "check": "核算真实包体、端点位移、随机命中及擦除透明区；软件主机时间单列。",
+    "knownGap": "误差超预算保留原始键，不把压缩率当视觉质量。"
+  },
+  "T05": {
+    "entry": "tests/secondary.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^secondary$'",
+    "check": "对齐 30/60/120Hz 世界时间，检查链长、镜像、暂停和回放状态。",
+    "knownGap": "长暂停主动重置债务；不将单链结果视为布料自碰撞证明。"
+  },
+  "T06": {
+    "entry": "tools/locomotion_case.py",
+    "command": "python -m tools.locomotion_case --out out/capability/T06",
+    "check": "比较固定脚与自由脚，测试中断和筛空候选；对每个索引命中独立穷举。",
+    "knownGap": "无合法候选回到当前动作，未测的大型动作库不可声称已实时。"
+  },
+  "T07": {
+    "entry": "tools/locomotion_case.py",
+    "command": "python -m tools.locomotion_case --out out/capability/T07",
+    "check": "比较耦合及独立相位受脉冲后恢复；抽掉显示帧仍按物理时钟消费事件。",
+    "knownGap": "无法支撑时转摆动相，不声称物理平衡已验证。"
+  },
+  "T08": {
+    "entry": "tools/reference_edit.py",
+    "command": "python -m tools.reference_edit --out out/capability/T08",
+    "check": "跟踪可见训练及留出误差，平坦画面应拒绝、被遮挡段保持未知。",
+    "knownGap": "模板不可信时要求人工锚点而不是插造轨迹。"
+  },
+  "T09": {
+    "entry": "tools/reference_edit.py",
+    "command": "python -m tools.reference_edit --out out/capability/T09",
+    "check": "对锁定区、未锁定区和导出图像分别验收；模型权重许可独立判断。",
+    "knownGap": "无合法模型只能交可编辑样条基线，不能声称生成模型通过。"
+  },
+  "SK01": {
+    "entry": "tests/graph.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^graph$'",
+    "check": "改变单个祖先，比较后代世界姿态与重算次数；隔离第二实例。",
+    "knownGap": "回边报依赖路径并拒绝提交，不能使用原数组顺序代替。"
+  },
+  "SK02": {
+    "entry": "tests/affine.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
+    "check": "以独立矩阵点变换核验所有本地/世界来回路径，包含近奇异父矩阵。",
+    "knownGap": "不可逆时报告而非求不稳定逆。"
+  },
+  "SK03": {
+    "entry": "tests/rig.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+    "check": "同帧切附件和顺序，逐 slot 比较索引与真实覆盖。",
+    "knownGap": "缺附件显式空槽，不能继承上一帧纹理。"
+  },
+  "SK04": {
+    "entry": "tools/wardrobe.py",
+    "command": "python -m tools.wardrobe --out out/capability/SK04",
+    "check": "对两角色和四种围巾样式交叉切换，复查徽章、空槽和彼此隔离。",
+    "knownGap": "缺资产回退明确基础皮肤；配色变化不等于完整四季环境。"
+  },
+  "SK05": {
+    "entry": "tools/gles_skin_probe.py",
+    "command": "python -m tools.gles_skin_probe --out out/capability/SK05",
+    "check": "对 2/4/8 影响实际读回位置；检查零权重、镜像和 palette 边界。",
+    "knownGap": "设备能力不足使用已验证 CPU 分支，llvmpipe 不是真机精度报告。"
+  },
+  "SK06": {
+    "entry": "tests/rig.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+    "check": "保持被控顶点正常，对错所有者、错拓扑和网格边界单列结果。",
+    "knownGap": "绑定不匹配时拒用旧修正，回到当前附件基础网格。"
+  },
+  "SK07": {
+    "entry": "tests/rig.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+    "check": "同时记录末端残差与段长误差；不可达目标不能把拉伸误报为命中。",
+    "knownGap": "奇异或不可达采用最近可行解并输出残差。"
+  },
+  "SK08": {
+    "entry": "tests/affine.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
+    "check": "跨边界反向回放并持续一千帧，确认约束不漂移。",
+    "knownGap": "非可逆父空间应拒绝，不伪造局部姿态。"
+  },
+  "SK09": {
+    "entry": "tests/rig.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+    "check": "闭合首尾、零导数及短段都核对位置和方向，记录长度积分误差。",
+    "knownGap": "退化段跳到相邻有效切线，全部退化保持上一朝向。"
+  },
+  "SK10": {
+    "entry": "tests/secondary.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^secondary$'",
+    "check": "暂停、镜像、恢复与回滚，检查有限量和链接长度是否恢复。",
+    "knownGap": "时间债超限不在首帧一次追完；明确重置而非悄悄夹数值。"
+  },
+  "SK11": {
+    "entry": "adapters/web/check-property-tracks.mjs",
+    "command": "npm --prefix adapters/web run build && node adapters/web/check-property-tracks.mjs",
+    "check": "对非线性控制点用独立解析采样，检查精确边界、倒播和静默 seek。",
+    "knownGap": "不可逆曲线要拒绝或声明离散采样；静默定位不得触发事件。"
+  },
+  "SK12": {
+    "entry": "adapters/web/check-property-tracks.mjs",
+    "command": "npm --prefix adapters/web run build && node adapters/web/check-property-tracks.mjs",
+    "check": "在中断接缝左右采样位置/速度，另测零时长循环有界退出。",
+    "knownGap": "属性无定义走声明默认，不跨层绑定为隐含零。"
+  },
+  "SK13": {
+    "entry": "tests/child_armature.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^child_armature$'",
+    "check": "反复重挂并保持世界姿态，验证旧父不再驱动子对象。",
+    "knownGap": "环形挂载拒绝，恢复时仅补允许的时间差。"
+  },
+  "SK14": {
+    "entry": "tests/pose_cache.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^pose_cache$'",
+    "check": "逐项变动 key 比较新鲜 FK 真值和命中统计，禁止跨实例复用可变数据。",
+    "knownGap": "未识别依赖强制失效；不能以高命中率证明取值正确。"
+  },
+  "SK15": {
+    "entry": "tools/gles_packet_probe.py",
+    "command": "python -m tools.gles_packet_probe --out out/capability/SK15",
+    "check": "实际读回颜色和覆盖，核对反射两侧、边界 UV 与状态切换次数。",
+    "knownGap": "不合法多边形明确拒绝；不能用三角形数量替代画面核验。"
+  },
+  "SK16": {
+    "entry": "tests/test_dragonbones_asset.py",
+    "command": "python -m unittest discover -s tests -p test_dragonbones_asset.py",
+    "check": "授权原创 JSON 与 DBDT 等价性、非法截断、重复释放及并发重载分别验证。",
+    "knownGap": "不支持版本和权利不清晰的资源拒绝转换，不嵌入上游资产。"
+  },
+  "T11": {
+    "entry": "adapters/web/check-transitions.mjs",
+    "command": "npm --prefix adapters/web run build && node adapters/web/check-transitions.mjs",
+    "check": "检查接管、反向、取消和可减动模式，区分连续性和体验验收。",
+    "knownGap": "无连续轨迹保留最后状态，减少动态时直接淡入。"
+  },
+  "T12": {
+    "entry": "tests/time.cpp",
+    "command": "ctest --test-dir out/cpu --output-on-failure -R '^time$'",
+    "check": "正速、负速、零速及暂停恢复，对照事件顺序与消费次数。",
+    "knownGap": "负时间或时钟错乱使用显式边界策略，不能默默丢弃。"
+  },
+  "T13": {
+    "entry": "adapters/web/check-transitions.mjs",
+    "command": "npm --prefix adapters/web run build && node adapters/web/check-transitions.mjs",
+    "check": "多种中断位置计算同一时间步两侧导数，分开审查设计性 overshoot。",
+    "knownGap": "时间不足以满足约束优先保连续，报告偏离原时长。"
+  },
+  "T14": {
+    "entry": "tools/vector_case.py",
+    "command": "python -m tools.vector_case --out out/capability/T14",
+    "check": "独立渲染器逐像素比对 roundtrip；同时核对动路径的裁切比例。",
+    "knownGap": "不支持特性原样标注保留或明确拒绝，不能栅格化冒充可编辑。"
+  },
+  "T15": {
+    "entry": "adapters/web/check-vector-lab.mjs",
+    "command": "npm --prefix adapters/web run build && node adapters/web/check-vector-lab.mjs",
+    "check": "连续编辑、撤销/重做及导入导出比较原始几何、扩展和像素。",
+    "knownGap": "不支持的格式只读，不写坏原资产；浏览器交互不能由 Node 代签。"
+  },
+  "T16": {
+    "entry": "tools/quality_gate.py",
+    "command": "python -m tools.quality_gate --out out/capability/T16",
+    "check": "注入单一故障检查定位与对照，候选在留出段退化时必须回滚。",
+    "knownGap": "多根因无法区分时报告不确定，不能以全局 SSIM 替代诊断。"
+  },
+  "T17": {
+    "entry": "tools/host_pacing.py",
+    "command": "python -m tools.host_pacing --out out/capability/T17",
+    "check": "复跑主机策略与 API 编译，同时要求实体设备帧时间和独立功耗对照。",
+    "knownGap": "无功耗传感器或真机时返回未验，不能把桌面时间换算为手机耗电。"
+  },
+  "T18": {
+    "entry": "adapters/web/check-face-signals.mjs",
+    "command": "npm --prefix adapters/web run build && node adapters/web/check-face-signals.mjs",
+    "check": "对多身份映射逐项核验左右镜像、冲突通道与丢帧恢复。",
+    "knownGap": "身份映射不存在则禁用相应通道，不互换左右掩盖问题。"
+  },
+  "T19": {
+    "entry": "adapters/web/check-face-signals.mjs",
+    "command": "npm --prefix adapters/web run build && node adapters/web/check-face-signals.mjs",
+    "check": "否决无信号、权限拒绝、断续峰并测回落；人类吹气与合成回放分开。",
+    "knownGap": "拒绝麦克风时用触摸等效触发，不能声称麦克风实测。"
+  },
+  "T20": {
+    "entry": "tools/camera_character.py",
+    "command": "python -m tools.camera_character --out out/capability/T20",
+    "check": "同输入在两种身体比例上扫目标，检查最大关节增量、穿墙和落地位置。",
+    "knownGap": "达不到目标接受手端误差；受限单马达不等价于全身动力学。"
+  },
+  "T21": {
+    "entry": "tools/camera_character.py",
+    "command": "python -m tools.camera_character --out out/capability/T21",
+    "check": "测试硬切的速度历史清空、整人安全区、墙距及镜头弧长偏差。",
+    "knownGap": "无可行安全框扩大距离或报告遮挡，不谎称镜头验证完整。"
+  },
+  "T22": {
+    "entry": "tests/test_capability_advisor.py",
+    "command": "python -m unittest discover -s tests -p test_capability_advisor.py",
+    "check": "覆盖来源存在性、无证据拒答、评测空标签和排序对照；111 独立盲题另签。",
+    "knownGap": "无合规证据不输出候选。自测样例不能充当盲评成绩。"
+  }
+}

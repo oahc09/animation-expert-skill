@@ -44,3 +44,7 @@ metadata:
 ## v1.0.1 候选能力
 
 输入是 Spine 或 DragonBones JSON 时，先问清源版本、用途和是否只有 setup pose。使用 `animctl import-check` 输出字段覆盖，不支持的字段不能以默认值掩盖。分层角色先用 `inspect-mask`/ `propose-rig` 说明哪些父子关系来自作者；只有轮廓时使用 `--input-mask`，列出孔、孤岛和短支，不能从中直接认定膝盖或骨树。近邻两肢串扰先比图距离与 BBW；极姿折面再看 ARAP、面积符号与固定区域漂移。遇到换装抽动，先区分附件 ID、FFD owner、拓扑和显示名，才考虑平滑或改动作。具体输入、阈值和未验边界见 [v1.0.1 证据表](docs/v1.0.1-implementation-status-2027-01-01.md)。
+
+### v1.0.1 候选：按证据边界定位能力
+
+`python animctl capability "换装后围巾错位" --limit 4` 会列出优先检查的假设、可以推翻它的实验、已跑的证据边界及回退办法。需要端侧或功耗预算时分别用 `--scope physical` 或 `--budget-ms 8`；无同条件证据时返回 `UNVERIFIED`。能力查询不等价于验收，111 张三类知识卡也不等于 111 道独立盲题。来源清单是研究引用，不授权复制第三方运行时或资产。
