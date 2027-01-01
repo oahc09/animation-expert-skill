@@ -65,6 +65,8 @@ def main():
         sub=commands.add_parser(name,help='offline, authored layered rigging fixture or compatible grid')
         sub.add_argument('--case',choices=['lamb'],default='lamb')
         sub.add_argument('--input',type=Path)
+        if name in ('inspect-mask','propose-rig'):
+            sub.add_argument('--input-mask',type=Path,help='explicit grayscale/alpha silhouette instead of labeled grid')
         sub.add_argument('--out',type=Path,default=Path('out/binding')/(name+'.json'))
         if name in ('solve-weights','deform-sweep','bake-correctives'):
             sub.add_argument('--methods',default='graph,heat,bbw' if name!='bake-correctives' else 'bbw')

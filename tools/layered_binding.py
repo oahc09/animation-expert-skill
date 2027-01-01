@@ -68,6 +68,26 @@ def get_handles(doc,tags,mesh):
     return a,b,np.asarray(bind['pivot'],dtype=float),np.array(sorted(hold))
 
 def run(args):
+    if getattr(args,'input_mask',None):
+        from io import BytesIO
+        from PIL import Image
+        from tools.silhouette import graph
+        if args.input or args.input_mask.resolve()==args.out.resolve():raise ValueError('choose one input and a separate output')
+        raw=args.input_mask.read_bytes()
+        with Image.open(BytesIO(raw)) as im:
+            if im.mode=='RGBA': alpha=np.asarray(im.getchannel('A'))
+            elif im.mode=='L': alpha=np.asarray(im)
+            else: raise ValueError('supply an explicit alpha channel (RGBA) or a grayscale mask (L)')
+        result={'sourceSHA256':hashlib.sha256(raw).hexdigest(),'coordinates':'pixel centres, x right / y down',
+                'thresholds':{}}
+        for t in (64,128,192):
+            binary=alpha>=t
+            result['thresholds'][t]=graph(binary) if binary.any() else {'status':'EMPTY'}
+        if result['thresholds'][128].get('status')=='EMPTY':raise ValueError('empty silhouette at working threshold')
+        result['scope']='topological centreline; label segment or lock anchors before deforming a character'
+        args.out.parent.mkdir(parents=True,exist_ok=True)
+        args.out.write_text(json.dumps(result,indent=2)+'\n',encoding='utf8')
+        return 0
     source=args.input or Path('fixtures/binding/lamb.json')
     if source.resolve()==args.out.resolve():raise ValueError('output would overwrite input')
     raw=source.read_bytes();doc=json.loads(raw);tags,mask=prepare(doc)

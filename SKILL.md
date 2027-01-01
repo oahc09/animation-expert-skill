@@ -28,6 +28,10 @@ metadata:
 
 依次输出结论、约束、候选比较、算法与源码、验证命令、风险、尚缺证据。纯渲染问题只交接数据格式和同步需求。
 
+## v1.0.1 候选能力
+
+输入是 Spine 或 DragonBones JSON 时，先问清源版本、用途和是否只有 setup pose。使用 `animctl import-check` 输出字段覆盖，不支持的字段不能以默认值掩盖。分层角色先用 `inspect-mask`/ `propose-rig` 说明哪些父子关系来自作者；只有轮廓时使用 `--input-mask`，列出孔、孤岛和短支，不能从中直接认定膝盖或骨树。近邻两肢串扰先比图距离与 BBW；极姿折面再看 ARAP、面积符号与固定区域漂移。遇到换装抽动，先区分附件 ID、FFD owner、拓扑和显示名，才考虑平滑或改动作。具体输入、阈值和未验边界见 [v1.0.1 证据表](docs/v1.0.1-implementation-status-2027-01-01.md)。
+
 ## 可执行入口
 
 用 `python animctl doctor --check sources,toolchain,assets` 复核固定来源、构建前置条件和已登记资源。分发前查 [依赖与许可清单](licenses/README.md)，按实际构建核对 APK 内的声明。
