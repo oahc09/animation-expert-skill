@@ -39,6 +39,7 @@ def build(out):
 - python -m tools.advisor solve-volume --out out/volume
 - python -m tools.advisor fit-mesh-rig --geometry fixtures/mesh-rig/box.json --template fixtures/mesh-rig/tree.json --out out/rig.json
 - python -m tools.advisor vector-ops fixtures/vector-ops/difference.json --out out/shape.json
+- python -m tools.advisor sample-slots fixtures/wardrobe/dragonbones-display-lists.json --animation turn --frame 4.5 --skin winter --out out/slots.json
 - python -m tools.advisor compare-deform --out out/deform
 - python -m tools.advisor deform-sweep --case lamb --angles 20,50,80
 - python -m tools.advisor inspect-slot fixtures/diagnosis/scarf-owner.json --out out/diagnosis.json
@@ -56,7 +57,7 @@ def build(out):
     files+=['sources/runtime-v101-lock.json','sources/v101-fixtures.json','tools/runtime_sources.py',
             'tools/dragonbones_asset.py','fixtures/import/dragonbones-ear.json','fixtures/import/dragonbones-ear.dbbin',
             'tools/rig_commands.py','tools/articulated_body.py','tools/articulated_body_case.py','requirements-articulated-host.txt','tools/db_inheritance.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
-            'tools/planar_binding.py','tools/planar_deform.py','tools/deform_portfolio.py','tools/volume_case.py','tools/volumetric_binding.py','tools/silhouette.py','tools/rig_embedding.py','tools/vector_shapes.py','fixtures/vector-ops/difference.json','tools/mesh_rig.py','fixtures/mesh-rig/box.json','fixtures/mesh-rig/tree.json','fixtures/binding/lamb.json',
+            'tools/swept_faces.py','tools/rig_connectors.py','tools/db_display_lists.py','fixtures/wardrobe/dragonbones-display-lists.json','tools/planar_binding.py','tools/planar_deform.py','tools/deform_portfolio.py','tools/volume_case.py','tools/volumetric_binding.py','tools/silhouette.py','tools/rig_embedding.py','tools/vector_shapes.py','fixtures/vector-ops/difference.json','tools/mesh_rig.py','fixtures/mesh-rig/box.json','fixtures/mesh-rig/tree.json','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
     files += ['tools/capability_advisor.py','sources/v101-study-index.json']
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge/v101').glob('*.json'))

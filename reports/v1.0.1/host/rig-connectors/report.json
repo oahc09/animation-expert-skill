@@ -1,0 +1,183 @@
+{
+  "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "sourceTriangles": 3237,
+  "evaluation": "same rig, development evidence, not blind. Solver has positions+template, evaluator separately uses original model joint transforms.",
+  "resolutions": [
+    {
+      "resolution": 32,
+      "base": {
+        "namedPCK05": 0.8571428571428571,
+        "namedCorrect": 12,
+        "directedSpatialEdgeF1": 0.6923076923076923,
+        "jointErrors": {
+          "body": 0.05080052880826179,
+          "chest": 0.0242716429619528,
+          "neck": 0.04078319404333435,
+          "head": 0.1048300670753936,
+          "leftArm": 0.03298854394668437,
+          "leftElbow": 0.020408254044143107,
+          "rightArm": 0.04130125845564749,
+          "rightElbow": 0.030320752367536615,
+          "leftHip": 0.034906510629488505,
+          "leftKnee": 0.03620359779677161,
+          "leftAnkle": 0.02769600110558534,
+          "rightHip": 0.04097918353664224,
+          "rightKnee": 0.04153701012946917,
+          "rightAnkle": 0.022288492096535294
+        },
+        "manualCorrectionCount": 2
+      },
+      "refined": {
+        "namedPCK05": 0.9285714285714286,
+        "namedCorrect": 13,
+        "directedSpatialEdgeF1": 0.7692307692307693,
+        "jointErrors": {
+          "body": 0.05080052880826179,
+          "chest": 0.0242716429619528,
+          "neck": 0.009896759276048226,
+          "head": 0.03023282303160134,
+          "leftArm": 0.03298854394668437,
+          "leftElbow": 0.020408254044143107,
+          "rightArm": 0.04130125845564749,
+          "rightElbow": 0.030320752367536615,
+          "leftHip": 0.034906510629488505,
+          "leftKnee": 0.03620359779677161,
+          "leftAnkle": 0.02769600110558534,
+          "rightHip": 0.04097918353664224,
+          "rightKnee": 0.04153701012946917,
+          "rightAnkle": 0.022288492096535294
+        },
+        "manualCorrectionCount": 1
+      },
+      "method": {
+        "status": "REFINED",
+        "mode": "rigid-part connector; Y-up; geometry and declared named topology only",
+        "edited": [
+          "neck",
+          "head"
+        ],
+        "partCount": 63,
+        "candidateCount": 1,
+        "nearSurfaceDistancesOverDiagonal": [
+          0.0018332864250099324,
+          3.6912267288486925e-05
+        ],
+        "contactYIntervals": [
+          [
+            2.505588727831123,
+            2.701094507154754
+          ],
+          [
+            2.7055785021989687,
+            2.870161375790112
+          ]
+        ],
+        "partAreas": [
+          6.980554370751735,
+          0.3876391477835896,
+          18.94779728233453
+        ]
+      },
+      "decision": "REVIEW"
+    },
+    {
+      "resolution": 48,
+      "base": {
+        "namedPCK05": 0.8571428571428571,
+        "namedCorrect": 12,
+        "directedSpatialEdgeF1": 0.8461538461538461,
+        "jointErrors": {
+          "body": 0.04846927942356226,
+          "chest": 0.022467415496416236,
+          "neck": 0.06436553859349185,
+          "head": 0.08979021364483085,
+          "leftArm": 0.023867154601146065,
+          "leftElbow": 0.02130677982702922,
+          "rightArm": 0.025407563108449643,
+          "rightElbow": 0.031310306851760256,
+          "leftHip": 0.01760193389323583,
+          "leftKnee": 0.018140261840181165,
+          "leftAnkle": 0.008767761707951096,
+          "rightHip": 0.028285625862115592,
+          "rightKnee": 0.015760543298060183,
+          "rightAnkle": 0.027490294388956
+        },
+        "manualCorrectionCount": 2
+      },
+      "refined": {
+        "namedPCK05": 1.0,
+        "namedCorrect": 14,
+        "directedSpatialEdgeF1": 1.0,
+        "jointErrors": {
+          "body": 0.04846927942356226,
+          "chest": 0.022467415496416236,
+          "neck": 0.009896759276048226,
+          "head": 0.03023282303160134,
+          "leftArm": 0.023867154601146065,
+          "leftElbow": 0.02130677982702922,
+          "rightArm": 0.025407563108449643,
+          "rightElbow": 0.031310306851760256,
+          "leftHip": 0.01760193389323583,
+          "leftKnee": 0.018140261840181165,
+          "leftAnkle": 0.008767761707951096,
+          "rightHip": 0.028285625862115592,
+          "rightKnee": 0.015760543298060183,
+          "rightAnkle": 0.027490294388956
+        },
+        "manualCorrectionCount": 0
+      },
+      "method": {
+        "status": "REFINED",
+        "mode": "rigid-part connector; Y-up; geometry and declared named topology only",
+        "edited": [
+          "neck",
+          "head"
+        ],
+        "partCount": 63,
+        "candidateCount": 1,
+        "nearSurfaceDistancesOverDiagonal": [
+          0.0018332864250099324,
+          3.6912267288486925e-05
+        ],
+        "contactYIntervals": [
+          [
+            2.505588727831123,
+            2.701094507154754
+          ],
+          [
+            2.7055785021989687,
+            2.870161375790112
+          ]
+        ],
+        "partAreas": [
+          6.980554370751735,
+          0.3876391477835896,
+          18.94779728233453
+        ]
+      },
+      "decision": "REVIEW"
+    }
+  ],
+  "faceOrderMaxChange": 0.0,
+  "precedence": {
+    "status": "UNSUPPORTED",
+    "mode": "rigid-part connector; Y-up; geometry and declared named topology only",
+    "edited": [],
+    "reason": "explicit landmark lock takes priority"
+  },
+  "heldOutAbstention": {
+    "asset": "CesiumMan (Cesium 2017, CC BY 4.0, trademark not used)",
+    "commit": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+    "sha256": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9",
+    "triangles": 4672,
+    "parts": 1,
+    "result": {
+      "status": "UNSUPPORTED",
+      "mode": "rigid-part connector; Y-up; geometry and declared named topology only",
+      "edited": [],
+      "reason": "no two distinct bulky rigid parts at supplied prior"
+    },
+    "untouched": true,
+    "evaluates": "abstention only; no joint accuracy claimed"
+  }
+}

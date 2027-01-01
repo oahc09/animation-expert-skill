@@ -2,9 +2,13 @@
 from pathlib import Path
 
 BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette','fit-mesh-rig')
-COMMANDS=('character-contact','vector-ops','import-check','inspect-slot',*BINDING)
+COMMANDS=('sample-slots','character-contact','vector-ops','import-check','inspect-slot',*BINDING)
 
 def register(commands):
+    sl=commands.add_parser('sample-slots',help='sample authored DragonBones 5.5 logical display lists; no texture decoding')
+    sl.add_argument('input',type=Path);sl.add_argument('--animation',required=True);sl.add_argument('--frame',type=float,required=True)
+    sl.add_argument('--skin',action='append',default=[]);sl.add_argument('--exclude',action='append',default=[])
+    sl.add_argument('--override',action='store_true');sl.add_argument('--out',type=Path,required=True)
     char=commands.add_parser('character-contact',help='run the optional 3D host character + contact fixture');char.add_argument('--out',type=Path,required=True);char.add_argument('--render',action='store_true')
     imp=commands.add_parser('import-check',help='validate a setup-pose JSON against its named profile')
     imp.add_argument('--profiles',default='spine42,dragonbones')
@@ -30,6 +34,7 @@ def register(commands):
     mesh.add_argument('--geometry',type=Path,required=True,help='JSON list of triangles, with 3 XYZ positions per triangle')
     mesh.add_argument('--template',type=Path,required=True,help='JSON named tree with normalized XYZ priors')
     mesh.add_argument('--pins',type=Path,help='optional JSON stable joint name to exact input-space XYZ')
+    mesh.add_argument('--rigid-connectors',action='store_true',help='Y-up mechanical biped: refine neck/head only when one actual rigid connector is supported; abstains on continuous bodies')
     mesh.add_argument('--upright-trunk',action='store_true',help='explicitly declared upright biped canonical axes; never mirror a missing limb')
     mesh.add_argument('--resolution',type=int,default=48);mesh.add_argument('--out',type=Path,required=True)
     fit=commands.add_parser('fit-silhouette',help='match a named rest template to an explicit alpha/grayscale silhouette')
@@ -41,7 +46,15 @@ def register(commands):
 
 
 def run(args,cli):
+    import json
     try:
+        if args.command=='sample-slots':
+            from tools.db_display_lists import compile_slots
+            try:
+                program=compile_slots(json.loads(args.input.read_text('utf8')),args.animation)
+                result=program.sample(args.frame,args.skin,args.exclude,args.override)
+            except (ValueError,TypeError,KeyError) as e:cli.error(str(e))
+            args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');return 0
         if args.command=='character-contact':
             from tools.articulated_body_case import run as contact
             contact(args.out,render=args.render);return 0
@@ -56,7 +69,12 @@ def run(args,cli):
         if args.command=='fit-mesh-rig':
             import json
             from tools.mesh_rig import fit
-            result=fit(json.loads(args.geometry.read_text()),json.loads(args.template.read_text()),args.resolution,json.loads(args.pins.read_text()) if args.pins else None,args.upright_trunk)
+            geometry=json.loads(args.geometry.read_text())
+            result=fit(geometry,json.loads(args.template.read_text()),args.resolution,json.loads(args.pins.read_text()) if args.pins else None,args.upright_trunk or args.rigid_connectors)
+            if args.rigid_connectors:
+                from tools.rig_connectors import refine
+                result,landmarks=refine(geometry,result);result['connectorLandmarks']=landmarks
+                if landmarks['status']!='REFINED':result['decision']='REVIEW'
             args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(result,indent=2)+'\n')
             return 0 if result['decision']=='CANDIDATE' else 3
         if args.command=='fit-silhouette':

@@ -1,3 +1,4 @@
+import ast
 import json
 from pathlib import Path
 import subprocess
@@ -27,7 +28,19 @@ class PortableRigTests(unittest.TestCase):
             with zipfile.ZipFile(archive) as z:
                 self.assertIsNone(z.testzip());z.extractall(base/'elsewhere')
             p=base/'elsewhere/animation-expert-skill'
+            # Enforce the explicit allowlist without shipping the whole repository.
+            for mod in (p/'tools').glob('*.py'):
+                for node in ast.walk(ast.parse(mod.read_text())):
+                    if isinstance(node,ast.ImportFrom):
+                        prefix=node.module or ''
+                        names=[prefix[6:]] if prefix.startswith('tools.') else (
+                            [a.name for a in node.names] if prefix=='tools' else [])
+                    elif isinstance(node,ast.Import):names=[a.name[6:] for a in node.names if a.name.startswith('tools.')]
+                    else:continue
+                    for name in names:self.assertTrue((p/'tools'/((name.replace('.','/'))+'.py')).is_file(),f'{mod.name} imports missing {name}')
             for cmd,args in [
+                    ('compare-deform',['--out','isolated-deform']),
+                    ('sample-slots',['fixtures/wardrobe/dragonbones-display-lists.json','--animation','turn','--frame','4.5','--skin','winter','--out','slots.json']),
                     ('import-check',['--report','import.json']),
                     ('import-check',['--profiles','dragonbones','--input','fixtures/import/dragonbones-ear.dbbin','--report','dbdt.json']),
                     ('vector-ops',['fixtures/vector-ops/difference.json','--out','difference.json']),
@@ -42,3 +55,5 @@ class PortableRigTests(unittest.TestCase):
             self.assertEqual(json.loads((p/'slot.json').read_bytes())['conclusion'],'SK03/06')
             self.assertTrue(all(r['status']=='PASS' for r in json.loads((p/'import.json').read_bytes())))
             self.assertEqual(len(json.loads((p/'weights.json').read_bytes())['vertices']),148)
+            self.assertEqual(len(json.loads((p/'isolated-deform/report.json').read_bytes())['rows']),18)
+            self.assertEqual(len(json.loads((p/'slots.json').read_bytes())['setupOrder']),4)

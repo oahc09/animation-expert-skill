@@ -6,15 +6,20 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点",
-      "next": "3D 头颈偏差、复杂服饰和不透明缺失解剖，以及独立标注盲测；此 3D 样本非独立，尚未达到 0.90。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。",
+      "next": "32 级边 F1 不足 0.90，且两级候选均有先验偏离告警。需独立多角色、服饰/缺失解剖验证；连续体对照仅证明拒绝。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "reports/v1.0.1/host/mesh-rig/report.json",
         "reports/v1.0.1/host/mesh-rig/overlay.webp",
-        "docs/mesh-rig-2027-01-01.md"
+        "docs/mesh-rig-2027-01-01.md",
+        "reports/v1.0.1/host/rig-connectors/candidates.json",
+        "reports/v1.0.1/host/rig-connectors/overlay.webp",
+        "reports/v1.0.1/host/rig-connectors/package-check.json",
+        "reports/v1.0.1/host/rig-connectors/report.json",
+        "docs/rig-connectors-and-portable-check-2027-01-01.md"
       ]
     },
     {
@@ -662,7 +667,7 @@
     "reports/v1.0.1/host/camera-runtime/takes.webp": "6708987be19083c3ce3d0aa3d214c36722ddf0371de0791fad63dd2ee84a8a99",
     "reports/v1.0.1/host/camera-runtime/report.json": "2ebb1a165b73a5e198da1db4292c1ca1a88fbcb5c56b67f74bb57cb386730944",
     "fixtures/camera/cast.json": "fef2c92433ec5adad868b88967563d2bde1c7f89733452b15ed236ff70ee34be",
-    "docs/mesh-rig-2027-01-01.md": "9937a5317cebf9e7ee9f5f18b35fbc77fb507dd40bb7bb6fdcd723d1d25a95d1",
+    "docs/mesh-rig-2027-01-01.md": "a533aecabfc387569df64f6aee7a253e736a625059408541b36fcb7dbb33674c",
     "reports/v1.0.1/host/visible-tracks/wave-raster-rechecked.json": "a9da6ca101508472bcafd4683256658524b81f2415522b05942f0dc91dca93fb",
     "reports/v1.0.1/host/visible-tracks/wave-surface.json": "2d4b0944abb581ffbb73df113112ee0f417df5795582a0e3d0b5c3c9257184bb",
     "reports/v1.0.1/host/visible-tracks/dance-surface.json": "f190bd66950f5dc14311c91a8f217de2f78c1fefd7e994b4e89dae98c7b3b992",
@@ -678,7 +683,12 @@
     "reports/v1.0.1/host/skin3d/report.json": "b76ed3ee116736c25c568a8d589ebdade163f504ff8af6a83352e47e3f88d359",
     "reports/v1.0.1/host/skin3d/influence-error.webp": "e96aa5d9e5d620f36159d9424c1fb27122d52cb7f8b5de2215103101819ccbca",
     "reports/v1.0.1/host/swept-faces/report.json": "169ae1b37b6dc5d51fd5eb07a2f091db65352c5607f269ed34318e1c41c71a42",
-    "reports/v1.0.1/host/swept-faces/timeline.webp": "f290633a78e0a90fab98d21d8c9948bce79e31890c6a904a8f62dc4cd61aa580"
+    "reports/v1.0.1/host/swept-faces/timeline.webp": "f290633a78e0a90fab98d21d8c9948bce79e31890c6a904a8f62dc4cd61aa580",
+    "reports/v1.0.1/host/rig-connectors/candidates.json": "20b1a8c70b54c26d48e401da43b7fb372db40304d2c48f3173cb1f97a3a999f7",
+    "reports/v1.0.1/host/rig-connectors/overlay.webp": "3a0c65b5aabe79ba1b98e02642043472cf9446247ddfa20f2c8108be93fbd126",
+    "reports/v1.0.1/host/rig-connectors/package-check.json": "e953866f9c7daafe9c1c849b10e82625041f1a6bb1262dc8d54e7c1e47c39049",
+    "reports/v1.0.1/host/rig-connectors/report.json": "03df0ceec219d929277a322aca8ebb4c71bafccfe011cb27b984967c9272fb39",
+    "docs/rig-connectors-and-portable-check-2027-01-01.md": "96120b467ee53ac757a1e1aef92c46c2474b1a1050738babd53db90b0788057c"
   },
   "independent": {
     "devices": [],

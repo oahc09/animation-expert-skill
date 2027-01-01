@@ -1,0 +1,26 @@
+{
+  "archiveByteHashesForTheseBuildsOnly": {
+    "prior": "a7ca56b18979f3b17621acd14ab88a01d7b44407ace842d018ec3f5c69f797f7",
+    "candidate": "de54aa483f5d9dc741abc770523d94ae258b69b6ffa085d72cac21266d6d4dba"
+  },
+  "before": {
+    "base": "daf265d153030c2495cb4df65c3559bc460d8a8a",
+    "cwd": "isolated extracted advisor",
+    "command": "python -m tools.advisor compare-deform",
+    "exit": 2,
+    "reason": "No module named 'tools.swept_faces'"
+  },
+  "after": {
+    "deformRows": 18,
+    "sameInputRepoAndExtracted": {
+      "triangles": 3237,
+      "resolution": 48,
+      "repoExit": 3,
+      "zipExit": 3,
+      "decision": "REVIEW",
+      "repoSHA256": "1750256813d912cc1d604a7e474b3139bed86442d088f5368cf8ca35b6cedb76",
+      "zipSHA256": "1750256813d912cc1d604a7e474b3139bed86442d088f5368cf8ca35b6cedb76"
+    }
+  },
+  "boundary": "CPU host skill package; hashes refer to these ZIP instances, not a claim of reproducible ZIP timestamps. REVIEW remains REVIEW."
+}
