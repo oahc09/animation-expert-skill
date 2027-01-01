@@ -1,5 +1,14 @@
 name: Animation checks
-on: [push, pull_request]
+# Feature checkpoints stay local; verify the reviewed PR and the landed main revision.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: animation-reference-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
