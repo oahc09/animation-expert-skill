@@ -1,0 +1,1173 @@
+{
+  "scope": "actual Chrome software compositor, mouse input; not Android SystemUI or physical gesture/present",
+  "browser": "159.0.8154.112",
+  "runs": 72,
+  "staleLayout": {
+    "newOwner": "proxy",
+    "oldCallbackAccepted": false,
+    "newCallbackAccepted": true
+  },
+  "maxHandoffPx": 0,
+  "maxPaintRectErrorPx": 0.015603718149082013,
+  "compositorProxyContentChangedPixels": [
+    0,
+    0
+  ],
+  "input": "real pointer moves in both scenes",
+  "events": [
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014881495552970136,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015498172839507163,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015539162576743593,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015219878117250119,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01543000000003758,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015603718149082013,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014881495552970136,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015498172839507163,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015539162576743593,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015219878117250119,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01543000000003758,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015603718149082013,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014881495552970136,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015498172839507163,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015539162576743593,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015219878117250119,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01543000000003758,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015603718149082013,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.012830000000001007,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013851512898497731,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.013101066645901938,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015400740832760107,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015353345679107733,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013928288065585548,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.012830000000001007,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013851512898497731,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.013101066645901938,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015400740832760107,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015353345679107733,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013928288065585548,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.012830000000001007,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013851512898497731,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.013101066645901938,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 1.7763568394002505e-15,
+      "layoutErr": 0.015400740832760107,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015353345679107733,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "icon",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013928288065585548,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010885265207193129,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013144083950621166,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014856861692607026,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01466280026130562,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.007841981087466365,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.012938610882258672,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010885265207193129,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013144083950621166,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014856861692607026,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01466280026130562,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.007841981087466365,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 0.5,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.012938610882258672,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010885265207193129,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013144083950621166,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014856861692607026,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01466280026130562,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.007841981087466365,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 230,
+      "h": 340,
+      "a": 1,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.012938610882258672,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010624990946503488,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015419316049381848,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01548755366073351,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014359861034407118,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010132755184940834,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013143009053550259,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010624990946503488,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015419316049381848,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01548755366073351,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014359861034407118,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010132755184940834,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 0.5,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013143009053550259,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.1,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010624990946503488,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.1,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.015419316049381848,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.5,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.01548755366073351,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.5,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.014359861034407118,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.9,
+      "end": true,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.010132755184940834,
+      "owners": [
+        "proxy",
+        "window"
+      ],
+      "terminal": "complete"
+    },
+    {
+      "kind": "notification",
+      "w": 340,
+      "h": 230,
+      "a": 1,
+      "t": 0.9,
+      "end": false,
+      "jump": 0,
+      "velocityJump": 0,
+      "layoutErr": 0.013143009053550259,
+      "owners": [
+        "proxy",
+        "proxy"
+      ],
+      "terminal": "cancel"
+    }
+  ],
+  "networkDenied": 0,
+  "pageErrors": []
+}

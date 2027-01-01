@@ -1,0 +1,9 @@
+# T11 · real browser window handoff (2027-01-01)
+
+Serve the repository after `npm --prefix adapters/web run build` and open [the lab](../adapters/web/window-lab.html). It provides icon-to-window and notification expansion, desktop/notification content and wallpaper on one progress track, and pointer takeover. The stage is an application reconstruction, not an Android system window.
+
+**Regression:** make the old window content ready, redirect the ongoing animation to a new size, then call back the old epoch. Initially the stale callback was rejected but the renderer still showed the old window because the previous epoch's readiness flag leaked. A new-layout retarget now invalidates readiness, preserves the current geometry/velocity/radius, uses the proxy and accepts first content only from the new epoch. Normal same-content pointer retargeting does not discard a good content buffer.
+
+[Actual screenshots](../reports/v1.0.1/host/window-handoff/handoffs.webp) · [72 geometry/ownership traces](../reports/v1.0.1/host/window-handoff/report.json). Both scenes × portrait/landscape × three anchors × 10/50/90% interruptions × complete/cancel passed. At each sample exactly one DOM owner was visible. Handoff jump 0 CSS px; maximum rendered-rectangle error 0.0157 px, below 0.5 px. Each scene also received real browser mouse input; ready/proxy screenshots at equal geometry had zero changed pixels, and actual drag changed visible pixels. A visible title that was cropped at final icon size was corrected with progress-based title and badge treatment and rerun.
+
+`python -m tools.window_browser --chrome /path/to/chrome-headless-shell --out out/window-browser` (Playwright, Pillow, NumPy; no page network other than loopback). This is sandboxed headless Chromium 159 software-compositor behavior; native touch/predictive-back dispatch, frame presentation, live SystemUI and device power remain **not verified**.

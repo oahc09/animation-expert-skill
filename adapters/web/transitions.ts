@@ -103,7 +103,7 @@ export class WindowTransition {
         const r=Object.fromEntries(fields.map((k,i)=>[k,values[i].x])) as Rect;
         valid(r);return {rect:r,values,owner:this.realReady&&this.goal==="complete"?"window":"proxy",epoch:this.epoch,terminal:this.terminal};
     }
-    retarget(t:number,to:Rect,seconds:number,goal:"complete"|"cancel"="complete") {
+    retarget(t:number,to:Rect,seconds:number,goal:"complete"|"cancel"="complete",awaitNewContent=false) {
         if(this.terminal!==null||t<this.at)throw new RangeError("transition terminal or stale time");
         const target=goal==="cancel"?this.origin:to; valid(target);
         const previous=this.snapshot(t);
@@ -111,7 +111,7 @@ export class WindowTransition {
         // Continuity-safe extents; an infeasible retarget must be rejected, not clamped through zero.
         for(const k of [2,3])if(!next[k].positiveThroughout())throw new RangeError("infeasible extent retarget");
         this.curves=next;this.at=t;this.duration=seconds;
-        this.goal=goal;++this.epoch;return this.epoch;
+        this.goal=goal;if(awaitNewContent)this.realReady=false;++this.epoch;return this.epoch;
     }
     ready(epoch:number){if(epoch!==this.epoch||this.goal==="cancel")return false;this.realReady=true;return true;}
     finish(t:number,epoch:number) {

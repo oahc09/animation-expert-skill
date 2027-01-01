@@ -231,10 +231,10 @@
     {
       "id": "T11",
       "scope": "unit",
-      "hostResult": "主机 36 种正向/取消、尺寸变化和迟到内容交接",
-      "next": "系统手势与中断呈现时间",
-      "record": null,
-      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-transitions.mjs",
+      "hostResult": "两套真实浏览器入口、72 组横竖屏锚点与中断、实际鼠标拖动；修复尺寸切换复用旧内容就绪状态，截图交接差异均为零",
+      "next": "物理 Android 的系统预测返回/窗口及实际呈现时间，而非 Chrome 宿主；独立验证",
+      "record": "reports/v1.0.1/host/window-handoff/report.json",
+      "rerun": "python -m tools.window_browser --chrome /path/to/chrome-headless-shell --out out/window-browser",
       "verdict": "PARTIAL"
     },
     {
@@ -486,7 +486,9 @@
     "reports/v1.0.1/host/continuity/report.json": "03c369e73506287f5035a90d056c497733d3f1386df0a6b185bd94b90da96895",
     "reports/v1.0.1/host/continuity/spring-oracle.json": "cbd38015ff4a1bb37d94722a5dc36cb9a01b1b432c3042bffcac38f5e90f692c",
     "reports/v1.0.1/host/timeline-graph/schedule.svg": "4a73fc25ee3732ccef60acf66cf0734bc6273c19f29c3587fe99df94cf2ef284",
-    "reports/v1.0.1/host/timeline-graph/report.json": "80363552672068db19cc011bb8b2a25b78e2c43e57603e147bde24adc5e092ca"
+    "reports/v1.0.1/host/timeline-graph/report.json": "80363552672068db19cc011bb8b2a25b78e2c43e57603e147bde24adc5e092ca",
+    "reports/v1.0.1/host/window-handoff/report.json": "33b78c060d68d7e9699834a4d6ed630cebd0ab52fa791535b9ba99b2a2e17ed2",
+    "reports/v1.0.1/host/window-handoff/handoffs.webp": "101fbd7629bd476d597227e4c36b442292970aa16dc98255805796e7c5251fc6"
   },
   "independent": {
     "devices": [],
