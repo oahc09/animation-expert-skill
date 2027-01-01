@@ -93,8 +93,8 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。",
-      "next": "保留原 Wave 光栅评分 4 次误认。独立连续深度评分 Wave 5 次、留出的 Dance 23 次错判，Dance P95 达 40.26 px；灰度同值异色遮挡已修，真正身份仍有歧义。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。",
+      "next": "默认仍用旧观察器。可选交叉确认将 Dance P95 从40.26降至5.07px，但遮挡后的16帧无任何可信重现，仍有11次误判；不能按精度掩盖覆盖损失。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
       "verdict": "PARTIAL",
@@ -106,7 +106,9 @@
         "reports/v1.0.1/host/visible-tracks/wave-surface.json",
         "reports/v1.0.1/host/visible-tracks/dance-surface.json",
         "reports/v1.0.1/host/visible-tracks/wave-surface.webp",
-        "reports/v1.0.1/host/visible-tracks/dance-surface.webp"
+        "reports/v1.0.1/host/visible-tracks/dance-surface.webp",
+        "reports/v1.0.1/host/track-consensus/comparison.json",
+        "reports/v1.0.1/host/track-consensus/overview.webp"
       ]
     },
     {
@@ -716,7 +718,10 @@
     "docs/occupied-volume-bbw-2027-01-01.md": "d23570e5c12a8b654a9aaef954ede6acc6b5366b4504d25273790e9e6112789b",
     "reports/v1.0.1/host/real-bbw/report.json": "8334576e2df95f7fa8d7619e0f14fc2ecc575dbab439e5780ed63154f39d0df0",
     "reports/v1.0.1/host/real-bbw/weights.bin": "3840186c7b0e665938f9fc4742bcc1cbe754b2db3eb160e1bb5d3218c6a52297",
-    "reports/v1.0.1/host/real-bbw/weights.webp": "d43c439c8c9c1925060ad5a6aafc493d6afa190eb007fa293d3b440326541c32"
+    "reports/v1.0.1/host/real-bbw/weights.webp": "d43c439c8c9c1925060ad5a6aafc493d6afa190eb007fa293d3b440326541c32",
+    "reports/v1.0.1/host/track-consensus/comparison.json": "0499fbf121f19af7a75b09d2572fa45858fae237fbebd531a7ddb777fc748a02",
+    "reports/v1.0.1/host/track-consensus/overview.webp": "52f794d91cead27e117c96f74024551f844f8e5765152b83f50dbd516a881412",
+    "docs/visible-tracks-2027-01-01.md": "623ca4622ffc34e559441c129a718679bbf3f31fae2375a8f00831d637770118"
   },
   "independent": {
     "devices": [],

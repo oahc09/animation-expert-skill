@@ -21,3 +21,16 @@
 | Dance / 连续三维表面，未用于修复 | 188/484 | 23 | 1.74 / 40.26 px | 120/120 |
 
 [Wave 完整旧口径复验](../reports/v1.0.1/host/visible-tracks/wave-raster-rechecked.json) · [Wave 新表面真值](../reports/v1.0.1/host/visible-tracks/wave-surface.json) · [Dance 逐项错误](../reports/v1.0.1/host/visible-tracks/dance-surface.json) · [Dance 八帧对照](../reports/v1.0.1/host/visible-tracks/dance-surface.webp)。快速挥舞和重新显露时，单个二维点无法保证远端重定位正确；当前不能宣布通用反推完成。用上面复现命令加 `--truth raster` 复跑旧口径，加 `--truth ray --clip Dance` 复跑新留出样本。图像是真实源网格的软件参考画面，不是实拍或真机。
+
+## 可选严格观察器：告诉编辑器何时没有可信位置
+
+`--profile local` 是未改动的默认方法；`feature` 是诊断用的全片首帧对照。每帧从首帧附近的 SIFT 描述子做双向近邻配对，至少三个不同区域支持同一变换，再以旋转、缩放后的实际 RGB 纹理排除相似轮廓；`confirmed` 额外要求前后帧观察与首帧观察在 2 px 内一致，否则返回未知。这两路都只读 RGB 和首帧坐标；不是两个独立真值来源。局部外观不包含被遮挡物体的身份。
+
+| 独立源动作 | 旧→严格：已知/可见 | 误判可见 | 已知点 P95（px） | 遮挡后 16 帧所有输出数 |
+|---|---|---|---|---|
+| Wave | 354→326 / 512 | 5→0 | 3.84→1.12 | 148→133 |
+| Dance | 188→116 / 484 | 23→11 | 40.26→5.07 | **30→0** |
+| ThumbsUp（预留） | 278→249 / 538 | 4→4 | 4.00→2.01 | 71→60 |
+| Yes（共识策略预留） | 476→453 / 608 | 2→1 | 2.02→1.17 | 238→214 |
+
+四段每组全挡 120/120 个点均为未知。Wave 单用特征提高覆盖至403，却有15次不可见误报；ThumbsUp 同一方案36次误报。没有任何方案在所有轴上胜出，所以不切默认。误差分位只针对有输出且真值可见的点；没有输出的片段为 null，不是 0 px。四段都来自同一授权角色的原始动作和软件栅格，不能据此宣称跨角色或真人跟踪。在持久位置保留[完整结果](../reports/v1.0.1/host/track-consensus/comparison.json)、[同帧实图](../reports/v1.0.1/host/track-consensus/overview.webp)。重做：`python -m tools.track_consensus_case --asset path/to/RobotExpressive.glb --out out/track-consensus`；各段完整编辑轨迹、实图与逐锚错误写入指定目录。

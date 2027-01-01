@@ -32,7 +32,12 @@ def surface_ray(v,z,xy):
     if nearest is None:return None,None,None
     return nearest,np.array([u[nearest],vv[nearest],1-u[nearest]-vv[nearest]]),float(depth[nearest])
 
-def run(asset,out,clip='Wave',truth='raster'):
+def error_summary(values):
+    """Zero eligible predictions means no error statistic, not zero error or NaN."""
+    if not len(values):return None,None
+    return float(np.median(values)),float(np.percentile(values,95))
+
+def run(asset,out,clip='Wave',truth='raster',profile='local'):
     cv2.setNumThreads(1);r=RobotRaster(Path(asset),384,318);frames=list(range(2,34));cam=[43,189,267]
     rng=np.random.default_rng(39);bg=np.repeat(rng.integers(29,97,size=(r.h+16,r.w+40,1),dtype='uint8'),3,axis=2)
     def frame(f):
@@ -61,7 +66,12 @@ def run(asset,out,clip='Wave',truth='raster'):
             points.append(xy);parts.append(label);fs.append(fi);bs.append(uv)
             if parts.count(label)>=8:break
     if not all(parts.count(tag)>=3 for tag in ['head','torso','hands']):raise ValueError('first-frame anchor coverage invalid: '+str(parts))
-    tr=VisibleTracks(im,points);first=g;records=[];errs=[];invisibleOut=0;goodVisible=0;visible=0;holdErr=[];camErr=[];camLost=0;seenReentry=0;hold=[];previous={};modelErr=[];witnesses=[]
+    if profile not in ('local','feature','confirmed'):raise ValueError('unknown RGB observation profile')
+    if profile=='local':backend=VisibleTracks
+    else:
+        from tools.confirmed_tracks import FeatureRebind,ConfirmedTracks
+        backend=FeatureRebind if profile=='feature' else ConfirmedTracks
+    tr=backend(im,points);first=g;records=[];errs=[];invisibleOut=0;goodVisible=0;visible=0;holdErr=[];camErr=[];camLost=0;seenReentry=0;hold=[];previous={};modelErr=[];witnesses=[]
     # First-frame only background anchors supplied by border ROI, independent of object geometry.
     mask=np.zeros_like(first);mask[:,:52]=255;mask[:,-52:]=255;back=cv2.goodFeaturesToTrack(first,90,.015,8,mask=mask);over=[]
     for f in frames:
@@ -106,6 +116,7 @@ def run(asset,out,clip='Wave',truth='raster'):
                 previous[part]=model
                 for ix,j in enumerate(use):
                     if f<18 or not scoring[j] or model['keys'][ix] is None:continue
+                    if offset is None:continue
                     refPoint=gt[j]-offset;rigid=np.r_[rest[ix],1]@np.array(model['similarity']).T
                     modelErr.append(dict(layer=part,rigid=float(np.linalg.norm(rigid-refPoint)),residual=float(np.linalg.norm(model['keys'][ix]-refPoint))))
             layer[part]=model
@@ -116,9 +127,10 @@ def run(asset,out,clip='Wave',truth='raster'):
     for j,(f,img) in enumerate(over):x,y=(j%4)*216,(j//4)*205;sheet.paste(img.resize((216,179),Image.Resampling.LANCZOS),(x,y));d.text((x+5,y+185),'source frame '+str(f),fill='white')
     sheet.save(out/'overlay.webp',lossless=True);(out/'tracks.json').write_text(json.dumps(dict(space='screen px and camera-stabilized px; null means unknown',points=records),separators=(',',':'))+'\n')
     concealed=[a for a in records if 13<=a['sourceFrame']<=17]
-    score=dict(truth=truth,assetSHA256=SHA,clip=clip,frames=len(records),frozenScoringOnly=[18,33],countsByLayer={s:parts.count(s) for s in sorted(set(parts))},cameraMedianErrorPx=float(np.median(camErr)),cameraMaxErrorPx=float(max(camErr)),cameraMissing=camLost,
+    median_error,tail_error=error_summary(errs)
+    score=dict(profile=profile,truth=truth,assetSHA256=SHA,clip=clip,frames=len(records),frozenScoringOnly=[18,33],countsByLayer={s:parts.count(s) for s in sorted(set(parts))},cameraMedianErrorPx=error_summary(camErr)[0],cameraMaxErrorPx=float(max(camErr)) if camErr else None,cameraMissing=camLost,
         visibleGroundTruth=visible,knownVisible=goodVisible,coverage=goodVisible/max(1,visible),unknownEntireOccluder=sum(p['xy'] is None for a in concealed for p in a['points']),occluderPointCount=len(parts)*len(concealed),
-        visibilityFalsePositive=invisibleOut,confirmedReacquisitions=seenReentry,medianVisibleErrorPx=float(np.median(errs)),p95VisibleErrorPx=float(np.percentile(errs,95)),medianCameraCompensatedHoldPx=float(np.median(holdErr)),scope='Source rig and triangle IDs for independent scoring and initial anchor stratification only, not predictions. Rigid/morph and skinned mesh + synthetic camera/occluder. Null = unsupported, no hidden joints inferred.')
+        visibilityFalsePositive=invisibleOut,confirmedReacquisitions=seenReentry,medianVisibleErrorPx=median_error,p95VisibleErrorPx=tail_error,medianCameraCompensatedHoldPx=error_summary(holdErr)[0],scope='Source rig and triangle IDs for independent scoring and initial anchor stratification only, not predictions. Rigid/morph and skinned mesh + synthetic camera/occluder. Null = unsupported, no hidden joints inferred.')
     tail=[a for a in records if a['sourceFrame']>=18];score['holdoutCoverageDenominator']=len(tail)*len(parts);score['holdoutEmitted']=sum(p['xy'] is not None for a in tail for p in a['points'])
     score['heldoutLayers']={}
     score['strictFaceMissWitnesses']=witnesses
@@ -127,4 +139,4 @@ def run(asset,out,clip='Wave',truth='raster'):
         score['heldoutLayers'][part]=dict(visible=sum(r['visible'] for r in entries),knownVisible=len(val),pixelRMSE=float(np.sqrt(np.mean(np.square(val)))) if val else None,wrongVisibility=sum(r['emitted'] and not r['visible'] for r in entries),rigidVsArapKnownPointMedian={k:float(np.median([x[k] for x in me])) for k in ['rigid','residual']} if me else None)
     (out/'report.json').write_text(json.dumps(score,indent=2)+'\n');return score
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth))
+    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');p.add_argument('--profile',choices=['local','feature','confirmed'],default='local');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth,a.profile))
