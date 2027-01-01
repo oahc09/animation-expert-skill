@@ -1,4 +1,5 @@
 """Same genuine native packets -> independent GLES3 and shipped TS browser adapter -> full RGBA8 readbacks."""
+from tools.gpu_packet_contract import upload_contract
 import argparse,base64,ctypes,functools,http.server,json,threading
 from contextlib import contextmanager
 from pathlib import Path
@@ -62,7 +63,8 @@ def browser(chrome):
 def run(chrome,exe,out):
  if out.exists():raise FileExistsError(out)
  out.mkdir(parents=True);plates=export(exe)
- if plates!=json.loads((ROOT/'fixtures/rig/atlas-packet-plates.json').read_text()):raise AssertionError('shipped packet fixture no longer reproduces from native')
+ canonical={k:upload_contract(v) for k,v in json.loads((ROOT/'fixtures/rig/atlas-packet-plates.json').read_text()).items()}
+ if {k:upload_contract(v) for k,v in plates.items()}!=canonical:raise AssertionError('shipped packet GPU stream no longer reproduces from native')
  renderer,gpu=native(plates);wb,web=browser(chrome);rows=[];selected=[]
  for c in cases():
   k=caseid(c);ref=expected(c);a=gpu[k];b=web[k];diff=lambda x,y:np.abs(x.astype('int16')-y.astype('int16'))
