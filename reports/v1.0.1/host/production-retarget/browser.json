@@ -1,0 +1,278 @@
+{
+  "browser": "159.0.8154.112",
+  "method": "official source animation mixer + actual independently retargeted raw VRM nodes; WebGL SwiftShader",
+  "rows": [
+    {
+      "clip": "Walk_Formal_Loop",
+      "frame": 10,
+      "naiveVsMappedPixels": 14440,
+      "mappedVsContactPixels": 2003,
+      "lockedVsWarpPixels": 0,
+      "info": [
+        {
+          "drawCalls": 3,
+          "triangles": 13744
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 4.685680459230494e-16
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 4.685680459230494e-16
+        }
+      ]
+    },
+    {
+      "clip": "Walk_Formal_Loop",
+      "frame": 20,
+      "naiveVsMappedPixels": 15116,
+      "mappedVsContactPixels": 1466,
+      "lockedVsWarpPixels": 12338,
+      "info": [
+        {
+          "drawCalls": 3,
+          "triangles": 13744
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 2.5018537765542007e-16
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 2.482534153247273e-16
+        }
+      ]
+    },
+    {
+      "clip": "Crouch_Fwd_Loop",
+      "frame": 15,
+      "naiveVsMappedPixels": 12510,
+      "mappedVsContactPixels": 1328,
+      "lockedVsWarpPixels": 0,
+      "info": [
+        {
+          "drawCalls": 3,
+          "triangles": 13744
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 2.9893669801409083e-16
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 2.9893669801409083e-16
+        }
+      ]
+    },
+    {
+      "clip": "Crouch_Fwd_Loop",
+      "frame": 30,
+      "naiveVsMappedPixels": 13551,
+      "mappedVsContactPixels": 1858,
+      "lockedVsWarpPixels": 9656,
+      "info": [
+        {
+          "drawCalls": 3,
+          "triangles": 13744
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 4.839349969133127e-16
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 4.47545209131181e-16
+        }
+      ]
+    },
+    {
+      "clip": "Jump_Land",
+      "frame": 9,
+      "naiveVsMappedPixels": 12851,
+      "mappedVsContactPixels": 4073,
+      "lockedVsWarpPixels": 0,
+      "info": [
+        {
+          "drawCalls": 3,
+          "triangles": 13744
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 2.044325800678625e-16
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 2.044325800678625e-16
+        }
+      ]
+    },
+    {
+      "clip": "Jump_Land",
+      "frame": 19,
+      "naiveVsMappedPixels": 13999,
+      "mappedVsContactPixels": 3896,
+      "lockedVsWarpPixels": 10935,
+      "info": [
+        {
+          "drawCalls": 3,
+          "triangles": 13744
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 0
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 3.815760786470701e-16
+        },
+        {
+          "drawCalls": 21,
+          "triangles": 70116,
+          "error": 3.387999773988765e-16
+        }
+      ]
+    }
+  ],
+  "retrieved": [
+    {
+      "query": "Walk_Formal_Loop",
+      "frame": 16,
+      "source": "Walk_Loop",
+      "sourceFrame": 15,
+      "playback": {
+        "decision": "PLAY",
+        "meanInLegLengths": 0.034436507285560976,
+        "peakInLegLengths": 0.1857922716930615,
+        "meanLimit": 0.18,
+        "peakLimit": 0.45
+      },
+      "actuallyPlayedQuery": "Walk_Formal_Loop",
+      "distance": 1.4429173944080422,
+      "browserWorldErrorM": 4.47545209131181e-16,
+      "rootRelativeMeanJointGapM": 0.023992411104727093,
+      "rootRelativePeakJointGapM": 0.12053064403251858
+    },
+    {
+      "query": "Jump_Land",
+      "frame": 16,
+      "source": "Jump_Start",
+      "sourceFrame": 2,
+      "playback": {
+        "decision": "ABSTAIN_KEEP_CURRENT",
+        "meanInLegLengths": 0.2971504431399094,
+        "peakInLegLengths": 0.5644070968145928,
+        "meanLimit": 0.18,
+        "peakLimit": 0.45
+      },
+      "actuallyPlayedQuery": "Walk_Formal_Loop",
+      "distance": 19.081614779535997,
+      "browserWorldErrorM": 3.1031676915590914e-16,
+      "rootRelativeMeanJointGapM": 0.19221788816626362,
+      "rootRelativePeakJointGapM": 0.3635479598529821
+    },
+    {
+      "query": "Sitting_Exit",
+      "frame": 13,
+      "source": "Sitting_Enter",
+      "sourceFrame": 29,
+      "playback": {
+        "decision": "PLAY",
+        "meanInLegLengths": 0.16383020621023417,
+        "peakInLegLengths": 0.34872648029724773,
+        "meanLimit": 0.18,
+        "peakLimit": 0.45
+      },
+      "actuallyPlayedQuery": "Sitting_Exit",
+      "distance": 4.263972012929807,
+      "browserWorldErrorM": 2.7894008272968645e-16,
+      "rootRelativeMeanJointGapM": 0.10185562678580527,
+      "rootRelativePeakJointGapM": 0.22264409113932848
+    },
+    {
+      "query": "Swim_Idle_Loop",
+      "frame": 46,
+      "source": "Swim_Fwd_Loop",
+      "sourceFrame": 25,
+      "playback": {
+        "decision": "ABSTAIN_KEEP_CURRENT",
+        "meanInLegLengths": 0.6877021275341955,
+        "peakInLegLengths": 1.4978419624864365,
+        "meanLimit": 0.18,
+        "peakLimit": 0.45
+      },
+      "actuallyPlayedQuery": "Sitting_Exit",
+      "distance": 13.33313026432756,
+      "browserWorldErrorM": 5.58613282369245e-16,
+      "rootRelativeMeanJointGapM": 0.4595788885611816,
+      "rootRelativePeakJointGapM": 1.183366240969281
+    }
+  ]
+}

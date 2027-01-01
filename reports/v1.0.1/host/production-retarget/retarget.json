@@ -1,0 +1,483 @@
+{
+  "source": "be684571ed655a1b892c2c07e6e2aeca053b606c442d34004adaf1d944090d01",
+  "target": "12c2b97e95e700783a6a550dc0eee2d7880aeedccef9ae67bc4c5a2f0f2631a2",
+  "bankSize": 10,
+  "querySize": 4,
+  "sourceLengthsM": {
+    "thigh": 0.4003097474390403,
+    "shin": 0.4294798198146307,
+    "upperArm": 0.2744402587365,
+    "lowerArm": 0.272640556092119,
+    "forefoot": 0.1733010317442413
+  },
+  "targetLengthsM": {
+    "thigh": 0.35298419882159093,
+    "shin": 0.41549379110857404,
+    "upperArm": 0.21985277500571482,
+    "lowerArm": 0.2146854935326031,
+    "forefoot": 0.12738933796306642
+  },
+  "segmentScaleRatios": {
+    "thigh": 0.8817776761115312,
+    "shin": 0.9674349572184947,
+    "upperArm": 0.8010952038082845,
+    "lowerArm": 0.7874305151434102,
+    "forefoot": 0.7350754734747821
+  },
+  "rows": [
+    {
+      "clip": "Walk_Loop",
+      "frames": 41,
+      "anchors": [
+        {
+          "side": "left",
+          "first": 3,
+          "endExclusive": 21,
+          "anchor": [
+            0.07327437867994652,
+            0.05153295096410946,
+            0.35895685869263594
+          ],
+          "oldMaxM": 0.020486091685757626,
+          "newMaxM": 5.679646956502128e-09
+        },
+        {
+          "side": "left",
+          "first": 22,
+          "endExclusive": 25,
+          "anchor": [
+            0.08261110769639576,
+            0.04924786135130668,
+            0.39965538803714595
+          ],
+          "oldMaxM": 0.024492559518684037,
+          "newMaxM": 6.604296001930889e-09
+        },
+        {
+          "side": "right",
+          "first": 2,
+          "endExclusive": 5,
+          "anchor": [
+            -0.08285870411047648,
+            0.04861333178130864,
+            -0.20249391430757555
+          ],
+          "oldMaxM": 0.02653096778325102,
+          "newMaxM": 6.424250863942273e-09
+        },
+        {
+          "side": "right",
+          "first": 23,
+          "endExclusive": 41,
+          "anchor": [
+            -0.07312993305654605,
+            0.051950325670753576,
+            0.9608817421911727
+          ],
+          "oldMaxM": 0.019842280600218417,
+          "newMaxM": 3.4693199329176563e-09
+        }
+      ],
+      "maxUnreachableMetres": 0.0,
+      "sourceToTargetOrientationMaxDegrees": 3.4985158385674375e-13,
+      "naiveLocalCopyMaxDegrees": 179.9999998370548,
+      "maxLegLengthErrorM": 2.4773446405390587e-08,
+      "rootScale": 0.926111896626482,
+      "warp": {
+        "first": 10,
+        "last": 30,
+        "requestedM": 0.15,
+        "consumedM": 0.1,
+        "unfulfilledM": 0.05,
+        "unreachableM": 0.0,
+        "anchors": [
+          {
+            "side": "left",
+            "first": 3,
+            "endExclusive": 21,
+            "anchor": [
+              0.07327437867994652,
+              0.05153295096410946,
+              0.35895685869263594
+            ],
+            "oldMaxM": 0.06031267895537499,
+            "newMaxM": 5.678522110902288e-09
+          },
+          {
+            "side": "left",
+            "first": 22,
+            "endExclusive": 25,
+            "anchor": [
+              0.08261110769639576,
+              0.04924786135130668,
+              0.39965538803714595
+            ],
+            "oldMaxM": 0.08583213960768514,
+            "newMaxM": 8.869138622575896e-09
+          },
+          {
+            "side": "right",
+            "first": 2,
+            "endExclusive": 5,
+            "anchor": [
+              -0.08285870411047648,
+              0.04861333178130864,
+              -0.20249391430757555
+            ],
+            "oldMaxM": 0.02653096778325102,
+            "newMaxM": 6.424250863942273e-09
+          },
+          {
+            "side": "right",
+            "first": 23,
+            "endExclusive": 41,
+            "anchor": [
+              -0.07312993305654605,
+              0.051950325670753576,
+              0.9608817421911727
+            ],
+            "oldMaxM": 0.09783987462527179,
+            "newMaxM": 5.225151011075596e-09
+          }
+        ]
+      }
+    },
+    {
+      "clip": "Walk_Formal_Loop",
+      "frames": 41,
+      "anchors": [
+        {
+          "side": "left",
+          "first": 3,
+          "endExclusive": 21,
+          "anchor": [
+            0.07341818950359325,
+            0.05295719324623355,
+            0.36106093545251533
+          ],
+          "oldMaxM": 0.020630999253204833,
+          "newMaxM": 5.775120546489573e-09
+        },
+        {
+          "side": "left",
+          "first": 22,
+          "endExclusive": 25,
+          "anchor": [
+            0.08247543724889143,
+            0.0490198826285215,
+            0.4018061690249072
+          ],
+          "oldMaxM": 0.02433725137952573,
+          "newMaxM": 9.568826043628429e-09
+        },
+        {
+          "side": "right",
+          "first": 2,
+          "endExclusive": 5,
+          "anchor": [
+            -0.0827711570656394,
+            0.0483357474335976,
+            -0.19988122462206742
+          ],
+          "oldMaxM": 0.026235418574053912,
+          "newMaxM": 8.142732421409912e-09
+        },
+        {
+          "side": "right",
+          "first": 23,
+          "endExclusive": 41,
+          "anchor": [
+            -0.07344732572813431,
+            0.05330590438524112,
+            0.962843003956528
+          ],
+          "oldMaxM": 0.020090711522030937,
+          "newMaxM": 5.854412382719476e-09
+        }
+      ],
+      "maxUnreachableMetres": 0.0,
+      "sourceToTargetOrientationMaxDegrees": 3.4356680309485394e-13,
+      "naiveLocalCopyMaxDegrees": 179.99999958968382,
+      "maxLegLengthErrorM": 2.4856291802599628e-08,
+      "rootScale": 0.926111896626482,
+      "warp": {
+        "first": 10,
+        "last": 30,
+        "requestedM": 0.15,
+        "consumedM": 0.1,
+        "unfulfilledM": 0.05,
+        "unreachableM": 0.0022482221011951298,
+        "anchors": [
+          {
+            "side": "left",
+            "first": 3,
+            "endExclusive": 21,
+            "anchor": [
+              0.07341818950359325,
+              0.05295719324623355,
+              0.36106093545251533
+            ],
+            "oldMaxM": 0.060465839164591445,
+            "newMaxM": 5.775120546489573e-09
+          },
+          {
+            "side": "left",
+            "first": 22,
+            "endExclusive": 25,
+            "anchor": [
+              0.08247543724889143,
+              0.0490198826285215,
+              0.4018061690249072
+            ],
+            "oldMaxM": 0.08549433380680055,
+            "newMaxM": 0.002248227374468067
+          },
+          {
+            "side": "right",
+            "first": 2,
+            "endExclusive": 5,
+            "anchor": [
+              -0.0827711570656394,
+              0.0483357474335976,
+              -0.19988122462206742
+            ],
+            "oldMaxM": 0.026235418574053912,
+            "newMaxM": 8.142732421409912e-09
+          },
+          {
+            "side": "right",
+            "first": 23,
+            "endExclusive": 41,
+            "anchor": [
+              -0.07344732572813431,
+              0.05330590438524112,
+              0.962843003956528
+            ],
+            "oldMaxM": 0.09778068911593592,
+            "newMaxM": 5.11831108798193e-09
+          }
+        ]
+      }
+    },
+    {
+      "clip": "Jog_Fwd_Loop",
+      "frames": 29,
+      "anchors": [],
+      "maxUnreachableMetres": 0.0,
+      "sourceToTargetOrientationMaxDegrees": 4.071513753607385e-13,
+      "naiveLocalCopyMaxDegrees": 179.99999904433898,
+      "maxLegLengthErrorM": 2.4862408853909557e-08,
+      "rootScale": 0.926111896626482,
+      "warp": {
+        "first": 7,
+        "last": 21,
+        "requestedM": 0.15,
+        "consumedM": 0.1,
+        "unfulfilledM": 0.04999999999999999,
+        "unreachableM": 0.0,
+        "anchors": []
+      }
+    },
+    {
+      "clip": "Sprint_Loop",
+      "frames": 21,
+      "anchors": [],
+      "maxUnreachableMetres": 0.0,
+      "sourceToTargetOrientationMaxDegrees": 4.3745636295185337e-13,
+      "naiveLocalCopyMaxDegrees": 179.9999995433709,
+      "maxLegLengthErrorM": 2.4885763172388664e-08,
+      "rootScale": 0.926111896626482,
+      "warp": {
+        "first": 5,
+        "last": 15,
+        "requestedM": 0.15,
+        "consumedM": 0.1,
+        "unfulfilledM": 0.04999999999999999,
+        "unreachableM": 0.0,
+        "anchors": []
+      }
+    },
+    {
+      "clip": "Crouch_Fwd_Loop",
+      "frames": 61,
+      "anchors": [
+        {
+          "side": "left",
+          "first": 5,
+          "endExclusive": 38,
+          "anchor": [
+            0.1751871573187954,
+            0.03486574890868431,
+            0.3776740437292059
+          ],
+          "oldMaxM": 0.059098701555201937,
+          "newMaxM": 1.9461316289090875e-09
+        },
+        {
+          "side": "right",
+          "first": 0,
+          "endExclusive": 8,
+          "anchor": [
+            -0.15594649926337892,
+            0.0660768855701063,
+            -0.3311533791138967
+          ],
+          "oldMaxM": 0.03409121733448432,
+          "newMaxM": 2.453274515262389e-09
+        },
+        {
+          "side": "right",
+          "first": 32,
+          "endExclusive": 61,
+          "anchor": [
+            -0.1387446813227973,
+            0.053326450396851535,
+            1.0305260563803134
+          ],
+          "oldMaxM": 0.03484388416944512,
+          "newMaxM": 2.1173008797239445e-09
+        }
+      ],
+      "maxUnreachableMetres": 0.0,
+      "sourceToTargetOrientationMaxDegrees": 4.905680184207653e-13,
+      "naiveLocalCopyMaxDegrees": 177.4660671291719,
+      "maxLegLengthErrorM": 2.4889095562308228e-08,
+      "rootScale": 0.926111896626482,
+      "warp": {
+        "first": 15,
+        "last": 45,
+        "requestedM": 0.15,
+        "consumedM": 0.09999999999999999,
+        "unfulfilledM": 0.049999999999999975,
+        "unreachableM": 0.0,
+        "anchors": [
+          {
+            "side": "left",
+            "first": 5,
+            "endExclusive": 38,
+            "anchor": [
+              0.1751871573187954,
+              0.03486574890868431,
+              0.3776740437292059
+            ],
+            "oldMaxM": 0.1065953670916405,
+            "newMaxM": 2.0452989647788043e-09
+          },
+          {
+            "side": "right",
+            "first": 0,
+            "endExclusive": 8,
+            "anchor": [
+              -0.15594649926337892,
+              0.0660768855701063,
+              -0.3311533791138967
+            ],
+            "oldMaxM": 0.03409121733448432,
+            "newMaxM": 2.453274515262389e-09
+          },
+          {
+            "side": "right",
+            "first": 32,
+            "endExclusive": 61,
+            "anchor": [
+              -0.1387446813227973,
+              0.053326450396851535,
+              1.0305260563803134
+            ],
+            "oldMaxM": 0.09862298355700143,
+            "newMaxM": 4.258830148631578e-09
+          }
+        ]
+      }
+    },
+    {
+      "clip": "Jump_Land",
+      "frames": 39,
+      "anchors": [
+        {
+          "side": "left",
+          "first": 0,
+          "endExclusive": 39,
+          "anchor": [
+            0.17123791632104865,
+            0.04271736814713288,
+            0.23904752222195935
+          ],
+          "oldMaxM": 0.047118959108798916,
+          "newMaxM": 4.0256442874642034e-09
+        },
+        {
+          "side": "right",
+          "first": 0,
+          "endExclusive": 39,
+          "anchor": [
+            -0.22315254126055267,
+            0.04301459871998281,
+            -0.15965454072522034
+          ],
+          "oldMaxM": 0.056354800298449345,
+          "newMaxM": 4.566695407799946e-09
+        }
+      ],
+      "maxUnreachableMetres": 0.0,
+      "sourceToTargetOrientationMaxDegrees": 4.5430469034616685e-13,
+      "naiveLocalCopyMaxDegrees": 179.3270103993385,
+      "maxLegLengthErrorM": 2.4890863814519548e-08,
+      "rootScale": 0.926111896626482,
+      "warp": {
+        "first": 9,
+        "last": 29,
+        "requestedM": 0.15,
+        "consumedM": 0.1,
+        "unfulfilledM": 0.04999999999999999,
+        "unreachableM": 0.001967122374400332,
+        "anchors": [
+          {
+            "side": "left",
+            "first": 0,
+            "endExclusive": 39,
+            "anchor": [
+              0.17123791632104865,
+              0.04271736814713288,
+              0.23904752222195935
+            ],
+            "oldMaxM": 0.10870805262629607,
+            "newMaxM": 8.363069870815615e-09
+          },
+          {
+            "side": "right",
+            "first": 0,
+            "endExclusive": 39,
+            "anchor": [
+              -0.22315254126055267,
+              0.04301459871998281,
+              -0.15965454072522034
+            ],
+            "oldMaxM": 0.11410165127258473,
+            "newMaxM": 0.0019671233939570544
+          }
+        ]
+      }
+    },
+    {
+      "clip": "Sitting_Exit",
+      "frames": 32,
+      "anchors": [],
+      "maxUnreachableMetres": 0.0,
+      "sourceToTargetOrientationMaxDegrees": 5.090949463521043e-13,
+      "naiveLocalCopyMaxDegrees": 179.99999980411008,
+      "maxLegLengthErrorM": 2.450124686470545e-08,
+      "rootScale": 0.926111896626482,
+      "warp": {
+        "first": 8,
+        "last": 24,
+        "requestedM": 0.15,
+        "consumedM": 0.1,
+        "unfulfilledM": 0.049999999999999975,
+        "unreachableM": 0.0,
+        "anchors": []
+      }
+    }
+  ],
+  "contactCaveat": "Low/slow source-toe estimates only, not force plates; clamp unreachable targets and keep residuals."
+}

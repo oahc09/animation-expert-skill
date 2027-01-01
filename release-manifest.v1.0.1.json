@@ -498,8 +498,8 @@
     {
       "id": "T20",
       "scope": "unit",
-      "hostResult": "两种体型，足部双骨约束、骨盆高度、伸手不可达残差与受限主动躯干俯仰恢复；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。",
-      "next": "生产动作库上的姿态匹配与非比例重定向、受限窗口运动扭曲、软组织实验和物理移动端呈现；动画过渡不等于主动肌肉站立。",
+      "hostResult": "两种体型，足部双骨约束、骨盆高度、伸手不可达残差与受限主动躯干俯仰恢复；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。 真实非等比人形、10 段生产动作入库 / 4 段留出、60 次检索。13 段支撑，受限根扭曲；实际浏览器对 4 个代表查询验证两播两拒。",
+      "next": "离线意图与稀疏动作库仍不覆盖自由转身和所有过渡；全身跨方向连续控制、独立评审及物理设备未验。 软组织与主动平衡未充分验证。",
       "record": "reports/v1.0.1/host/character-camera/report.json",
       "rerun": "python -m tools.camera_character --out out/capability/T20",
       "verdict": "PARTIAL",
@@ -508,7 +508,13 @@
         "reports/v1.0.1/host/articulated-contact/report.json",
         "reports/v1.0.1/host/articulated-contact/solver.csv",
         "reports/v1.0.1/host/articulated-contact/surfaces.webp",
-        "docs/articulated-contact-2027-01-01.md"
+        "docs/articulated-contact-2027-01-01.md",
+        "docs/production-retarget-2027-01-01.md",
+        "reports/v1.0.1/host/production-retarget/browser.json",
+        "reports/v1.0.1/host/production-retarget/retrieval.json",
+        "reports/v1.0.1/host/production-retarget/retarget.json",
+        "reports/v1.0.1/host/production-retarget/selected.webp",
+        "reports/v1.0.1/host/production-retarget/retarget.webp"
       ]
     },
     {
@@ -554,10 +560,18 @@
     {
       "id": "C",
       "scope": "case",
-      "hostResult": "双足、四足，移动支撑与定步急停；精确检索对照",
-      "next": "生产动作库、全身体重及旋转接续",
+      "hostResult": "双足、四足，移动支撑与定步急停；精确检索对照 真实非等比人形、10 段生产动作入库 / 4 段留出、60 次检索。13 段支撑，受限根扭曲；实际浏览器对 4 个代表查询验证两播两拒。",
+      "next": "离线意图与稀疏动作库仍不覆盖自由转身和所有过渡；全身跨方向连续控制、独立评审及物理设备未验。",
       "record": "reports/v1.0.1/host/locomotion/report.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/production-retarget-2027-01-01.md",
+        "reports/v1.0.1/host/production-retarget/browser.json",
+        "reports/v1.0.1/host/production-retarget/retrieval.json",
+        "reports/v1.0.1/host/production-retarget/retarget.json",
+        "reports/v1.0.1/host/production-retarget/selected.webp",
+        "reports/v1.0.1/host/production-retarget/retarget.webp"
+      ]
     },
     {
       "id": "D",
@@ -657,8 +671,8 @@
     {
       "id": "L",
       "scope": "case",
-      "hostResult": "双角色支撑、可达性、安全框、摄像机碰撞和硬切清历史；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。",
-      "next": "生产动作库上的姿态匹配与非比例重定向、受限窗口运动扭曲、软组织实验和物理移动端呈现；动画过渡不等于主动肌肉站立。",
+      "hostResult": "双角色支撑、可达性、安全框、摄像机碰撞和硬切清历史；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。 真实非等比人形、10 段生产动作入库 / 4 段留出、60 次检索。13 段支撑，受限根扭曲；实际浏览器对 4 个代表查询验证两播两拒。",
+      "next": "离线意图与稀疏动作库仍不覆盖自由转身和所有过渡；全身跨方向连续控制、独立评审及物理设备未验。 软组织与主动平衡未充分验证。",
       "record": "reports/v1.0.1/host/character-camera/report.json",
       "verdict": "PARTIAL",
       "additionalEvidence": [
@@ -666,7 +680,13 @@
         "reports/v1.0.1/host/articulated-contact/report.json",
         "reports/v1.0.1/host/articulated-contact/solver.csv",
         "reports/v1.0.1/host/articulated-contact/surfaces.webp",
-        "docs/articulated-contact-2027-01-01.md"
+        "docs/articulated-contact-2027-01-01.md",
+        "docs/production-retarget-2027-01-01.md",
+        "reports/v1.0.1/host/production-retarget/browser.json",
+        "reports/v1.0.1/host/production-retarget/retrieval.json",
+        "reports/v1.0.1/host/production-retarget/retarget.json",
+        "reports/v1.0.1/host/production-retarget/selected.webp",
+        "reports/v1.0.1/host/production-retarget/retarget.webp"
       ]
     }
   ],
@@ -871,7 +891,13 @@
     "docs/source-events-and-cursors-2027-01-01.md": "77df5e46e5d20b6407da5fc6c21001286c19b81639c663f7f66402483f8952c1",
     "reports/v1.0.1/host/source-events/comparison.json": "a9171873de5e5b66976590a50fd4e8ed5679611de7e920c01f83486080ebef53",
     "reports/v1.0.1/host/source-events/oracle.json": "6997b724217bcae6d7fbdbff5e4079e310655575058157f14bdffc678f298875",
-    "reports/v1.0.1/host/source-events/timing.json": "46800138efec30d47772b8b7b26e86fe3e6541684a038876b26f814fc3a40553"
+    "reports/v1.0.1/host/source-events/timing.json": "46800138efec30d47772b8b7b26e86fe3e6541684a038876b26f814fc3a40553",
+    "docs/production-retarget-2027-01-01.md": "919c078430d969fb4ca5a4dd50dcb93c9fa4dcfd85298f57fad4ec6f1042bc16",
+    "reports/v1.0.1/host/production-retarget/browser.json": "ede99a4a5de91263fb72f7897b9320342b274fd8040c4e2762ab2c4750394e30",
+    "reports/v1.0.1/host/production-retarget/selected.webp": "af57108cd41bc84bae238e338a7ceb08e532c931f481865edf688f8a17af0ff9",
+    "reports/v1.0.1/host/production-retarget/retarget.webp": "c0d1a5fa713dc3b96d9a2aa5276f6106bb56a08bf9461a94888d127df210c3f8",
+    "reports/v1.0.1/host/production-retarget/retrieval.json": "37a8975568452faebaf404ade45e068b7f1eff566b9f8d43a5c85773c3b3046a",
+    "reports/v1.0.1/host/production-retarget/retarget.json": "27dd6b03c96bec0c19a009fb3fa323c791ae4bed5fab6b26172599f001c0c2ab"
   },
   "independent": {
     "devices": [],
