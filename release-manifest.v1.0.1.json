@@ -6,10 +6,10 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "自制分层小羊、独立剪影的细化图，五种拓扑扰动",
-      "next": "3D 与留出角色的 PCK/边 F1",
-      "record": null,
-      "rerun": "python -m unittest discover -s tests -p test_silhouette.py",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数",
+      "next": "复杂剪影、服摆近端歧义、独立标注和 3D/学习候选待验；六组为自制而非独立盲测",
+      "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
+      "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL"
     },
     {
@@ -460,7 +460,9 @@
     "reports/v1.0.1/host/volume/slice.png": "be7567133f03646dc3fec363240f06e52bef405d6b907e36262b905a87791326",
     "reports/v1.0.1/host/deform/methods.png": "0446d4309be0218aeff61fc3395e5b65c7339ee966a17bbd6725c1ba6848f385",
     "reports/v1.0.1/host/browser/report.json": "2855b105d8450746caaa65a09adc4cdf74f359a85e2599495b58aeb8f5853600",
-    "reports/v1.0.1/host/browser/browser.png": "4b8daa965811fb912553e0f65e391e80cce5791f869340d77a465bb550047f3e"
+    "reports/v1.0.1/host/browser/browser.png": "4b8daa965811fb912553e0f65e391e80cce5791f869340d77a465bb550047f3e",
+    "reports/v1.0.1/host/rig-embedding/manifest.json": "82f65175c774a051eda39c9ae9781eca23b27bbe27a0de47d7ad62ef45ab12b5",
+    "reports/v1.0.1/host/rig-embedding/overlay.png": "84afaf6eb6fdaff5c045c043ab7efb0132c93af2bbd84e837603b78e39a6f152"
   },
   "independent": {
     "devices": [],

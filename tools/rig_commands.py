@@ -1,7 +1,7 @@
 """Shared CLI contract for the repository and the isolated installable advisor."""
 from pathlib import Path
 
-BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform')
+BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette')
 COMMANDS=('import-check','inspect-slot',*BINDING)
 
 def register(commands):
@@ -23,6 +23,9 @@ def register(commands):
     for name in ('solve-volume','compare-deform'):
         sub=commands.add_parser(name,help='run authored volume/planar cases; write report and comparison')
         sub.add_argument('--out',type=Path,required=True)
+    fit=commands.add_parser('fit-silhouette',help='match a named rest template to an explicit alpha/grayscale silhouette')
+    fit.add_argument('--mask',type=Path,required=True);fit.add_argument('--template',type=Path,required=True)
+    fit.add_argument('--out',type=Path,required=True)
     diag=commands.add_parser('inspect-slot',help='diagnose evidence on both sides of one attachment transition')
     diag.add_argument('trace',type=Path)
     diag.add_argument('--out',type=Path,required=True)
@@ -30,6 +33,9 @@ def register(commands):
 
 def run(args,cli):
     try:
+        if args.command=='fit-silhouette':
+            from tools.rig_embedding import run_cli
+            return run_cli(args)
         if args.command in ('solve-volume','compare-deform'):
             if args.command=='solve-volume':from tools.volume_case import run
             else:from tools.deform_portfolio import run

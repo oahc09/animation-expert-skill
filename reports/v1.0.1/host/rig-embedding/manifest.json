@@ -1,0 +1,149 @@
+{
+  "scope": "authored class-level host validation; not independent labels or an ML model; orange=held-out joint / cyan=accepted candidate",
+  "groups": [
+    {
+      "group": "biped",
+      "decision": "CANDIDATE",
+      "why": null,
+      "geometry": {
+        "matched": 7,
+        "joints": 7,
+        "pck05": 1.0,
+        "spatialEdgeF1": 1.0,
+        "additionalOrMisplaced": 0,
+        "missingOrMisplaced": 0
+      },
+      "nodes": {
+        "matched": 7,
+        "joints": 7,
+        "pck05": 1.0,
+        "spatialEdgeF1": 1.0,
+        "additionalOrMisplaced": 0,
+        "missingOrMisplaced": 0,
+        "namedPCK": 1.0,
+        "directedParentEdgeF1": 1.0,
+        "oracleAnchorCorrectionsNeeded": 0
+      },
+      "baseline": {
+        "matched": 7,
+        "joints": 7,
+        "pck05": 1.0,
+        "spatialEdgeF1": 1.0,
+        "additionalOrMisplaced": 0,
+        "missingOrMisplaced": 0,
+        "namedPCK": 1.0,
+        "directedParentEdgeF1": 1.0,
+        "oracleAnchorCorrectionsNeeded": 0
+      }
+    },
+    {
+      "group": "quadruped",
+      "decision": "CANDIDATE",
+      "why": null,
+      "geometry": {
+        "matched": 6,
+        "joints": 6,
+        "pck05": 1.0,
+        "spatialEdgeF1": 1.0,
+        "additionalOrMisplaced": 0,
+        "missingOrMisplaced": 0
+      },
+      "nodes": {
+        "matched": 6,
+        "joints": 6,
+        "pck05": 1.0,
+        "spatialEdgeF1": 1.0,
+        "additionalOrMisplaced": 0,
+        "missingOrMisplaced": 0,
+        "namedPCK": 1.0,
+        "directedParentEdgeF1": 1.0,
+        "oracleAnchorCorrectionsNeeded": 0
+      },
+      "baseline": {
+        "matched": 2,
+        "joints": 6,
+        "pck05": 0.3333333333333333,
+        "spatialEdgeF1": 0.0,
+        "additionalOrMisplaced": 4,
+        "missingOrMisplaced": 4,
+        "namedPCK": 0.3333333333333333,
+        "directedParentEdgeF1": 0.0,
+        "oracleAnchorCorrectionsNeeded": 4
+      }
+    },
+    {
+      "group": "tailed",
+      "decision": "CANDIDATE",
+      "why": null,
+      "geometry": {
+        "matched": 6,
+        "joints": 6,
+        "pck05": 1.0,
+        "spatialEdgeF1": 1.0,
+        "additionalOrMisplaced": 0,
+        "missingOrMisplaced": 0
+      },
+      "nodes": {
+        "matched": 6,
+        "joints": 6,
+        "pck05": 1.0,
+        "spatialEdgeF1": 1.0,
+        "additionalOrMisplaced": 0,
+        "missingOrMisplaced": 0,
+        "namedPCK": 1.0,
+        "directedParentEdgeF1": 1.0,
+        "oracleAnchorCorrectionsNeeded": 0
+      },
+      "baseline": {
+        "matched": 4,
+        "joints": 6,
+        "pck05": 0.6666666666666666,
+        "spatialEdgeF1": 0.4,
+        "additionalOrMisplaced": 2,
+        "missingOrMisplaced": 2,
+        "namedPCK": 0.6666666666666666,
+        "directedParentEdgeF1": 0.4,
+        "oracleAnchorCorrectionsNeeded": 2
+      }
+    },
+    {
+      "group": "garment",
+      "decision": "REVIEW",
+      "why": "node cardinality differs; preserve attachments and occluded branches for review",
+      "geometry": {
+        "matched": 4,
+        "joints": 4,
+        "pck05": 1.0,
+        "spatialEdgeF1": 0.0,
+        "additionalOrMisplaced": 1,
+        "missingOrMisplaced": 0
+      }
+    },
+    {
+      "group": "detached",
+      "decision": "REVIEW",
+      "why": "disconnected, cyclic silhouette or no extent",
+      "geometry": {
+        "matched": 6,
+        "joints": 6,
+        "pck05": 1.0,
+        "spatialEdgeF1": 0.9090909090909091,
+        "additionalOrMisplaced": 2,
+        "missingOrMisplaced": 0
+      }
+    },
+    {
+      "group": "occluded",
+      "decision": "REVIEW",
+      "why": "disconnected, cyclic silhouette or no extent",
+      "geometry": {
+        "matched": 6,
+        "joints": 6,
+        "pck05": 1.0,
+        "spatialEdgeF1": 0.6153846153846154,
+        "additionalOrMisplaced": 4,
+        "missingOrMisplaced": 0
+      }
+    }
+  ]
+}
