@@ -468,11 +468,17 @@
     {
       "id": "T18",
       "scope": "unit",
-      "hostResult": "校准、身份隔离、20 组左右眼与三种镜像路径；K 接通表情与口型回退",
-      "next": "不同角色网格的嘴唇/眼球约束、独立评分",
+      "hostResult": "校准、身份隔离、20 组左右眼与三种镜像路径；K 接通表情与口型回退；真实授权 VRM 人物 17 个口形、单眨、饱和注视和复位状态与官方运行时逐像素相等，每帧 4106 个世界顶点最大误差 6.68e-16m；7 对固定唇缘、双侧虹膜可见性另作几何与画面对照。",
+      "next": "待独立审阅；限定当前形态与眼骨 profile、有限姿态和唇缘样本，不代表跨拓扑无碰撞、真人采集或物理设备。",
       "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-face-signals.mjs",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/real-vrm-face-2027-01-01.md",
+        "reports/v1.0.1/host/vrm-face/ablation.webp",
+        "reports/v1.0.1/host/vrm-face/face.webp",
+        "reports/v1.0.1/host/vrm-face/report.json"
+      ]
     },
     {
       "id": "T19",
@@ -851,7 +857,11 @@
     "reports/v1.0.1/host/temporal-bank/comparison.json": "81bfcb46d6e5f99db737aacff363578e699d0f54f82ee6bc8d9e621a0ecef723",
     "reports/v1.0.1/host/temporal-bank/same-frame.webp": "957427ca6a4af5d1c569e26a7065fca1a48c183f2a28927b1fe370c9e405126c",
     "reports/v1.0.1/host/source-layers/comparison.json": "31f0780eb7613604550c71368bed74ead5e5503a1a0576691a49d07d55e2744c",
-    "reports/v1.0.1/host/source-layers/oracle.json": "616c891db09d8d7024e4e0a0f8966f18d7b350d0ad7595af1a6e679d001f9d59"
+    "reports/v1.0.1/host/source-layers/oracle.json": "616c891db09d8d7024e4e0a0f8966f18d7b350d0ad7595af1a6e679d001f9d59",
+    "docs/real-vrm-face-2027-01-01.md": "4d38ede069b6c0d8d581a13c4d7c05814ba5dd5649078c248e274f35a6093d0d",
+    "reports/v1.0.1/host/vrm-face/ablation.webp": "080a7ac11ad0c4aab5b02612beb2087229f997c06c9f19bff0e6f288f0a0d211",
+    "reports/v1.0.1/host/vrm-face/face.webp": "eba1b2ba27627a46937a2f755a657b058a75fc9e04fe789dc04d31946d4a5569",
+    "reports/v1.0.1/host/vrm-face/report.json": "7cfc344350a914487a1b86ea281ab87b566d9f3a3e8d63448321001fc7db4000"
   },
   "independent": {
     "devices": [],
