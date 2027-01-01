@@ -569,11 +569,17 @@
     {
       "id": "T22",
       "scope": "unit",
-      "hostResult": "换装故障可输入逐帧字段与对照实验；矛盾证据不能定责",
+      "hostResult": "换装故障可输入逐帧字段与对照实验；矛盾证据不能定责 已有保管人独立封题、答卷/评分登记与双人匿名序列工具，测试用具与正式成绩分开。",
       "next": "37 单元的 111 道独立盲题",
       "record": null,
       "rerun": "python -m unittest discover -s tests -p test_capability_advisor.py",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/acceptance/v101-independent-review-2027-01-01.md",
+        "docs/acceptance/v101-clause-index-2027-01-01.md",
+        "reports/v1.0.1/host/review-material/stimulus-inventory.json",
+        "reports/v1.0.1/host/review-material/viewer-check.json"
+      ]
     },
     {
       "id": "A",
@@ -956,7 +962,11 @@
     "reports/v1.0.1/host/quad-sections/overlay.webp": "d57fea418f87a731a6795cf905d01a1c296802f96b49318e5707d88da2abe50a",
     "docs/window-shared-gesture-2027-01-01.md": "16125a5853c9e5d0786270add6fe83ec7b169d4a0ec5b1015888aecf8a6300fb",
     "reports/v1.0.1/host/shared-gesture/report.json": "90522d05aff1eda2996518bf1e06e1d8d7ec8fee403df47e73a73a3a5655d69b",
-    "reports/v1.0.1/host/shared-gesture/handoff.webp": "f31525ec48c70541bfd1c52447f6fd8824da38bcaeb7970c4c00a1d2167971ca"
+    "reports/v1.0.1/host/shared-gesture/handoff.webp": "f31525ec48c70541bfd1c52447f6fd8824da38bcaeb7970c4c00a1d2167971ca",
+    "docs/acceptance/v101-independent-review-2027-01-01.md": "c237bdb1cbee652ace2c09ef5fecd5e82618f089f2c1261aeca6b202a52b74c5",
+    "docs/acceptance/v101-clause-index-2027-01-01.md": "0e455aeb3a518a6dddf3de70404e525a0fd8b0b864ba6e781e0bf4f3d8c7c01e",
+    "reports/v1.0.1/host/review-material/stimulus-inventory.json": "deada53947d4da34df415610e18160282b96291fa49366e52ecc67d4f5854e63",
+    "reports/v1.0.1/host/review-material/viewer-check.json": "9177c5ae6875a960403f2d1e76c5e4b3a8006988678e4b37b695504bc05f085e"
   },
   "independent": {
     "devices": [],

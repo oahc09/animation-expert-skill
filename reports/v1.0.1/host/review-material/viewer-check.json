@@ -1,0 +1,12 @@
+{
+  "candidate": "c03b6a4623cd560dc1787522978b6c584ade3670",
+  "scope": "local-file browser and TEST-ONLY viewer assignment, no actual independent human review",
+  "browser": "159.0.8154.112",
+  "framesPerSide": 51,
+  "seekedFrame": 10,
+  "nonFileRequests": 0,
+  "eachVisibleFrameMatchesDecodedRawRGBA": true,
+  "differentSides": true,
+  "playbackReachedLastFrame": true,
+  "independentActualRatings": 0
+}
