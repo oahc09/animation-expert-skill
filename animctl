@@ -61,7 +61,25 @@ def main():
     imp.add_argument('--profiles',default='spine42,dragonbones')
     imp.add_argument('--input',type=Path,help='one JSON file (use one profile)')
     imp.add_argument('--report',type=Path,default=Path('out/coverage.json'))
+    for name in ('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives'):
+        sub=commands.add_parser(name,help='offline, authored layered rigging fixture or compatible grid')
+        sub.add_argument('--case',choices=['lamb'],default='lamb')
+        sub.add_argument('--input',type=Path)
+        sub.add_argument('--out',type=Path,default=Path('out/binding')/(name+'.json'))
+        if name in ('solve-weights','deform-sweep','bake-correctives'):
+            sub.add_argument('--methods',default='graph,heat,bbw' if name!='bake-correctives' else 'bbw')
+        if name in ('deform-sweep','bake-correctives'):
+            sub.add_argument('--angles',default='20,50,80')
     args = cli.parse_args()
+    if args.command in ('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives'):
+        local=ROOT/'out/venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
+        if local.exists() and Path(sys.prefix).resolve()!=(ROOT/'out/venv').resolve():
+            return subprocess.call([str(local),*sys.argv])
+        try:
+            from tools.layered_binding import run
+            return run(args)
+        except (OSError, ValueError, KeyError, ImportError) as err:
+            cli.error(str(err))
     if args.command == 'import-check':
         from tools.rig_import import InputError, run
         if args.input and ',' in args.profiles:

@@ -1,0 +1,93 @@
+{
+  "name": "lamb-head",
+  "license": "CC0-1.0",
+  "purpose": "Original miniature layered rigging fixture; not a production character.",
+  "grid": [
+    "....................",
+    "..ee............qq..",
+    "..eee..........qqq..",
+    "...eee........qqq...",
+    "....eee......qqq....",
+    ".....eee....qqq.....",
+    "......ehhhhhhq......",
+    ".....hhhhhhhhhh.....",
+    "....hhhhhhhhhhhh....",
+    "....hhhhhhhhhhhh....",
+    "....hhhhhhhhhhhh....",
+    ".....hhhhhhhhhh.....",
+    "......hhhhhhhh......",
+    "........bbbb........",
+    "........bbbb........",
+    "...................."
+  ],
+  "layers": {
+    "b": {
+      "id": "body",
+      "parent": null
+    },
+    "h": {
+      "id": "head",
+      "parent": "body"
+    },
+    "e": {
+      "id": "ear-L",
+      "parent": "head"
+    },
+    "q": {
+      "id": "ear-R",
+      "parent": "head"
+    }
+  },
+  "handles": {
+    "region": "e",
+    "fixedRegion": "q",
+    "moving": [
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "fixed": [
+      [
+        16,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        14
+      ]
+    ],
+    "pivot": [
+      7,
+      6
+    ]
+  }
+}
