@@ -44,6 +44,8 @@ public final class MainActivity extends Activity implements GLSurfaceView.Render
     private long lastNanos,elapsed;
     private boolean running,verified;
     private GLSurfaceView surface;
+    private FrameLayout contentRoot;
+    private NativeBackPreview.Registration backRegistration;
     private SkinGPU renderer;
     private TextView metrics,mode;
     private byte[] source;
@@ -68,9 +70,8 @@ public final class MainActivity extends Activity implements GLSurfaceView.Render
     }
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
-        if(android.os.Build.VERSION.SDK_INT>=33)
-            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(0,this::finish);
         FrameLayout root=new FrameLayout(this);
+        contentRoot=root;
         surface=new GLSurfaceView(this);
         surface.setEGLContextClientVersion(3);
         surface.setRenderer(this);
@@ -109,6 +110,7 @@ public final class MainActivity extends Activity implements GLSurfaceView.Render
     }
     @Override public void onResume() {
         super.onResume();
+        backRegistration=NativeBackPreview.attach(this,contentRoot,getIntent().getBooleanExtra("previewBack",false));
         running=true;
         lastNanos=0;
         surface.onResume();
@@ -116,6 +118,7 @@ public final class MainActivity extends Activity implements GLSurfaceView.Render
     }
     @Override public void onPause() {
         running=false;
+        if(backRegistration!=null){backRegistration.remove();backRegistration=null;}
         Choreographer.getInstance().removeFrameCallback(this);
         invalidatePackets();
         surface.queueEvent(()->{

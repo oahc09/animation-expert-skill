@@ -1,0 +1,17 @@
+{
+  "sourceCount": 14,
+  "javac": "javac 21.0.13.1",
+  "jvm": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "languageTarget": "source/target 17; host VM version reported separately",
+  "platformJarSHA256": "4566663c3876e022b4fa4ced8c8697c4ab1688267f090114fd92d027b32e619b",
+  "compiledMethods": [
+    "onBackStarted(android.window.BackEvent)",
+    "onBackProgressed(android.window.BackEvent)",
+    "onBackCancelled()",
+    "onBackInvoked()"
+  ],
+  "coreJVM": "left/right, reverse, cancel, interruption, commit-only and pause/stale callbacks verified",
+  "deviceDeliveredCallbacks": null,
+  "screenPresentation": null,
+  "scope": "compiled all native app Java sources against Android platform 35; ran source gesture state transitions in a host JVM, not an OS dispatch or a phone"
+}

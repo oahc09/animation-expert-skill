@@ -452,7 +452,7 @@
     {
       "id": "T11",
       "scope": "unit",
-      "hostResult": "两套真实浏览器入口、72 组横竖屏锚点与中断、实际鼠标拖动；修复尺寸切换复用旧内容就绪状态，截图交接差异均为零",
+      "hostResult": "两套真实浏览器入口、72 组横竖屏锚点与中断、实际鼠标拖动；修复尺寸切换复用旧内容就绪状态，截图交接差异均为零 原应用仅 finish；新增 API34+ 真实系统预测返回 callback 入口 previewBack，API35 全App Java 实际编译及四个回调签名核验，纯 Java 状态机的取消、反向、重入和提交路径已跑；未收到真实系统手势。",
       "next": "物理 Android 的系统预测返回/窗口及实际呈现时间，而非 Chrome 宿主；独立验证",
       "record": "reports/v1.0.1/host/window-handoff/report.json",
       "rerun": "python -m tools.window_browser --chrome /path/to/chrome-headless-shell --out out/window-browser",
@@ -460,7 +460,9 @@
       "additionalEvidence": [
         "docs/window-shared-gesture-2027-01-01.md",
         "reports/v1.0.1/host/shared-gesture/report.json",
-        "reports/v1.0.1/host/shared-gesture/handoff.webp"
+        "reports/v1.0.1/host/shared-gesture/handoff.webp",
+        "reports/v1.0.1/host/native-back/compile.json",
+        "docs/android-back-to-device-2027-01-01.md"
       ]
     },
     {
@@ -709,14 +711,16 @@
     {
       "id": "G",
       "scope": "case",
-      "hostResult": "真实浏览器共享卡片、图标开窗及回拖取消：三阶段双方向重定向、位置/速度多轨道连续，旧完成回调被拒；所有者切换无像素差，真实鼠标序列只发一次取消。",
+      "hostResult": "真实浏览器共享卡片、图标开窗及回拖取消：三阶段双方向重定向、位置/速度多轨道连续，旧完成回调被拒；所有者切换无像素差，真实鼠标序列只发一次取消。 原应用仅 finish；新增 API34+ 真实系统预测返回 callback 入口 previewBack，API35 全App Java 实际编译及四个回调签名核验，纯 Java 状态机的取消、反向、重入和提交路径已跑；未收到真实系统手势。",
       "next": "Android 系统窗口及系统手势、物理呈现、独立签收未验；rAF 不是真机呈现。",
       "record": "reports/v1.0.1/host/shared-gesture/report.json",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "docs/window-shared-gesture-2027-01-01.md",
         "reports/v1.0.1/host/shared-gesture/handoff.webp",
-        "reports/v1.0.1/host/window-handoff/report.json"
+        "reports/v1.0.1/host/window-handoff/report.json",
+        "reports/v1.0.1/host/native-back/compile.json",
+        "docs/android-back-to-device-2027-01-01.md"
       ],
       "rerun": "python -m tools.shared_gesture_case --chrome /path/to/chrome-headless-shell --out out/shared-gesture"
     },
@@ -1060,7 +1064,9 @@
     "reports/v1.0.1/host/parameter-audit/audit.json": "28a1631788104b49528a0ce16d726071750585fcf3b9143d3178cde4c2bb857f",
     "docs/shape-donor-cross-validation-2027-01-01.md": "01609354f1958bd2ad298e7b7818e4f12babeddb2df8915c76cece89f80c3c2e",
     "reports/v1.0.1/host/shape-donor/folds.json": "058257ba8dbe85117aab50bcb9783a0dba4976ed9e8b196d489e4b64b9082f9c",
-    "fixtures/rig/quaternius-shape-donors.json": "28d171efea0b7791043e4e2adeae06122551bc2e01db1ea6f68b769dab946e38"
+    "fixtures/rig/quaternius-shape-donors.json": "28d171efea0b7791043e4e2adeae06122551bc2e01db1ea6f68b769dab946e38",
+    "reports/v1.0.1/host/native-back/compile.json": "b6eabc21d59f184e88e5f8fe97576f350be288ae051d36833b7ca9a86966940f",
+    "docs/android-back-to-device-2027-01-01.md": "ce5f8851a4704200b4860b68255b97768dad514309ba58840069bb23379acb8b"
   },
   "independent": {
     "devices": [],
