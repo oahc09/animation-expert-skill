@@ -1,0 +1,1096 @@
+{
+  "sourceSHA256": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7",
+  "fixedUpstream": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+  "credits": "Fox model: PixelMannen; rig and animation: tomkranis; glTF: AsoboStudio and scurest. Derived measurements and reduced previews; see accompanying credits.",
+  "sourceBodyHeight": 79.0289306640625,
+  "soleProxyVertexCounts": {
+    "11": 24,
+    "14": 24,
+    "21": 20,
+    "25": 20
+  },
+  "rows": [
+    {
+      "clip": "Survey",
+      "start": 0,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 0.006517172860042933,
+        "nearest": 23.203309589276206,
+        "conditional": 7.006185466187064
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Walk",
+        "Run"
+      ],
+      "trainingWindows": 33,
+      "rank": 12,
+      "observedTravelSamples": 384,
+      "inferredTravelUnitsPerSec": 2.5848286497876056e-05,
+      "acceptedFootFrames": 15,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 6.738598070975879,
+          "meanMissingAngleDeg": 0.10166218530098922,
+          "meanMissingSoleErrorRelativeToHeight": 0.0008249592391617114,
+          "boundaryPeakDegPerSec": 39.37266876056941,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.001829363757366539,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.012308906965949046
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 1917.6440050897572,
+          "meanMissingAngleDeg": 24.882209024602183,
+          "meanMissingSoleErrorRelativeToHeight": 0.2249143097336485,
+          "boundaryPeakDegPerSec": 1963.7552719213147,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.22496787920736735,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 2.045299826394177
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 859.0341736680236,
+          "meanMissingAngleDeg": 13.165156705536607,
+          "meanMissingSoleErrorRelativeToHeight": 0.129186222443323,
+          "boundaryPeakDegPerSec": 905.1350157229922,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.06203833243344808,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.1465314208336566
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 859.0341736680236,
+          "meanMissingAngleDeg": 8.429504382907211,
+          "meanMissingSoleErrorRelativeToHeight": 0.09441573400314004,
+          "boundaryPeakDegPerSec": 905.1350157229922,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.014029151528227422,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.4838236803200792
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 2.8624992133171654e-13,
+          "meanMissingAngleDeg": 4.408206854232143,
+          "meanMissingSoleErrorRelativeToHeight": 0.046223737346284405,
+          "boundaryPeakDegPerSec": 46.11126683154601,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.007527004314091093,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.49464271735581367
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 6.738598070975879,
+          "meanMissingAngleDeg": 0.10166218530098922,
+          "meanMissingSoleErrorRelativeToHeight": 0.0008249592391617114,
+          "boundaryPeakDegPerSec": 39.37266876056941,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.001829363757366539,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.012308906965949046
+        }
+      }
+    },
+    {
+      "clip": "Survey",
+      "start": 45,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 0.00247668971202833,
+        "nearest": 18.42864334380812,
+        "conditional": 6.903502661695001
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Walk",
+        "Run"
+      ],
+      "trainingWindows": 33,
+      "rank": 12,
+      "observedTravelSamples": 384,
+      "inferredTravelUnitsPerSec": 2.5848286497876056e-05,
+      "acceptedFootFrames": 15,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 0.13593141866483788,
+          "meanMissingAngleDeg": 0.0040559270652869945,
+          "meanMissingSoleErrorRelativeToHeight": 1.1702608009597538e-05,
+          "boundaryPeakDegPerSec": 12.83597080133534,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.0018905365411100402,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.0003544321079591833
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 1917.7759259359204,
+          "meanMissingAngleDeg": 24.95047447377947,
+          "meanMissingSoleErrorRelativeToHeight": 0.22571770762600174,
+          "boundaryPeakDegPerSec": 1928.3192827540843,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.2223210785339744,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 2.020801809003873
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 827.8178354450931,
+          "meanMissingAngleDeg": 13.35182467773915,
+          "meanMissingSoleErrorRelativeToHeight": 0.128673638665942,
+          "boundaryPeakDegPerSec": 838.3571691687206,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.060726165180736126,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.050871093510263
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 827.8178354450931,
+          "meanMissingAngleDeg": 8.460764836171702,
+          "meanMissingSoleErrorRelativeToHeight": 0.09408566357584239,
+          "boundaryPeakDegPerSec": 838.3571691687206,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.01295308773890964,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.44731102929757566
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 3.8169418632562487e-13,
+          "meanMissingAngleDeg": 4.4274475633849875,
+          "meanMissingSoleErrorRelativeToHeight": 0.04597400560386451,
+          "boundaryPeakDegPerSec": 12.949894578342438,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.007012574280349926,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.4573225768948512
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 0.13593141866483788,
+          "meanMissingAngleDeg": 0.0040559270652869945,
+          "meanMissingSoleErrorRelativeToHeight": 1.1702608009597538e-05,
+          "boundaryPeakDegPerSec": 12.83597080133534,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.0018905365411100402,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.0003544321079591833
+        }
+      },
+      "modelExportMaxAngleDeg": 2.146353664868225e-05,
+      "exportMaxAngleDeg": 3.4150945850063755e-06
+    },
+    {
+      "clip": "Survey",
+      "start": 90,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 0.03533777979243713,
+        "nearest": 16.998158195457883,
+        "conditional": 6.391116795374938
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Walk",
+        "Run"
+      ],
+      "trainingWindows": 33,
+      "rank": 12,
+      "observedTravelSamples": 384,
+      "inferredTravelUnitsPerSec": 3.0294273063447117e-05,
+      "acceptedFootFrames": 15,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "solved"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 0.2733815501784919,
+          "meanMissingAngleDeg": 0.013070084337658088,
+          "meanMissingSoleErrorRelativeToHeight": 3.634431082291746e-05,
+          "boundaryPeakDegPerSec": 13.489951124829123,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.0018762770511184773,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.0004532691494040926
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 1395.3670472588794,
+          "meanMissingAngleDeg": 25.368518835302535,
+          "meanMissingSoleErrorRelativeToHeight": 0.21635026993384265,
+          "boundaryPeakDegPerSec": 1403.2729328648409,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.2015317458536816,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.7119711658096686
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 644.9613167976617,
+          "meanMissingAngleDeg": 11.674145625412743,
+          "meanMissingSoleErrorRelativeToHeight": 0.12122729141200847,
+          "boundaryPeakDegPerSec": 652.8610131368515,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.058684286988735256,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.8284194437115352
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 644.9613167976617,
+          "meanMissingAngleDeg": 7.627929618923157,
+          "meanMissingSoleErrorRelativeToHeight": 0.08716759460091959,
+          "boundaryPeakDegPerSec": 652.8610131368515,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.011647440318403724,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.4116700238584756
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 5.726162274909199e-13,
+          "meanMissingAngleDeg": 3.8794570320891886,
+          "meanMissingSoleErrorRelativeToHeight": 0.042041492713382894,
+          "boundaryPeakDegPerSec": 13.76333267499508,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.006460845617246882,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.4193600280800755
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 0.2733815501784919,
+          "meanMissingAngleDeg": 0.013070084337658088,
+          "meanMissingSoleErrorRelativeToHeight": 3.634431082291746e-05,
+          "boundaryPeakDegPerSec": 13.489951124829123,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.0018762770511184773,
+          "supportPairs": 12,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.0004532691494040926
+        }
+      }
+    },
+    {
+      "clip": "Walk",
+      "start": 0,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 3.589291622250175,
+        "nearest": 19.49657894267243,
+        "conditional": 19.545742621879317
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Survey",
+        "Run"
+      ],
+      "trainingWindows": 114,
+      "rank": 12,
+      "observedTravelSamples": 34,
+      "inferredTravelUnitsPerSec": 106.39938948907641,
+      "acceptedFootFrames": 4,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "solved",
+          "7": "solved",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 290.0798302166187,
+          "meanMissingAngleDeg": 13.032506387385137,
+          "meanMissingSoleErrorRelativeToHeight": 0.04437663867156315,
+          "boundaryPeakDegPerSec": 530.8387122372884,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.027474650957125688,
+          "supportPairs": 3,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.28879659090687343
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 1203.6622362242038,
+          "meanMissingAngleDeg": 21.074522734042915,
+          "meanMissingSoleErrorRelativeToHeight": 0.2081911768643716,
+          "boundaryPeakDegPerSec": 1118.5150566786026,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.07600894340497635,
+          "supportPairs": 3,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.6215071970359565
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 1025.741569385026,
+          "meanMissingAngleDeg": 19.484945346662705,
+          "meanMissingSoleErrorRelativeToHeight": 0.20710480184822572,
+          "boundaryPeakDegPerSec": 1047.8503656089622,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.08816640567753961,
+          "supportPairs": 3,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.7940392549821267
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 1025.741569385026,
+          "meanMissingAngleDeg": 19.329270228123796,
+          "meanMissingSoleErrorRelativeToHeight": 0.19257053356455534,
+          "boundaryPeakDegPerSec": 1047.8503656089622,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.009187039383734235,
+          "supportPairs": 3,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.35010298736187445
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 7.605703011910734e-13,
+          "meanMissingAngleDeg": 14.57102514308474,
+          "meanMissingSoleErrorRelativeToHeight": 0.09165373745023221,
+          "boundaryPeakDegPerSec": 697.4812803955876,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.030403257685593647,
+          "supportPairs": 3,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.2063916156954018
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 290.0798302166187,
+          "meanMissingAngleDeg": 13.032506387385137,
+          "meanMissingSoleErrorRelativeToHeight": 0.04437663867156315,
+          "boundaryPeakDegPerSec": 530.8387122372884,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.027474650957125688,
+          "supportPairs": 3,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.28879659090687343
+        }
+      }
+    },
+    {
+      "clip": "Walk",
+      "start": 4,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 2.652875452874196,
+        "nearest": 22.097591871236325,
+        "conditional": 18.521253094040276
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Survey",
+        "Run"
+      ],
+      "trainingWindows": 114,
+      "rank": 12,
+      "observedTravelSamples": 34,
+      "inferredTravelUnitsPerSec": 98.30141223703497,
+      "acceptedFootFrames": 6,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "solved"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "solved",
+          "5": "solved",
+          "6": "clamped",
+          "7": "clamped",
+          "8": "solved"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 214.38184311317278,
+          "meanMissingAngleDeg": 5.863763125242761,
+          "meanMissingSoleErrorRelativeToHeight": 0.028610052918327224,
+          "boundaryPeakDegPerSec": 450.3309359798944,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.07256220409306098,
+          "supportPairs": 4,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.6362188036463788
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 1383.9244667907328,
+          "meanMissingAngleDeg": 20.00692118637909,
+          "meanMissingSoleErrorRelativeToHeight": 0.21307168913477942,
+          "boundaryPeakDegPerSec": 1544.382602096025,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.12211289784462111,
+          "supportPairs": 4,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.5971668117033486
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 1177.1058547897665,
+          "meanMissingAngleDeg": 20.41237455836716,
+          "meanMissingSoleErrorRelativeToHeight": 0.22130280176314962,
+          "boundaryPeakDegPerSec": 1238.4508185669965,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.1104103329638693,
+          "supportPairs": 4,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.744556022140591
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 1177.1058547897665,
+          "meanMissingAngleDeg": 18.209208082236806,
+          "meanMissingSoleErrorRelativeToHeight": 0.20032154908467198,
+          "boundaryPeakDegPerSec": 1238.4508185669965,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.03731115376118508,
+          "supportPairs": 4,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.9173624113347625
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 3.816665617756221e-13,
+          "meanMissingAngleDeg": 9.575680511684705,
+          "meanMissingSoleErrorRelativeToHeight": 0.08177450660760799,
+          "boundaryPeakDegPerSec": 577.3837511244691,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.0496520819531139,
+          "supportPairs": 4,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.1947965891352519
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 214.38184311317278,
+          "meanMissingAngleDeg": 5.863763125242761,
+          "meanMissingSoleErrorRelativeToHeight": 0.028610052918327224,
+          "boundaryPeakDegPerSec": 450.3309359798944,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.07256220409306098,
+          "supportPairs": 4,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.6362188036463788
+        }
+      },
+      "modelExportMaxAngleDeg": 1.0526028440638417e-05,
+      "exportMaxAngleDeg": 8.87267600082659e-06
+    },
+    {
+      "clip": "Walk",
+      "start": 9,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 4.233559622659477,
+        "nearest": 19.564376577107186,
+        "conditional": 18.722604195069255
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Survey",
+        "Run"
+      ],
+      "trainingWindows": 114,
+      "rank": 12,
+      "observedTravelSamples": 35,
+      "inferredTravelUnitsPerSec": 96.98140152036243,
+      "acceptedFootFrames": 2,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "solved",
+          "5": "clamped",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 329.77691986681407,
+          "meanMissingAngleDeg": 5.309583491579952,
+          "meanMissingSoleErrorRelativeToHeight": 0.04320205903844495,
+          "boundaryPeakDegPerSec": 625.3647199782865,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.04719487321218016,
+          "supportPairs": 1,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.45701147733282826
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 1776.839522639571,
+          "meanMissingAngleDeg": 22.574804264323955,
+          "meanMissingSoleErrorRelativeToHeight": 0.22243976830649498,
+          "boundaryPeakDegPerSec": 1285.6789434283926,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.16281001947628032,
+          "supportPairs": 1,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.4195722217935015
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 1619.8225495564432,
+          "meanMissingAngleDeg": 22.212947315864664,
+          "meanMissingSoleErrorRelativeToHeight": 0.23549143632867264,
+          "boundaryPeakDegPerSec": 1175.959023748644,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.14749788214591358,
+          "supportPairs": 1,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.002050907941886
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 1619.8225495564432,
+          "meanMissingAngleDeg": 20.117962403117133,
+          "meanMissingSoleErrorRelativeToHeight": 0.22452267104104012,
+          "boundaryPeakDegPerSec": 1175.959023748644,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.04305479102265021,
+          "supportPairs": 1,
+          "horizontalSupportSpeedMeanHeightsPerSec": 1.7360583697362122
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 7.659705612468986e-13,
+          "meanMissingAngleDeg": 12.38861292978593,
+          "meanMissingSoleErrorRelativeToHeight": 0.10964081376405263,
+          "boundaryPeakDegPerSec": 530.7000790424146,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.04674853678209733,
+          "supportPairs": 1,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.36943039640900655
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 329.77691986681407,
+          "meanMissingAngleDeg": 5.309583491579952,
+          "meanMissingSoleErrorRelativeToHeight": 0.04320205903844495,
+          "boundaryPeakDegPerSec": 625.3647199782865,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": 0.04719487321218016,
+          "supportPairs": 1,
+          "horizontalSupportSpeedMeanHeightsPerSec": 0.45701147733282826
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "start": 0,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 1.5043653676337885,
+        "nearest": 31.659023553656304,
+        "conditional": 22.95083658846487
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Survey",
+        "Walk"
+      ],
+      "trainingWindows": 101,
+      "rank": 12,
+      "observedTravelSamples": 18,
+      "inferredTravelUnitsPerSec": 214.36368552122593,
+      "acceptedFootFrames": 0,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 281.15470321895356,
+          "meanMissingAngleDeg": 2.913473696047324,
+          "meanMissingSoleErrorRelativeToHeight": 0.019480174282975004,
+          "boundaryPeakDegPerSec": 509.5244455568974,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 1681.221457215343,
+          "meanMissingAngleDeg": 25.670371762802358,
+          "meanMissingSoleErrorRelativeToHeight": 0.30146645076409434,
+          "boundaryPeakDegPerSec": 1825.1570883861727,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 1687.2572964164017,
+          "meanMissingAngleDeg": 22.708070023131583,
+          "meanMissingSoleErrorRelativeToHeight": 0.22091328373895885,
+          "boundaryPeakDegPerSec": 1831.0149927222444,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 1687.2572964164017,
+          "meanMissingAngleDeg": 22.708070023131583,
+          "meanMissingSoleErrorRelativeToHeight": 0.22091328373895885,
+          "boundaryPeakDegPerSec": 1831.0149927222444,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 2.4053518153973197e-13,
+          "meanMissingAngleDeg": 11.161446259266544,
+          "meanMissingSoleErrorRelativeToHeight": 0.08786639750428303,
+          "boundaryPeakDegPerSec": 561.2706772915074,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 281.15470321895356,
+          "meanMissingAngleDeg": 2.913473696047324,
+          "meanMissingSoleErrorRelativeToHeight": 0.019480174282975004,
+          "boundaryPeakDegPerSec": 509.5244455568974,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "start": 11,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 0.5218946133797053,
+        "nearest": 30.999238454081326,
+        "conditional": 25.55233557430003
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Survey",
+        "Walk"
+      ],
+      "trainingWindows": 101,
+      "rank": 12,
+      "observedTravelSamples": 20,
+      "inferredTravelUnitsPerSec": 191.10645720303344,
+      "acceptedFootFrames": 0,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 270.4702766517987,
+          "meanMissingAngleDeg": 5.319398582425919,
+          "meanMissingSoleErrorRelativeToHeight": 0.038480830298340186,
+          "boundaryPeakDegPerSec": 459.14334361882703,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 2382.534653025681,
+          "meanMissingAngleDeg": 29.609815103441356,
+          "meanMissingSoleErrorRelativeToHeight": 0.44249857333334147,
+          "boundaryPeakDegPerSec": 2297.1584594099286,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 2018.9558039819697,
+          "meanMissingAngleDeg": 31.282359130886892,
+          "meanMissingSoleErrorRelativeToHeight": 0.4898864537320238,
+          "boundaryPeakDegPerSec": 2118.2456515287467,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 2018.9558039819697,
+          "meanMissingAngleDeg": 31.282359130886892,
+          "meanMissingSoleErrorRelativeToHeight": 0.4898864537320238,
+          "boundaryPeakDegPerSec": 2118.2456515287467,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 7.752602036067322e-13,
+          "meanMissingAngleDeg": 15.64934085760304,
+          "meanMissingSoleErrorRelativeToHeight": 0.22867169657057412,
+          "boundaryPeakDegPerSec": 531.184958231204,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 270.4702766517987,
+          "meanMissingAngleDeg": 5.319398582425919,
+          "meanMissingSoleErrorRelativeToHeight": 0.038480830298340186,
+          "boundaryPeakDegPerSec": 459.14334361882703,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        }
+      },
+      "modelExportMaxAngleDeg": 3.2933979493559765e-05,
+      "exportMaxAngleDeg": 1.0663629423853015e-05
+    },
+    {
+      "clip": "Run",
+      "start": 22,
+      "chosenMethod": "spline",
+      "proxyFrames": [
+        1,
+        2,
+        10,
+        11
+      ],
+      "proxyDegrees": {
+        "spline": 0.5795179354337683,
+        "nearest": 35.6472921913081,
+        "conditional": 23.73776785651701
+      },
+      "poisonedHiddenOutputIdentical": true,
+      "trainingOnly": [
+        "Survey",
+        "Walk"
+      ],
+      "trainingWindows": 101,
+      "rank": 12,
+      "observedTravelSamples": 24,
+      "inferredTravelUnitsPerSec": 202.89630495635447,
+      "acceptedFootFrames": 0,
+      "possibleHiddenFootFrames": 20,
+      "reasonsByLeg": [
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        },
+        {
+          "4": "no-supported-boundary",
+          "5": "no-supported-boundary",
+          "6": "no-supported-boundary",
+          "7": "no-supported-boundary",
+          "8": "no-supported-boundary"
+        }
+      ],
+      "methods": {
+        "spline": {
+          "boundarySpatialJumpDegSec": 268.3351361925104,
+          "meanMissingAngleDeg": 5.581779221161774,
+          "meanMissingSoleErrorRelativeToHeight": 0.03151400147644089,
+          "boundaryPeakDegPerSec": 345.2490045700462,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "nearest": {
+          "boundarySpatialJumpDegSec": 2467.275768946878,
+          "meanMissingAngleDeg": 38.12360681910597,
+          "meanMissingSoleErrorRelativeToHeight": 0.30164972844608196,
+          "boundaryPeakDegPerSec": 2056.1522737395408,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "conditional": {
+          "boundarySpatialJumpDegSec": 2046.5357190298012,
+          "meanMissingAngleDeg": 24.12110177942524,
+          "meanMissingSoleErrorRelativeToHeight": 0.29506038141929836,
+          "boundaryPeakDegPerSec": 1637.6316290195416,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "inferredContactIK": {
+          "boundarySpatialJumpDegSec": 2046.5357190298012,
+          "meanMissingAngleDeg": 24.12110177942524,
+          "meanMissingSoleErrorRelativeToHeight": 0.29506038141929836,
+          "boundaryPeakDegPerSec": 1637.6316290195416,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "modelIKBoundary": {
+          "boundarySpatialJumpDegSec": 5.754816126773053e-13,
+          "meanMissingAngleDeg": 9.790217643985724,
+          "meanMissingSoleErrorRelativeToHeight": 0.11441756099647979,
+          "boundaryPeakDegPerSec": 455.68047450637084,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        },
+        "recommended": {
+          "boundarySpatialJumpDegSec": 268.3351361925104,
+          "meanMissingAngleDeg": 5.581779221161774,
+          "meanMissingSoleErrorRelativeToHeight": 0.03151400147644089,
+          "boundaryPeakDegPerSec": 345.2490045700462,
+          "lockedMaxAbs": 0.0,
+          "sameAcceptedTargetsMeanResidualOverHeight": null,
+          "supportPairs": 0,
+          "horizontalSupportSpeedMeanHeightsPerSec": null
+        }
+      }
+    }
+  ],
+  "boundaries": [
+    "all eight edited leg rotations masked during the gap; other authored nodes/root and external assumed flat plane remain observed",
+    "no foot-control track; low-speed boundary estimator supports/abstains without true gap keys",
+    "no pressure labels, no surveyed moving ground, no cross-rig pretrained model; the same algorithm is fit independently on this second actor"
+  ]
+}

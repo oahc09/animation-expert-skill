@@ -114,11 +114,23 @@
     {
       "id": "T09",
       "scope": "unit",
-      "hostResult": "原作者 CC0 角色 12 个动作训练 187 个窗口，用 2 个留出动画验证、和样条及动作库比较，两份编辑结果重新解析 glTF。",
-      "next": "已加独立脚控轨的 IK+边界混入及 7 组像素插帧；无脚控轨的地面推断、跨角色与独立签收仍未验",
+      "hostResult": "原作者 CC0 角色 12 个动作训练 187 个窗口，用 2 个留出动画验证、和样条及动作库比较，两份编辑结果重新解析 glTF。 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。",
+      "next": "需独立视觉/盲评；无足压真值、跨域预训练及遮挡视频到任意3D角色完整重建未证。",
       "record": "reports/v1.0.1/host/learned-infill/report.json",
       "rerun": "python -m tools.learned_motion_case --asset path/to/RobotExpressive.glb --out out/real-motion/results",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/quadruped-edit-2027-01-01.md",
+        "reports/v1.0.1/host/fox-edit/Run-edit.json",
+        "reports/v1.0.1/host/fox-edit/Run-model-edit.json",
+        "reports/v1.0.1/host/fox-edit/Survey-edit.json",
+        "reports/v1.0.1/host/fox-edit/Survey-model-edit.json",
+        "reports/v1.0.1/host/fox-edit/Walk-edit.json",
+        "reports/v1.0.1/host/fox-edit/Walk-model-edit.json",
+        "reports/v1.0.1/host/fox-edit/Walk-prior.npz",
+        "reports/v1.0.1/host/fox-edit/poses.webp",
+        "reports/v1.0.1/host/fox-edit/report.json"
+      ]
     },
     {
       "id": "SK01",
@@ -521,10 +533,22 @@
     {
       "id": "E",
       "scope": "case",
-      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出",
-      "next": "真实授权片段、合规模型实际编辑和独立打分",
+      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。",
+      "next": "需独立视觉/盲评；无足压真值、跨域预训练及遮挡视频到任意3D角色完整重建未证。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/quadruped-edit-2027-01-01.md",
+        "reports/v1.0.1/host/fox-edit/Run-edit.json",
+        "reports/v1.0.1/host/fox-edit/Run-model-edit.json",
+        "reports/v1.0.1/host/fox-edit/Survey-edit.json",
+        "reports/v1.0.1/host/fox-edit/Survey-model-edit.json",
+        "reports/v1.0.1/host/fox-edit/Walk-edit.json",
+        "reports/v1.0.1/host/fox-edit/Walk-model-edit.json",
+        "reports/v1.0.1/host/fox-edit/Walk-prior.npz",
+        "reports/v1.0.1/host/fox-edit/poses.webp",
+        "reports/v1.0.1/host/fox-edit/report.json"
+      ]
     },
     {
       "id": "F",
@@ -762,7 +786,17 @@
     "reports/v1.0.1/host/full-character/passes.webp": "265f4dc4f5303248c956b40df711b5628defbb2fc457b7c4dbaab36e1254b3f0",
     "docs/atlas-packets-2027-01-01.md": "c6fe1541a4f834aacec806fe6617806d47fcf11dfea9f4ce2f748809a8fd9fbe",
     "reports/v1.0.1/host/atlas-packets/report.json": "edc3d0c82807e31c44a765df6e8ba011208cc79186b9f784346be8e7b5e6d38c",
-    "reports/v1.0.1/host/atlas-packets/comparison.webp": "a5e939df425d68d235995739ba0d717a24627d984e0876881aaaf8cbd4d73c44"
+    "reports/v1.0.1/host/atlas-packets/comparison.webp": "a5e939df425d68d235995739ba0d717a24627d984e0876881aaaf8cbd4d73c44",
+    "docs/quadruped-edit-2027-01-01.md": "125428072fca22997979932bf517c18fb2bfc3e7975f9b672da970c430657270",
+    "reports/v1.0.1/host/fox-edit/Run-edit.json": "393d152ee2e23a9c034d30203fa36d7f0c015fd99742f3b32923eafd2eaff38a",
+    "reports/v1.0.1/host/fox-edit/Run-model-edit.json": "93cb20504d690af7af7fbc13a1531d15d8e8c1e804d35560ee472c90069beeb6",
+    "reports/v1.0.1/host/fox-edit/Survey-edit.json": "71296fb0aea02c8c6ee7cd2ca2538882de513d757d28fc8acf1ca1f0a054c861",
+    "reports/v1.0.1/host/fox-edit/Survey-model-edit.json": "92dca0316de03d6827a35dfa22236946b8c20740c622dc759aa72ff7152ed36b",
+    "reports/v1.0.1/host/fox-edit/Walk-edit.json": "eebcc564a58890d59d721a122b34ee4543d17c24be7740c3008beb82d845dfcb",
+    "reports/v1.0.1/host/fox-edit/Walk-model-edit.json": "0a65a4dcb460b5fbc4f9c0ffe4cd0da8e2f958f3de243e6478d545371708500b",
+    "reports/v1.0.1/host/fox-edit/Walk-prior.npz": "ec938c7c7398ba60314b6bf9bf8db422dc273b0ce47c3e51e14f9d6cf263acbd",
+    "reports/v1.0.1/host/fox-edit/poses.webp": "42e8a725faf7634d450bf9247a0623fae8d4d6a9d05815b0597d6819bc1be991",
+    "reports/v1.0.1/host/fox-edit/report.json": "fb10d3bd41f67e5252d80f0ce8cf5ef157665fbbfc05a955ea6523ef9b2a393d"
   },
   "independent": {
     "devices": [],

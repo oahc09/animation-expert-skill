@@ -65,7 +65,7 @@ def sequences(g,acc,fps=30):
         seq[a['name']]=(ts,sample(g,acc,a,ts))
     return seq
 
-def export(source,out,g,acc,animation_name,ts,rot,keep,start):
+def export(source,out,g,acc,animation_name,ts,rot,keep,start,*,joints=None,edit_name='__conditional_edit'):
     """Append an editable glTF animation on the original rig; preserve every original sampler outside the gap."""
     import copy
     original=Path(source).read_bytes();jlen=struct.unpack_from('<I',original,12)[0]
@@ -77,8 +77,8 @@ def export(source,out,g,acc,animation_name,ts,rot,keep,start):
         if fmt=='SCALAR':a.update(min=[float(vals.min())],max=[float(vals.max())])
         doc['accessors'].append(a);return idx
     a=copy.deepcopy(next(a for a in g['animations'] if a['name']==animation_name))
-    a['name']+='__conditional_edit'
-    for j,node in enumerate(JOINTS):
+    a['name']+=edit_name
+    for j,node in enumerate(JOINTS if joints is None else joints):
         missing=np.flatnonzero(~keep[:,j])
         if not len(missing):continue
         channel=next(c for c in a['channels'] if c['target']==dict(node=node,path='rotation'))
