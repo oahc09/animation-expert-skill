@@ -30,6 +30,7 @@ class PortableRigTests(unittest.TestCase):
             for cmd,args in [
                     ('import-check',['--report','import.json']),
                     ('import-check',['--profiles','dragonbones','--input','fixtures/import/dragonbones-ear.dbbin','--report','dbdt.json']),
+                    ('vector-ops',['fixtures/vector-ops/difference.json','--out','difference.json']),
                     ('fit-mesh-rig',['--geometry','fixtures/mesh-rig/box.json','--template','fixtures/mesh-rig/tree.json','--resolution','16','--out','rig.json']),
                     ('inspect-slot',['fixtures/diagnosis/scarf-owner.json','--out','slot.json']),
                     ('solve-weights',['--methods','graph,heat,bbw','--out','weights.json'])]:

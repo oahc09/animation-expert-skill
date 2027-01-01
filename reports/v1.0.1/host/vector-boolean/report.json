@@ -1,0 +1,51 @@
+{
+  "backend": "Shapely 2.1.2 / GEOS 3.13.1",
+  "oracle": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+  "metrics": {
+    "union": {
+      "interiorMismatch": 0,
+      "stablePixels": 19863,
+      "filledArea": 10379.701954192378
+    },
+    "intersection": {
+      "interiorMismatch": 0,
+      "stablePixels": 19863,
+      "filledArea": 3942.79804580762
+    },
+    "difference": {
+      "interiorMismatch": 0,
+      "stablePixels": 19863,
+      "filledArea": 5745.20195419238
+    },
+    "xor": {
+      "interiorMismatch": 0,
+      "stablePixels": 19863,
+      "filledArea": 6436.903908384759
+    },
+    "reverseDifference": {
+      "interiorMismatch": 0,
+      "stablePixels": 19863,
+      "filledArea": 691.7019541923796
+    }
+  },
+  "match": [
+    1,
+    2,
+    0
+  ],
+  "repeater": [
+    {
+      "index": 2,
+      "alpha": 0.45714285714285713
+    },
+    {
+      "index": 1,
+      "alpha": 0.6285714285714286
+    },
+    {
+      "index": 0,
+      "alpha": 0.8
+    }
+  ],
+  "scope": "Editable linear ring paths; curves must first be flattened under the user tolerance. Pixel comparison excludes AA boundaries. This is not ThorVG/Skottie identity."
+}

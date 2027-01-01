@@ -1,0 +1,23 @@
+{
+  "lottie-web": {
+    "source": "https://github.com/airbnb/lottie-web",
+    "pinnedVersion": "5.13.0",
+    "registryIntegrity": "sha512-+gfBXl6sxXMPe8tKQm7qzLnUy5DUPJPKIyRHwtpCpyUEYjHYRJC/5gjUvdkuO2c3JllrPtHXH5UJJK8LRYl5yQ==",
+    "entry": "build/player/lottie_svg.min.js",
+    "sha256": "ac64292815e1d96628a5c412f0b6f71a5134846e43b5b972ab85687bd7b53508"
+  },
+  "@lottiefiles/dotlottie-web": {
+    "source": "https://github.com/LottieFiles/dotlottie-web",
+    "pinnedVersion": "0.44.0",
+    "registryIntegrity": "sha512-IUWKVciDJI/BMWDWnh7j0Ngd0N8q9ySRAwm84aDqIE07qpmdZ7x1rkIpBaU1yHSNqNYHeh1Rxsl+LC3CY4f0KA==",
+    "entry": "dist/dotlottie-player.wasm",
+    "sha256": "48e5f7634054b2c1b23ce9f2a80e82ac205134cdada920154ecc7aa7d80078a2"
+  },
+  "canvaskit-wasm": {
+    "source": "https://skia.org/docs/user/modules/skottie/",
+    "pinnedVersion": "0.40.0",
+    "registryIntegrity": "sha512-Od2o+ZmoEw9PBdN/yCGvzfu0WVqlufBPEWNG452wY7E9aT8RBE+ChpZF526doOlg7zumO4iCS+RAeht4P0Gbpw==",
+    "entry": "bin/full/canvaskit.wasm",
+    "sha256": "e06e99aa26bd81bc39500fcd00292e5f30b61d9cbafb853bd96717a846432aa1"
+  }
+}

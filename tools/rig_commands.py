@@ -2,7 +2,7 @@
 from pathlib import Path
 
 BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette','fit-mesh-rig')
-COMMANDS=('import-check','inspect-slot',*BINDING)
+COMMANDS=('vector-ops','import-check','inspect-slot',*BINDING)
 
 def register(commands):
     imp=commands.add_parser('import-check',help='validate a setup-pose JSON against its named profile')
@@ -23,6 +23,8 @@ def register(commands):
     for name in ('solve-volume','compare-deform'):
         sub=commands.add_parser(name,help='run authored volume/planar cases; write report and comparison')
         sub.add_argument('--out',type=Path,required=True)
+    vector=commands.add_parser('vector-ops',help='compile literal polygon rings into editable boolean/morph/repeater output')
+    vector.add_argument('input',type=Path);vector.add_argument('--out',type=Path,required=True)
     mesh=commands.add_parser('fit-mesh-rig',help='fit a named tree inside an unlabelled triangle soup; writes an editable candidate or REVIEW')
     mesh.add_argument('--geometry',type=Path,required=True,help='JSON list of triangles, with 3 XYZ positions per triangle')
     mesh.add_argument('--template',type=Path,required=True,help='JSON named tree with normalized XYZ priors')
@@ -39,6 +41,14 @@ def register(commands):
 
 def run(args,cli):
     try:
+        if args.command=='vector-ops':
+            import json
+            from tools.vector_shapes import boolean,match,repeat,filled
+            d=json.loads(args.input.read_text());op=d['operation']
+            if op=='match':v=match(d['left'],d['right'],d.get('samples',48),d.get('mapping'))
+            elif op=='repeat':v=repeat(filled(d['left']),d['copies'],d['offset'],d['step'],d['angle'],d['startAlpha'],d['endAlpha'],d.get('anchor',[0,0]))
+            else:v=boolean(d['left'],d['right'],op)
+            args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps({'operation':op,'output':v},indent=2)+'\n');return 0
         if args.command=='fit-mesh-rig':
             import json
             from tools.mesh_rig import fit

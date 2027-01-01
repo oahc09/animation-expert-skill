@@ -1,0 +1,985 @@
+{
+  "browser": "159.0.8154.112",
+  "packages": {
+    "lottie-web": "5.13.0",
+    "@lottiefiles/dotlottie-web": "0.44.0",
+    "canvaskit-wasm": "0.40.0"
+  },
+  "rows": [
+    {
+      "feature": "solid",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            25,
+            178,
+            140,
+            255
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            26,
+            178,
+            140,
+            255
+          ]
+        },
+        "skottie": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            255
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            255
+          ]
+        }
+      }
+    },
+    {
+      "feature": "solid",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            25,
+            178,
+            140,
+            255
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            26,
+            178,
+            140,
+            255
+          ]
+        },
+        "skottie": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            255
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            255
+          ]
+        }
+      }
+    },
+    {
+      "feature": "holes",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 6000,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            25,
+            178,
+            140,
+            255
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 6000,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            26,
+            178,
+            140,
+            255
+          ]
+        },
+        "skottie": {
+          "lit": 6000,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            255
+          ]
+        }
+      }
+    },
+    {
+      "feature": "holes",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 6000,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            25,
+            178,
+            140,
+            255
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 6000,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            26,
+            178,
+            140,
+            255
+          ]
+        },
+        "skottie": {
+          "lit": 6000,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            255
+          ]
+        }
+      }
+    },
+    {
+      "feature": "gradient",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            129,
+            51,
+            139,
+            255
+          ],
+          "gradientRight": [
+            55,
+            70,
+            203,
+            255
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            129,
+            50,
+            139,
+            255
+          ],
+          "gradientRight": [
+            55,
+            68,
+            204,
+            255
+          ]
+        },
+        "skottie": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            129,
+            51,
+            139,
+            255
+          ],
+          "gradientRight": [
+            55,
+            69,
+            204,
+            255
+          ]
+        }
+      }
+    },
+    {
+      "feature": "gradient",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            129,
+            51,
+            139,
+            255
+          ],
+          "gradientRight": [
+            55,
+            70,
+            204,
+            255
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            129,
+            50,
+            139,
+            255
+          ],
+          "gradientRight": [
+            55,
+            68,
+            204,
+            255
+          ]
+        },
+        "skottie": {
+          "lit": 6800,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            129,
+            51,
+            139,
+            255
+          ],
+          "gradientRight": [
+            55,
+            69,
+            204,
+            255
+          ]
+        }
+      }
+    },
+    {
+      "feature": "repeat",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 1936,
+          "symmetricMaskDiff": 484,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            204
+          ],
+          "gradientRight": [
+            25,
+            178,
+            140,
+            153
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            27,
+            178,
+            140,
+            153
+          ],
+          "gradientRight": [
+            27,
+            178,
+            140,
+            102
+          ]
+        },
+        "skottie": {
+          "lit": 1936,
+          "symmetricMaskDiff": 484,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            217
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            179
+          ]
+        }
+      }
+    },
+    {
+      "feature": "repeat",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 1936,
+          "symmetricMaskDiff": 484,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            204
+          ],
+          "gradientRight": [
+            25,
+            178,
+            140,
+            153
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            27,
+            178,
+            140,
+            153
+          ],
+          "gradientRight": [
+            27,
+            178,
+            140,
+            102
+          ]
+        },
+        "skottie": {
+          "lit": 1936,
+          "symmetricMaskDiff": 484,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            217
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            179
+          ]
+        }
+      }
+    },
+    {
+      "feature": "baked-repeat",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            211
+          ],
+          "gradientRight": [
+            24,
+            178,
+            140,
+            168
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            27,
+            178,
+            140,
+            211
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            167
+          ]
+        },
+        "skottie": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            27,
+            179,
+            140,
+            211
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            168
+          ]
+        }
+      }
+    },
+    {
+      "feature": "baked-repeat",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            211
+          ],
+          "gradientRight": [
+            24,
+            178,
+            140,
+            168
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            27,
+            178,
+            140,
+            211
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            167
+          ]
+        },
+        "skottie": {
+          "lit": 1452,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            27,
+            179,
+            140,
+            211
+          ],
+          "gradientRight": [
+            26,
+            179,
+            140,
+            168
+          ]
+        }
+      }
+    },
+    {
+      "feature": "subtract",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 7440,
+          "symmetricMaskDiff": 1915,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 7440,
+          "symmetricMaskDiff": 1915,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "feature": "subtract",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 7440,
+          "symmetricMaskDiff": 1915,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 7440,
+          "symmetricMaskDiff": 1915,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "feature": "baked-subtract",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "feature": "baked-subtract",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 5525,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            26,
+            179,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "feature": "reverse-subtract",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 7440,
+          "symmetricMaskDiff": 5525,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 7440,
+          "symmetricMaskDiff": 5525,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "feature": "reverse-subtract",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 7440,
+          "symmetricMaskDiff": 5525,
+          "interiorRGBA": [
+            25,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 7440,
+          "symmetricMaskDiff": 5525,
+          "interiorRGBA": [
+            26,
+            178,
+            140,
+            255
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "feature": "baked-reverse",
+      "frame": 0,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "feature": "baked-reverse",
+      "frame": 10,
+      "players": {
+        "lottie-web-svg": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dotlottie-web": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "skottie": {
+          "lit": 1915,
+          "symmetricMaskDiff": 0,
+          "interiorRGBA": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gradientRight": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "pageErrors": [],
+  "denied": [],
+  "scope": "Silent, original shape JSON, two exact timeline states. Analytic inside-pixel oracle; differing operations and opacity/gradient pixels are recorded rather than assumed compatible."
+}
