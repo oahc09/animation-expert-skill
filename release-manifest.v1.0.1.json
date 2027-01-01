@@ -107,8 +107,8 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。",
-      "next": "默认仍用旧观察器。可选交叉确认将 Dance P95 从40.26降至5.07px，但遮挡后的16帧无任何可信重现，仍有11次误判；不能按精度掩盖覆盖损失。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。",
+      "next": "默认不变：Dance头/躯干仍无可信重现，P95 5.07→7.34px；Walking误报6→11。完整跨域与盲评仍缺。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
       "verdict": "PARTIAL",
@@ -122,7 +122,10 @@
         "reports/v1.0.1/host/visible-tracks/wave-surface.webp",
         "reports/v1.0.1/host/visible-tracks/dance-surface.webp",
         "reports/v1.0.1/host/track-consensus/comparison.json",
-        "reports/v1.0.1/host/track-consensus/overview.webp"
+        "reports/v1.0.1/host/track-consensus/overview.webp",
+        "docs/source-layer-budget-and-tracking-2027-01-01.md",
+        "reports/v1.0.1/host/temporal-bank/comparison.json",
+        "reports/v1.0.1/host/temporal-bank/same-frame.webp"
       ]
     },
     {
@@ -308,11 +311,16 @@
     {
       "id": "SK12",
       "scope": "unit",
-      "hostResult": "按属性分配层预算、遮罩、加法、缺键持有/释放和带速度打断；16 次零步上限",
-      "next": "三套来源混合语义对照及真实角色",
+      "hostResult": "按属性分配层预算、遮罩、加法、缺键持有/释放和带速度打断；16 次零步上限 8套叠层和遮罩驱动原DragonBones Armature，120个骨局部位移与120个世界矩阵实比：通用层规则20/40帧不符，新格式规则40/40全符。",
+      "next": "DragonBones XY平移模式仅在已声明子集验证；仍需Spine混合链及Rive迁移的独立实际来源证据。",
       "record": "reports/v1.0.1/host/tracks/per-property-trace.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-property-tracks.mjs",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/source-layer-budget-and-tracking-2027-01-01.md",
+        "reports/v1.0.1/host/source-layers/comparison.json",
+        "reports/v1.0.1/host/source-layers/oracle.json"
+      ]
     },
     {
       "id": "SK13",
@@ -838,7 +846,12 @@
     "reports/v1.0.1/host/multi-pose/table.json": "343ecce40f63cd2e5ef4a47ab4b76d9a01834dcb9044eee0c0f25ea35de2dcb8",
     "reports/v1.0.1/host/source-atlas/oracle.json": "943c5e534cbf75242d57331c1034183bc6e8f3142751616f67e9ba08658b9930",
     "reports/v1.0.1/host/source-atlas/report.json": "256186a05e7b3a873ea7de37956ca8aa46d6f1fd0483f191347b99529bd8bc33",
-    "reports/v1.0.1/host/source-atlas/wardrobe.webp": "dc9e546e2334933ba6d8559cb870bee01b748c9eda052f16098d6aff8f5ead5e"
+    "reports/v1.0.1/host/source-atlas/wardrobe.webp": "dc9e546e2334933ba6d8559cb870bee01b748c9eda052f16098d6aff8f5ead5e",
+    "docs/source-layer-budget-and-tracking-2027-01-01.md": "ba7d579b8f4f72c145374b77c846617b485700546f91fcd23f28f82c8d834e74",
+    "reports/v1.0.1/host/temporal-bank/comparison.json": "81bfcb46d6e5f99db737aacff363578e699d0f54f82ee6bc8d9e621a0ecef723",
+    "reports/v1.0.1/host/temporal-bank/same-frame.webp": "957427ca6a4af5d1c569e26a7065fca1a48c183f2a28927b1fe370c9e405126c",
+    "reports/v1.0.1/host/source-layers/comparison.json": "31f0780eb7613604550c71368bed74ead5e5503a1a0576691a49d07d55e2744c",
+    "reports/v1.0.1/host/source-layers/oracle.json": "616c891db09d8d7024e4e0a0f8966f18d7b350d0ad7595af1a6e679d001f9d59"
   },
   "independent": {
     "devices": [],

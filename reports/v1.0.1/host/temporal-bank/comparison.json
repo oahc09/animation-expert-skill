@@ -1,0 +1,471 @@
+{
+  "input": "RGB frames and first-frame seeds only; GT never passed to either tracker",
+  "initiallyUnseenForBank": "Walking",
+  "warning": "More coverage can make P95 and wrong visibility worse. Only export supported points. No identification of invisible joints.",
+  "rows": [
+    {
+      "clip": "Dance",
+      "profile": "confirmed",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 116,
+      "visibleGroundTruth": 484,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 0,
+      "confirmedReacquisitions": 0,
+      "p95VisibleErrorPx": 5.071811076582896,
+      "visibilityFalsePositive": 11,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 112,
+          "knownVisible": 0,
+          "pixelRMSE": null,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        },
+        "torso": {
+          "visible": 96,
+          "knownVisible": 0,
+          "pixelRMSE": null,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        },
+        "hands": {
+          "visible": 61,
+          "knownVisible": 0,
+          "pixelRMSE": null,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        }
+      }
+    },
+    {
+      "clip": "Dance",
+      "profile": "bank",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 127,
+      "visibleGroundTruth": 484,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 6,
+      "confirmedReacquisitions": 3,
+      "p95VisibleErrorPx": 7.344480559231407,
+      "visibilityFalsePositive": 11,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 112,
+          "knownVisible": 0,
+          "pixelRMSE": null,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        },
+        "torso": {
+          "visible": 96,
+          "knownVisible": 0,
+          "pixelRMSE": null,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        },
+        "hands": {
+          "visible": 61,
+          "knownVisible": 6,
+          "pixelRMSE": 5.6551456176517165,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        }
+      }
+    },
+    {
+      "clip": "Wave",
+      "profile": "confirmed",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 326,
+      "visibleGroundTruth": 512,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 133,
+      "confirmedReacquisitions": 12,
+      "p95VisibleErrorPx": 1.1202364619672482,
+      "visibilityFalsePositive": 0,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 97,
+          "knownVisible": 34,
+          "pixelRMSE": 0.6832366157802822,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.6512227557904551,
+            "residual": 0.6928703273842789
+          }
+        },
+        "torso": {
+          "visible": 107,
+          "knownVisible": 67,
+          "pixelRMSE": 0.33710159726792127,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.13783241987109346,
+            "residual": 0.17237081134702498
+          }
+        },
+        "hands": {
+          "visible": 80,
+          "knownVisible": 32,
+          "pixelRMSE": 0.4050120680363576,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        }
+      }
+    },
+    {
+      "clip": "Wave",
+      "profile": "bank",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 357,
+      "visibleGroundTruth": 512,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 165,
+      "confirmedReacquisitions": 17,
+      "p95VisibleErrorPx": 1.656579189136966,
+      "visibilityFalsePositive": 1,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 97,
+          "knownVisible": 46,
+          "pixelRMSE": 1.8286278592195837,
+          "wrongVisibility": 1,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.6103996127491877,
+            "residual": 0.49574242747598174
+          }
+        },
+        "torso": {
+          "visible": 107,
+          "knownVisible": 86,
+          "pixelRMSE": 0.4391674549675603,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.1962712010917487,
+            "residual": 0.16717165351650742
+          }
+        },
+        "hands": {
+          "visible": 80,
+          "knownVisible": 32,
+          "pixelRMSE": 0.4050120680363576,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        }
+      }
+    },
+    {
+      "clip": "ThumbsUp",
+      "profile": "confirmed",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 249,
+      "visibleGroundTruth": 538,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 60,
+      "confirmedReacquisitions": 10,
+      "p95VisibleErrorPx": 2.0124489845263267,
+      "visibilityFalsePositive": 4,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 96,
+          "knownVisible": 11,
+          "pixelRMSE": 4.1816834789420865,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        },
+        "torso": {
+          "visible": 99,
+          "knownVisible": 49,
+          "pixelRMSE": 0.3395665279773155,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.23078619046208834,
+            "residual": 0.21560292448000776
+          }
+        },
+        "hands": {
+          "visible": 112,
+          "knownVisible": 0,
+          "pixelRMSE": null,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        }
+      }
+    },
+    {
+      "clip": "ThumbsUp",
+      "profile": "bank",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 293,
+      "visibleGroundTruth": 538,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 104,
+      "confirmedReacquisitions": 18,
+      "p95VisibleErrorPx": 4.209416165018212,
+      "visibilityFalsePositive": 4,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 96,
+          "knownVisible": 29,
+          "pixelRMSE": 2.89175820555375,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        },
+        "torso": {
+          "visible": 99,
+          "knownVisible": 65,
+          "pixelRMSE": 0.5380446518262388,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.37128074010447026,
+            "residual": 0.31484864988420586
+          }
+        },
+        "hands": {
+          "visible": 112,
+          "knownVisible": 10,
+          "pixelRMSE": 32.608588155365275,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": null
+        }
+      }
+    },
+    {
+      "clip": "Yes",
+      "profile": "confirmed",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 453,
+      "visibleGroundTruth": 608,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 214,
+      "confirmedReacquisitions": 24,
+      "p95VisibleErrorPx": 1.1712386837739255,
+      "visibilityFalsePositive": 1,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 117,
+          "knownVisible": 63,
+          "pixelRMSE": 1.3574826327097218,
+          "wrongVisibility": 1,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.6280708000369131,
+            "residual": 0.6749554486746527
+          }
+        },
+        "torso": {
+          "visible": 123,
+          "knownVisible": 82,
+          "pixelRMSE": 0.18047448664616647,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.08532720773882185,
+            "residual": 0.09290947121036974
+          }
+        },
+        "hands": {
+          "visible": 128,
+          "knownVisible": 68,
+          "pixelRMSE": 0.4072227245754971,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.18195155920580436,
+            "residual": 0.24813765727537193
+          }
+        }
+      }
+    },
+    {
+      "clip": "Yes",
+      "profile": "bank",
+      "frames": 32,
+      "frozenScoringOnly": [
+        18,
+        33
+      ],
+      "knownVisible": 496,
+      "visibleGroundTruth": 608,
+      "holdoutCoverageDenominator": 384,
+      "holdoutEmitted": 258,
+      "confirmedReacquisitions": 36,
+      "p95VisibleErrorPx": 2.337153787345405,
+      "visibilityFalsePositive": 2,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 117,
+          "knownVisible": 69,
+          "pixelRMSE": 4.812341073994253,
+          "wrongVisibility": 2,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.6223148612301578,
+            "residual": 0.5785430219483938
+          }
+        },
+        "torso": {
+          "visible": 123,
+          "knownVisible": 89,
+          "pixelRMSE": 0.3445432910640246,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.0952404117026439,
+            "residual": 0.09822668953285676
+          }
+        },
+        "hands": {
+          "visible": 128,
+          "knownVisible": 98,
+          "pixelRMSE": 1.2155495567994288,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.1714363972303376,
+            "residual": 0.335027389324862
+          }
+        }
+      }
+    },
+    {
+      "clip": "Walking",
+      "profile": "confirmed",
+      "frames": 27,
+      "frozenScoringOnly": [
+        18,
+        28
+      ],
+      "knownVisible": 234,
+      "visibleGroundTruth": 465,
+      "holdoutCoverageDenominator": 264,
+      "holdoutEmitted": 70,
+      "confirmedReacquisitions": 14,
+      "p95VisibleErrorPx": 1.4264746904708854,
+      "visibilityFalsePositive": 6,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 83,
+          "knownVisible": 52,
+          "pixelRMSE": 0.8079956050508511,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.7438891240753693,
+            "residual": 0.6811215726392472
+          }
+        },
+        "torso": {
+          "visible": 75,
+          "knownVisible": 13,
+          "pixelRMSE": 0.5965763110103234,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.1899636495184909,
+            "residual": 0.2311441229943198
+          }
+        },
+        "hands": {
+          "visible": 84,
+          "knownVisible": 5,
+          "pixelRMSE": 0.3193653017756894,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.35743201967964944,
+            "residual": 0.34285106267927395
+          }
+        }
+      }
+    },
+    {
+      "clip": "Walking",
+      "profile": "bank",
+      "frames": 27,
+      "frozenScoringOnly": [
+        18,
+        28
+      ],
+      "knownVisible": 263,
+      "visibleGroundTruth": 465,
+      "holdoutCoverageDenominator": 264,
+      "holdoutEmitted": 104,
+      "confirmedReacquisitions": 22,
+      "p95VisibleErrorPx": 1.6793850498296663,
+      "visibilityFalsePositive": 11,
+      "unknownEntireOccluder": 120,
+      "occluderPointCount": 120,
+      "heldoutLayers": {
+        "head": {
+          "visible": 83,
+          "knownVisible": 65,
+          "pixelRMSE": 0.9695072741585793,
+          "wrongVisibility": 5,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.7462175965832087,
+            "residual": 0.6202631455444033
+          }
+        },
+        "torso": {
+          "visible": 75,
+          "knownVisible": 22,
+          "pixelRMSE": 0.6322647033572171,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.1899636495184909,
+            "residual": 0.2311441229943198
+          }
+        },
+        "hands": {
+          "visible": 84,
+          "knownVisible": 12,
+          "pixelRMSE": 0.952684523720813,
+          "wrongVisibility": 0,
+          "rigidVsArapKnownPointMedian": {
+            "rigid": 0.4981795922930349,
+            "residual": 0.4024641787155485
+          }
+        }
+      }
+    }
+  ]
+}

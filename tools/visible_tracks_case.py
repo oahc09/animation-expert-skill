@@ -37,8 +37,13 @@ def error_summary(values):
     if not len(values):return None,None
     return float(np.median(values)),float(np.percentile(values,95))
 
+def observation_frames(length):
+    # Real source clips need not have 34 frames. Never loop or synthesize a sample to complete a holdout.
+    if length<=18:raise ValueError('not enough genuine frames for the frozen post-occlusion interval')
+    return list(range(2,min(length,34)))
+
 def run(asset,out,clip='Wave',truth='raster',profile='local'):
-    cv2.setNumThreads(1);r=RobotRaster(Path(asset),384,318);frames=list(range(2,34));cam=[43,189,267]
+    cv2.setNumThreads(1);r=RobotRaster(Path(asset),384,318);frames=observation_frames(len(r.mm[clip]));cam=[43,189,267]
     rng=np.random.default_rng(39);bg=np.repeat(rng.integers(29,97,size=(r.h+16,r.w+40,1),dtype='uint8'),3,axis=2)
     def frame(f):
         # Programmed camera = synthetic evidence, subject motion exclusively source file. Independent visibility ID never fed to tracker.
@@ -66,8 +71,11 @@ def run(asset,out,clip='Wave',truth='raster',profile='local'):
             points.append(xy);parts.append(label);fs.append(fi);bs.append(uv)
             if parts.count(label)>=8:break
     if not all(parts.count(tag)>=3 for tag in ['head','torso','hands']):raise ValueError('first-frame anchor coverage invalid: '+str(parts))
-    if profile not in ('local','feature','confirmed'):raise ValueError('unknown RGB observation profile')
+    if profile not in ('local','feature','confirmed','bank'):raise ValueError('unknown RGB observation profile')
     if profile=='local':backend=VisibleTracks
+    elif profile=='bank':
+        from tools.temporal_patch_bank import PatchBank
+        backend=PatchBank
     else:
         from tools.confirmed_tracks import FeatureRebind,ConfirmedTracks
         backend=FeatureRebind if profile=='feature' else ConfirmedTracks
@@ -121,14 +129,14 @@ def run(asset,out,clip='Wave',truth='raster',profile='local'):
                     modelErr.append(dict(layer=part,rigid=float(np.linalg.norm(rigid-refPoint)),residual=float(np.linalg.norm(model['keys'][ix]-refPoint))))
             layer[part]=model
         records.append(dict(sourceFrame=f,layers=layer,cameraOffset=None if offset is None else offset.tolist(),points=obs))
-        if f in [2,8,13,16,18,23,28,33]:over.append((f,target))
+        if f in [2,8,13,16,18,23,28,frames[-1]]:over.append((f,target))
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
     sheet=Image.new('RGB',(4*216,2*205),'#16232e');d=ImageDraw.Draw(sheet)
     for j,(f,img) in enumerate(over):x,y=(j%4)*216,(j//4)*205;sheet.paste(img.resize((216,179),Image.Resampling.LANCZOS),(x,y));d.text((x+5,y+185),'source frame '+str(f),fill='white')
     sheet.save(out/'overlay.webp',lossless=True);(out/'tracks.json').write_text(json.dumps(dict(space='screen px and camera-stabilized px; null means unknown',points=records),separators=(',',':'))+'\n')
     concealed=[a for a in records if 13<=a['sourceFrame']<=17]
     median_error,tail_error=error_summary(errs)
-    score=dict(profile=profile,truth=truth,assetSHA256=SHA,clip=clip,frames=len(records),frozenScoringOnly=[18,33],countsByLayer={s:parts.count(s) for s in sorted(set(parts))},cameraMedianErrorPx=error_summary(camErr)[0],cameraMaxErrorPx=float(max(camErr)) if camErr else None,cameraMissing=camLost,
+    score=dict(profile=profile,truth=truth,assetSHA256=SHA,clip=clip,frames=len(records),frozenScoringOnly=[18,frames[-1]],countsByLayer={s:parts.count(s) for s in sorted(set(parts))},cameraMedianErrorPx=error_summary(camErr)[0],cameraMaxErrorPx=float(max(camErr)) if camErr else None,cameraMissing=camLost,
         visibleGroundTruth=visible,knownVisible=goodVisible,coverage=goodVisible/max(1,visible),unknownEntireOccluder=sum(p['xy'] is None for a in concealed for p in a['points']),occluderPointCount=len(parts)*len(concealed),
         visibilityFalsePositive=invisibleOut,confirmedReacquisitions=seenReentry,medianVisibleErrorPx=median_error,p95VisibleErrorPx=tail_error,medianCameraCompensatedHoldPx=error_summary(holdErr)[0],scope='Source rig and triangle IDs for independent scoring and initial anchor stratification only, not predictions. Rigid/morph and skinned mesh + synthetic camera/occluder. Null = unsupported, no hidden joints inferred.')
     tail=[a for a in records if a['sourceFrame']>=18];score['holdoutCoverageDenominator']=len(tail)*len(parts);score['holdoutEmitted']=sum(p['xy'] is not None for a in tail for p in a['points'])
@@ -139,4 +147,4 @@ def run(asset,out,clip='Wave',truth='raster',profile='local'):
         score['heldoutLayers'][part]=dict(visible=sum(r['visible'] for r in entries),knownVisible=len(val),pixelRMSE=float(np.sqrt(np.mean(np.square(val)))) if val else None,wrongVisibility=sum(r['emitted'] and not r['visible'] for r in entries),rigidVsArapKnownPointMedian={k:float(np.median([x[k] for x in me])) for k in ['rigid','residual']} if me else None)
     (out/'report.json').write_text(json.dumps(score,indent=2)+'\n');return score
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');p.add_argument('--profile',choices=['local','feature','confirmed'],default='local');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth,a.profile))
+    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');p.add_argument('--profile',choices=['local','feature','confirmed','bank'],default='local');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth,a.profile))

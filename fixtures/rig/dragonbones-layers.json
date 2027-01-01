@@ -1,0 +1,360 @@
+{
+  "skeleton": {
+    "version": "5.5",
+    "compatibleVersion": "5.5",
+    "frameRate": 24,
+    "name": "db-layer-test",
+    "armature": [
+      {
+        "name": "little",
+        "type": "Armature",
+        "frameRate": 24,
+        "bone": [
+          {
+            "name": "body",
+            "transform": {
+              "x": 4,
+              "y": 3,
+              "rotate": -20
+            }
+          },
+          {
+            "name": "ear",
+            "parent": "body",
+            "transform": {
+              "x": 3,
+              "y": -7,
+              "rotate": 12
+            }
+          },
+          {
+            "name": "tail",
+            "parent": "body",
+            "transform": {
+              "x": -4,
+              "y": 6,
+              "rotate": 15
+            }
+          }
+        ],
+        "slot": [],
+        "skin": [],
+        "animation": [
+          {
+            "name": "breathe",
+            "duration": 12,
+            "playTimes": 1,
+            "bone": [
+              {
+                "name": "body",
+                "translateFrame": [
+                  {
+                    "duration": 6,
+                    "x": 2,
+                    "y": 3,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 6,
+                    "x": 1.0,
+                    "y": 6
+                  }
+                ]
+              },
+              {
+                "name": "ear",
+                "translateFrame": [
+                  {
+                    "duration": 6,
+                    "x": 4,
+                    "y": -3,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 6,
+                    "x": 2.0,
+                    "y": -6
+                  }
+                ]
+              },
+              {
+                "name": "tail",
+                "translateFrame": [
+                  {
+                    "duration": 6,
+                    "x": -2,
+                    "y": 5,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 6,
+                    "x": -1.0,
+                    "y": 10
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "flutter",
+            "duration": 12,
+            "playTimes": 1,
+            "bone": [
+              {
+                "name": "ear",
+                "translateFrame": [
+                  {
+                    "duration": 6,
+                    "x": -9,
+                    "y": 7,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 6,
+                    "x": -4.5,
+                    "y": 14
+                  }
+                ]
+              },
+              {
+                "name": "tail",
+                "translateFrame": [
+                  {
+                    "duration": 6,
+                    "x": 4,
+                    "y": 2,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 6,
+                    "x": 2.0,
+                    "y": 4
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "pose",
+            "duration": 12,
+            "playTimes": 1,
+            "bone": [
+              {
+                "name": "ear",
+                "translateFrame": [
+                  {
+                    "duration": 6,
+                    "x": 17,
+                    "y": -12,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 6,
+                    "x": 8.5,
+                    "y": -24
+                  }
+                ]
+              },
+              {
+                "name": "body",
+                "translateFrame": [
+                  {
+                    "duration": 6,
+                    "x": 3,
+                    "y": 4,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 6,
+                    "x": 1.5,
+                    "y": 8
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "one",
+      "layers": [
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 0.8
+        }
+      ]
+    },
+    {
+      "id": "descending",
+      "layers": [
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 1
+        },
+        {
+          "name": "flutter",
+          "id": "flutter",
+          "level": 1,
+          "weight": 0.35
+        },
+        {
+          "name": "pose",
+          "id": "pose",
+          "level": 2,
+          "weight": 0.6
+        }
+      ]
+    },
+    {
+      "id": "same-layer",
+      "layers": [
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 0.9
+        },
+        {
+          "name": "flutter",
+          "id": "flutter",
+          "level": 2,
+          "weight": 0.4
+        },
+        {
+          "name": "pose",
+          "id": "pose",
+          "level": 2,
+          "weight": 0.3
+        }
+      ]
+    },
+    {
+      "id": "reverse-equal-order",
+      "layers": [
+        {
+          "name": "pose",
+          "id": "pose",
+          "level": 2,
+          "weight": 0.3
+        },
+        {
+          "name": "flutter",
+          "id": "flutter",
+          "level": 2,
+          "weight": 0.4
+        },
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 0.9
+        }
+      ]
+    },
+    {
+      "id": "overfull",
+      "layers": [
+        {
+          "name": "flutter",
+          "id": "flutter",
+          "level": 2,
+          "weight": 0.85
+        },
+        {
+          "name": "pose",
+          "id": "pose",
+          "level": 2,
+          "weight": 0.8
+        },
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "masked",
+      "layers": [
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 1
+        },
+        {
+          "name": "pose",
+          "id": "pose",
+          "level": 1,
+          "weight": 0.8,
+          "mask": [
+            "ear"
+          ]
+        },
+        {
+          "name": "flutter",
+          "id": "flutter",
+          "level": 3,
+          "weight": 0.35,
+          "mask": [
+            "tail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zero-weight",
+      "layers": [
+        {
+          "name": "flutter",
+          "id": "flutter",
+          "level": 2,
+          "weight": 0
+        },
+        {
+          "name": "pose",
+          "id": "pose",
+          "level": 1,
+          "weight": 0.45
+        },
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "id": "same-clip-twice",
+      "layers": [
+        {
+          "name": "breathe",
+          "id": "breathe",
+          "level": 0,
+          "weight": 1
+        },
+        {
+          "name": "flutter",
+          "id": "a",
+          "level": 1,
+          "weight": 0.75
+        },
+        {
+          "name": "flutter",
+          "id": "b",
+          "level": 1,
+          "weight": 0.7
+        }
+      ]
+    }
+  ]
+}

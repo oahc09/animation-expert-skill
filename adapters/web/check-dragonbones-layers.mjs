@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';import {dragonBonesLayerBudget as mix} from './dist/dragonbones-layers.js';
+const s=(id,level,weight,x)=>({id,level,weight,values:{x,y:-x}});
+const x=[s('lo',0,1,10),s('upper1',2,.8,2),s('upper2',2,.9,5)];
+let r=mix(x);assert.deepEqual(r.trace.map(v=>[v.id,v.effective]),[['upper1',.8],['upper2',.9],['lo',0]]);assert.ok(Math.abs(r.values.x-6.1)<1e-12);
+assert.equal(x[0].id,'lo');assert.deepEqual(mix([]).values,{x:0,y:0});
+const less=mix([s('hi',4,.25,20),s('a',1,.5,10),s('b',1,.25,4),s('low',0,1,1)]);
+assert.deepEqual(less.trace.map(r=>r.effective),[.25,.375,.1875,.1875]);assert.equal(less.values.x,9.6875);
+assert.throws(()=>mix([s('a',0,1,0),s('a',1,1,1)]));assert.throws(()=>mix([s('a',0,1,NaN)]));
+assert.throws(()=>mix([s('a',0,1,Number.MAX_VALUE),s('b',0,1,Number.MAX_VALUE)]));assert.throws(()=>mix([s('a',0,1,4)],['alpha']));
+console.log('DragonBones translation layer budget: sorted ranks, independently overlapped same-rank states, bounded remainder and frozen input pass.');

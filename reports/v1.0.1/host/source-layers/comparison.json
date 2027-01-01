@@ -1,0 +1,2361 @@
+{
+  "mode": "source",
+  "source": "07615912ecb360437bc2eb7506cce46f49347094",
+  "count": 40,
+  "failed": 0,
+  "maxError": 3.552713678800501e-15,
+  "rows": [
+    {
+      "scene": "one",
+      "t": 0.125,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "ear": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "tail": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "scene": "one",
+      "t": 1.25,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "ear": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "tail": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "scene": "one",
+      "t": 4.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "ear": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "tail": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "scene": "one",
+      "t": 8.75,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "ear": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "tail": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "scene": "one",
+      "t": 11.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "ear": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ],
+        "tail": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "scene": "descending",
+      "t": 0.125,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.4,
+            "effective": 0.4
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 0.4,
+            "effective": 0.13999999999999999
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.26,
+            "effective": 0.26
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "descending",
+      "t": 1.25,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.4,
+            "effective": 0.4
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 0.4,
+            "effective": 0.13999999999999999
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.26,
+            "effective": 0.26
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "descending",
+      "t": 4.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.4,
+            "effective": 0.4
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 0.4,
+            "effective": 0.13999999999999999
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.26,
+            "effective": 0.26
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "descending",
+      "t": 8.75,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.4,
+            "effective": 0.4
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 0.4,
+            "effective": 0.13999999999999999
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.26,
+            "effective": 0.26
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "descending",
+      "t": 11.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.4,
+            "effective": 0.4
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.6
+          },
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 0.4,
+            "effective": 0.13999999999999999
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.26,
+            "effective": 0.26
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-layer",
+      "t": 0.125,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-layer",
+      "t": 1.25,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-layer",
+      "t": 4.5,
+      "max": 8.881784197001252e-16,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-layer",
+      "t": 8.75,
+      "max": 1.5543122344752192e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-layer",
+      "t": 11.5,
+      "max": 1.5543122344752192e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "reverse-equal-order",
+      "t": 0.125,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "reverse-equal-order",
+      "t": 1.25,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "reverse-equal-order",
+      "t": 4.5,
+      "max": 8.881784197001252e-16,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "reverse-equal-order",
+      "t": 8.75,
+      "max": 1.5543122344752192e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "reverse-equal-order",
+      "t": 11.5,
+      "max": 1.5543122344752192e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.7,
+            "effective": 0.63
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.3
+          },
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.30000000000000004,
+            "effective": 0.2700000000000001
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.4
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.6,
+            "effective": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "scene": "overfull",
+      "t": 0.125,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.15000000000000002,
+            "effective": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "scene": "overfull",
+      "t": 1.25,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.15000000000000002,
+            "effective": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "scene": "overfull",
+      "t": 4.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.15000000000000002,
+            "effective": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "scene": "overfull",
+      "t": 8.75,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.15000000000000002,
+            "effective": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "scene": "overfull",
+      "t": 11.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "pose",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0.85
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.15000000000000002,
+            "effective": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    {
+      "scene": "masked",
+      "t": 0.125,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 3,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "masked",
+      "t": 1.25,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 3,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "masked",
+      "t": 4.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 3,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "masked",
+      "t": 8.75,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 3,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "masked",
+      "t": 11.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.8
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.19999999999999996,
+            "effective": 0.19999999999999996
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 3,
+            "incoming": 1,
+            "effective": 0.35
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.65,
+            "effective": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "scene": "zero-weight",
+      "t": 0.125,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "scene": "zero-weight",
+      "t": 1.25,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "scene": "zero-weight",
+      "t": 4.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "scene": "zero-weight",
+      "t": 8.75,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "scene": "zero-weight",
+      "t": 11.5,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "ear": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "pose",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.45
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0.55,
+            "effective": 0.275
+          }
+        ],
+        "tail": [
+          {
+            "id": "flutter",
+            "level": 2,
+            "incoming": 1,
+            "effective": 0
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-clip-twice",
+      "t": 0.125,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-clip-twice",
+      "t": 1.25,
+      "max": 1.9984014443252818e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-clip-twice",
+      "t": 4.5,
+      "max": 1.7763568394002505e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-clip-twice",
+      "t": 8.75,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ]
+      }
+    },
+    {
+      "scene": "same-clip-twice",
+      "t": 11.5,
+      "max": 3.552713678800501e-15,
+      "errors": [],
+      "trace": {
+        "body": [
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 1,
+            "effective": 1
+          }
+        ],
+        "ear": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ],
+        "tail": [
+          {
+            "id": "a",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.75
+          },
+          {
+            "id": "b",
+            "level": 1,
+            "incoming": 1,
+            "effective": 0.7
+          },
+          {
+            "id": "breathe",
+            "level": 0,
+            "incoming": 0,
+            "effective": 0
+          }
+        ]
+      }
+    }
+  ],
+  "wrongProfile": {
+    "count": 40,
+    "failed": 20,
+    "maxError": 17.122994119307386,
+    "rows": [
+      {
+        "scene": "one",
+        "t": 0.125,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "one",
+        "t": 1.25,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "one",
+        "t": 4.5,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "one",
+        "t": 8.75,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "one",
+        "t": 11.5,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "descending",
+        "t": 0.125,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "descending",
+        "t": 1.25,
+        "max": 1.7763568394002505e-15,
+        "errors": []
+      },
+      {
+        "scene": "descending",
+        "t": 4.5,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "descending",
+        "t": 8.75,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "descending",
+        "t": 11.5,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "same-layer",
+        "t": 0.125,
+        "max": 1.6147843712973158,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "same-layer",
+        "t": 1.25,
+        "max": 1.7598555155904223,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "same-layer",
+        "t": 4.5,
+        "max": 2.178949932437175,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "same-layer",
+        "t": 8.75,
+        "max": 2.372378124827984,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "same-layer",
+        "t": 11.5,
+        "max": 2.372378124827984,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "reverse-equal-order",
+        "t": 0.125,
+        "max": 1.6283373960998881,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "reverse-equal-order",
+        "t": 1.25,
+        "max": 1.7849439552699997,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "reverse-equal-order",
+        "t": 4.5,
+        "max": 2.2373629039836525,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "reverse-equal-order",
+        "t": 8.75,
+        "max": 2.4461716495438033,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "reverse-equal-order",
+        "t": 11.5,
+        "max": 2.4461716495438033,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "overfull",
+        "t": 0.125,
+        "max": 11.613258310844586,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "overfull",
+        "t": 1.25,
+        "max": 12.668314103954485,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "overfull",
+        "t": 4.5,
+        "max": 15.716253061827521,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "overfull",
+        "t": 8.75,
+        "max": 17.122994119307386,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "overfull",
+        "t": 11.5,
+        "max": 17.122994119307386,
+        "errors": [
+          "ear"
+        ]
+      },
+      {
+        "scene": "masked",
+        "t": 0.125,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "masked",
+        "t": 1.25,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "masked",
+        "t": 4.5,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "masked",
+        "t": 8.75,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "masked",
+        "t": 11.5,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "zero-weight",
+        "t": 0.125,
+        "max": 1.7763568394002505e-15,
+        "errors": []
+      },
+      {
+        "scene": "zero-weight",
+        "t": 1.25,
+        "max": 1.7763568394002505e-15,
+        "errors": []
+      },
+      {
+        "scene": "zero-weight",
+        "t": 4.5,
+        "max": 3.552713678800501e-15,
+        "errors": []
+      },
+      {
+        "scene": "zero-weight",
+        "t": 8.75,
+        "max": 1.7763568394002505e-15,
+        "errors": []
+      },
+      {
+        "scene": "zero-weight",
+        "t": 11.5,
+        "max": 1.7763568394002505e-15,
+        "errors": []
+      },
+      {
+        "scene": "same-clip-twice",
+        "t": 0.125,
+        "max": 5.441899849838181,
+        "errors": [
+          "ear",
+          "tail"
+        ]
+      },
+      {
+        "scene": "same-clip-twice",
+        "t": 1.25,
+        "max": 5.967926526893049,
+        "errors": [
+          "ear",
+          "tail"
+        ]
+      },
+      {
+        "scene": "same-clip-twice",
+        "t": 4.5,
+        "max": 7.487559149496002,
+        "errors": [
+          "ear",
+          "tail"
+        ]
+      },
+      {
+        "scene": "same-clip-twice",
+        "t": 8.75,
+        "max": 8.188928052235827,
+        "errors": [
+          "ear",
+          "tail"
+        ]
+      },
+      {
+        "scene": "same-clip-twice",
+        "t": 11.5,
+        "max": 8.188928052235827,
+        "errors": [
+          "ear",
+          "tail"
+        ]
+      }
+    ]
+  }
+}
