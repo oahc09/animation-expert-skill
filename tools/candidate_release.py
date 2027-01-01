@@ -84,7 +84,12 @@ def check(path):
     def frame_seek(v):return v['logicalOperations']>=320 and v['checkedEventOccurrences']>=1798 and v['decodeFailureRetryEvents']==9 and v['randomSeekRuns']>=200
     def real_rig(v):return v['nodes']==74 and v['nodeTransformsCompared']>=20000 and 0<=v['maxWorldSceneUnits']<=.001 and 0<=v['maxLocalAngleDeg']<=.1 and 0<v['adaptivePayloadBytes']<v['fixedPayloadBytes']
     def real_bend(v):return min(v['contacts'])>0 and 0<=v['maxStretch']<.02 and 0<=v['maxPenetration']<1e-7 and 0<=v['maxBendExcessRad']<.01 and v['unconstrainedExcessRad']>v['maxBendExcessRad']+.1 and v['recoverySeconds']>0 and v['settledFromTick']>v['withdrawnAtTick']
-    for rel,fn in [('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
+    def pose_cut(v):
+        return (v['numberOfNodes']==74 and v['featureLanes']==24 and v['databaseRows']>=300 and len(v['transitions'])==4
+                and all(0<r['evaluated']<=r['eligible'] and r['mode']['inertial']['angleJumpRad']<1e-7 and r['mode']['inertial']['angularVelocityJump']<.04
+                        and r['mode']['inertial']['angularVelocityJump']<r['mode']['crossfade']['angularVelocityJump'] for r in v['transitions'])
+                and v['locksSpanningSwitch']>=2 and v['maxPlantedControlSlipM']<=.01<v['withoutLockSlipM'])
+    for rel,fn in [('reports/v1.0.1/host/full-transition/report.json',pose_cut),('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
         if rel not in doc['artifacts']:faults.append('required control missing '+rel);continue
         p=root/rel
         if not p.is_file():continue

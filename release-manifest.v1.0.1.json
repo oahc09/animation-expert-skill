@@ -51,11 +51,11 @@
     {
       "id": "T06",
       "scope": "unit",
-      "hostResult": "自制步态样本，接触约束精确搜索对分组 AABB，根通道带速度衔接与线性混合",
-      "next": "更宽动作库、四元数空间衔接并接入全骨架",
-      "record": "reports/v1.0.1/host/locomotion/report.json",
-      "rerun": "python -m tools.locomotion_case --out out/capability/T06",
-      "verdict": "PARTIAL"
+      "hostResult": "74 节点 CC0 动作库，24 维多时距轨迹、带脚接触限制的精确检索、真实四元数惯性衔接和双分支中断对照；6 个支撑段，2 个跨切换",
+      "next": "独立复跑、审查足控不是运动捕捉或实际设备的限制；加速度不保证连续",
+      "record": "reports/v1.0.1/host/full-transition/report.json",
+      "rerun": "python -m tools.transition_case --asset out/real-motion/RobotExpressive.glb --out out/actual-transition",
+      "verdict": "READY_FOR_REVIEW"
     },
     {
       "id": "T07",
@@ -475,7 +475,9 @@
     "reports/v1.0.1/host/compression/Walking-budget.json": "215c32c8947ebe1a0cb17202901cf02d260bb268775f274a5205645fdb27d0e4",
     "reports/v1.0.1/host/compression/frame-seek.json": "b77600ab418a2c71f89e84a8b0ddb6abc5388993c0592523eb2a39342c9b2f5a",
     "reports/v1.0.1/host/compression/clip-budget.json": "7c2a219bfdfe6f5d7e73e1e86903769446cd27460294e49b7e9335b9a5126044",
-    "reports/v1.0.1/host/secondary/bend-contacts.json": "34104cd8d55ee08dbc34ff56ae755290fffbe9ae814ba20d17980d3f30e8d685"
+    "reports/v1.0.1/host/secondary/bend-contacts.json": "34104cd8d55ee08dbc34ff56ae755290fffbe9ae814ba20d17980d3f30e8d685",
+    "reports/v1.0.1/host/full-transition/compared.webp": "7725865ee23efc889c379c24788db6d7a55631eb30a319179a121ea8d16b4e55",
+    "reports/v1.0.1/host/full-transition/report.json": "f5479fb746f903ee225558410f480d257dbb25e31d61cf402dd6e426f7776bf5"
   },
   "independent": {
     "devices": [],

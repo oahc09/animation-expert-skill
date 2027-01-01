@@ -1,0 +1,127 @@
+{
+  "license": "CC0 RobotExpressive; artist-authored not mocap",
+  "assetSha256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "numberOfNodes": 74,
+  "databaseRows": 324,
+  "featureLanes": 24,
+  "applicationSceneUnitsToMetres": 0.425029944974526,
+  "transitions": [
+    {
+      "at": 0.4,
+      "clip": "Walking",
+      "frame": 34,
+      "requiresFeet": [
+        0
+      ],
+      "eligible": 28,
+      "evaluated": 28,
+      "mode": {
+        "inertial": {
+          "localPositionJumpSceneUnits": 2.42434975903054e-19,
+          "angleJumpRad": 2.2420923445309954e-16,
+          "linearVelocityJump": 1.0955180648355281e-05,
+          "angularVelocityJump": 0.0023539843074830064,
+          "angularAccelerationBefore": 2.2204460492512164e-06,
+          "angularAccelerationAfter": 470.6994138910996
+        },
+        "crossfade": {
+          "localPositionJumpSceneUnits": 0.0,
+          "angleJumpRad": 0.0,
+          "linearVelocityJump": 0.029524092222066416,
+          "angularVelocityJump": 3.8964209510506937,
+          "angularAccelerationBefore": 2.2204460492512164e-06,
+          "angularAccelerationAfter": 57.284656656871796
+        }
+      }
+    },
+    {
+      "at": 0.62,
+      "clip": "Running",
+      "frame": 86,
+      "requiresFeet": [
+        0
+      ],
+      "eligible": 9,
+      "evaluated": 9,
+      "mode": {
+        "inertial": {
+          "localPositionJumpSceneUnits": 2.168404344971009e-19,
+          "angleJumpRad": 2.4980018054066017e-16,
+          "linearVelocityJump": 1.693889863497067e-05,
+          "angularVelocityJump": 0.0017202077229962495,
+          "angularAccelerationBefore": 23.824529022058407,
+          "angularAccelerationAfter": 343.9809617930611
+        },
+        "crossfade": {
+          "localPositionJumpSceneUnits": 0.0,
+          "angleJumpRad": 0.0,
+          "linearVelocityJump": 0.009825433563975786,
+          "angularVelocityJump": 1.9996912777783948,
+          "angularAccelerationBefore": 38.10157412376778,
+          "angularAccelerationAfter": 77.20282980419009
+        }
+      }
+    },
+    {
+      "at": 0.94,
+      "clip": "Standing",
+      "frame": 12,
+      "requiresFeet": [],
+      "eligible": 12,
+      "evaluated": 12,
+      "mode": {
+        "inertial": {
+          "localPositionJumpSceneUnits": 0.0,
+          "angleJumpRad": 2.310766273514829e-16,
+          "linearVelocityJump": 3.0272200151425714e-05,
+          "angularVelocityJump": 0.003858214148170623,
+          "angularAccelerationBefore": 3.493419588300681,
+          "angularAccelerationAfter": 771.468336991581
+        },
+        "crossfade": {
+          "localPositionJumpSceneUnits": 0.0,
+          "angleJumpRad": 0.0,
+          "linearVelocityJump": 0.07510573339972218,
+          "angularVelocityJump": 9.61899277407142,
+          "angularAccelerationBefore": 1.6653345369387407e-05,
+          "angularAccelerationAfter": 26.974049082221054
+        }
+      }
+    },
+    {
+      "at": 1.03,
+      "clip": "Running",
+      "frame": 88,
+      "requiresFeet": [
+        1
+      ],
+      "eligible": 1,
+      "evaluated": 1,
+      "mode": {
+        "inertial": {
+          "localPositionJumpSceneUnits": 8.673617379884035e-19,
+          "angleJumpRad": 2.372452373067096e-16,
+          "linearVelocityJump": 8.102675825677572e-06,
+          "angularVelocityJump": 0.0010484292732546108,
+          "angularAccelerationBefore": 88.7331121553914,
+          "angularAccelerationAfter": 209.65612361099792
+        },
+        "crossfade": {
+          "localPositionJumpSceneUnits": 0.0,
+          "angleJumpRad": 0.0,
+          "linearVelocityJump": 0.05702555004610465,
+          "angularVelocityJump": 7.901409628947895,
+          "angularAccelerationBefore": 40.3385185828704,
+          "angularAccelerationAfter": 120.44060118293851
+        }
+      }
+    }
+  ],
+  "emittedFullPoses": 121,
+  "contactSamples": 90,
+  "contactIntervals": 6,
+  "locksSpanningSwitch": 2,
+  "maxPlantedControlSlipM": 2.6693452452771327e-16,
+  "withoutLockSlipM": 0.7329258665210969,
+  "boundary": "local TRS continuity before IK; spatial angular velocity in parent frame; no angular acceleration continuity claim; clip end clamps; 95% spring duration vs exact finite crossfade. Canonical metre scale and path are explicit application annotations. Lock is on independent skin-bound foot controllers, not the lower-leg endpoints."
+}
