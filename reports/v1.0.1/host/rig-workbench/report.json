@@ -1,0 +1,104 @@
+{
+  "inspector": {
+    "sourceSHA256": "7159b8988e079e2d419d5ae693049018132fa8f93968d3075274011614cb7e52",
+    "triangles": 216,
+    "vertices": 148,
+    "extraFields": [
+      "studioExtras"
+    ],
+    "units": "source px / Y down"
+  },
+  "optimization": {
+    "before": 4,
+    "after": 3
+  },
+  "bone": {
+    "joint": "ear-L",
+    "pivot": [
+      7.6,
+      6
+    ],
+    "influence": "paired with rest / head"
+  },
+  "weights": {
+    "vertex": 2,
+    "ear": 0.76,
+    "rest": 0.24,
+    "sum": 1,
+    "proposal": {
+      "peers": 6,
+      "revision": 8,
+      "decision": "rejected: stale revision"
+    }
+  },
+  "curve": {
+    "timeUs": 250000,
+    "angleDegrees": 24,
+    "curve": [
+      0.22,
+      0.1,
+      0.58,
+      1
+    ],
+    "previewAngle": 30
+  },
+  "trajectory": {
+    "vertex": 2,
+    "samples": 25,
+    "pathLength": 5.578281455886959,
+    "start": [
+      3,
+      2
+    ],
+    "end": [
+      2.5674807875570966,
+      2.584322334371428
+    ]
+  },
+  "frameCompare": {
+    "sourceTimeUs": 500000,
+    "max": 0.561253381111514,
+    "rms": 0.13685502203523695,
+    "changed": 141,
+    "units": "source px"
+  },
+  "timeline": {
+    "timeUs": 360000,
+    "audioSync": null,
+    "angle": 26.64
+  },
+  "webAudioClock": {
+    "driftUs": -432448,
+    "action": "seek",
+    "targetFrame": 14
+  },
+  "cpuProfile": {
+    "p50": 0.003333333341611756,
+    "p95": 0.007777777790195412,
+    "frames": 630,
+    "checksum": 2575.4985671312897,
+    "units": "ms per host CPU mesh sample"
+  },
+  "formatLoss": {
+    "target": "sampled-pose-stream/1",
+    "frames": 25,
+    "omitted": [
+      "source rest rig",
+      "editable skin weights",
+      "curve controls",
+      "custom metadata"
+    ],
+    "editableExport": "retains source extensions"
+  },
+  "roundTrip": {
+    "sourceUnchanged": true,
+    "semanticSHA256": "99806fb4440c51c1424671d2033e5e35fbf5bb0338b4279ce47c8db1add44e9a",
+    "expectedUndoEntries": 4,
+    "redoPixelDifferences": 0,
+    "reimportPixelDifferences": 0,
+    "originalToEditedPixels": 17112,
+    "unknownFieldsUnchanged": true
+  },
+  "version": "159.0.8154.112",
+  "scope": "Desktop Chromium, software-backed Canvas2D and host mesh sampling. Not mobile touch, energy, human usability or GPU hardware."
+}

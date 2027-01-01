@@ -310,11 +310,17 @@
     {
       "id": "T15",
       "scope": "unit",
-      "hostResult": "Web 矢量编辑器与同一严格 TS 命令、撤销/重做及导出重导入保留扩展；Chromium 159 实际拖动、撤销、重做、下载与导回，重导像素差 0。",
-      "next": "真实触控、超出当前矢量子集的跨格式兼容及独立可用性验收。",
+      "hostResult": "Web 矢量编辑器与同一严格 TS 命令、撤销/重做及导出重导入保留扩展；Chromium 159 实际拖动、撤销、重做、下载与导回，重导像素差 0。；10 个共享实际角色数据的工作区在 Chrome 159 走通导入→修骨→改权重→调曲线→对比→导出→重导；4 笔操作双向还原零差；Web Audio 漂移与过期异步求解均实测。",
+      "next": "独立盲测和实际移动端触控未验；此工作台验证二维双权重，不是完整跨格式 DCC。",
       "record": "reports/v1.0.1/host/browser/report.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-vector-lab.mjs",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/rig-workbench-2027-01-01.md",
+        "reports/v1.0.1/host/rig-workbench/report.json",
+        "reports/v1.0.1/host/rig-workbench/workspaces.webp",
+        "fixtures/lab/lamb-rig.json"
+      ]
     },
     {
       "id": "T16",
@@ -586,7 +592,11 @@
     "docs/dragonbones-inheritance-2027-01-01.md": "6a2e6e1344538ef2dd0bf94213ec43386258f30b88ecd2347a086ab10210a483",
     "reports/v1.0.1/host/dragonbones-source/motion.json": "bda94242db426a17e1d5676c866fb2f603398d0a071b43fe9c12c323e064c744",
     "docs/dragonbones-motion-2027-01-01.md": "a311219ec734b866149c5b9eee02a8a4ac20b5697594ba81f5429f1481be1f7c",
-    "fixtures/import/dragonbones-ear-easing.json": "e0fd2847137616e7c2606e7cf695f4fedfcd86e3fb53b138e79f7a810c224bed"
+    "fixtures/import/dragonbones-ear-easing.json": "e0fd2847137616e7c2606e7cf695f4fedfcd86e3fb53b138e79f7a810c224bed",
+    "docs/rig-workbench-2027-01-01.md": "6e8125b2bf6da3785ab449683a0102db300ddaa4c4737f2ae8278d702f455adc",
+    "reports/v1.0.1/host/rig-workbench/report.json": "07ee10bcf27507324ae4d9ad36fd02e05ce7b853ff74994f32ccaac74a9b5328",
+    "reports/v1.0.1/host/rig-workbench/workspaces.webp": "449d7fc0a5aa02b4ffa77f22c82b6041012a5cbeffca4a233886d2ef62fa6219",
+    "fixtures/lab/lamb-rig.json": "2d3e3f3d968480bcacc9dd2202949eeccf9f53b4def95bbc1c56b0a3751405f4"
   },
   "independent": {
     "devices": [],
