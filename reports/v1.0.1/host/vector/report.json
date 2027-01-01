@@ -1,0 +1,28 @@
+{
+  "fixture": "tidal-seal",
+  "originalContours": 3,
+  "trim": [
+    60,
+    40
+  ],
+  "editHistory": 2,
+  "staleResultRejected": true,
+  "untouchedExtension": true,
+  "semanticRoundTrip": true,
+  "frames": [
+    "before",
+    "edited",
+    "roundtrip"
+  ],
+  "rasterizer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+  "changedPixels": 2408,
+  "totalPixels": 25600,
+  "roundtripIdentical": true,
+  "rgbaSHA256": [
+    "2a5734f2088da65acfc3589d4ecf76443e7fcf8782f35afacc7f7ceaa3d0c539",
+    "e8e995e1d5d49b802ac2515d531a8409fd1a4cc15efd8621b959a43b474a26cf",
+    "e8e995e1d5d49b802ac2515d531a8409fd1a4cc15efd8621b959a43b474a26cf"
+  ],
+  "holesChecked": 2,
+  "filledControls": 3
+}

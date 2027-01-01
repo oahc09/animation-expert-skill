@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "path": "M80 26 C102 23 127 53 133 79 C139 100 113 128 81 135 C51 134 25 110 27 84 C24 66 47 33 80 26 Z M54 66 C52 47 78 43 82 62 C85 77 67 91 60 87 C56 82 54 74 54 66 Z M98 80 C109 70 121 86 108 101 C98 113 82 121 81 113 C81 101 90 88 98 80 Z",
+  "mask": 104,
+  "bend": 2,
+  "ink": "#71dfcd",
+  "extra": {
+    "author": "Animation Lab original fixture",
+    "preserveOnRoundTrip": {
+      "unmapped": [
+        0,
+        "layer-id-tidal-01"
+      ]
+    }
+  }
+}

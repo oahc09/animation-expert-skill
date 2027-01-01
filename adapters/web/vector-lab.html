@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tidal Seal · Vector Lab</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0a1723;color:#e9eee8;font:16px system-ui,sans-serif}main{max-width:940px;margin:auto;padding:36px 24px}h1{margin:.18em 0}small{color:#85dabd;letter-spacing:.12em}section{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:22px 0}figure{margin:0;padding:16px;background:#142837;border-radius:12px}figure svg{display:block;width:min(100%,320px);height:auto;margin:0 auto 12px}label,output{display:block;margin:10px 0}button,input{accent-color:#85dabd}button{padding:8px 12px;margin:4px;border:1px solid #68818a;border-radius:7px;background:#1b3847;color:white}input[type=range]{width:min(100%,28rem)}p{color:#bbd0d2;max-width:60ch}#status{min-height:1.5em}@media(max-width:520px){main{padding:18px 12px}section{gap:6px}figure{padding:8px}}</style>
+<main><small>ANIMATION LAB • CASE H</small><h1>Tidal Seal</h1><p>Shape the top curve and move the luminance mask. Compare against the untouched imported asset; undo or export an editable copy.</p>
+<section><figure><div id="before"></div><figcaption>Import · read-only</figcaption></figure><figure><div id="after"></div><figcaption>Editable version</figcaption></figure></section>
+<label>Top curve <output id="bv"></output><input id="bend" type="range" min="-15" max="15" step=".5"></label><label>Mask edge <output id="mv"></output><input id="mask" type="range" min="20" max="135"></label>
+<div><button id="undo">Undo</button><button id="redo">Redo</button><button id="save">Export JSON</button><label>Reimport JSON <input id="file" type="file" accept=".json,application/json"></label></div><p id="status" role="status"></p></main>
+<script type="module">
+import {Editor,render} from './dist/vector-lab.js';
+const el=id=>document.getElementById(id);let edit,epoch=0;
+function draw(id,d){const root=new DOMParser().parseFromString(render(d),'image/svg+xml').documentElement;el(id).replaceChildren(document.importNode(root,true));}
+function refresh(){draw('after',edit.doc);for(const [id,display] of [['bend','bv'],['mask','mv']]){el(id).value=edit.doc[id];el(display).textContent=edit.doc[id];}el('status').textContent='Revision '+edit.revision+' · '+edit.edits+' undo entries';}
+function open(src){const candidate=new Editor(src);edit=candidate;draw('before',edit.doc);refresh();epoch++;}
+for(const key of ['mask','bend']){let drag=0;el(key).onpointerdown=()=>drag++;el(key).oninput=()=>{if(!edit)return;edit.set(key,+el(key).value,performance.now(),key+':'+drag);refresh();};}
+el('undo').onclick=()=>{edit?.undo();if(edit)refresh();};el('redo').onclick=()=>{edit?.redo();if(edit)refresh();};
+el('save').onclick=()=>{if(!edit)return;const a=document.createElement('a'),u=URL.createObjectURL(new Blob([edit.export()],{type:'application/json'}));a.href=u;a.download='tidal-seal-edited.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+el('file').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;if(file.size>65536)throw Error('Document exceeds 64KiB');const t=++epoch,src=await file.text();if(epoch===t)open(src);}catch(e){el('status').textContent=e.message;}};
+try{const t=epoch;const r=await fetch('../../fixtures/vector/tidal-seal.json');if(!r.ok)throw Error('Cannot open project fixture');const source=await r.text();if(t===epoch)open(source);}catch(e){el('status').textContent=e.message;}
+</script></html>
