@@ -34,11 +34,16 @@
     {
       "id": "T03",
       "scope": "unit",
-      "hostResult": "ARAP 标量求解、逐面方向、稠密修正导出",
-      "next": "已另测平面 MLS/MVC、拉普拉斯、全网格离散重叠与防翻面；连续碰撞和通用笼仍有限",
+      "hostResult": "ARAP 标量求解、逐面方向、稠密修正导出；同层直线形变连续穿插门禁、语义分层、112 组 GEOS 独立对照，凹笼有符号权重与缩步锚点残差。",
+      "next": "更完整的多骨留出姿态修正、薄片应变和语义漏色视觉验收仍需实测；不做通用 3D/曲线连续碰撞的声明。",
       "record": "reports/v1.0.1/host/deform/report.json",
       "rerun": "python -m tools.deform_portfolio --out out/deform",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/skin3d-and-swept-deform-2027-01-01.md",
+        "reports/v1.0.1/host/swept-faces/report.json",
+        "reports/v1.0.1/host/swept-faces/timeline.webp"
+      ]
     },
     {
       "id": "T04",
@@ -171,11 +176,16 @@
     {
       "id": "SK05",
       "scope": "unit",
-      "hostResult": "真实 EGL/GLES3 变换反馈，2/4/8 档各 64 顶点，软件执行；完整影响 CPU 误差降级",
-      "next": "Android GPU 实测、两类顶点表示与端到端接入",
+      "hostResult": "同一真实 1108 顶点双手，两种蒙皮输入 × 2/4/8 档 × 12 姿态 × 两组权重；159552 个软件 GLES3 顶点读回，调色板重排、非单位根、零权拒绝、误差预算 CPU 回退与刚体双四元数符号检验。",
+      "next": "这些门禁可独立复跑；真实移动 GPU/功耗、未见姿态误差不在此主机结论内。",
       "record": "reports/v1.0.1/host/skin-feedback.json",
-      "rerun": "python -m tools.gles_skin_probe --out out/capability/SK05",
-      "verdict": "PARTIAL"
+      "rerun": "EGL_PLATFORM=surfaceless python -m tools.real_skin_feedback --asset out/real-motion/RobotExpressive.glb --out out/skin3d",
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/skin3d-and-swept-deform-2027-01-01.md",
+        "reports/v1.0.1/host/skin3d/report.json",
+        "reports/v1.0.1/host/skin3d/influence-error.webp"
+      ]
     },
     {
       "id": "SK06",
@@ -476,9 +486,14 @@
       "id": "G",
       "scope": "case",
       "hostResult": "六种二维形变同约束对照与安全回退；另有实际体素蒙皮",
-      "next": "未见角色、复杂笼、三维重拓扑真值及修正编辑",
+      "next": "未见角色、三维重拓扑真值及修正编辑；已实测二维凹笼和直线形变跨帧穿插。",
       "record": "reports/v1.0.1/host/deform/report.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/skin3d-and-swept-deform-2027-01-01.md",
+        "reports/v1.0.1/host/swept-faces/report.json",
+        "reports/v1.0.1/host/swept-faces/timeline.webp"
+      ]
     },
     {
       "id": "H",
@@ -658,7 +673,12 @@
     "reports/v1.0.1/host/source-display-lists/pixels.json": "a2432888f6c7dcb202525f30dcb4d6a759827e727383d5dad469cea5cadd7fbc",
     "reports/v1.0.1/host/source-display-lists/slots.webp": "55e2b8fcdb40dc930a4a8611ade101377132a7106e5f7d3ca109f877006786f1",
     "reports/v1.0.1/host/source-display-lists/legacy-input.json": "0b8d1e1e45e61918cda9f976ed0c2f366132f66af5136c9648412a6fa5ec6118",
-    "docs/source-display-lists-2027-01-01.md": "041c1cd4a3f963703bc60121b5f8c2e4e377ec37135d05d162e8a9e25d1d5192"
+    "docs/source-display-lists-2027-01-01.md": "041c1cd4a3f963703bc60121b5f8c2e4e377ec37135d05d162e8a9e25d1d5192",
+    "docs/skin3d-and-swept-deform-2027-01-01.md": "09cb2f0012c37304b49cb11aa631c07a2063b4251cf43caa4f8c5f82ed89b450",
+    "reports/v1.0.1/host/skin3d/report.json": "b76ed3ee116736c25c568a8d589ebdade163f504ff8af6a83352e47e3f88d359",
+    "reports/v1.0.1/host/skin3d/influence-error.webp": "e96aa5d9e5d620f36159d9424c1fb27122d52cb7f8b5de2215103101819ccbca",
+    "reports/v1.0.1/host/swept-faces/report.json": "169ae1b37b6dc5d51fd5eb07a2f091db65352c5607f269ed34318e1c41c71a42",
+    "reports/v1.0.1/host/swept-faces/timeline.webp": "f290633a78e0a90fab98d21d8c9948bce79e31890c6a904a8f62dc4cd61aa580"
   },
   "independent": {
     "devices": [],

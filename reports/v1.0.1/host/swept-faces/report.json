@@ -1,0 +1,290 @@
+{
+  "concaveCage": {
+    "points": 6,
+    "minWeight": -0.04309127371313127,
+    "affineMaxAbs": 1.7763568394002505e-15,
+    "wrongClampedMaxAbs": 0.17363336727796952
+  },
+  "domain": "linear per-vertex planar steps, positive orientation and authored integer layers; checks positive area not isolated tangencies, no 3D or exact arithmetic claim",
+  "cases": [
+    {
+      "case": "crossing-arms",
+      "start": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.16,
+          0.0
+        ],
+        [
+          0.0,
+          0.16
+        ],
+        [
+          4.0,
+          0.0
+        ],
+        [
+          4.16,
+          0.0
+        ],
+        [
+          4.0,
+          0.16
+        ]
+      ],
+      "end": [
+        [
+          11.0,
+          0.0
+        ],
+        [
+          11.16,
+          0.0
+        ],
+        [
+          11.0,
+          0.16
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          3.16,
+          0.0
+        ],
+        [
+          3.0,
+          0.16
+        ]
+      ],
+      "previousEndpointGateWouldAccept": true,
+      "oldEndpointOverlap": [],
+      "equal128FrameIntersections": 4,
+      "firstInterval": {
+        "pair": [
+          0,
+          1
+        ],
+        "layer": 0,
+        "from": 0.32,
+        "to": 0.3333333333333333,
+        "witness": 0.32666666666666666
+      },
+      "independentAreaAtWitness": 0.0032000000000000028,
+      "returnedStep": 0.25,
+      "requestedAnchorResidual": 8.25,
+      "differentLayerStep": 1.0
+    },
+    {
+      "case": "between-128-frames",
+      "start": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.025,
+          0.0
+        ],
+        [
+          0.0,
+          0.025
+        ],
+        [
+          5.013,
+          0.0
+        ],
+        [
+          5.038,
+          0.0
+        ],
+        [
+          5.013,
+          0.025
+        ]
+      ],
+      "end": [
+        [
+          160.0,
+          0.0
+        ],
+        [
+          160.025,
+          0.0
+        ],
+        [
+          160.0,
+          0.025
+        ],
+        [
+          5.013,
+          0.0
+        ],
+        [
+          5.038,
+          0.0
+        ],
+        [
+          5.013,
+          0.025
+        ]
+      ],
+      "previousEndpointGateWouldAccept": true,
+      "oldEndpointOverlap": [],
+      "equal128FrameIntersections": 0,
+      "firstInterval": {
+        "pair": [
+          0,
+          1
+        ],
+        "layer": 0,
+        "from": 0.031174999999999994,
+        "to": 0.03133124999999999,
+        "witness": 0.03125312499999999
+      },
+      "independentAreaAtWitness": 7.812499999999001e-05,
+      "returnedStep": 0.015625,
+      "requestedAnchorResidual": 157.5,
+      "differentLayerStep": 1.0
+    },
+    {
+      "case": "grazes-shared-line",
+      "start": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.16,
+          0.0
+        ],
+        [
+          0.0,
+          0.16
+        ],
+        [
+          4.0,
+          0.16
+        ],
+        [
+          4.16,
+          0.16
+        ],
+        [
+          4.0,
+          0.32
+        ]
+      ],
+      "end": [
+        [
+          11.0,
+          0.0
+        ],
+        [
+          11.16,
+          0.0
+        ],
+        [
+          11.0,
+          0.16
+        ],
+        [
+          3.0,
+          0.16
+        ],
+        [
+          3.16,
+          0.16
+        ],
+        [
+          3.0,
+          0.32
+        ]
+      ],
+      "previousEndpointGateWouldAccept": true,
+      "oldEndpointOverlap": [],
+      "equal128FrameIntersections": 0,
+      "firstInterval": null,
+      "independentAreaAtWitness": null,
+      "returnedStep": 1.0,
+      "requestedAnchorResidual": 0.0,
+      "differentLayerStep": 1.0
+    },
+    {
+      "case": "never-crosses",
+      "start": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.16,
+          0.0
+        ],
+        [
+          0.0,
+          0.16
+        ],
+        [
+          4.0,
+          0.3
+        ],
+        [
+          4.16,
+          0.3
+        ],
+        [
+          4.0,
+          0.45999999999999996
+        ]
+      ],
+      "end": [
+        [
+          11.0,
+          0.0
+        ],
+        [
+          11.16,
+          0.0
+        ],
+        [
+          11.0,
+          0.16
+        ],
+        [
+          3.0,
+          0.3
+        ],
+        [
+          3.16,
+          0.3
+        ],
+        [
+          3.0,
+          0.45999999999999996
+        ]
+      ],
+      "previousEndpointGateWouldAccept": true,
+      "oldEndpointOverlap": [],
+      "equal128FrameIntersections": 0,
+      "firstInterval": null,
+      "independentAreaAtWitness": null,
+      "returnedStep": 1.0,
+      "requestedAnchorResidual": 0.0,
+      "differentLayerStep": 1.0
+    }
+  ],
+  "seed": 5013,
+  "independent": {
+    "engine": "GEOS via Shapely 2.1.2",
+    "randomPairs": 112,
+    "certifiedPositive": 56,
+    "positiveAlsoFoundAt513UniformTimes": 56,
+    "certifiedNegative": 56,
+    "maximumSampledNegativeArea": 0.0
+  }
+}

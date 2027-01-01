@@ -1,0 +1,458 @@
+{
+  "sourceSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "independentLocalPoint": {
+    "gpu": [
+      2.0039217472076416,
+      1.2450981140136719,
+      0.12450981140136719
+    ],
+    "analyticByte": [
+      2.003921568627451,
+      1.2450980392156863,
+      0.12450980392156863
+    ],
+    "fullFloat": [
+      2,
+      1.25,
+      0.125
+    ]
+  },
+  "driver": {
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "vendor": "Mesa",
+    "api": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1"
+  },
+  "coordinateSpace": "inverse(renderRoot) @ world @ inverseBind (shared) or inverse(renderRoot) @ world (per-influence local).",
+  "root": [
+    [
+      1.7,
+      0.17,
+      0.0,
+      2.3
+    ],
+    [
+      0.0,
+      0.55,
+      -0.1,
+      -1.6
+    ],
+    [
+      0.0,
+      0.0,
+      -1.1,
+      0.75
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "frameList": [
+    [
+      "Wave",
+      0
+    ],
+    [
+      "Wave",
+      27
+    ],
+    [
+      "Wave",
+      55
+    ],
+    [
+      "Punch",
+      0
+    ],
+    [
+      "Punch",
+      12
+    ],
+    [
+      "Punch",
+      25
+    ],
+    [
+      "ThumbsUp",
+      0
+    ],
+    [
+      "ThumbsUp",
+      23
+    ],
+    [
+      "ThumbsUp",
+      47
+    ],
+    [
+      "Dance",
+      0
+    ],
+    [
+      "Dance",
+      50
+    ],
+    [
+      "Dance",
+      100
+    ]
+  ],
+  "cases": [
+    {
+      "hand": "L",
+      "weightSource": "authored",
+      "vertices": 554,
+      "faces": 272,
+      "peakInfluences": 4,
+      "variants": [
+        {
+          "k": 2,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.451467937840789e-06,
+            "p95": 9.537034202367067e-07
+          },
+          "representationsDifference": {
+            "max": 9.834766387939453e-07,
+            "p95": 5.057621592641226e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.042231751242494016,
+            "p95": 0.028894626859983324
+          },
+          "permutedPaletteMax": null
+        },
+        {
+          "k": 4,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.4357792679220438e-06,
+            "p95": 7.913702120276866e-07
+          },
+          "representationsDifference": {
+            "max": 9.667397762314067e-07,
+            "p95": 4.995779363525799e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.0008850263782454965,
+            "p95": 0.0003921555757123179
+          },
+          "permutedPaletteMax": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "k": 8,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.4357792679220438e-06,
+            "p95": 7.913702120276866e-07
+          },
+          "representationsDifference": {
+            "max": 9.667397762314067e-07,
+            "p95": 4.995779363525799e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.0008850263782454965,
+            "p95": 0.0003921555757123179
+          },
+          "permutedPaletteMax": null
+        }
+      ],
+      "controls": {
+        "omitRootInverseMax": 4.357324600219727,
+        "doubleInverseBindMax": 2.9955735206604004
+      },
+      "errorBudgetDecisions": [
+        {
+          "toleranceRootUnits": 0.05,
+          "path": "GLES_2"
+        },
+        {
+          "toleranceRootUnits": 0.01,
+          "path": "GLES_4"
+        },
+        {
+          "toleranceRootUnits": 0.001,
+          "path": "GLES_4"
+        },
+        {
+          "toleranceRootUnits": 0.0,
+          "path": "CPU_FULL"
+        }
+      ]
+    },
+    {
+      "hand": "L",
+      "weightSource": "offline-volumetric-heat",
+      "vertices": 554,
+      "faces": 272,
+      "peakInfluences": 12,
+      "variants": [
+        {
+          "k": 2,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.451467937840789e-06,
+            "p95": 9.5367431640625e-07
+          },
+          "representationsDifference": {
+            "max": 9.848303079706966e-07,
+            "p95": 4.971274165654904e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.07991035354294304,
+            "p95": 0.04188900387759651
+          },
+          "permutedPaletteMax": null
+        },
+        {
+          "k": 4,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.451467937840789e-06,
+            "p95": 9.610960205463925e-07
+          },
+          "representationsDifference": {
+            "max": 9.86435452432488e-07,
+            "p95": 4.995779363525799e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.0480372110881363,
+            "p95": 0.02704031445185715
+          },
+          "permutedPaletteMax": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "k": 8,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.4367068388310145e-06,
+            "p95": 9.538780432194471e-07
+          },
+          "representationsDifference": {
+            "max": 9.70407768363657e-07,
+            "p95": 4.995779363525799e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.012117515488973944,
+            "p95": 0.0044692055086282675
+          },
+          "permutedPaletteMax": null
+        }
+      ],
+      "controls": {
+        "omitRootInverseMax": 4.363570690155029,
+        "doubleInverseBindMax": 2.983949661254883
+      },
+      "errorBudgetDecisions": [
+        {
+          "toleranceRootUnits": 0.05,
+          "path": "GLES_4"
+        },
+        {
+          "toleranceRootUnits": 0.01,
+          "path": "CPU_FULL"
+        },
+        {
+          "toleranceRootUnits": 0.001,
+          "path": "CPU_FULL"
+        },
+        {
+          "toleranceRootUnits": 0.0,
+          "path": "CPU_FULL"
+        }
+      ]
+    },
+    {
+      "hand": "R",
+      "weightSource": "authored",
+      "vertices": 554,
+      "faces": 272,
+      "peakInfluences": 4,
+      "variants": [
+        {
+          "k": 2,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.923115860336111e-06,
+            "p95": 9.830249609876773e-07
+          },
+          "representationsDifference": {
+            "max": 1.90827972801344e-06,
+            "p95": 9.5367431640625e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.050017303012123426,
+            "p95": 0.022513624754978746
+          },
+          "permutedPaletteMax": null
+        },
+        {
+          "k": 4,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.923115860336111e-06,
+            "p95": 9.5367431640625e-07
+          },
+          "representationsDifference": {
+            "max": 1.90827972801344e-06,
+            "p95": 9.5367431640625e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.000646363053843528,
+            "p95": 0.0003017500985632058
+          },
+          "permutedPaletteMax": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "k": 8,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.923115860336111e-06,
+            "p95": 9.5367431640625e-07
+          },
+          "representationsDifference": {
+            "max": 1.90827972801344e-06,
+            "p95": 9.5367431640625e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.000646363053843528,
+            "p95": 0.0003017500985632058
+          },
+          "permutedPaletteMax": null
+        }
+      ],
+      "controls": {
+        "omitRootInverseMax": 4.652350425720215,
+        "doubleInverseBindMax": 3.0581374168395996
+      },
+      "errorBudgetDecisions": [
+        {
+          "toleranceRootUnits": 0.05,
+          "path": "GLES_4"
+        },
+        {
+          "toleranceRootUnits": 0.01,
+          "path": "GLES_4"
+        },
+        {
+          "toleranceRootUnits": 0.001,
+          "path": "GLES_4"
+        },
+        {
+          "toleranceRootUnits": 0.0,
+          "path": "CPU_FULL"
+        }
+      ]
+    },
+    {
+      "hand": "R",
+      "weightSource": "offline-volumetric-heat",
+      "vertices": 554,
+      "faces": 272,
+      "peakInfluences": 12,
+      "variants": [
+        {
+          "k": 2,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 1.9669532775878906e-06,
+            "p95": 9.830249609876773e-07
+          },
+          "representationsDifference": {
+            "max": 1.907581463456154e-06,
+            "p95": 5.840038852511498e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.08480130186366132,
+            "p95": 0.0362548004164068
+          },
+          "permutedPaletteMax": null
+        },
+        {
+          "k": 4,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 2.8715585358440876e-06,
+            "p95": 9.830249609876773e-07
+          },
+          "representationsDifference": {
+            "max": 1.0662467957445187e-06,
+            "p95": 5.840038852511498e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.053861152552320955,
+            "p95": 0.022687376218983535
+          },
+          "permutedPaletteMax": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "k": 8,
+          "frames": 12,
+          "feedbackVertices": 13296,
+          "feedbackToPackedCPU": {
+            "max": 2.8715585358440876e-06,
+            "p95": 9.830249609876773e-07
+          },
+          "representationsDifference": {
+            "max": 1.430511474609375e-06,
+            "p95": 5.432285661299829e-07
+          },
+          "packedToFullAuthoringError": {
+            "max": 0.008091947614164253,
+            "p95": 0.004721978893119775
+          },
+          "permutedPaletteMax": null
+        }
+      ],
+      "controls": {
+        "omitRootInverseMax": 4.652349948883057,
+        "doubleInverseBindMax": 2.823505401611328
+      },
+      "errorBudgetDecisions": [
+        {
+          "toleranceRootUnits": 0.05,
+          "path": "GLES_8"
+        },
+        {
+          "toleranceRootUnits": 0.01,
+          "path": "GLES_8"
+        },
+        {
+          "toleranceRootUnits": 0.001,
+          "path": "CPU_FULL"
+        },
+        {
+          "toleranceRootUnits": 0.0,
+          "path": "CPU_FULL"
+        }
+      ]
+    }
+  ],
+  "heatmap": "same left hand; Punch midpoint; teal=0 to orange >=0.04; static visualization of measured transport errors, not the GPU evidence",
+  "boundary": "Native GL transform feedback, software only if driver reports llvmpipe; no physical mobile device claim. Author weights are sparse; diffuse comparison weights generated from the genuine mesh."
+}

@@ -33,8 +33,8 @@ def run(out):
     _,cross=safeguard(split,bad,[3,4,5])
     im.save(out/'methods.png')
     doc={'units':'original authored pixels','inputs':'same rectangular scarf mesh and four exact corner targets for every solver',
-         'rows':rows,'positiveFaceOverlapControl':cross,'limitations':['discrete inter-face overlap; no continuous inter-triangle collision proof',
-         'convex rest cage only; not a general SLIM implementation','orange targets are requested, not claimed achieved if step < 1']}
+         'rows':rows,'positiveFaceOverlapControl':cross,'limitations':['positive-area inter-face overlap checked along linear planar steps; not 3D/curved or exact arithmetic',
+         'this six-way portfolio uses convex rest cage; signed simple concave cages have a separate test; not a general SLIM implementation','orange targets are requested, not claimed achieved if step < 1']}
     (out/'report.json').write_text(json.dumps(doc,indent=2,allow_nan=False)+'\n')
     return doc
 

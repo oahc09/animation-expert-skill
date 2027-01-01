@@ -1,11 +1,12 @@
-"""Independent 2D deformation controls, pointwise fits, and a discrete surface overlap gate.
+"""Independent 2D deformation controls, pointwise fits, plus static and swept overlap gates.
 Coordinates are authored pixels; the contact tolerance is proportional to mesh extent.
-No continuous collision detection or 3D body intersection is implied.
+The swept certificate is for straight per-vertex 2D steps, not curved trajectories or 3D contact.
 """
 import numpy as np
 from scipy.sparse.linalg import spsolve
 from scipy.sparse.csgraph import connected_components
 from tools.planar_binding import oriented
+from tools.swept_faces import layer_ids,swept
 
 
 def points(x,minimum=1):
@@ -95,16 +96,17 @@ def overlap_polygon(a,b):
     return abs(sum(cross(a,b) for a,b in zip(poly,poly[1:]+poly[:1])))/2 if len(poly)>=3 else 0.
 
 
-def surface(mesh,candidate):
+def surface(mesh,candidate,*,face_layers=None):
     v=points(candidate)
     if v.shape!=mesh.points.shape:raise ValueError('incorrect vertex count')
     f=mesh.faces;a=oriented(v,f);ref=oriented(mesh.points,f);tri=v[f].copy();neg=a<0;tri[neg]=tri[neg][:,[0,2,1]]
     low,high=tri.min(1),tri.max(1)
     extent=float(np.ptp(v,axis=0).max());eps=max(1.,extent**2)*1e-12
-    hits=[];max_area=0.
+    layers=layer_ids(len(f),face_layers);hits=[];max_area=0.
     for i in range(len(f)):
         other=np.flatnonzero(np.all(np.minimum(high[i],high[i+1:])-np.maximum(low[i],low[i+1:])>0,axis=1))+i+1
         for j in other:
+            if layers[i]!=layers[j]:continue
             area=overlap_polygon(tri[i],tri[j])
             if area>eps:hits.append([i,int(j)]);max_area=max(max_area,area)
     return {'nonpositiveFaces':int((a/ref<=1e-10).sum()),'overlapPairs':hits,'maxOverlapAreaPx2':float(max_area),'minAreaRatio':float(min(a/ref))}
@@ -122,19 +124,23 @@ def path_min_area_ratio(mesh,candidate):
     return float(min(mins))
 
 
-def safeguard(mesh,proposal,anchors,*,max_halvings=16):
+def safeguard(mesh,proposal,anchors,*,max_halvings=16,face_layers=None):
     proposal=points(proposal);idx=np.asarray(anchors)
     if (proposal.shape!=mesh.points.shape or idx.ndim!=1 or not len(idx) or not np.issubdtype(idx.dtype,np.integer) or idx.min()<0 or idx.max()>=len(proposal)
             or type(max_halvings)!=int or not 0<=max_halvings<=32):raise ValueError('invalid step request')
     def valid(s):return not s['nonpositiveFaces'] and not s['overlapPairs']
-    if not valid(surface(mesh,mesh.points)):raise ValueError('rest layout is already invalid')
-    wanted=surface(mesh,proposal)
+    if not valid(surface(mesh,mesh.points,face_layers=face_layers)):raise ValueError('rest layout is already invalid')
+    wanted=surface(mesh,proposal,face_layers=face_layers);first=None
     for i in range(max_halvings+1):
-        scale=2.**(-i);candidate=mesh.points+(proposal-mesh.points)*scale;st=wanted if i==0 else surface(mesh,candidate)
+        scale=2.**(-i);candidate=mesh.points+(proposal-mesh.points)*scale;st=wanted if i==0 else surface(mesh,candidate,face_layers=face_layers)
         path_min=path_min_area_ratio(mesh,candidate)
         if valid(st) and path_min>1e-10:
+            crossing=swept(mesh,candidate,face_layers)['firstPositiveInterval']
+            if crossing is not None:
+                if first is None:first=dict(**crossing,stepTested=scale)
+                continue
             residual=float(np.linalg.norm(candidate[idx]-proposal[idx],axis=1).max())
             return candidate,{'status':'EXACT' if i==0 else 'PARTIAL_STEP_NOT_EXACT','step':scale,
-                'pathMinAreaRatio':path_min,'anchorResidualPx':residual,'proposal':wanted,'accepted':st}
+                'pathMinAreaRatio':path_min,'anchorResidualPx':residual,'rejectedPath':first,'proposal':wanted,'accepted':st}
     return mesh.points.copy(),{'status':'NO_VALID_TESTED_STEP','step':0.,'anchorResidualPx':float(np.linalg.norm(proposal[idx]-mesh.points[idx],axis=1).max()),
-                               'proposal':wanted,'accepted':surface(mesh,mesh.points)}
+                               'rejectedPath':first,'proposal':wanted,'accepted':surface(mesh,mesh.points,face_layers=face_layers)}
