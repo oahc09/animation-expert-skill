@@ -1,0 +1,394 @@
+{
+  "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "reference": "integer pixel centres in the same orthographic camera; independently evaluated continuous frontmost triangles for scoring only",
+  "sampling": "on four Dance frames: every fourth pixel within fixed grid, conditioned on nonempty legacy ID; not a claim about unsampled pixels",
+  "diagnostics": [
+    {
+      "frame": 2,
+      "eligible": 988,
+      "oldFace": 257,
+      "oldPartOrSilhouette": 46,
+      "newFace": 0,
+      "newPartOrSilhouette": 0,
+      "newDepth": 0
+    },
+    {
+      "frame": 8,
+      "eligible": 1001,
+      "oldFace": 265,
+      "oldPartOrSilhouette": 37,
+      "newFace": 0,
+      "newPartOrSilhouette": 0,
+      "newDepth": 0
+    },
+    {
+      "frame": 18,
+      "eligible": 986,
+      "oldFace": 256,
+      "oldPartOrSilhouette": 47,
+      "newFace": 0,
+      "newPartOrSilhouette": 0,
+      "newDepth": 0
+    },
+    {
+      "frame": 27,
+      "eligible": 882,
+      "oldFace": 219,
+      "oldPartOrSilhouette": 45,
+      "newFace": 0,
+      "newPartOrSilhouette": 0,
+      "newDepth": 0
+    }
+  ],
+  "observers": {
+    "Dance": {
+      "sameSeedXY": [
+        [
+          154.0,
+          91.0
+        ],
+        [
+          154.0,
+          98.0
+        ],
+        [
+          144.0,
+          101.0
+        ],
+        [
+          168.0,
+          99.0
+        ],
+        [
+          241.0,
+          132.0
+        ],
+        [
+          141.0,
+          109.0
+        ],
+        [
+          207.0,
+          91.0
+        ],
+        [
+          144.0,
+          90.0
+        ],
+        [
+          204.0,
+          164.0
+        ],
+        [
+          167.0,
+          154.0
+        ],
+        [
+          211.0,
+          195.0
+        ],
+        [
+          208.0,
+          157.0
+        ],
+        [
+          211.0,
+          207.0
+        ],
+        [
+          163.0,
+          208.0
+        ],
+        [
+          204.0,
+          200.0
+        ],
+        [
+          211.0,
+          201.0
+        ],
+        [
+          208.0,
+          226.0
+        ],
+        [
+          201.0,
+          239.0
+        ],
+        [
+          128.0,
+          192.0
+        ],
+        [
+          206.0,
+          238.0
+        ],
+        [
+          230.0,
+          195.0
+        ],
+        [
+          131.0,
+          241.0
+        ],
+        [
+          204.0,
+          248.0
+        ],
+        [
+          229.0,
+          200.0
+        ]
+      ],
+      "referenceFrameRange": [
+        18,
+        33
+      ],
+      "painter": {
+        "visibleGroundTruth": 484,
+        "knownVisible": 188,
+        "p95VisibleErrorPx": 40.25990778496754,
+        "visibilityFalsePositive": 23,
+        "holdoutEmitted": 30,
+        "unknownEntireOccluder": 120,
+        "occluderPointCount": 120,
+        "heldoutLayers": {
+          "head": {
+            "visible": 112,
+            "knownVisible": 30,
+            "pixelRMSE": 34.598230332290605,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          },
+          "torso": {
+            "visible": 96,
+            "knownVisible": 0,
+            "pixelRMSE": null,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          },
+          "hands": {
+            "visible": 61,
+            "knownVisible": 0,
+            "pixelRMSE": null,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          }
+        }
+      },
+      "depth": {
+        "visibleGroundTruth": 484,
+        "knownVisible": 176,
+        "p95VisibleErrorPx": 4.913081265227795,
+        "visibilityFalsePositive": 25,
+        "holdoutEmitted": 0,
+        "unknownEntireOccluder": 120,
+        "occluderPointCount": 120,
+        "heldoutLayers": {
+          "head": {
+            "visible": 112,
+            "knownVisible": 0,
+            "pixelRMSE": null,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          },
+          "torso": {
+            "visible": 96,
+            "knownVisible": 0,
+            "pixelRMSE": null,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          },
+          "hands": {
+            "visible": 61,
+            "knownVisible": 0,
+            "pixelRMSE": null,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          }
+        }
+      }
+    },
+    "Wave": {
+      "sameSeedXY": [
+        [
+          156.0,
+          90.0
+        ],
+        [
+          156.0,
+          96.0
+        ],
+        [
+          150.0,
+          120.0
+        ],
+        [
+          169.0,
+          97.0
+        ],
+        [
+          136.0,
+          132.0
+        ],
+        [
+          143.0,
+          107.0
+        ],
+        [
+          145.0,
+          100.0
+        ],
+        [
+          146.0,
+          113.0
+        ],
+        [
+          158.0,
+          204.0
+        ],
+        [
+          168.0,
+          154.0
+        ],
+        [
+          210.0,
+          157.0
+        ],
+        [
+          205.0,
+          166.0
+        ],
+        [
+          211.0,
+          205.0
+        ],
+        [
+          204.0,
+          200.0
+        ],
+        [
+          211.0,
+          195.0
+        ],
+        [
+          200.0,
+          159.0
+        ],
+        [
+          122.0,
+          193.0
+        ],
+        [
+          133.0,
+          232.0
+        ],
+        [
+          135.0,
+          239.0
+        ],
+        [
+          127.0,
+          228.0
+        ],
+        [
+          203.0,
+          242.0
+        ],
+        [
+          230.0,
+          196.0
+        ],
+        [
+          116.0,
+          240.0
+        ],
+        [
+          122.0,
+          249.0
+        ]
+      ],
+      "referenceFrameRange": [
+        18,
+        33
+      ],
+      "painter": {
+        "visibleGroundTruth": 512,
+        "knownVisible": 354,
+        "p95VisibleErrorPx": 3.8358488773234964,
+        "visibilityFalsePositive": 5,
+        "holdoutEmitted": 148,
+        "unknownEntireOccluder": 120,
+        "occluderPointCount": 120,
+        "heldoutLayers": {
+          "head": {
+            "visible": 97,
+            "knownVisible": 48,
+            "pixelRMSE": 2.4604423314003534,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": {
+              "rigid": 1.1072263393442765,
+              "residual": 1.032960276018776
+            }
+          },
+          "torso": {
+            "visible": 107,
+            "knownVisible": 68,
+            "pixelRMSE": 0.48458048193329617,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": {
+              "rigid": 0.29421532735386824,
+              "residual": 0.2412755384585593
+            }
+          },
+          "hands": {
+            "visible": 80,
+            "knownVisible": 32,
+            "pixelRMSE": 0.32259118937032016,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          }
+        }
+      },
+      "depth": {
+        "visibleGroundTruth": 512,
+        "knownVisible": 354,
+        "p95VisibleErrorPx": 4.040146647959508,
+        "visibilityFalsePositive": 24,
+        "holdoutEmitted": 174,
+        "unknownEntireOccluder": 120,
+        "occluderPointCount": 120,
+        "heldoutLayers": {
+          "head": {
+            "visible": 97,
+            "knownVisible": 61,
+            "pixelRMSE": 3.270166837279737,
+            "wrongVisibility": 13,
+            "rigidVsArapKnownPointMedian": {
+              "rigid": 3.4563256620781395,
+              "residual": 3.464934923584157
+            }
+          },
+          "torso": {
+            "visible": 107,
+            "knownVisible": 78,
+            "pixelRMSE": 0.8346044494805788,
+            "wrongVisibility": 6,
+            "rigidVsArapKnownPointMedian": {
+              "rigid": 0.5077317994625318,
+              "residual": 0.39692468422940497
+            }
+          },
+          "hands": {
+            "visible": 80,
+            "knownVisible": 16,
+            "pixelRMSE": 0.27495635435224236,
+            "wrongVisibility": 0,
+            "rigidVsArapKnownPointMedian": null
+          }
+        }
+      }
+    }
+  },
+  "limits": "same authored asset, no new independent source; software fixture only. Unknown is not zero error. Painter retained for original historical evidence; corrected depth does not repair tracker ambiguity."
+}

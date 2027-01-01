@@ -42,19 +42,24 @@ def observation_frames(length):
     if length<=18:raise ValueError('not enough genuine frames for the frozen post-occlusion interval')
     return list(range(2,min(length,34)))
 
-def run(asset,out,clip='Wave',truth='raster',profile='local'):
+def run(asset,out,clip='Wave',truth='raster',profile='local',renderer='painter'):
+    if renderer not in ('painter','depth') or (renderer=='depth' and truth!='ray'):raise ValueError('per-pixel depth requires continuous-ray scoring')
     cv2.setNumThreads(1);r=RobotRaster(Path(asset),384,318);frames=observation_frames(len(r.mm[clip]));cam=[43,189,267]
     rng=np.random.default_rng(39);bg=np.repeat(rng.integers(29,97,size=(r.h+16,r.w+40,1),dtype='uint8'),3,axis=2)
-    def frame(f):
+    def frame(f,seed_identity=False):
         # Programmed camera = synthetic evidence, subject motion exclusively source file. Independent visibility ID never fed to tracker.
         dx=int(round(9*np.sin((f-2)*.15)));dy=int(round(3*np.sin((f-2)*.16)));camera=[cam[0],cam[1]+dx,cam[2]+dy]
-        im,ids=r.frame(clip,f,camera=camera);texture=bg[7-dy:7-dy+r.h,18-dx:18-dx+r.w];im[ids<0]=texture[ids<0]
         v,n,z=vertices(r,clip,f,camera)
+        if renderer=='depth' and not seed_identity:
+            from tools.depth_tracking_fixture import render
+            im,ids,_=render(r,v,z,camera)
+        else:im,ids=r.frame(clip,f,camera=camera)
+        texture=bg[7-dy:7-dy+r.h,18-dx:18-dx+r.w];im[ids<0]=texture[ids<0]
         if 13<=f<=17:
             # Deliberate whole-subject occluder as a deterministic negative control.
             im[:,82:303]=(18,26,34);ids[:,82:303]=-1
         return im,ids,v,n,z
-    im,ids,v,n,z=frame(frames[0]);g=gray(im);points=[];parts=[];fs=[];bs=[]
+    im,ids,v,n,z=frame(frames[0],seed_identity=True);g=gray(im);points=[];parts=[];fs=[];bs=[]
     # Geometrically bind first-frame manually picked corners to the visible surface FOR SCORING ONLY.
     # The tracker subsequently receives RGB frames and this single list of xy (no vertex IDs, time, hidden intervals, tags).
     for label,allowed in [('head',[13]),('torso',[7]),('hands',[72,73])]:
@@ -79,6 +84,7 @@ def run(asset,out,clip='Wave',truth='raster',profile='local'):
     else:
         from tools.confirmed_tracks import FeatureRebind,ConfirmedTracks
         backend=FeatureRebind if profile=='feature' else ConfirmedTracks
+    if renderer=='depth':im,_,_,_,_=frame(frames[0]);g=gray(im)
     tr=backend(im,points);first=g;records=[];errs=[];invisibleOut=0;goodVisible=0;visible=0;holdErr=[];camErr=[];camLost=0;seenReentry=0;hold=[];previous={};modelErr=[];witnesses=[]
     # First-frame only background anchors supplied by border ROI, independent of object geometry.
     mask=np.zeros_like(first);mask[:,:52]=255;mask[:,-52:]=255;back=cv2.goodFeaturesToTrack(first,90,.015,8,mask=mask);over=[]
@@ -136,7 +142,7 @@ def run(asset,out,clip='Wave',truth='raster',profile='local'):
     sheet.save(out/'overlay.webp',lossless=True);(out/'tracks.json').write_text(json.dumps(dict(space='screen px and camera-stabilized px; null means unknown',points=records),separators=(',',':'))+'\n')
     concealed=[a for a in records if 13<=a['sourceFrame']<=17]
     median_error,tail_error=error_summary(errs)
-    score=dict(profile=profile,truth=truth,assetSHA256=SHA,clip=clip,frames=len(records),frozenScoringOnly=[18,frames[-1]],countsByLayer={s:parts.count(s) for s in sorted(set(parts))},cameraMedianErrorPx=error_summary(camErr)[0],cameraMaxErrorPx=float(max(camErr)) if camErr else None,cameraMissing=camLost,
+    score=dict(profile=profile,renderer=renderer,seedXY=[list(map(float,p)) for p in points],truth=truth,assetSHA256=SHA,clip=clip,frames=len(records),frozenScoringOnly=[18,frames[-1]],countsByLayer={s:parts.count(s) for s in sorted(set(parts))},cameraMedianErrorPx=error_summary(camErr)[0],cameraMaxErrorPx=float(max(camErr)) if camErr else None,cameraMissing=camLost,
         visibleGroundTruth=visible,knownVisible=goodVisible,coverage=goodVisible/max(1,visible),unknownEntireOccluder=sum(p['xy'] is None for a in concealed for p in a['points']),occluderPointCount=len(parts)*len(concealed),
         visibilityFalsePositive=invisibleOut,confirmedReacquisitions=seenReentry,medianVisibleErrorPx=median_error,p95VisibleErrorPx=tail_error,medianCameraCompensatedHoldPx=error_summary(holdErr)[0],scope='Source rig and triangle IDs for independent scoring and initial anchor stratification only, not predictions. Rigid/morph and skinned mesh + synthetic camera/occluder. Null = unsupported, no hidden joints inferred.')
     tail=[a for a in records if a['sourceFrame']>=18];score['holdoutCoverageDenominator']=len(tail)*len(parts);score['holdoutEmitted']=sum(p['xy'] is not None for a in tail for p in a['points'])
@@ -147,4 +153,4 @@ def run(asset,out,clip='Wave',truth='raster',profile='local'):
         score['heldoutLayers'][part]=dict(visible=sum(r['visible'] for r in entries),knownVisible=len(val),pixelRMSE=float(np.sqrt(np.mean(np.square(val)))) if val else None,wrongVisibility=sum(r['emitted'] and not r['visible'] for r in entries),rigidVsArapKnownPointMedian={k:float(np.median([x[k] for x in me])) for k in ['rigid','residual']} if me else None)
     (out/'report.json').write_text(json.dumps(score,indent=2)+'\n');return score
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');p.add_argument('--profile',choices=['local','feature','confirmed','bank'],default='local');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth,a.profile))
+    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');p.add_argument('--profile',choices=['local','feature','confirmed','bank'],default='local');p.add_argument('--renderer',choices=['painter','depth'],default='painter');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth,a.profile,a.renderer))
