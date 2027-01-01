@@ -92,7 +92,7 @@ def comet(size,index):
     return fg,(round(x),round(y))
 
 
-def lamb(im,f):
+def lamb(im,f,after_scarf=None):
     w,h=im.size
     d=ImageDraw.Draw(im,'RGBA')
     px=w*.485
@@ -134,6 +134,7 @@ def lamb(im,f):
     spot((x,y+.015*k),.363,.114,dark)
     spot((x,y-.014*k),.377,.10,scarf)
     spot(knot,.087,.076,scarf)
+    if after_scarf is not None:after_scarf(im,k,knot)
     for side in 'LR':
         a,b=xy('ear'+side),xy('tip'+side)
         capsule(a,b,.112,ink)

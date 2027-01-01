@@ -205,11 +205,11 @@
     {
       "id": "SK13",
       "scope": "unit",
-      "hostResult": "原生 3 级共享动作/共享时间/独立时间；100 次拆装，子路径/透明度/深度与预算",
-      "next": "实际小羊独立子配饰的渲染与时间证据",
-      "record": null,
-      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^child_armature$'",
-      "verdict": "PARTIAL"
+      "hostResult": "原生 3 级共享动作/共享时间/独立时间；100 次拆装，子路径/透明度/深度与预算；原生父时间冻结、真实围巾星/月挂件 130 帧，100 次时钟更替，8 组实绘去挂件对照",
+      "next": "可交独立复核；不代表整包端侧或人类视觉签收。",
+      "record": "reports/v1.0.1/host/child-clocks/report.json",
+      "rerun": "ctest --test-dir out/cpu -R child_armature && python -m tools.child_case --out out/child-clocks",
+      "verdict": "READY_FOR_REVIEW"
     },
     {
       "id": "SK14",
@@ -505,7 +505,9 @@
     "reports/v1.0.1/host/real-skin/report.json": "ade724be460f09c6b2090f6f3ad1c25dba06e2fff73ea346ff3091058d7371a1",
     "reports/v1.0.1/host/mesh-rig/report.json": "c3916b84c90b6de02a5ee365f1c6d45cfdca1ee14b3efa674218a1917bd6fc72",
     "reports/v1.0.1/host/mesh-rig/rig-candidates.json": "4d3b88d32306d2f0176cb0c675a5f8e965394b0bc38a407146849a327db3bef5",
-    "reports/v1.0.1/host/mesh-rig/overlay.webp": "9193644c6e8d09c922db12897768183cc266aab9bf9085f9f188ba9a7fd1ee6f"
+    "reports/v1.0.1/host/mesh-rig/overlay.webp": "9193644c6e8d09c922db12897768183cc266aab9bf9085f9f188ba9a7fd1ee6f",
+    "reports/v1.0.1/host/child-clocks/report.json": "39b771d856deea71e6c3aea31b1ab7c6d5228cd89c9f6716ce94d597962452ea",
+    "reports/v1.0.1/host/child-clocks/pendants.webp": "5a5c51672f62a4e4fbf236e234b36a85980f1d95e5adf6ea459a68eab125cc25"
   },
   "independent": {
     "devices": [],

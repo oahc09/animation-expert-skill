@@ -1,0 +1,138 @@
+{
+  "cycle": "child clock cycle: star/scarf/lamb/star",
+  "pendantTicks": 130,
+  "rejectedOld": 100,
+  "remainingOwners": 0,
+  "rootTicks": 130,
+  "scarfTicks": 130,
+  "samples": [
+    {
+      "tick": 4,
+      "active": "star",
+      "hostUs": 66668,
+      "childUs": 66668,
+      "visiblePixelCount": 1431,
+      "bbox": [
+        444,
+        654,
+        500,
+        735
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "b0ff634a9182ca43a5495c83b1fd51b671dfc594f19c4b9329240aad3e652601"
+    },
+    {
+      "tick": 10,
+      "active": "star",
+      "hostUs": 66668,
+      "childUs": 166670,
+      "visiblePixelCount": 1397,
+      "bbox": [
+        445,
+        649,
+        513,
+        702
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "c934f31b48e0709ed7bc59d7364a0f70080deb34ec75697a3bc47d53f8c7a5c8"
+    },
+    {
+      "tick": 17,
+      "active": "star",
+      "hostUs": 66668,
+      "childUs": 283339,
+      "visiblePixelCount": 1435,
+      "bbox": [
+        444,
+        654,
+        500,
+        735
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "abd4b37228e87c351bf7cb138805a7a1fc0a79b95c3a1742c1a2868ba651a3d6"
+    },
+    {
+      "tick": 21,
+      "active": "moon",
+      "hostUs": 66668,
+      "childUs": 16667,
+      "visiblePixelCount": 1521,
+      "bbox": [
+        423,
+        655,
+        484,
+        750
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "3a5179707fb3cc8b73445a89a108b04adaee9dded8369f1d4a03612e6d21d2a7"
+    },
+    {
+      "tick": 22,
+      "active": "star",
+      "hostUs": 66668,
+      "childUs": 350007,
+      "visiblePixelCount": 1448,
+      "bbox": [
+        418,
+        655,
+        473,
+        745
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "3c8dc7a6e8112121328d50a87709f1163e13bd397c27a0f2b90327e7c2e6fc91"
+    },
+    {
+      "tick": 67,
+      "active": "moon",
+      "hostUs": 66668,
+      "childUs": 400008,
+      "visiblePixelCount": 1434,
+      "bbox": [
+        394,
+        654,
+        454,
+        742
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "05598daee18b257cfe8d8826417446e5a5b960aa1c087d9e89d5a773f3e6535b"
+    },
+    {
+      "tick": 120,
+      "active": "star",
+      "hostUs": 66668,
+      "childUs": 1166690,
+      "visiblePixelCount": 1410,
+      "bbox": [
+        383,
+        653,
+        447,
+        713
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "6427d8d6c74f5948240c58fd163d754ea60508856d67cf21636fde86d949f86a"
+    },
+    {
+      "tick": 130,
+      "active": "star",
+      "hostUs": 66668,
+      "childUs": 1333360,
+      "visiblePixelCount": 1471,
+      "bbox": [
+        393,
+        654,
+        448,
+        736
+      ],
+      "unchangedParentHash": "038c846add8555361e9c6b41c626e1039e5be7f3107621204d41a47daf5595e2",
+      "visibleHash": "578001bba7a02191bdd7b71a83e96395d30b19425c99abeb9c4f608d5e93c84f"
+    }
+  ],
+  "hostHoldUs": 66668,
+  "opacity": [
+    0.5,
+    0.4,
+    0.8
+  ],
+  "effective": 0.16,
+  "scope": "C++ owner tick and draw-slot path, rendered over native lamb CPU pose; host backdrop is a fixed control, inherited opacity tested on pendant slot."
+}

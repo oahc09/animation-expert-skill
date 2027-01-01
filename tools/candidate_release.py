@@ -97,7 +97,12 @@ def check(path):
         rows=v['completed'];return v['sampleStepsMs']==[1,7,16,50,120] and len(rows)==len(set(rows))==12 and rows.index('frameReady/end/112000/1')<rows.index('show/start/112000/1') and v['rollback']['terminal']=='cancel' and list(v['durationUs'].values())==['300000','100000','150000','60000','75000'] and v['occupiedWriterConflictRejected'] is True
     def window_handoff(v):
         return v['runs']==len(v['events'])==72 and v['maxHandoffPx']<=.5 and v['maxPaintRectErrorPx']<=.5 and v['compositorProxyContentChangedPixels']==[0,0] and v['staleLayout']==dict(newOwner='proxy',oldCallbackAccepted=False,newCallbackAccepted=True) and not v['pageErrors']
-    for rel,fn in [('reports/v1.0.1/host/window-handoff/report.json',window_handoff),('reports/v1.0.1/host/timeline-graph/report.json',time_graph),('reports/v1.0.1/host/continuity/report.json',continuity),('reports/v1.0.1/host/gaze-gait/report.json',gaze_gait),('reports/v1.0.1/host/full-transition/report.json',pose_cut),('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
+    def child_clock(v):
+        return (v['rootTicks']==v['scarfTicks']==v['pendantTicks']==130 and v['rejectedOld']==100 and v['remainingOwners']==0
+                and abs(v['effective']-.16)<1e-12 and 'star/scarf/lamb/star' in v['cycle'] and len(v['samples'])==8
+                and {r['hostUs'] for r in v['samples']}=={66668} and len({r['visibleHash'] for r in v['samples']})==8
+                and len({r['unchangedParentHash'] for r in v['samples']})==1 and min(r['visiblePixelCount'] for r in v['samples'])>10)
+    for rel,fn in [('reports/v1.0.1/host/child-clocks/report.json',child_clock),('reports/v1.0.1/host/window-handoff/report.json',window_handoff),('reports/v1.0.1/host/timeline-graph/report.json',time_graph),('reports/v1.0.1/host/continuity/report.json',continuity),('reports/v1.0.1/host/gaze-gait/report.json',gaze_gait),('reports/v1.0.1/host/full-transition/report.json',pose_cut),('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
         if rel not in doc['artifacts']:faults.append('required control missing '+rel);continue
         p=root/rel
         if not p.is_file():continue
