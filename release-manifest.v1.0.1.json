@@ -366,11 +366,18 @@
     {
       "id": "T20",
       "scope": "unit",
-      "hostResult": "两种体型，足部双骨约束、骨盆高度、伸手不可达残差与受限主动躯干俯仰恢复",
-      "next": "完整全身求解、3D 多刚体摔倒与姿态重映射",
+      "hostResult": "两种体型，足部双骨约束、骨盆高度、伸手不可达残差与受限主动躯干俯仰恢复；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。",
+      "next": "生产动作库上的姿态匹配与非比例重定向、受限窗口运动扭曲、软组织实验和物理移动端呈现；动画过渡不等于主动肌肉站立。",
       "record": "reports/v1.0.1/host/character-camera/report.json",
       "rerun": "python -m tools.camera_character --out out/capability/T20",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/articulated-contact/ablation.json",
+        "reports/v1.0.1/host/articulated-contact/report.json",
+        "reports/v1.0.1/host/articulated-contact/solver.csv",
+        "reports/v1.0.1/host/articulated-contact/surfaces.webp",
+        "docs/articulated-contact-2027-01-01.md"
+      ]
     },
     {
       "id": "T21",
@@ -486,10 +493,17 @@
     {
       "id": "L",
       "scope": "case",
-      "hostResult": "双角色支撑、可达性、安全框、摄像机碰撞和硬切清历史",
-      "next": "完整多刚体双向恢复、源姿态与物理移动端呈现",
+      "hostResult": "双角色支撑、可达性、安全框、摄像机碰撞和硬切清历史；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。",
+      "next": "生产动作库上的姿态匹配与非比例重定向、受限窗口运动扭曲、软组织实验和物理移动端呈现；动画过渡不等于主动肌肉站立。",
       "record": "reports/v1.0.1/host/character-camera/report.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/articulated-contact/ablation.json",
+        "reports/v1.0.1/host/articulated-contact/report.json",
+        "reports/v1.0.1/host/articulated-contact/solver.csv",
+        "reports/v1.0.1/host/articulated-contact/surfaces.webp",
+        "docs/articulated-contact-2027-01-01.md"
+      ]
     }
   ],
   "artifacts": {
@@ -596,7 +610,12 @@
     "docs/rig-workbench-2027-01-01.md": "6e8125b2bf6da3785ab449683a0102db300ddaa4c4737f2ae8278d702f455adc",
     "reports/v1.0.1/host/rig-workbench/report.json": "07ee10bcf27507324ae4d9ad36fd02e05ce7b853ff74994f32ccaac74a9b5328",
     "reports/v1.0.1/host/rig-workbench/workspaces.webp": "449d7fc0a5aa02b4ffa77f22c82b6041012a5cbeffca4a233886d2ef62fa6219",
-    "fixtures/lab/lamb-rig.json": "2d3e3f3d968480bcacc9dd2202949eeccf9f53b4def95bbc1c56b0a3751405f4"
+    "fixtures/lab/lamb-rig.json": "2d3e3f3d968480bcacc9dd2202949eeccf9f53b4def95bbc1c56b0a3751405f4",
+    "reports/v1.0.1/host/articulated-contact/ablation.json": "441783039da87c564a7962d4d829360bf210ee2d2aa29bfe00a0e847d5d7cece",
+    "reports/v1.0.1/host/articulated-contact/report.json": "858c7ca65f76e724a448bde8ba21acf3dbb1be38470648caec725bc022a2c745",
+    "reports/v1.0.1/host/articulated-contact/solver.csv": "92b505e2923fc2a91be2cbec2c14d708e6357028f6d1629df3629244cf40fb25",
+    "reports/v1.0.1/host/articulated-contact/surfaces.webp": "db6abed5766e5ec8ed264debf57bd4469820c55ca00124fcc6132c928ef2a145",
+    "docs/articulated-contact-2027-01-01.md": "c5c95c3363363d62b04906340f9ff30dc3b9851fa70f2d46293511ac9dae8d34"
   },
   "independent": {
     "devices": [],

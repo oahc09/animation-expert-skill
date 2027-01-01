@@ -1,0 +1,246 @@
+{
+  "mujoco": "3.3.7",
+  "footPolicy": "support",
+  "contactTimeSeconds": 0.009,
+  "renderer": [
+    "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "llvmpipe (LLVM 19.1.7, 256 bits)"
+  ],
+  "meshSilhouettes": [
+    {
+      "build": "A",
+      "take": "Reach",
+      "pixels": 1486,
+      "bounds": [
+        96,
+        36,
+        143,
+        122
+      ]
+    },
+    {
+      "build": "A",
+      "take": "Physics 0",
+      "pixels": 1485,
+      "bounds": [
+        90,
+        35,
+        119,
+        122
+      ]
+    },
+    {
+      "build": "A",
+      "take": "Physics 120",
+      "pixels": 1071,
+      "bounds": [
+        104,
+        78,
+        155,
+        122
+      ]
+    },
+    {
+      "build": "A",
+      "take": "Physics 250",
+      "pixels": 1119,
+      "bounds": [
+        115,
+        109,
+        162,
+        158
+      ]
+    },
+    {
+      "build": "A",
+      "take": "Physics 479",
+      "pixels": 1084,
+      "bounds": [
+        114,
+        108,
+        158,
+        159
+      ]
+    },
+    {
+      "build": "A",
+      "take": "Return 30",
+      "pixels": 701,
+      "bounds": [
+        120,
+        111,
+        157,
+        141
+      ]
+    },
+    {
+      "build": "A",
+      "take": "Return 80",
+      "pixels": 1712,
+      "bounds": [
+        118,
+        56,
+        155,
+        132
+      ]
+    },
+    {
+      "build": "A",
+      "take": "Return 120",
+      "pixels": 2244,
+      "bounds": [
+        120,
+        34,
+        155,
+        140
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Reach",
+      "pixels": 1823,
+      "bounds": [
+        92,
+        31,
+        144,
+        126
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Physics 0",
+      "pixels": 1808,
+      "bounds": [
+        84,
+        30,
+        118,
+        126
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Physics 120",
+      "pixels": 1446,
+      "bounds": [
+        98,
+        71,
+        152,
+        126
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Physics 250",
+      "pixels": 1651,
+      "bounds": [
+        111,
+        109,
+        171,
+        156
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Physics 479",
+      "pixels": 1709,
+      "bounds": [
+        111,
+        109,
+        177,
+        157
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Return 30",
+      "pixels": 1377,
+      "bounds": [
+        114,
+        102,
+        176,
+        144
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Return 80",
+      "pixels": 2092,
+      "bounds": [
+        133,
+        52,
+        171,
+        138
+      ]
+    },
+    {
+      "build": "B",
+      "take": "Return 120",
+      "pixels": 2700,
+      "bounds": [
+        134,
+        28,
+        173,
+        143
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "build": "A",
+      "scale": 0.87,
+      "bodies": 13,
+      "hinges": 17,
+      "ikFrames": 61,
+      "footResidualMetres": 2.8017452561162066e-06,
+      "maxUnreachableHandResidualMetres": 0.05488438844017739,
+      "startHeightMetres": 0.7065789080279473,
+      "minHeightMetres": 0.0782653910862343,
+      "contactSteps": 456,
+      "maxContactPenetrationMetres": 0.008607140386228056,
+      "worstContact": {
+        "step": 149,
+        "bodies": [
+          "world",
+          "foreR"
+        ],
+        "distance": -0.008607140386228056
+      },
+      "saturationRatio": 0.04779411764705882,
+      "firstTransitionPoseError": 0.0,
+      "recoveryStartError": 0.0,
+      "recoveryTargetRootError": 0.0,
+      "replay40StepMaxAbs": 0.0,
+      "physicsMaxJointStepMetres": 0.016639822078559675,
+      "recoveryMaxJointStepMetres": 0.014211452360344289
+    },
+    {
+      "build": "B",
+      "scale": 1.13,
+      "bodies": 13,
+      "hinges": 17,
+      "ikFrames": 61,
+      "footResidualMetres": 4.3366152482715e-06,
+      "maxUnreachableHandResidualMetres": 0.06849394046105987,
+      "startHeightMetres": 0.9177407812164123,
+      "minHeightMetres": 0.24666726405822867,
+      "contactSteps": 465,
+      "maxContactPenetrationMetres": 0.007199395645100082,
+      "worstContact": {
+        "step": 170,
+        "bodies": [
+          "world",
+          "pelvis"
+        ],
+        "distance": -0.007199395645100082
+      },
+      "saturationRatio": 0.23051470588235295,
+      "firstTransitionPoseError": 0.0,
+      "recoveryStartError": 0.0,
+      "recoveryTargetRootError": 1.1102230246251565e-16,
+      "replay40StepMaxAbs": 0.0,
+      "physicsMaxJointStepMetres": 0.01915256743719968,
+      "recoveryMaxJointStepMetres": 0.019644270470461328
+    }
+  ],
+  "limits": "Original CPU articulated models. Return is an explicitly animated pose bridge, not a demonstration of muscle-actuated standing. No mobile GPU or physical-device evidence."
+}

@@ -1,0 +1,2 @@
+# Optional engine for the original T20/L host contact-and-replay fixture (no third-party characters).
+mujoco==3.3.7

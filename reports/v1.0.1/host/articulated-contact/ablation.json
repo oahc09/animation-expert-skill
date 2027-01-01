@@ -1,0 +1,254 @@
+[
+  {
+    "mujoco": "3.3.7",
+    "footPolicy": "point",
+    "contactTimeSeconds": 0.009,
+    "rows": [
+      {
+        "build": "A",
+        "scale": 0.87,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 4.837193872671842e-05,
+        "maxUnreachableHandResidualMetres": 0.0605970105497402,
+        "startHeightMetres": 0.7079748432603512,
+        "minHeightMetres": 0.07826152661591414,
+        "contactSteps": 420,
+        "maxContactPenetrationMetres": 0.005882198357582202,
+        "worstContact": {
+          "step": 0,
+          "bodies": [
+            "world",
+            "footR"
+          ],
+          "distance": -0.005882198357582202
+        },
+        "saturationRatio": 0.007965686274509803,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 0.0,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.017813909510119415,
+        "recoveryMaxJointStepMetres": 0.014998485773637642
+      },
+      {
+        "build": "B",
+        "scale": 1.13,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 0.00022606390072281934,
+        "maxUnreachableHandResidualMetres": 0.18829864182629838,
+        "startHeightMetres": 0.7775471394147684,
+        "minHeightMetres": 0.1012391363126342,
+        "contactSteps": 399,
+        "maxContactPenetrationMetres": 0.0760738048445951,
+        "worstContact": {
+          "step": 0,
+          "bodies": [
+            "world",
+            "footL"
+          ],
+          "distance": -0.0760738048445951
+        },
+        "saturationRatio": 0.22009803921568627,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 0.0,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.017031910375865003,
+        "recoveryMaxJointStepMetres": 0.02307987743604676
+      }
+    ]
+  },
+  {
+    "mujoco": "3.3.7",
+    "footPolicy": "point",
+    "contactTimeSeconds": 0.02,
+    "rows": [
+      {
+        "build": "A",
+        "scale": 0.87,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 4.837193872671842e-05,
+        "maxUnreachableHandResidualMetres": 0.0605970105497402,
+        "startHeightMetres": 0.7079748432603512,
+        "minHeightMetres": 0.07540487517365943,
+        "contactSteps": 449,
+        "maxContactPenetrationMetres": 0.01637023421209302,
+        "worstContact": {
+          "step": 157,
+          "bodies": [
+            "world",
+            "pelvis"
+          ],
+          "distance": -0.01637023421209302
+        },
+        "saturationRatio": 0.015073529411764706,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 0.0,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.018095381310882105,
+        "recoveryMaxJointStepMetres": 0.015024871454050693
+      },
+      {
+        "build": "B",
+        "scale": 1.13,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 0.00022606390072281934,
+        "maxUnreachableHandResidualMetres": 0.18829864182629838,
+        "startHeightMetres": 0.7775471394147684,
+        "minHeightMetres": 0.10004346053203882,
+        "contactSteps": 469,
+        "maxContactPenetrationMetres": 0.08998036686326975,
+        "worstContact": {
+          "step": 0,
+          "bodies": [
+            "world",
+            "footL"
+          ],
+          "distance": -0.08998036686326975
+        },
+        "saturationRatio": 0.12659313725490196,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 0.0,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.016802903910257697,
+        "recoveryMaxJointStepMetres": 0.02028957513907313
+      }
+    ]
+  },
+  {
+    "mujoco": "3.3.7",
+    "footPolicy": "support",
+    "contactTimeSeconds": 0.02,
+    "rows": [
+      {
+        "build": "A",
+        "scale": 0.87,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 2.8017452561162066e-06,
+        "maxUnreachableHandResidualMetres": 0.05488438844017739,
+        "startHeightMetres": 0.7065789080279473,
+        "minHeightMetres": 0.07807204179617504,
+        "contactSteps": 469,
+        "maxContactPenetrationMetres": 0.015495619016582168,
+        "worstContact": {
+          "step": 155,
+          "bodies": [
+            "world",
+            "pelvis"
+          ],
+          "distance": -0.015495619016582168
+        },
+        "saturationRatio": 0.04252450980392157,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 1.1102230246251565e-16,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.01661293716238043,
+        "recoveryMaxJointStepMetres": 0.014231399501129874
+      },
+      {
+        "build": "B",
+        "scale": 1.13,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 4.3366152482715e-06,
+        "maxUnreachableHandResidualMetres": 0.06849394046105987,
+        "startHeightMetres": 0.9177407812164123,
+        "minHeightMetres": 0.23472549241181623,
+        "contactSteps": 473,
+        "maxContactPenetrationMetres": 0.020261749204176005,
+        "worstContact": {
+          "step": 173,
+          "bodies": [
+            "world",
+            "pelvis"
+          ],
+          "distance": -0.020261749204176005
+        },
+        "saturationRatio": 0.2355392156862745,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 0.0,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.019259980541622614,
+        "recoveryMaxJointStepMetres": 0.019651921850056504
+      }
+    ]
+  },
+  {
+    "mujoco": "3.3.7",
+    "footPolicy": "support",
+    "contactTimeSeconds": 0.009,
+    "rows": [
+      {
+        "build": "A",
+        "scale": 0.87,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 2.8017452561162066e-06,
+        "maxUnreachableHandResidualMetres": 0.05488438844017739,
+        "startHeightMetres": 0.7065789080279473,
+        "minHeightMetres": 0.0782653910862343,
+        "contactSteps": 456,
+        "maxContactPenetrationMetres": 0.008607140386228056,
+        "worstContact": {
+          "step": 149,
+          "bodies": [
+            "world",
+            "foreR"
+          ],
+          "distance": -0.008607140386228056
+        },
+        "saturationRatio": 0.04779411764705882,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 0.0,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.016639822078559675,
+        "recoveryMaxJointStepMetres": 0.014211452360344289
+      },
+      {
+        "build": "B",
+        "scale": 1.13,
+        "bodies": 13,
+        "hinges": 17,
+        "ikFrames": 61,
+        "footResidualMetres": 4.3366152482715e-06,
+        "maxUnreachableHandResidualMetres": 0.06849394046105987,
+        "startHeightMetres": 0.9177407812164123,
+        "minHeightMetres": 0.24666726405822867,
+        "contactSteps": 465,
+        "maxContactPenetrationMetres": 0.007199395645100082,
+        "worstContact": {
+          "step": 170,
+          "bodies": [
+            "world",
+            "pelvis"
+          ],
+          "distance": -0.007199395645100082
+        },
+        "saturationRatio": 0.23051470588235295,
+        "firstTransitionPoseError": 0.0,
+        "recoveryStartError": 0.0,
+        "recoveryTargetRootError": 1.1102230246251565e-16,
+        "replay40StepMaxAbs": 0.0,
+        "physicsMaxJointStepMetres": 0.01915256743719968,
+        "recoveryMaxJointStepMetres": 0.019644270470461328
+      }
+    ]
+  }
+]

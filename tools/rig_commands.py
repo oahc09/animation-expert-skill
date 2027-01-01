@@ -2,9 +2,10 @@
 from pathlib import Path
 
 BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette','fit-mesh-rig')
-COMMANDS=('vector-ops','import-check','inspect-slot',*BINDING)
+COMMANDS=('character-contact','vector-ops','import-check','inspect-slot',*BINDING)
 
 def register(commands):
+    char=commands.add_parser('character-contact',help='run the optional 3D host character + contact fixture');char.add_argument('--out',type=Path,required=True);char.add_argument('--render',action='store_true')
     imp=commands.add_parser('import-check',help='validate a setup-pose JSON against its named profile')
     imp.add_argument('--profiles',default='spine42,dragonbones')
     imp.add_argument('--input',type=Path,help='one JSON file (use one profile)')
@@ -41,6 +42,9 @@ def register(commands):
 
 def run(args,cli):
     try:
+        if args.command=='character-contact':
+            from tools.articulated_body_case import run as contact
+            contact(args.out,render=args.render);return 0
         if args.command=='vector-ops':
             import json
             from tools.vector_shapes import boolean,match,repeat,filled
