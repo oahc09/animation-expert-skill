@@ -43,6 +43,8 @@ def build(out):
 - python -m tools.rig_control_layout calibrated.json fixtures/rig/quaternius-family-control-layout.json --family "Quaternius Ultimate Animals" --out editable.gltf
 - python -m tools.track_parameter_audit freeze train.json validation.json --out frozen.json
 - python -m tools.track_parameter_audit score frozen.json future.json --out independent.json
+- python -m tools.paired_energy measured-protocol.json --out new-device-analysis.json
+- python -m tools.shape_donor_bank propose surface.json initial-rig.json donors.json --family Studio --pins authorized-world-pins.json --out new-corrected.json
 - python -m tools.endpoint_video_tracks authorized-frame-manifest.json --out new-tracks.json
 - python -m tools.observation_guide named-observed-points.json --out new-editable-guide
 - python -m tools.advisor atlas-region fixtures/wardrobe/atlas/pages.json --bank outfit --name hood --out out/hood.png
@@ -77,6 +79,7 @@ def build(out):
     files += ['tools/db_atlas.py','fixtures/wardrobe/atlas/pages.json',*['fixtures/wardrobe/atlas/'+v+'.png' for v in ('day-a','day-b','shared','local')]]
     files += ['tools/pose_correctives.py','fixtures/binding/ribbon-table.json','fixtures/binding/ribbon-pose.json','tools/quad_template.py','tools/quad_landmarks.py','tools/quad_sections.py','tools/compound_hoof.py','tools/human_junctions.py','tools/human_horizontal_pose.py','tools/garment_transfer.py','fixtures/binding/open-sleeve.json','fixtures/mesh-rig/four-foot.json']
     files += ['tools/calibrated_sections.py','tools/rig_control_layout.py','tools/shape_donor_bank.py','fixtures/rig/quaternius-shape-donors.json','fixtures/rig/quaternius-deer-corrections.json','fixtures/rig/quaternius-family-control-layout.json','tools/endpoint_video_tracks.py','tools/track_parameter_audit.py','tools/observation_guide.py','tools/confirmed_tracks.py','tools/visible_tracks.py']
+    files += ['tools/paired_energy.py','fixtures/device/paired-energy-protocol.template.json','docs/physical-evidence-entry-2027-01-01.md']
     files += ['tools/capability_advisor.py','sources/v101-study-index.json']
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge/v101').glob('*.json'))
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge').glob('*/README.md'))

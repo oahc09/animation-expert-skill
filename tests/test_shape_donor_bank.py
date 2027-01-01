@@ -17,3 +17,13 @@ class ShapeBankTests(unittest.TestCase):
         self.assertEqual(choose(b,s,[d],'studio')['donorRanking'][0]['label'],'one')
     def test_side_with_no_contact_is_never_created_by_matching(self):
         t=np.concatenate(fixture()[1:]);r=predict(t);self.assertEqual(choose(t,r,[{}],'studio')['decision'],'REVIEW')
+    def test_cli_corrections_only_move_the_locked_world_point(self):
+        import subprocess,sys,tempfile
+        t=np.concatenate(fixture());r=predict(t);q={n['id']:n['world'] for n in r['nodes']};d=record(t,r,q,'studio','d');u=t.copy();u[:,:,2]*=1.25;s=predict(u)
+        with tempfile.TemporaryDirectory() as tmp:
+            f=Path(tmp);files={'mesh':u.tolist(),'rig':s,'donors':[d],'pins':{'pelvis':(np.asarray(q['pelvis'])+[.1,.3,.5]).tolist()}}
+            for k,v in files.items():(f/k).write_text(json.dumps(v))
+            subprocess.run([sys.executable,'-m','tools.shape_donor_bank','propose',str(f/'mesh'),str(f/'rig'),str(f/'donors'),'--family','studio','--pins',str(f/'pins'),'--out',str(f/'result')],check=True)
+            actual=json.loads((f/'result').read_bytes());old=choose(u,s,[d],'studio')
+            for a,b in zip(actual['nodes'],old['nodes']):
+                self.assertEqual(a['world'],files['pins']['pelvis'] if a['id']=='pelvis' else b['world']);self.assertEqual(a['locked'],a['id']=='pelvis')

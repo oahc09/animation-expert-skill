@@ -6,7 +6,7 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。 CesiumMan/RiggedFigure（同类骨架）从固定比例7/14与10/14，改进至开发集各14/14和13/13边；两者缺肢共4/4拒绝；未用作该次调参的pixiv有衣物样本拒绝，没计通过。 同一带衣物 pixiv 角色上另行开发明确 T 姿势几何模式：冻结预测后按 VRMC_vrm 对照，14/14 关节、13/13 空间边，最差 2.94%；两种缺肢与两个错误姿势均拒绝。仅单角色、非独立盲测。 已授权同一来源家族11网格：按面积加权的几何描述选取非自身供体，逐资产留出154/154点、99/99真实空间边；整类留出140/154点、82/99边。22份glTF以真实Three解析，88次独立控制器位移无串动。回溯交叉验证，非跨作者盲测。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。 CesiumMan/RiggedFigure（同类骨架）从固定比例7/14与10/14，改进至开发集各14/14和13/13边；两者缺肢共4/4拒绝；未用作该次调参的pixiv有衣物样本拒绝，没计通过。 同一带衣物 pixiv 角色上另行开发明确 T 姿势几何模式：冻结预测后按 VRMC_vrm 对照，14/14 关节、13/13 空间边，最差 2.94%；两种缺肢与两个错误姿势均拒绝。仅单角色、非独立盲测。 已授权同一来源家族11网格：按面积加权的几何描述选取非自身供体，逐资产留出154/154点、99/99真实空间边；整类留出140/154点、82/99边。22份glTF以真实Three解析，88次独立控制器位移无串动。回溯交叉验证，非跨作者盲测。；已接通实际安装包的目标世界锁点。只用异类供体分歧提示46处却只命中14个错点中的4个，精确人工模拟纠正后仍86/99边，故未发布该自动提示。",
       "next": "不以同类资产满分代替跨类或盲测：整类留出空间边F1为82/99，低于0.90；原8个上的固定鹿/跨类供体为58/72与57/72，通用可编辑范围仍需复核。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
@@ -42,7 +42,9 @@
         "reports/v1.0.1/host/human-junctions/tpose-overlay.webp",
         "docs/shape-donor-cross-validation-2027-01-01.md",
         "reports/v1.0.1/host/shape-donor/folds.json",
-        "fixtures/rig/quaternius-shape-donors.json"
+        "fixtures/rig/quaternius-shape-donors.json",
+        "docs/rig-review-boundaries-2027-01-01.md",
+        "reports/v1.0.1/host/rig-review/folds.json"
       ]
     },
     {
@@ -1088,7 +1090,9 @@
     "reports/v1.0.1/host/energy-import/synthetic-unit-oracle.json": "09932464f2c3339108596aac3f2ffc233a5ba0363f1c11206bf00e75f2ab6c01",
     "docs/tracking-depth-identity-2027-01-01.md": "3b4529bb444adf9f7fe7b4fe508adb7a0e39a92739550aa37615829f0a41a076",
     "reports/v1.0.1/host/front-surface/result.json": "c8545bcf532f7a968ffee3408d21857ca2b37f580f0cb19034309d8ef08aff2b",
-    "reports/v1.0.1/host/front-surface/comparison.webp": "8bd25eec05b00f7b35d82c2bebdbfb170877e425dd6b36a22c76372ec2e7e9d5"
+    "reports/v1.0.1/host/front-surface/comparison.webp": "8bd25eec05b00f7b35d82c2bebdbfb170877e425dd6b36a22c76372ec2e7e9d5",
+    "docs/rig-review-boundaries-2027-01-01.md": "b40f487e8de36b6089741f7375487a184ae74a30ae56b0aafafd4565a8b75c8a",
+    "reports/v1.0.1/host/rig-review/folds.json": "5ae9fb7dd054d6612b77cdc18b08bd70c57f4c3028a02efa2a122ef6a67aca11"
   },
   "independent": {
     "devices": [],

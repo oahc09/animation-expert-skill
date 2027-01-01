@@ -1,0 +1,212 @@
+{
+  "protocol": "whole species group held out; geometry + other-group donors only; freeze all requests before target labels; exact source corrections simulated after freeze; no human or independent signatures",
+  "perTarget": {
+    "Deer": {
+      "frozenPromptSHA256": "cf66dda447f0d5c978963ae4392938d49930df062667e83cf84ca75316ac9d41",
+      "requests": [
+        "foreMinusBend",
+        "forePlusBend",
+        "hindPlusBend",
+        "hindMinusBend",
+        "hindMinusUpper",
+        "hindPlusUpper"
+      ],
+      "automaticWrong": [],
+      "flaggedWrong": [],
+      "unflaggedWrong": [],
+      "beforeEdges": 9,
+      "afterExactCorrectionsEdges": 9,
+      "simulatedExactPins": 6
+    },
+    "Stag": {
+      "frozenPromptSHA256": "6ad627409287dccaaf594fcad43d57b5615a178fff5e2e1b57e40e6bfcf31eb3",
+      "requests": [
+        "forePlusBend",
+        "foreMinusBend",
+        "hindMinusUpper",
+        "hindPlusUpper"
+      ],
+      "automaticWrong": [],
+      "flaggedWrong": [],
+      "unflaggedWrong": [],
+      "beforeEdges": 9,
+      "afterExactCorrectionsEdges": 9,
+      "simulatedExactPins": 4
+    },
+    "Fox": {
+      "frozenPromptSHA256": "c1ccfe6a5b8e29bf4117f5766b272ec36f50c36a5b1290cdfa0cb5be4b824d37",
+      "requests": [
+        "hindMinusBend",
+        "hindPlusBend",
+        "hindMinusUpper",
+        "hindPlusUpper"
+      ],
+      "automaticWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "flaggedWrong": [],
+      "unflaggedWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "beforeEdges": 7,
+      "afterExactCorrectionsEdges": 7,
+      "simulatedExactPins": 4
+    },
+    "Husky": {
+      "frozenPromptSHA256": "97eefff9ec549ca059d1204a44b42a6c233fe187b29ef17d17b649efa1aaf4fd",
+      "requests": [
+        "hindMinusUpper",
+        "hindPlusUpper"
+      ],
+      "automaticWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "flaggedWrong": [],
+      "unflaggedWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "beforeEdges": 7,
+      "afterExactCorrectionsEdges": 7,
+      "simulatedExactPins": 2
+    },
+    "ShibaInu": {
+      "frozenPromptSHA256": "5876370e6315e9f14a51b4ab9e998b9a84946a5ea986cfe95cc3921fe83c6697",
+      "requests": [
+        "hindMinusUpper",
+        "hindPlusUpper"
+      ],
+      "automaticWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "flaggedWrong": [],
+      "unflaggedWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "beforeEdges": 7,
+      "afterExactCorrectionsEdges": 7,
+      "simulatedExactPins": 2
+    },
+    "Wolf": {
+      "frozenPromptSHA256": "cc50ab655ff5297b68dccac39b38f071c30684ba03f2b9976a92ed36cb9a88e9",
+      "requests": [
+        "hindMinusBend",
+        "hindPlusBend",
+        "hindMinusUpper",
+        "hindPlusUpper"
+      ],
+      "automaticWrong": [
+        "foreMinusBend",
+        "forePlusBend",
+        "hindMinusBend",
+        "hindPlusBend"
+      ],
+      "flaggedWrong": [
+        "hindMinusBend",
+        "hindPlusBend"
+      ],
+      "unflaggedWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "beforeEdges": 5,
+      "afterExactCorrectionsEdges": 7,
+      "simulatedExactPins": 4
+    },
+    "Cow": {
+      "frozenPromptSHA256": "5346de1b0217ae112c5bc7cf5d19d0257485d6f5c30d16d5d6c75221fd9dd2d6",
+      "requests": [
+        "foreMinusBend",
+        "forePlusBend",
+        "hindMinusUpper",
+        "hindPlusUpper"
+      ],
+      "automaticWrong": [],
+      "flaggedWrong": [],
+      "unflaggedWrong": [],
+      "beforeEdges": 9,
+      "afterExactCorrectionsEdges": 9,
+      "simulatedExactPins": 4
+    },
+    "Bull": {
+      "frozenPromptSHA256": "f35a078164446bd9bfe564f0f2301300a7b1151e2b3f034d5502e887b69c3923",
+      "requests": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "automaticWrong": [
+        "chest",
+        "foreMinusBend",
+        "forePlusBend",
+        "pelvis"
+      ],
+      "flaggedWrong": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "unflaggedWrong": [
+        "chest",
+        "pelvis"
+      ],
+      "beforeEdges": 2,
+      "afterExactCorrectionsEdges": 4,
+      "simulatedExactPins": 2
+    },
+    "Horse": {
+      "frozenPromptSHA256": "361cce3aa8b2d89b851e3012a3a95b118de2cecc2d0d1875a6f6489bbd8e2a30",
+      "requests": [
+        "forePlusBend",
+        "foreMinusBend",
+        "hindPlusBend",
+        "hindMinusBend",
+        "hindPlusUpper",
+        "hindMinusUpper"
+      ],
+      "automaticWrong": [],
+      "flaggedWrong": [],
+      "unflaggedWrong": [],
+      "beforeEdges": 9,
+      "afterExactCorrectionsEdges": 9,
+      "simulatedExactPins": 6
+    },
+    "Donkey": {
+      "frozenPromptSHA256": "e569c777b709c48ffe174895b33d71c76467ecbacae9fe2b04a1c3db3bfc60dd",
+      "requests": [
+        "forePlusBend",
+        "foreMinusBend",
+        "hindPlusBend",
+        "hindMinusBend",
+        "hindPlusUpper",
+        "hindMinusUpper"
+      ],
+      "automaticWrong": [],
+      "flaggedWrong": [],
+      "unflaggedWrong": [],
+      "beforeEdges": 9,
+      "afterExactCorrectionsEdges": 9,
+      "simulatedExactPins": 6
+    },
+    "Alpaca": {
+      "frozenPromptSHA256": "cacca7713c4b4fa9b5412a77a0c63b1ff8406fe304a6af509bfb9d723ec44740",
+      "requests": [
+        "forePlusBend",
+        "foreMinusBend",
+        "hindPlusBend",
+        "hindMinusBend",
+        "hindPlusUpper",
+        "hindMinusUpper"
+      ],
+      "automaticWrong": [],
+      "flaggedWrong": [],
+      "unflaggedWrong": [],
+      "beforeEdges": 9,
+      "afterExactCorrectionsEdges": 9,
+      "simulatedExactPins": 6
+    }
+  }
+}

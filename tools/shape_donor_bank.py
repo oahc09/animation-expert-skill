@@ -42,11 +42,11 @@ def choose(tri,rig,bank,family,pins=None,limit=None):
     out=apply(rig,c[0][2]['prior'],family,pins);out['donorRanking']=[{'label':k,'distance':q} for q,k,_ in c];out['donorFamily']=family;out['scope']='nearest observed shape in the explicitly selected rig family; not a learned or blind anatomical guarantee'
     return out
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('action',choices=['record','propose']);p.add_argument('geometry',type=Path);p.add_argument('rig',type=Path);p.add_argument('data',type=Path,help='known corrected donor points for record; array of authorized donor records for propose');p.add_argument('--family',required=True);p.add_argument('--label');p.add_argument('--max-distance',type=float);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('action',choices=['record','propose']);p.add_argument('geometry',type=Path);p.add_argument('rig',type=Path);p.add_argument('data',type=Path,help='known corrected donor points for record; array of authorized donor records for propose');p.add_argument('--family',required=True);p.add_argument('--label');p.add_argument('--pins',type=Path,help='explicit target world-space corrections by stable joint ID');p.add_argument('--max-distance',type=float);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
     get=lambda v:json.loads(v.read_bytes())
     if a.action=='record':
-        if not a.label or a.max_distance is not None:p.error('record requires --label; no distance threshold')
+        if not a.label or a.max_distance is not None or a.pins:p.error('record requires --label; no distance threshold')
         q=record(get(a.geometry),get(a.rig),get(a.data),a.family,a.label)
-    else:q=choose(get(a.geometry),get(a.rig),get(a.data),a.family,limit=a.max_distance)
+    else:q=choose(get(a.geometry),get(a.rig),get(a.data),a.family,pins=get(a.pins) if a.pins else None,limit=a.max_distance)
     with a.out.open('x') as f:json.dump(q,f,indent=2,allow_nan=False);f.write('\n')
     if q.get('decision')=='REVIEW':raise SystemExit(3)
