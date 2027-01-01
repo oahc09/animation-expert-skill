@@ -7,7 +7,7 @@
       "id": "T01",
       "scope": "unit",
       "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。",
-      "next": "仍缺跨作者独立盲测、牛的拒识、泛化。类型化导出在已见6角色空间边F1 0.889，尚低于0.90。",
+      "next": "已见8模型全部形成候选，新含牛的全样本微平均空间边F1 0.806，仍低于0.90；待跨作者盲测与后腿校正。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL",
@@ -118,7 +118,7 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。 24具名点摄像机补偿、ARAP、精确保留手动锁、两个可编辑glTF由Three真正重放。120个隐藏槽全未猜；单独艺术轨道补5个点键，绝不计入观察。",
       "next": "默认不变：Dance头/躯干仍无可信重现，P95 5.07→7.34px；Walking误报6→11。完整跨域与盲评仍缺。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
@@ -142,7 +142,14 @@
         "reports/v1.0.1/host/endpoint-tracks/dance.webp",
         "docs/rig-interchange-and-reference-video-2027-01-01.md",
         "reports/v1.0.1/host/camera-pair/frozen.json",
-        "reports/v1.0.1/host/camera-pair/result.json"
+        "reports/v1.0.1/host/camera-pair/result.json",
+        "docs/observed-vs-authored-guide-2027-01-01.md",
+        "reports/v1.0.1/host/guide-edit/input.json",
+        "reports/v1.0.1/host/guide-edit/design-span.json",
+        "reports/v1.0.1/host/guide-edit/result.json",
+        "reports/v1.0.1/host/guide-edit/compare.webp",
+        "reports/v1.0.1/host/guide-edit/observed.gltf",
+        "reports/v1.0.1/host/guide-edit/authored.gltf"
       ]
     },
     {
@@ -650,7 +657,7 @@
     {
       "id": "E",
       "scope": "case",
-      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。",
+      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。 24具名点摄像机补偿、ARAP、精确保留手动锁、两个可编辑glTF由Three真正重放。120个隐藏槽全未猜；单独艺术轨道补5个点键，绝不计入观察。",
       "next": "需独立视觉/盲评；无足压真值、跨域预训练及遮挡视频到任意3D角色完整重建未证。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "verdict": "PARTIAL",
@@ -670,7 +677,14 @@
         "reports/v1.0.1/host/endpoint-tracks/dance.webp",
         "docs/rig-interchange-and-reference-video-2027-01-01.md",
         "reports/v1.0.1/host/camera-pair/frozen.json",
-        "reports/v1.0.1/host/camera-pair/result.json"
+        "reports/v1.0.1/host/camera-pair/result.json",
+        "docs/observed-vs-authored-guide-2027-01-01.md",
+        "reports/v1.0.1/host/guide-edit/input.json",
+        "reports/v1.0.1/host/guide-edit/design-span.json",
+        "reports/v1.0.1/host/guide-edit/result.json",
+        "reports/v1.0.1/host/guide-edit/compare.webp",
+        "reports/v1.0.1/host/guide-edit/observed.gltf",
+        "reports/v1.0.1/host/guide-edit/authored.gltf"
       ]
     },
     {
@@ -1017,7 +1031,14 @@
     "docs/compound-hooves-and-wind-2027-01-01.md": "f89daf553aa6ac0d77514c31d491f3fb2e97bffde323571dbc3b3a86f974f54f",
     "reports/v1.0.1/host/compound-hooves/eight.json": "f1010c7fc53219c42a771c126b5a86e4ee3ad58ec7928c2cce025173ebada128",
     "reports/v1.0.1/host/signal-corpus/rwth-intake.json": "4340c9974ae1f5277cedbec7dacfc63fe6cc1c48126b59aec101066d6ed416dd",
-    "reports/v1.0.1/host/signal-corpus/rwth-result.json": "290694f25e6e96d7ec23633ed5ec1ff5a7e985c0c5ea05849dc4c8b86f2bafbb"
+    "reports/v1.0.1/host/signal-corpus/rwth-result.json": "290694f25e6e96d7ec23633ed5ec1ff5a7e985c0c5ea05849dc4c8b86f2bafbb",
+    "docs/observed-vs-authored-guide-2027-01-01.md": "0442625b90beed8ca4d998cb167b8723d893c0e0069d4b4bf578503ffa8fa7a9",
+    "reports/v1.0.1/host/guide-edit/input.json": "829a4001a9c40f666afa6d148958fa4f3b05c519d994ec3d2abf16f3b64c2a53",
+    "reports/v1.0.1/host/guide-edit/design-span.json": "696f9546443b0f966d77acfbe5a0ec8e82db07d82eb6af2795a34d120117dd58",
+    "reports/v1.0.1/host/guide-edit/result.json": "4c3dae115547dac3f335c8d86bd62f51a7c103ad71c104aa00dd6cd47fd1477a",
+    "reports/v1.0.1/host/guide-edit/compare.webp": "e9a92d44a25a07b740c2cf203a0ec038609121dea70081979ea4ca14832f115e",
+    "reports/v1.0.1/host/guide-edit/observed.gltf": "40066087670b1b338db502130047255c5f767690e35a87c44e3cc61e4bcf1978",
+    "reports/v1.0.1/host/guide-edit/authored.gltf": "70f6f045cd1efc681878d114e0947841a3280a843f005b034ee88f0cb229f118"
   },
   "independent": {
     "devices": [],
