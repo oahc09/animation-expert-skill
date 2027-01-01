@@ -138,10 +138,12 @@ def decode(raw,rows):
     for i,clip in enumerate(clips):
         p=f'/armature/0/animation/{i}';allowed={x:'converted' for x in ['name','duration','playTimes','bone']}
         if is_binary:allowed['offset']='converted'
+        else:allowed['frame']='converted'
         keys(clip,p,allowed,rows);name=ident(clip,'name',p)
         if name in ir['clips']:raise InputError(p+'/name','duplicate animation name')
         duration=integer(clip.get('duration'),p+'/duration',1)
-        if integer(clip.get('playTimes',1),p+'/playTimes')!=1:raise InputError(p+'/playTimes','non-looping clips only')
+        loops=integer(clip.get('playTimes',1),p+'/playTimes')
+        if is_binary and loops!=1:raise InputError(p+'/playTimes','loop-event metadata not supported in binary profile')
         tracks={}
         if is_binary:
             bases=clip.get('offset')
@@ -161,6 +163,9 @@ def decode(raw,rows):
                 if bone in tracks or bone not in ir['world']:raise InputError(bp,'duplicate or unknown bone track')
                 tracks[bone]=json_track(track.get('translateFrame'),duration,bp+'/translateFrame',rows)
         ir['clips'][name]={'fps':fps,'frames':duration,'translations':tracks}
+        if not is_binary and ('frame' in clip or loops!=1):
+            from tools.source_frame_events import parse_frames
+            ir['clips'][name].update(playTimes=loops,events=parse_frames(clip['frame'],duration,p+'/frame',rows) if 'frame' in clip else [])
     return ir
 
 def sample_offset(clip,bone,at):

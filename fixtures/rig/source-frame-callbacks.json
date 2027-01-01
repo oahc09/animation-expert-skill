@@ -1,0 +1,139 @@
+{
+  "document": {
+    "version": "5.5",
+    "compatibleVersion": "5.5",
+    "name": "authoring-signals",
+    "frameRate": 16,
+    "armature": [
+      {
+        "name": "bell",
+        "frameRate": 16,
+        "bone": [
+          {
+            "name": "body"
+          }
+        ],
+        "animation": [
+          {
+            "name": "pulse",
+            "duration": 8,
+            "playTimes": 1,
+            "frame": [
+              {
+                "duration": 2
+              },
+              {
+                "duration": 2,
+                "event": "pin"
+              },
+              {
+                "duration": 2,
+                "event": "spark"
+              },
+              {
+                "duration": 2,
+                "event": "settle"
+              }
+            ],
+            "bone": [
+              {
+                "name": "body",
+                "translateFrame": [
+                  {
+                    "duration": 4,
+                    "x": 0,
+                    "tweenEasing": 0
+                  },
+                  {
+                    "duration": 4,
+                    "x": 8
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "single",
+      "loops": 1,
+      "speed": 1,
+      "steps": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "twice",
+      "loops": 2,
+      "speed": 1,
+      "steps": [
+        0,
+        1,
+        2,
+        4,
+        1,
+        2,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "continuous",
+      "loops": 0,
+      "speed": 1,
+      "steps": [
+        0,
+        1,
+        1,
+        4,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "reverse",
+      "loops": 2,
+      "speed": -1,
+      "steps": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        3,
+        4,
+        1
+      ]
+    },
+    {
+      "id": "oversized",
+      "loops": 0,
+      "speed": 1,
+      "steps": [
+        0,
+        25,
+        0,
+        6
+      ]
+    }
+  ]
+}

@@ -302,11 +302,17 @@
     {
       "id": "SK11",
       "scope": "unit",
-      "hostResult": "严格 TS，单调游标/跳播二分、真实 Bezier 横轴求逆、离散附件、双向事件和静默定位",
-      "next": "与源格式导入及参数范围贯通",
+      "hostResult": "严格 TS，单调游标/跳播二分、真实 Bezier 横轴求逆、离散附件、双向事件和静默定位 DragonBones JSON 具名事件42次顺/逆/停驻小步与原回调相同；25帧大步源侧发3次、完整遍历9次，明确分流。既有Web采样和事件秩支持二分与独立连续游标。",
+      "next": "源事件限声明子集；完整 Cubism 参数范围、其它格式的实际回放与盲题仍待核实。",
       "record": "reports/v1.0.1/host/tracks/per-property-trace.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-property-tracks.mjs",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/source-events-and-cursors-2027-01-01.md",
+        "reports/v1.0.1/host/source-events/comparison.json",
+        "reports/v1.0.1/host/source-events/oracle.json",
+        "reports/v1.0.1/host/source-events/timing.json"
+      ]
     },
     {
       "id": "SK12",
@@ -861,7 +867,11 @@
     "docs/real-vrm-face-2027-01-01.md": "4d38ede069b6c0d8d581a13c4d7c05814ba5dd5649078c248e274f35a6093d0d",
     "reports/v1.0.1/host/vrm-face/ablation.webp": "080a7ac11ad0c4aab5b02612beb2087229f997c06c9f19bff0e6f288f0a0d211",
     "reports/v1.0.1/host/vrm-face/face.webp": "eba1b2ba27627a46937a2f755a657b058a75fc9e04fe789dc04d31946d4a5569",
-    "reports/v1.0.1/host/vrm-face/report.json": "7cfc344350a914487a1b86ea281ab87b566d9f3a3e8d63448321001fc7db4000"
+    "reports/v1.0.1/host/vrm-face/report.json": "7cfc344350a914487a1b86ea281ab87b566d9f3a3e8d63448321001fc7db4000",
+    "docs/source-events-and-cursors-2027-01-01.md": "77df5e46e5d20b6407da5fc6c21001286c19b81639c663f7f66402483f8952c1",
+    "reports/v1.0.1/host/source-events/comparison.json": "a9171873de5e5b66976590a50fd4e8ed5679611de7e920c01f83486080ebef53",
+    "reports/v1.0.1/host/source-events/oracle.json": "6997b724217bcae6d7fbdbff5e4079e310655575058157f14bdffc678f298875",
+    "reports/v1.0.1/host/source-events/timing.json": "46800138efec30d47772b8b7b26e86fe3e6541684a038876b26f814fc3a40553"
   },
   "independent": {
     "devices": [],

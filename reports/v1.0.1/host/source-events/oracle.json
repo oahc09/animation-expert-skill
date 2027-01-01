@@ -1,0 +1,474 @@
+{
+  "source": "07615912ecb360437bc2eb7506cce46f49347094",
+  "fps": 16,
+  "rows": [
+    {
+      "id": "single",
+      "events": [
+        {
+          "delta": 0,
+          "phase": 0,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 1,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 2,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 0,
+          "phase": 2,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 2,
+          "phase": 4,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "spark",
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "delta": 2,
+          "phase": 6,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 2,
+          "phase": 8.000016,
+          "cycles": 1,
+          "done": true,
+          "hits": []
+        },
+        {
+          "delta": 2,
+          "phase": 8.000016,
+          "cycles": 1,
+          "done": true,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "twice",
+      "events": [
+        {
+          "delta": 0,
+          "phase": 0,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 1,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 2,
+          "phase": 3,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 4,
+          "phase": 7,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "spark",
+              "frame": 4
+            },
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 1,
+          "phase": 0,
+          "cycles": 1,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 2,
+          "phase": 2,
+          "cycles": 1,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 3,
+          "phase": 5,
+          "cycles": 1,
+          "done": false,
+          "hits": [
+            {
+              "name": "spark",
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "delta": 3,
+          "phase": 8.000016,
+          "cycles": 2,
+          "done": true,
+          "hits": [
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 1,
+          "phase": 8.000016,
+          "cycles": 2,
+          "done": true,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "continuous",
+      "events": [
+        {
+          "delta": 0,
+          "phase": 0,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 1,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 2,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 4,
+          "phase": 6,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "spark",
+              "frame": 4
+            },
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 2,
+          "phase": 0,
+          "cycles": 1,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 2,
+          "phase": 2,
+          "cycles": 1,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 3,
+          "phase": 5,
+          "cycles": 1,
+          "done": false,
+          "hits": [
+            {
+              "name": "spark",
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "delta": 3,
+          "phase": 0,
+          "cycles": 2,
+          "done": false,
+          "hits": [
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 3,
+          "phase": 3,
+          "cycles": 2,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 3,
+          "phase": 6,
+          "cycles": 2,
+          "done": false,
+          "hits": [
+            {
+              "name": "spark",
+              "frame": 4
+            },
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 2,
+          "phase": 0,
+          "cycles": 3,
+          "done": false,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "events": [
+        {
+          "delta": 0,
+          "phase": 7.999984,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 6.9999839999999995,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 5.9999839999999995,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 0,
+          "phase": 5.9999839999999995,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 2,
+          "phase": 3.9999839999999995,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "spark",
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "delta": 2,
+          "phase": 1.9999839999999995,
+          "cycles": 0,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 2,
+          "phase": 7.9999839999999995,
+          "cycles": 1,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 1,
+          "phase": 6.9999839999999995,
+          "cycles": 1,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 3,
+          "phase": 3.9999839999999995,
+          "cycles": 1,
+          "done": false,
+          "hits": [
+            {
+              "name": "settle",
+              "frame": 6
+            },
+            {
+              "name": "spark",
+              "frame": 4
+            }
+          ]
+        },
+        {
+          "delta": 4,
+          "phase": 0,
+          "cycles": 2,
+          "done": true,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            }
+          ]
+        },
+        {
+          "delta": 1,
+          "phase": 0,
+          "cycles": 2,
+          "done": true,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "id": "oversized",
+      "events": [
+        {
+          "delta": 0,
+          "phase": 0,
+          "cycles": 0,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 25,
+          "phase": 1,
+          "cycles": 3,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            },
+            {
+              "name": "spark",
+              "frame": 4
+            },
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        },
+        {
+          "delta": 0,
+          "phase": 1,
+          "cycles": 3,
+          "done": false,
+          "hits": []
+        },
+        {
+          "delta": 6,
+          "phase": 7,
+          "cycles": 3,
+          "done": false,
+          "hits": [
+            {
+              "name": "pin",
+              "frame": 2
+            },
+            {
+              "name": "spark",
+              "frame": 4
+            },
+            {
+              "name": "settle",
+              "frame": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

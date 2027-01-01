@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "tsc --strict --target es2020 --module es2020 --outDir dist timeline.ts transitions.ts face.ts signals.ts vector-lab.ts property-tracks.ts continuity.ts timeline-graph.ts gesture-window.ts rig-workbench.ts camera-rig.ts atlas-packets.ts dragonbones-layers.ts",
-    "test": "node check.mjs && node check-transitions.mjs && node check-face-signals.mjs && node check-vector-lab.mjs && node check-property-tracks.mjs && node check-continuity.mjs && node check-timeline-graph.mjs && node check-camera-rig.mjs && node check-rig-workbench.mjs && node check-vector-masks.mjs ../../out/test-vector-mask && node check-dragonbones-layers.mjs && node check-vrm-face.mjs"
+    "test": "node check.mjs && node check-transitions.mjs && node check-face-signals.mjs && node check-vector-lab.mjs && node check-property-tracks.mjs && node check-continuity.mjs && node check-timeline-graph.mjs && node check-camera-rig.mjs && node check-rig-workbench.mjs && node check-vector-masks.mjs ../../out/test-vector-mask && node check-dragonbones-layers.mjs && node check-vrm-face.mjs && node check-source-timeline.mjs"
   },
   "devDependencies": {
     "typescript": "5.9.3"

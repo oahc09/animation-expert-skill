@@ -20,23 +20,29 @@ export class Timeline {
     events(from: bigint,to: bigint,limit=256) {
         if (!Number.isSafeInteger(limit) || limit < 0) throw new RangeError("event limit");
         const forward = from <= to;
-        const order = forward ? this.marks : [...this.marks].reverse();
-        const {loop,phase} = this.map(from);
-        const offset = order.findIndex(m => forward ? m>phase : m<phase);
-        const rank = (t: bigint) => {
-            const p = this.map(t);
-            const n = this.marks.filter(m => forward ? m<=p.phase : m<p.phase).length;
-            return p.loop*BigInt(order.length)+BigInt(n);
+        const size = BigInt(this.marks.length);
+        const rank = (t:bigint) => {
+            const p=this.map(t);
+            return p.loop*size+BigInt(bound(this.marks,p.phase,forward));
         };
-        const total = forward ? rank(to)-rank(from) : rank(from)-rank(to);
-        const hits: bigint[] = [];
-        for (let n=0; n<limit && BigInt(n)<total; n++) {
-            const i = n+(offset<0 ? order.length : offset);
-            const shift = BigInt(Math.floor(i/order.length));
-            hits.push((loop+(forward ? shift : -shift))*this.duration+order[i%order.length]);
+        const fromRank=rank(from),toRank=rank(to);
+        const total=forward ? toRank-fromRank : fromRank-toRank;
+        const hits:bigint[]=[];
+        for(let n=0;n<limit && BigInt(n)<total;n++){
+            const ordinal = fromRank+(forward ? BigInt(n) : -1n-BigInt(n));
+            const slot=(ordinal%size+size)%size;
+            hits.push(((ordinal-slot)/size)*this.duration+this.marks[Number(slot)]);
         }
         return {hits,total,merged:total>BigInt(hits.length)};
     }
+}
+
+/** Insertion rank. Equality belongs on the right only for a forward arrival. */
+function bound(arr:readonly bigint[],t:bigint,upper:boolean) {
+    let lo=0,hi=arr.length;
+    while(lo<hi){const m=lo+Math.floor((hi-lo)/2);
+        if(upper ? arr[m]<=t : arr[m]<t)lo=m+1;else hi=m;
+    }return lo;
 }
 
 export class ScalarTrack {
@@ -50,8 +56,21 @@ export class ScalarTrack {
             throw new RangeError("invalid scalar track");
     }
     sample(t:bigint) {
-        const i = this.times.findIndex(end => t<end);
-        if (i<0) return this.values[this.values.length-1];
+        return this.sampleAt(t,bound(this.times,t,true));
+    }
+    /** Independent cursor with detached key arrays. No implicit shared playback state. */
+    cursor() {
+        const copy=new ScalarTrack([...this.times],[...this.values],this.mode,[...this.incoming],[...this.outgoing]);
+        let i=0,last:bigint|undefined;
+        return (t:bigint)=>{
+            // Normal playback advances one key at a time; a long jump or a reverse seek is logarithmic.
+            if(last===undefined || t<last || (i+8<copy.times.length && copy.times[i+8]<=t)) i=bound(copy.times,t,true);
+            else while(i<copy.times.length && copy.times[i]<=t)i++;
+            last=t;return copy.sampleAt(t,i);
+        };
+    }
+    private sampleAt(t:bigint,i:number) {
+        if (i>=this.times.length) return this.values[this.values.length-1];
         if (i===0) return this.values[0];
         const a=this.values[i-1], b=this.values[i];
         if (this.mode==="STEP") return a;
