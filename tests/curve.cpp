@@ -48,5 +48,35 @@ int main(int argc,char** argv) try {
     }
     std::cout<<"max relative arc error: "<<worst<<"\n";
     CHECK(worst<=.01);
+    using Path=std::array<Point,4>;
+    Path linear={{{0,0},{0,0},{100,0},{100,0}}};
+    PathSampler straight({linear},false);
+    auto quarter=straight.at(25);
+    CHECK(std::abs(straight.length()-100)<1e-9 && std::abs(quarter.position.x-25)<.001);
+    CHECK(straight.at(0,{0,4}).usedPreviousTangent && straight.at(0,{0,4}).tangent.y==1);
+    auto spaced=straight.chain(25,{10,15},2);
+    CHECK(std::abs(spaced.at(2).position.x-75)<.001);
+    auto rev=straight.revision();straight.replace({linear},false);CHECK(straight.revision()==rev);
+    auto longer=linear;longer[2].x=longer[3].x=200;straight.replace({longer},false);
+    CHECK(straight.revision()==rev+1 && straight.length()==200);
+    try{straight.replace({linear,longer},false);CHECK(false);}catch(const std::invalid_argument&){}
+    CHECK(straight.length()==200 && straight.revision()==rev+1);
+    Path z={{{1,0},{1,0},{1,0},{1,0}}};
+    Path q1={{{1,0},{1,k},{k,1},{0,1}}},q2={{{0,1},{-k,1},{-1,k},{-1,0}}},
+         q3={{{-1,0},{-1,-k},{-k,-1},{0,-1}}},q4={{{0,-1},{k,-1},{1,-k},{1,0}}};
+    PathSampler circle({z,q1,q2,q3,q4},true);
+    auto before=circle.at(-.00001),after=circle.at(+.00001);
+    CHECK(before.tangent.x*after.tangent.x+before.tangent.y*after.tangent.y>.99999);
+    CHECK(before.segment==4 && after.segment==1);
+    auto neg=circle.at(-.25*circle.length()),pos=circle.at(.75*circle.length());
+    CHECK(std::hypot(neg.position.x-pos.position.x,neg.position.y-pos.position.y)<1e-12);
+    double maxError=0.;double priorAngle=0;
+    for(int i=1;i<=128;++i) {
+        auto p=circle.at(i*circle.length()/128).position;
+        double angle=std::atan2(p.y,p.x);if(i>64 && angle<1e-9) angle+=2*std::acos(-1.);
+        maxError=std::max(maxError,std::abs((angle-priorAngle)/(2*std::acos(-1.)/128)-1));priorAngle=angle;
+    }
+    std::cout<<"closed path step max relative angular error "<<maxError<<"\n";
+    CHECK(maxError<.01);
     CHECK(jump(.15,1)==-12 && jump(.92,2)==-8 && std::abs(jump(1,2))<1e-6);
 } catch(const std::exception& e) {std::cerr<<e.what()<<"\n"; return 1;}

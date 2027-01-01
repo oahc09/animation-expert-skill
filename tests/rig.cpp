@@ -206,7 +206,33 @@ void deformSpaces() {
     rejects([&]{dense.evaluate(s,face,{m},{{1,0}},weights);},"count");
     rejects([&]{local.evaluate(s,face,{m},{{1,0}},{ { } });},"influence count");
 }
+void chainIK() {
+    auto id=Mat(1);auto plus=ChainIK2D::solve(id,{{0,0},{3,0},{7,0}},{5,0});
+    auto minus=ChainIK2D::solve(id,{{0,0},{3,0},{7,0}},{5,0},-1);
+    CHECK(plus.converged && plus.reachable && plus.local[1].y>0 && minus.local[1].y<0);
+    CHECK(glm::distance(plus.local[1],V2(1.8,2.4))<1e-12);
+    auto far=ChainIK2D::solve(id,{{0,0},{3,0},{7,0}},{9,0});
+    CHECK(!far.reachable && !far.converged && far.worldResidual==2);
+    auto near=ChainIK2D::solve(id,{{0,0},{1,0},{6,0},{7,0}},{1,0});
+    CHECK(!near.reachable && near.worldResidual==2 && glm::length(near.local[2]-near.local[1])==5);
+    auto zero=ChainIK2D::solve(id,{{0,0},{3,0},{6,0}},{0,0});
+    CHECK(zero.converged && glm::distance(zero.local[1],zero.local[2])==3);
+    auto parent=shift(11,13)*glm::scale(Mat(1),V3(-2,3,1));parent[1].x=.8;
+    CHECK(std::abs(ChainIK2D::aim(parent,{0,0},V2(parent*V4(0,2,0,1)),0)-std::acos(0.))<1e-12);
+    CHECK(ChainIK2D::aim(parent,{0,0},{11,13},.3)==.3);
+    std::vector<V2> points{{0,0},{1,0},{2,0},{3,0},{4,0}};
+    for(auto goal:{V2(1.3,.8),V2(2.2,0),V2(-1.1,-.8)}) {
+        auto w=V2(parent*V4(goal,0,1));auto s=ChainIK2D::solve(parent,points,w,1,1e-5);
+        CHECK(s.reachable && s.converged && s.worldResidual<4e-5 && s.iterationResidual.size()<=16);
+        CHECK(s.local.front()==points.front());
+        for(std::size_t i=1;i<points.size();++i) CHECK(std::abs(glm::distance(s.local[i-1],s.local[i])-1)<1e-10);
+    }
+    auto capped=ChainIK2D::solve(id,points,{1.3,.8},1,1e-10,1);
+    CHECK(capped.reachable && !capped.converged && capped.iterationResidual.size()==1);
+    rejects([&]{ChainIK2D::solve(id,{{0,0},{0,0}},{2,3});},"zero length");
+    rejects([&]{ChainIK2D::aim(Mat(0),{0,0},{2,3},0);},"singular");
+}
 int main(int argc,char** argv) try {
     CHECK(argc==2);
-    arm(argv[1]);skin();solver();slotRuntime();versionedUpdate();deformSpaces();
+    arm(argv[1]);skin();solver();slotRuntime();versionedUpdate();deformSpaces();chainIK();
 } catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 1;}

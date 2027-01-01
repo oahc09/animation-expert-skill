@@ -134,4 +134,17 @@ struct TwoBoneIK {
     // Direct, unscaled chain. Rotate local bones and rebuild descendant worlds.
     Solution apply(const Rig& rig,Pose& pose,std::size_t tip,V3 target,V3 poleDirection);
 };
+struct ChainResult2D {
+    std::vector<V2> local,world;
+    std::vector<double> iterationResidual;
+    bool reachable=false,converged=false;
+    double worldResidual=0;
+};
+// Segment lengths are in one shared binding plane. A common parent may mirror,
+// shear or scale axes differently; this is not a solver for per-link animated stretch.
+struct ChainIK2D {
+    static double aim(const Mat& parent,V2 localPivot,V2 worldTarget,double previousAngle);
+    static ChainResult2D solve(const Mat& parent,const std::vector<V2>& authoredLocal,
+        V2 worldTarget,int bendSign=1,double tolerance=1e-6,unsigned maxIterations=16);
+};
 }

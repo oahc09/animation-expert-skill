@@ -272,4 +272,85 @@ Solution TwoBoneIK::apply(const Rig& rig,Pose& pose,std::size_t tip,V3 target,V3
     aim(middle,int(tip),s.end);
     return s;
 }
+
+namespace {
+V2 localTarget2D(const Mat& m,V2 world) {
+    double a=m[0][0],b=m[1][0],c=m[0][1],d=m[1][1],det=a*d-b*c;
+    double scale=std::max({std::abs(a),std::abs(b),std::abs(c),std::abs(d)});
+    require(std::isfinite(scale)&&scale>0&&std::isfinite(det)&&std::abs(det)>1e-12*scale*scale,"singular IK parent");
+    require(std::isfinite(world.x)&&std::isfinite(world.y)&&std::isfinite(m[3].x)&&std::isfinite(m[3].y),
+            "nonfinite IK target");
+    auto v=world-V2(m[3]);return {(d*v.x-b*v.y)/det,(-c*v.x+a*v.y)/det};
+}
+}
+double ChainIK2D::aim(const Mat& parent,V2 pivot,V2 target,double previous) {
+    require(std::isfinite(pivot.x)&&std::isfinite(pivot.y)&&std::isfinite(previous),"nonfinite aim");
+    auto dir=localTarget2D(parent,target)-pivot;
+    return glm::length(dir)>1e-12?std::atan2(dir.y,dir.x):previous;
+}
+ChainResult2D ChainIK2D::solve(const Mat& parent,const std::vector<V2>& authored,V2 targetWorld,
+                                int bend,double tolerance,unsigned cap) {
+    require(authored.size()>=2 && std::isfinite(tolerance)&&tolerance>0 && cap>0&&cap<=16
+            && (bend==1||bend==-1),"invalid chain budget, tolerance or bend");
+    V2 target=localTarget2D(parent,targetWorld),root=authored.front();
+    ChainResult2D out;out.local=authored;auto& j=out.local;
+    std::vector<double> lengths;double total=0,largest=0;std::size_t dominant=0;
+    for(std::size_t i=1;i<j.size();++i) {
+        double l=glm::distance(j[i-1],j[i]);require(std::isfinite(l)&&l>1e-12,"zero length or nonfinite IK bone");
+        lengths.push_back(l);total+=l;
+        if(l>largest) {largest=l;dominant=i-1;}
+    }
+    double reach=glm::distance(target,root),minimum=std::max(0.,2*largest-total);
+    V2 axis=reach>1e-12?(target-root)/reach:(authored[1]-root)/lengths[0];
+    V2 normal=double(bend)*V2(-axis.y,axis.x);
+    auto safeDir=[](V2 d,V2 fallback) {double l=glm::length(d);return l>1e-12?d/l:fallback;};
+    out.reachable=reach<=total+tolerance && reach+tolerance>=minimum;
+    if(reach>=total-tolerance || (minimum>0 && reach<=minimum+tolerance)) {
+        bool folded=reach<total-tolerance;
+        for(std::size_t i=0;i<lengths.size();++i)
+            j[i+1]=j[i]+((folded && i!=dominant)?-1.:1.)*lengths[i]*axis;
+    } else if(j.size()==3 && reach>1e-12) {
+        double a=lengths[0],b=lengths[1],x=(a*a-b*b+reach*reach)/(2*reach);
+        j[1]=root+x*axis+std::sqrt(std::max(0.,a*a-x*x))*normal;j[2]=target;
+    } else if(j.size()==3) {
+        j[1]=root+lengths[0]*normal;j[2]=j[1]-lengths[1]*normal;
+    } else {
+        // A perfectly straight interior target is a stationary folded-line configuration:
+        // seed a small pole-directed arch; subsequent forward/backward projections preserve lengths.
+        bool collinear=true;
+        for(auto p:j) if(std::abs((p.x-root.x)*axis.y-(p.y-root.y)*axis.x)>total*1e-9) collinear=false;
+        if(collinear) {
+            // Select a valid two-group hinge nearest the middle before projecting.
+            // A small symmetric nudge alone can stagnate for interior collinear goals.
+            std::size_t split=0;double left=0.,chosenLeft=0.,best=total+1;
+            for(std::size_t i=1;i<lengths.size();++i) {
+                left+=lengths[i-1];double balance=std::abs(2*left-total);
+                if(reach+1e-12>=balance && balance<best) {split=i;best=balance;chosenLeft=left;}
+            }
+            if(split) {
+                double right=total-chosenLeft;
+                double along=reach>1e-12?(chosenLeft*chosenLeft-right*right+reach*reach)/(2*reach):0;
+                V2 elbow=root+along*axis+std::sqrt(std::max(0.,chosenLeft*chosenLeft-along*along))*normal;
+                auto d1=safeDir(elbow-root,normal),d2=safeDir(target-elbow,-normal);
+                for(std::size_t i=0;i<lengths.size();++i) j[i+1]=j[i]+lengths[i]*(i<split?d1:d2);
+            } else for(std::size_t i=1;i+1<j.size();++i)
+                j[i]+=normal*(total*.1*std::sin(std::acos(-1.)*i/(j.size()-1)));
+        }
+        for(unsigned round=0;round<cap;++round) {
+            j.back()=target;
+            for(std::size_t i=j.size()-1;i>0;--i)
+                j[i-1]=j[i]+lengths[i-1]*safeDir(j[i-1]-j[i],-axis);
+            j.front()=root;
+            for(std::size_t i=1;i<j.size();++i)
+                j[i]=j[i-1]+lengths[i-1]*safeDir(j[i]-j[i-1],axis);
+            double residual=glm::distance(j.back(),target);
+            out.iterationResidual.push_back(residual);
+            if(residual<=tolerance) break;
+        }
+    }
+    out.converged=glm::distance(j.back(),target)<=tolerance;
+    for(auto p:j) out.world.emplace_back(parent*V4(p,0,1));
+    out.worldResidual=glm::distance(out.world.back(),targetWorld);
+    return out;
+}
 }
