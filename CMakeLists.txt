@@ -3,7 +3,7 @@ project(animation_expert VERSION 1.0.0 LANGUAGES C CXX)
 if(POLICY CMP0135)
   cmake_policy(SET CMP0135 NEW)
 endif()
-add_library(animation STATIC reference/cpp/time.cpp reference/cpp/frame.cpp reference/cpp/images.cpp
+add_library(animation STATIC reference/cpp/draw_packet.cpp reference/cpp/time.cpp reference/cpp/frame.cpp reference/cpp/images.cpp
   reference/cpp/curve.cpp reference/cpp/rig.cpp reference/cpp/rig2d.cpp reference/cpp/rig_update.cpp reference/cpp/gltf.cpp
   reference/cpp/motion.cpp reference/cpp/deform.cpp reference/cpp/dynamics.cpp reference/cpp/optimize.cpp)
 include(cmake/images.cmake)
@@ -40,6 +40,9 @@ else()
   add_test(NAME math COMMAND curve_test)
   add_executable(atlas_inspect tools/atlas_inspect.cpp)
   target_link_libraries(atlas_inspect PRIVATE animation)
+  add_executable(packets_test tests/packets.cpp)
+  target_link_libraries(packets_test PRIVATE animation)
+  add_test(NAME packets COMMAND packets_test)
   add_executable(frame_test tests/frame.cpp)
   target_link_libraries(frame_test PRIVATE animation webpdemux)
   target_include_directories(frame_test PRIVATE "${webp_src_SOURCE_DIR}/src")
