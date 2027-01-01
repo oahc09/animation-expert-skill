@@ -1,0 +1,155 @@
+{
+  "repository": "DragonBones/DragonBonesJS",
+  "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+  "licenseBlob": "985d022249fb02760569fd2332fd32ff3c1be5b4",
+  "files": [
+    {
+      "path": "DragonBones/src/dragonBones/core/DragonBones.ts",
+      "gitBlob": "01e874a1089be543ca8a434092bcc8a958217f7d"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/core/BaseObject.ts",
+      "gitBlob": "9a527c768baf13f33f1a7f4ec83734142a4eb7d1"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/geom/Matrix.ts",
+      "gitBlob": "e82599ed1f34989ceb5be923c25b2cec4594651f"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/geom/Transform.ts",
+      "gitBlob": "06be31bf730311419840b7eb970c669ddc01784c"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/geom/ColorTransform.ts",
+      "gitBlob": "e9f1770daa708a042c8f991ce1311cc7124fe580"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/geom/Point.ts",
+      "gitBlob": "d1cd89e14af07fba952f0189bf4bd855c8226f71"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/geom/Rectangle.ts",
+      "gitBlob": "932fd668584e3b724185a779465666d1b9d7f106"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/UserData.ts",
+      "gitBlob": "4575e614e6bf043bc55d76ceaf6f1de6545fb04f"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/DragonBonesData.ts",
+      "gitBlob": "bcc78b4c9c647a15a5b8c2ae6b29083eb3b4f85a"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/ArmatureData.ts",
+      "gitBlob": "11efd583ba8a26da7cf2123a163b0131a8d340d2"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/ConstraintData.ts",
+      "gitBlob": "3b12b6dd54371cbdd1e7cade079fc3a10189a856"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/CanvasData.ts",
+      "gitBlob": "3703914d4cabb7cd7c75f525c0e5934748cbab18"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/SkinData.ts",
+      "gitBlob": "d14813968af08e9f6f6eb20102bde8f906331f76"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/DisplayData.ts",
+      "gitBlob": "f3c111db46c16f0352f80ed64a0b0728db618620"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/BoundingBoxData.ts",
+      "gitBlob": "bd352c65c8cf236928fa342754416a02aa0fbe43"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/AnimationData.ts",
+      "gitBlob": "baa38eb07c7820a061e8da48843d78e5ab88c17c"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/AnimationConfig.ts",
+      "gitBlob": "b7a73be577554c5a23e8092537cd961679c389b2"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/model/TextureAtlasData.ts",
+      "gitBlob": "65aee2a6632dd7cee1e7f0644663f3a0b0219ec5"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/armature/IArmatureProxy.ts",
+      "gitBlob": "cda42b4480b14405b25625433b476d3cb7532fbb"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/armature/Armature.ts",
+      "gitBlob": "f0ff50c90895ef7518c21f46d928ceeed733f17f"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/armature/TransformObject.ts",
+      "gitBlob": "483d3be14c4a73cffab10ee8a6138857d2f8a5d0"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/armature/Bone.ts",
+      "gitBlob": "81f808c21c0ad2773125244dcb1f04e6ba782fdd"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/armature/Surface.ts",
+      "gitBlob": "7335475727cc147102f442426b6afa3a78e94a58"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/armature/Slot.ts",
+      "gitBlob": "63b67e894bd0ce63245249256ca260d8b025f555"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/armature/Constraint.ts",
+      "gitBlob": "05642fdf5f79f0aabf6cd150b2f1ffb876d32fa7"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/animation/IAnimatable.ts",
+      "gitBlob": "1ccf4adab1199ed13c9198cc5a6d5d777d8692fe"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/animation/WorldClock.ts",
+      "gitBlob": "20e86e757643967c29634df1380c76f3232cbb0a"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/animation/Animation.ts",
+      "gitBlob": "cca8d71b3814aca1285749e7241c540f93bc6fe5"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/animation/AnimationState.ts",
+      "gitBlob": "fda76b534af218802f82aa70dc64e7ae339f2aa5"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/animation/BaseTimelineState.ts",
+      "gitBlob": "ebf52d7de0004a5a614e325bc36a1ad233722fe5"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/animation/TimelineState.ts",
+      "gitBlob": "931fb4a3c3192557df5edef1c32e59a4cfe8e1e4"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/event/EventObject.ts",
+      "gitBlob": "d66d5940c4219e1bbe1db533779acd6934240bc5"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/event/IEventDispatcher.ts",
+      "gitBlob": "6dc25ebaff9fd8bb15f24d964606a2262312cf0d"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/parser/DataParser.ts",
+      "gitBlob": "c5340583413a759d788cdc8dee43839ce9523b18"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/parser/ObjectDataParser.ts",
+      "gitBlob": "77621ebd5b05febecdccbeabedd581bcfd14ee73"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/parser/BinaryDataParser.ts",
+      "gitBlob": "a132a5b62b9e7cd33e80f8304283cc28e6ea7c02"
+    },
+    {
+      "path": "DragonBones/src/dragonBones/factory/BaseFactory.ts",
+      "gitBlob": "378cacd2201ea057f123a52cd16c9c5333d2e913"
+    }
+  ]
+}

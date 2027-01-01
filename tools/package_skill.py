@@ -55,7 +55,7 @@ def build(out):
            'cases/README.md','docs/animation-expert-skill_v1.0.0_Development_Plan_2026-12-28.md']
     files+=['sources/runtime-v101-lock.json','sources/v101-fixtures.json','tools/runtime_sources.py',
             'tools/dragonbones_asset.py','fixtures/import/dragonbones-ear.json','fixtures/import/dragonbones-ear.dbbin',
-            'tools/rig_commands.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
+            'tools/rig_commands.py','tools/db_inheritance.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
             'tools/planar_binding.py','tools/planar_deform.py','tools/deform_portfolio.py','tools/volume_case.py','tools/volumetric_binding.py','tools/silhouette.py','tools/rig_embedding.py','tools/vector_shapes.py','fixtures/vector-ops/difference.json','tools/mesh_rig.py','fixtures/mesh-rig/box.json','fixtures/mesh-rig/tree.json','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
     files += ['tools/capability_advisor.py','sources/v101-study-index.json']

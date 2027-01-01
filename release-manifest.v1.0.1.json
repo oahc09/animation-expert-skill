@@ -116,11 +116,18 @@
     {
       "id": "SK02",
       "scope": "unit",
-      "hostResult": "明确的原生仿射 4 模式；剪切、双负缩放、反射与近奇异保留；本地基向量图",
-      "next": "源运行时的非标准继承、跨格式差分",
+      "hostResult": "明确的原生仿射 4 模式；剪切、双负缩放、反射与近奇异保留；本地基向量图；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵",
+      "next": "Spine 特殊继承及两种格式更完整的动画时间域对照；普通骨 setup 差分不代表曲面骨或所有运行时。",
       "record": "reports/v1.0.1/host/affine/axes.csv",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/dragonbones-source/axes.webp",
+        "reports/v1.0.1/host/dragonbones-source/compare.json",
+        "reports/v1.0.1/host/dragonbones-source/golden.npz",
+        "reports/v1.0.1/host/dragonbones-source/verified.json",
+        "docs/dragonbones-inheritance-2027-01-01.md"
+      ]
     },
     {
       "id": "SK03",
@@ -242,11 +249,18 @@
     {
       "id": "SK16",
       "scope": "unit",
-      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离",
+      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵",
       "next": "拆分图集、更多曲线/运行时对比与资源销毁",
       "record": "reports/v1.0.1/host/runtime-source-audit.json",
       "rerun": "python -m unittest discover -s tests -p test_dragonbones_asset.py",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/dragonbones-source/axes.webp",
+        "reports/v1.0.1/host/dragonbones-source/compare.json",
+        "reports/v1.0.1/host/dragonbones-source/golden.npz",
+        "reports/v1.0.1/host/dragonbones-source/verified.json",
+        "docs/dragonbones-inheritance-2027-01-01.md"
+      ]
     },
     {
       "id": "T11",
@@ -561,7 +575,12 @@
     "reports/v1.0.1/host/quality-robot/pulse.webp": "280b0bff5388a7f2ec39ad5d89ad7171eeb893749077747d349cab898621a83e",
     "docs/rig-mixed-order-2027-01-01.md": "14f3893b3a3a367321904f4c9a9e7cc7082c3b2d13c4f5264cef9327b232af66",
     "reports/v1.0.1/host/mixed-order/operations.json": "59b6bd15ae0b0e7854cdea1f8699c9af462deed0d024657c026d9e7e839eb365",
-    "reports/v1.0.1/host/mixed-order/trace.csv": "55aac3601bacbc6e6acdf88aa9af12f6ccc54bd610000fd930291ed15179e498"
+    "reports/v1.0.1/host/mixed-order/trace.csv": "55aac3601bacbc6e6acdf88aa9af12f6ccc54bd610000fd930291ed15179e498",
+    "reports/v1.0.1/host/dragonbones-source/axes.webp": "9ac8082bea89b0fe34ed48029b69609ae20d5ffcc67ba9a79278e77f727befae",
+    "reports/v1.0.1/host/dragonbones-source/compare.json": "d553c46880d24e9312962141ae515251585665e6044acc79e0e3e4a0c6fc61b9",
+    "reports/v1.0.1/host/dragonbones-source/golden.npz": "b94782f36634e330a2f01b43c46844b29687b512a999642856f6c40842d38337",
+    "reports/v1.0.1/host/dragonbones-source/verified.json": "8f86e5218b5c8cceb22016ddf8a6711d2b7fb4c3749171674b2a85969f7d46b1",
+    "docs/dragonbones-inheritance-2027-01-01.md": "6a2e6e1344538ef2dd0bf94213ec43386258f30b88ecd2347a086ab10210a483"
   },
   "independent": {
     "devices": [],

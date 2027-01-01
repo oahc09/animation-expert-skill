@@ -76,12 +76,12 @@ def setup(doc, profile, rows):
         raise InputError("/profile", "unknown profile")
     if not isinstance(bones, list) or not bones:
         raise InputError(prefix, "expected nonempty bone array")
-    by_id = {}
+    by_id = {}; dragon = {}; states = {}
     for i, bone in enumerate(bones):
         path = f"{prefix}/{i}"
         common = {"name":"exact", "parent":"exact"}
         prop = ("x","y","rotation","shearX","shearY","scaleX","scaleY")
-        keys(bone, path, {**common, **({k:"converted" for k in prop} if profile == "spine42" else {"transform":"converted"})}, rows)
+        keys(bone, path, {**common, **({k:"converted" for k in prop} if profile == "spine42" else {k:"converted" for k in ("transform","inheritTranslation","inheritRotation","inheritScale","inheritReflection")})}, rows)
         name = ident(bone, "name", path)
         if name in by_id:
             raise InputError(path+"/name", f"duplicate ID {name}")
@@ -100,6 +100,9 @@ def setup(doc, profile, rows):
             u,v = (hy,hx) if ("skX" in t or "skY" in t) else (r,r+k)
             # C M C^-1 where C mirrors the source Y-down basis.
             mat = affine(x,-y,-u,-v,sx,sy)
+            flags=tuple(bone.get(k,True) for k in ("inheritTranslation","inheritRotation","inheritScale","inheritReflection"))
+            if not all(type(f) is bool for f in flags):raise InputError(path,"inheritance flags must be boolean")
+            dragon[name]=(-math.radians(u),-math.radians(v-u),sx,sy,flags)
         by_id[name] = (parent,mat,path)
     world, order = {}, []
     for name in by_id:
@@ -114,7 +117,11 @@ def setup(doc, profile, rows):
             cur = by_id[cur][0]
         for node in reversed(chain):
             par, local, path = by_id[node]
-            value = compose(world[par] if par is not None else IDENTITY, local)
+            if profile=='dragonbones':
+                from tools.db_inheritance import build
+                try:value,states[node]=build(local,dragon[node],world.get(par),states.get(par))
+                except ValueError as ex:raise InputError(path,str(ex)) from ex
+            else:value = compose(world[par] if par is not None else IDENTITY, local)
             if not all(map(math.isfinite, value)):
                 raise InputError(path, "nonfinite composed pose")
             world[node] = value
@@ -122,6 +129,7 @@ def setup(doc, profile, rows):
     result = dict(profile=profile, sourceVersion=version, coordinateSystem="Y_UP_PIXELS",
                   scope="setup-pose/normal-inheritance", order=order, world=world)
     if profile == "dragonbones":
+        result['scope']='setup-pose/source-inheritance-4flags'
         result["armature"] = arms[0]["name"]
         result["dataName"] = doc.get("name")
         result["compatibleVersion"] = doc.get("compatibleVersion")
