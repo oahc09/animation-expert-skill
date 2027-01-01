@@ -1,0 +1,21 @@
+{
+  "backend": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "physical": false,
+  "path": "native draws \u2192 GLES3 RGBA8 readback",
+  "captures": [
+    {
+      "mode": "normal",
+      "maxChannelError": 1,
+      "draws": 4,
+      "coveragePixels": 352,
+      "samples": 1024
+    },
+    {
+      "mode": "mirror",
+      "maxChannelError": 1,
+      "draws": 4,
+      "coveragePixels": 352,
+      "samples": 1024
+    }
+  ]
+}
