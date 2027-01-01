@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "bones": [
+    {
+      "id": "tip",
+      "parent": "arm",
+      "x": 2.3
+    },
+    {
+      "id": "follow",
+      "x": 1
+    },
+    {
+      "id": "right",
+      "x": 4,
+      "y": 1.6
+    },
+    {
+      "id": "arm",
+      "parent": "root",
+      "x": 0.5,
+      "sx": 1.4,
+      "sy": 0.6
+    },
+    {
+      "id": "driver",
+      "x": 1,
+      "y": 1.3
+    },
+    {
+      "id": "root",
+      "x": -0.4,
+      "y": 0.2
+    },
+    {
+      "id": "trail",
+      "parent": "root",
+      "x": 0.2
+    },
+    {
+      "id": "left",
+      "x": 1.2,
+      "y": 0.6
+    },
+    {
+      "id": "island",
+      "x": 6
+    }
+  ],
+  "slots": [],
+  "constraints": [
+    {
+      "id": "prop",
+      "type": "world-translation",
+      "bone": "trail",
+      "target": "tip",
+      "after": [
+        "turn"
+      ]
+    },
+    {
+      "id": "turn",
+      "type": "world-aim",
+      "bone": "arm",
+      "target": "follow",
+      "after": [
+        "path"
+      ]
+    },
+    {
+      "id": "path",
+      "type": "quadratic-at-t",
+      "bone": "follow",
+      "target": "left",
+      "controls": [
+        "driver",
+        "right"
+      ],
+      "parameter": 0.6
+    }
+  ]
+}

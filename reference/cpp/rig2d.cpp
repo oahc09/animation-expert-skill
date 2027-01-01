@@ -57,8 +57,13 @@ Rig2D Rig2D::parse(const std::string& text) {
         result.constraints.push_back(names[i]);
         auto& c=constraints[i];
         if(!c.contains("type")) continue; // legacy constraint-order-only records
-        if(c.at("type")!="world-translation") throw std::invalid_argument("unknown 2D constraint type "+names[i]);
-        pins.push_back({names[i],lookup(rig.ids,c.at("bone")),lookup(rig.ids,c.at("target")),c.value("mix",1.)});
+        const auto type=c.at("type");
+        if(type!="world-translation"&&type!="world-aim"&&type!="quadratic-at-t")throw std::invalid_argument("unknown 2D constraint type "+names[i]);
+        WorldPin2D pin{names[i],lookup(rig.ids,c.at("bone")),lookup(rig.ids,c.at("target")),c.value("mix",1.)};
+        if(type=="world-aim")pin.mode=WorldPin2D::Mode::Aim;
+        if(type=="quadratic-at-t"){pin.mode=WorldPin2D::Mode::QuadraticParameter;pin.parameter=c.at("parameter");
+            for(const auto& id:c.at("controls"))pin.controls.push_back(lookup(rig.ids,id));}
+        pins.push_back(std::move(pin));
     }
     result.updatePlan=std::make_shared<const UpdatePlan2D>(UpdatePlan2D::compile(rig,pins));
     result.update(rig.rest);

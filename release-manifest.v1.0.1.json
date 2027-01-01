@@ -102,11 +102,16 @@
     {
       "id": "SK01",
       "scope": "unit",
-      "hostResult": "C++ 版本化世界平移约束、后代重算、两类环路径、100 实例隔离和 61 次全量对照",
-      "next": "混合 IK／路径／物理约束多阶段集成",
+      "hostResult": "不可变资产内版本化更新图：乱序导入、跨链版本、120 个 XPBD 固定步输入、参数路径→单骨瞄准→后代→道具，121 帧逐项核对权威几何/强制重算并排除另 99 个实例污染。",
+      "next": "已具备 SK01 独立工程复跑条件，不代替具体厂商运行时的逐格式验收。",
       "record": "reports/v1.0.1/host/cross-chain-order.json",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^graph$'",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/rig-mixed-order-2027-01-01.md",
+        "reports/v1.0.1/host/mixed-order/operations.json",
+        "reports/v1.0.1/host/mixed-order/trace.csv"
+      ]
     },
     {
       "id": "SK02",
@@ -553,7 +558,10 @@
     "reports/v1.0.1/host/vector-nested/report.json": "706cd7d4429685774a653986ce9bfffc2c1815214900aab00b4206ef5d52962c",
     "docs/quality-attribution-2027-01-01.md": "246a92e051003afd4224f4e15faebba7ce94cc37731b7023dc0b57a227a350fc",
     "reports/v1.0.1/host/quality-robot/report.json": "7408e97c28d93fbe3baf2d1d057e3682413122096b7ea9bcacab70b5edd6dc50",
-    "reports/v1.0.1/host/quality-robot/pulse.webp": "280b0bff5388a7f2ec39ad5d89ad7171eeb893749077747d349cab898621a83e"
+    "reports/v1.0.1/host/quality-robot/pulse.webp": "280b0bff5388a7f2ec39ad5d89ad7171eeb893749077747d349cab898621a83e",
+    "docs/rig-mixed-order-2027-01-01.md": "14f3893b3a3a367321904f4c9a9e7cc7082c3b2d13c4f5264cef9327b232af66",
+    "reports/v1.0.1/host/mixed-order/operations.json": "59b6bd15ae0b0e7854cdea1f8699c9af462deed0d024657c026d9e7e839eb365",
+    "reports/v1.0.1/host/mixed-order/trace.csv": "55aac3601bacbc6e6acdf88aa9af12f6ccc54bd610000fd930291ed15179e498"
   },
   "independent": {
     "devices": [],

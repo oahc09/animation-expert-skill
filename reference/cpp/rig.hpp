@@ -73,10 +73,14 @@ struct SlotResolver {
     std::vector<Slot> draw() const;
 };
 // Immutable versioned read/write plan; instance caches and pose never enter this asset.
-struct WorldPin2D {std::string id;std::size_t bone,target;double mix;};
+struct WorldPin2D {
+    enum class Mode { Translate, Aim, QuadraticParameter };
+    std::string id;std::size_t bone,target;double mix;
+    Mode mode=Mode::Translate;Order controls{};double parameter=0;
+};
 struct UpdateOp2D {
-    enum class Kind { Local, Compose, Pin } kind;
-    std::string id;std::size_t bone;Order read;double mix=0;
+    enum class Kind { Local, Compose, Pin, Aim, Quadratic } kind;
+    std::string id;std::size_t bone;Order read;double mix=0,parameter=0;
 };
 struct UpdatePlan2D {
     std::vector<UpdateOp2D> ops;

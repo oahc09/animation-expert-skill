@@ -1,0 +1,399 @@
+{
+  "bones": [
+    {
+      "id": "tip",
+      "parent": 3,
+      "position": [
+        2.9276826640409834,
+        1.740328131107812,
+        0.0
+      ]
+    },
+    {
+      "id": "follow",
+      "parent": -1,
+      "position": [
+        2.112,
+        1.2959999999999998,
+        0.0
+      ]
+    },
+    {
+      "id": "right",
+      "parent": -1,
+      "position": [
+        4.0,
+        1.6,
+        0.0
+      ]
+    },
+    {
+      "id": "arm",
+      "parent": 5,
+      "position": [
+        0.09999999999999998,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "driver",
+      "parent": -1,
+      "position": [
+        1.0,
+        1.3,
+        0.0
+      ]
+    },
+    {
+      "id": "root",
+      "parent": -1,
+      "position": [
+        -0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "trail",
+      "parent": 5,
+      "position": [
+        2.9276826640409834,
+        1.740328131107812,
+        0.0
+      ]
+    },
+    {
+      "id": "left",
+      "parent": -1,
+      "position": [
+        1.2,
+        0.6,
+        0.0
+      ]
+    },
+    {
+      "id": "island",
+      "parent": -1,
+      "position": [
+        6.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "output": "tip@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "follow@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "right@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "arm@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "driver@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "root@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "trail@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "left@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "island@local",
+      "reads": [],
+      "revision": 1
+    },
+    {
+      "output": "root@setup",
+      "reads": [
+        "root@local"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "arm@setup",
+      "reads": [
+        "arm@local",
+        "root@setup"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "tip@setup",
+      "reads": [
+        "tip@local",
+        "arm@setup"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "follow@setup",
+      "reads": [
+        "follow@local"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "right@setup",
+      "reads": [
+        "right@local"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "driver@setup",
+      "reads": [
+        "driver@local"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "trail@setup",
+      "reads": [
+        "trail@local",
+        "root@setup"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "left@setup",
+      "reads": [
+        "left@local"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "island@setup",
+      "reads": [
+        "island@local"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "follow@path",
+      "reads": [
+        "follow@setup",
+        "left@setup",
+        "driver@setup",
+        "right@setup"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "arm@turn",
+      "reads": [
+        "arm@setup",
+        "follow@path"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "tip@turn",
+      "reads": [
+        "tip@local",
+        "arm@turn"
+      ],
+      "revision": 1
+    },
+    {
+      "output": "trail@prop",
+      "reads": [
+        "trail@setup",
+        "tip@turn"
+      ],
+      "revision": 1
+    }
+  ],
+  "schema": 1,
+  "space": "world",
+  "trace": [
+    {
+      "causes": [
+        "initial",
+        "tip@local"
+      ],
+      "id": "tip@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "follow@local"
+      ],
+      "id": "follow@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "right@local"
+      ],
+      "id": "right@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "arm@local"
+      ],
+      "id": "arm@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "driver@local"
+      ],
+      "id": "driver@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "root@local"
+      ],
+      "id": "root@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "trail@local"
+      ],
+      "id": "trail@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "left@local"
+      ],
+      "id": "left@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "island@local"
+      ],
+      "id": "island@local"
+    },
+    {
+      "causes": [
+        "initial",
+        "root@local"
+      ],
+      "id": "root@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "arm@local",
+        "root@setup"
+      ],
+      "id": "arm@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "tip@local",
+        "arm@setup"
+      ],
+      "id": "tip@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "follow@local"
+      ],
+      "id": "follow@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "right@local"
+      ],
+      "id": "right@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "driver@local"
+      ],
+      "id": "driver@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "trail@local",
+        "root@setup"
+      ],
+      "id": "trail@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "left@local"
+      ],
+      "id": "left@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "island@local"
+      ],
+      "id": "island@setup"
+    },
+    {
+      "causes": [
+        "initial",
+        "follow@setup",
+        "left@setup",
+        "driver@setup",
+        "right@setup"
+      ],
+      "id": "follow@path"
+    },
+    {
+      "causes": [
+        "initial",
+        "arm@setup",
+        "follow@path"
+      ],
+      "id": "arm@turn"
+    },
+    {
+      "causes": [
+        "initial",
+        "tip@local",
+        "arm@turn"
+      ],
+      "id": "tip@turn"
+    },
+    {
+      "causes": [
+        "initial",
+        "trail@setup",
+        "tip@turn"
+      ],
+      "id": "trail@prop"
+    }
+  ]
+}
