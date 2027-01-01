@@ -7,7 +7,7 @@
 <script type="module">
 import {Editor,render} from './dist/vector-lab.js';
 const el=id=>document.getElementById(id);let edit,epoch=0;
-function draw(id,d){const root=new DOMParser().parseFromString(render(d),'image/svg+xml').documentElement;el(id).replaceChildren(document.importNode(root,true));}
+function draw(id,d){const root=new DOMParser().parseFromString(render(d,0,id),'image/svg+xml').documentElement;el(id).replaceChildren(document.importNode(root,true));}
 function refresh(){draw('after',edit.doc);for(const [id,display] of [['bend','bv'],['mask','mv']]){el(id).value=edit.doc[id];el(display).textContent=edit.doc[id];}el('status').textContent='Revision '+edit.revision+' · '+edit.edits+' undo entries';}
 function open(src){const candidate=new Editor(src);edit=candidate;draw('before',edit.doc);refresh();epoch++;}
 for(const key of ['mask','bend']){let drag=0;el(key).onpointerdown=()=>drag++;el(key).oninput=()=>{if(!edit)return;edit.set(key,+el(key).value,performance.now(),key+':'+drag);refresh();};}

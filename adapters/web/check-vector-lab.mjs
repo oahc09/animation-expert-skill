@@ -17,3 +17,9 @@ e.undo();e.set('mask',94,800,'second');assert.equal(e.redo(),false);
 const dir=process.argv[2];if(dir){mkdirSync(dir,{recursive:true});for(const [k,s] of Object.entries(states))writeFileSync(dir+'/'+k+'.svg',s);
  writeFileSync(dir+'/edited.json',edited+'\n');writeFileSync(dir+'/report.json',JSON.stringify({fixture:'tidal-seal',originalContours:3,trim:[...halves.map(length)],editHistory:2,staleResultRejected:true,untouchedExtension:true,semanticRoundTrip:true,frames:Object.keys(states)},null,2)+'\n');}
 console.log('Case H: two holes, 60+40 perimeter units, two curve transactions, undo/redo and retained unknown data.');
+
+const rendered=['before','after'].map(scope=>render(e.doc,0,scope)), ids=rendered.flatMap(s=>[...s.matchAll(/id="([^"]+)"/g)].map(x=>x[1]));
+assert.equal(ids.length,6);assert.equal(new Set(ids).size,6);
+for(const pane of rendered){const local=new Set([...pane.matchAll(/id="([^"]+)"/g)].map(x=>x[1]));
+ for(const ref of pane.matchAll(/url\(#([^)]+)\)/g))assert.ok(local.has(ref[1]));}
+assert.throws(()=>render(e.doc,0,"not a scope"));

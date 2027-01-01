@@ -64,7 +64,9 @@ export class Editor{
  acceptAsync(ticket:number){return ticket===this.revision;}
 }
 const n=(x:number)=>Number(x.toFixed(4)).toString();
-export function render(d:Doc,phase=0):string{
+export function render(d:Doc,phase=0,scope=""):string{
+ if(!/^(?:[A-Za-z][A-Za-z0-9_-]{0,48})?$/.test(scope))throw Error("invalid SVG definition scope");
+ const scoped=(name:string)=>scope?scope+"-"+name:name;
  // Only emit reconstructed numeric data, never raw incoming SVG or extensions.
  d=loadDoc(JSON.stringify(d));if(!Number.isFinite(phase))throw Error('phase');
  const cs=contours(d.path);
@@ -72,5 +74,5 @@ export function render(d:Doc,phase=0):string{
  if(s)s.b=[s.b[0]+d.bend,s.b[1]];
  const path=cs.map(c=>"M"+c.start.map(n).join(" ")+" "+c.segments.map(s=>"C"+[...s.b,...s.c,...s.d].map(n).join(" ")).join(" ")+" Z").join(" ");
  const trimPath=trim(flatten(cs[0]),.1,.6,.6+phase).map(l=>l.map((p,i)=>(i?"L":"M")+p.map(n).join(" ")).join(" ")).join(" ");
- return '<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><radialGradient id="bg"><stop stop-color="#23485d"/><stop offset="1" stop-color="#071728"/></radialGradient><linearGradient x2=".65" y2="1" id="gem"><stop stop-color="#f6eca6"/><stop offset=".45" stop-color="'+d.ink+'"/><stop offset="1" stop-color="#3450a8"/></linearGradient><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="160" height="160"><rect width="160" height="160" fill="white"/><path d="M110 0 L160 0 L160 160 L'+n(d.mask)+' 160Z" fill="#555"/></mask></defs><rect width="160" height="160" rx="12" fill="url(#bg)"/><g fill="none" stroke="#345368"><circle cx="80" cy="80" r="66"/><circle cx="80" cy="80" r="61" stroke-dasharray="1 5"/></g><g mask="url(#m)"><path d="'+path+'" fill="url(#gem)" fill-rule="evenodd"/><path d="'+trimPath+'" stroke="#fff4ba" stroke-width="2.5" stroke-linecap="round" fill="none"/></g><g fill="#beeadf"><circle cx="80" cy="14" r="2"/><circle cx="22" cy="113" r="1.5"/><circle cx="138" cy="113" r="1.5"/></g></svg>';
+ return '<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs><radialGradient id="'+scoped("bg")+'"><stop stop-color="#23485d"/><stop offset="1" stop-color="#071728"/></radialGradient><linearGradient x2=".65" y2="1" id="'+scoped("gem")+'"><stop stop-color="#f6eca6"/><stop offset=".45" stop-color="'+d.ink+'"/><stop offset="1" stop-color="#3450a8"/></linearGradient><mask id="'+scoped("m")+'" maskUnits="userSpaceOnUse" x="0" y="0" width="160" height="160"><rect width="160" height="160" fill="white"/><path d="M110 0 L160 0 L160 160 L'+n(d.mask)+' 160Z" fill="#555"/></mask></defs><rect width="160" height="160" rx="12" fill="url(#'+scoped("bg")+')"/><g fill="none" stroke="#345368"><circle cx="80" cy="80" r="66"/><circle cx="80" cy="80" r="61" stroke-dasharray="1 5"/></g><g mask="url(#'+scoped("m")+')"><path d="'+path+'" fill="url(#'+scoped("gem")+')" fill-rule="evenodd"/><path d="'+trimPath+'" stroke="#fff4ba" stroke-width="2.5" stroke-linecap="round" fill="none"/></g><g fill="#beeadf"><circle cx="80" cy="14" r="2"/><circle cx="22" cy="113" r="1.5"/><circle cx="138" cy="113" r="1.5"/></g></svg>';
 }

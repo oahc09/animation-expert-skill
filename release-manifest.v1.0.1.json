@@ -267,9 +267,9 @@
     {
       "id": "T15",
       "scope": "unit",
-      "hostResult": "Web 矢量编辑器与同一严格 TS 命令、撤销/重做及导出重导入保留扩展",
-      "next": "其余工作区、本机浏览器 UI 操作证据及完整 Rig 交易",
-      "record": "reports/v1.0.1/host/vector/report.json",
+      "hostResult": "Web 矢量编辑器与同一严格 TS 命令、撤销/重做及导出重导入保留扩展；Chromium 159 实际拖动、撤销、重做、下载与导回，重导像素差 0。",
+      "next": "真实触控、超出当前矢量子集的跨格式兼容及独立可用性验收。",
+      "record": "reports/v1.0.1/host/browser/report.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-vector-lab.mjs",
       "verdict": "PARTIAL"
     },
@@ -395,9 +395,9 @@
     {
       "id": "H",
       "scope": "case",
-      "hostResult": "原生矢量编辑事务、往返、独立栅格器对比及真实孔洞",
-      "next": "浏览器实操、更多带文字与滤镜的互操作资产",
-      "record": "reports/v1.0.1/host/vector/report.json",
+      "hostResult": "原生矢量编辑事务、往返、独立栅格器对比及真实孔洞；Chromium 159 实际拖动、撤销、重做、下载与导回，重导像素差 0。",
+      "next": "真实触控、超出当前矢量子集的跨格式兼容及独立可用性验收。",
+      "record": "reports/v1.0.1/host/browser/report.json",
       "verdict": "PARTIAL"
     },
     {
@@ -458,7 +458,9 @@
     "sources/runtime-v101-lock.json": "982078433b850dfdb1c7efe43dd028a02f9554377ed1a45f50d744edd8f68d5b",
     "reports/v1.0.1/host/wardrobe-contact.webp": "fd4ac50e5de4af5c2158c9467381812a635f14358de22ae06d6ddfe34d0d981c",
     "reports/v1.0.1/host/volume/slice.png": "be7567133f03646dc3fec363240f06e52bef405d6b907e36262b905a87791326",
-    "reports/v1.0.1/host/deform/methods.png": "0446d4309be0218aeff61fc3395e5b65c7339ee966a17bbd6725c1ba6848f385"
+    "reports/v1.0.1/host/deform/methods.png": "0446d4309be0218aeff61fc3395e5b65c7339ee966a17bbd6725c1ba6848f385",
+    "reports/v1.0.1/host/browser/report.json": "2855b105d8450746caaa65a09adc4cdf74f359a85e2599495b58aeb8f5853600",
+    "reports/v1.0.1/host/browser/browser.png": "4b8daa965811fb912553e0f65e391e80cce5791f869340d77a465bb550047f3e"
   },
   "independent": {
     "devices": [],

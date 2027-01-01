@@ -1,0 +1,41 @@
+{
+  "scope": "actual Chromium on original cloud; headless software, pointer input; not physical Android/touch",
+  "browser": "159.0.8154.112",
+  "viewport": [
+    900,
+    820
+  ],
+  "dpr": 1,
+  "events": [
+    [
+      "bend",
+      -13.5,
+      "Revision 9 \u00b7 1 undo entries"
+    ],
+    [
+      "mask",
+      49.0,
+      "Revision 18 \u00b7 2 undo entries"
+    ]
+  ],
+  "changedPixels": 10273,
+  "imageSize": [
+    320,
+    321
+  ],
+  "definitionIds": [
+    "before-bg",
+    "before-gem",
+    "before-m",
+    "after-bg",
+    "after-gem",
+    "after-m"
+  ],
+  "firstUndoDiff": 0,
+  "secondUndoDiff": 0,
+  "redoDiff": 0,
+  "reimportDiff": 0,
+  "invalidKeptPrevious": true,
+  "pageErrors": [],
+  "nonLoopbackRequests": 0
+}
