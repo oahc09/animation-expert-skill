@@ -1,0 +1,30 @@
+{
+  "fixture": "fixtures/wardrobe/linked-ribbon.json",
+  "format": "original flat-color CPU; independent of source artwork",
+  "timesUs": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+  ],
+  "stateRGB": [
+    "7af7d97372ec69fb4f6c6d222105c33730873b28d6b0a5129db964ed9e5a0219",
+    "4c4ac7fedb8e923394dd33e28207f2a7d863800382ee3f5c11803dc7d2b88419",
+    "093d820e5d2068ff0057c08b58ea105ff82a56cf6b1e4bef8084be23fdd29624",
+    "6f0babe01abd1521a0c317ad3971a3df3426688d45f9883edafaea1cae16fd68",
+    "bd2810e4d21f3ac774cec77c4aded5e32438034cc4b497cf51e212388b8d4820",
+    "e03d5474b47af7d0e9fdb7e193ae6387cabbe4a86d23083a4dc6f829538cf156"
+  ],
+  "wrongUltimateOwnerChangedPixelsAt300": 2857,
+  "canvasPixels": 14616,
+  "directAndReverseSeekMatches": 42,
+  "adjacentChangedPixels": [
+    2755,
+    4232,
+    5622,
+    4939,
+    4119
+  ]
+}

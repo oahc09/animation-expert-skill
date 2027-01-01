@@ -182,18 +182,22 @@
     {
       "id": "SK03",
       "scope": "unit",
-      "hostResult": "C++ 实例：附着身份、FFD owner/拓扑、隐藏、逆向随机采样；官方 DragonBones 四槽多显示列表、离散切换和隐藏、逐帧换装排除/清空，148 个模型状态与 106 个原生可绘对象，37 幅浏览器像素对照。",
-      "next": "已分开从原点推进与源库停止后零步长的 4 处差异；未证明所有来源/实际资源的像素与独立签收。",
+      "hostResult": "C++ 实例：附着身份、FFD owner/拓扑、隐藏、逆向随机采样；官方 DragonBones 四槽多显示列表、离散切换和隐藏、逐帧换装排除/清空，148 个模型状态与 106 个原生可绘对象，37 幅浏览器像素对照。 固定源模型 6 个真实链接、3 个去重父网格，36/36 独立加权顶点对照；原创双槽同帧换装调层与隐藏/恢复，42 次倒寻/直达像素一致；错误递归归属会改变 2857 像素。",
+      "next": "声明的槽/链接子集已完成主机实测；未覆盖所有厂商资源、商业运行时或独立端设备签收。",
       "record": "reports/v1.0.1/host/wardrobe-manifest.json",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "reports/v1.0.1/host/source-display-lists/comparison.json",
         "reports/v1.0.1/host/source-display-lists/oracle.json",
         "reports/v1.0.1/host/source-display-lists/pixels.json",
         "reports/v1.0.1/host/source-display-lists/slots.webp",
         "reports/v1.0.1/host/source-display-lists/legacy-input.json",
-        "docs/source-display-lists-2027-01-01.md"
+        "docs/source-display-lists-2027-01-01.md",
+        "docs/linked-meshes-2027-01-01.md",
+        "reports/v1.0.1/host/linked-meshes/source.json",
+        "reports/v1.0.1/host/linked-meshes/visual.json",
+        "reports/v1.0.1/host/linked-meshes/states.webp"
       ]
     },
     {
@@ -376,11 +380,11 @@
     {
       "id": "SK16",
       "scope": "unit",
-      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵；两种格式 436 个实时采样对照固定官方运行时，覆盖 6 种缓动、乱序 seek、末帧和停驻。 两页图集真实异步加载/替换/销毁100轮，500个PNG位图关闭、600个GL句柄回收。 固定上游4页/96次检索逐项一致；37幅旋转裁边的浏览器成图与独立原始图素零差；第二槽缺图页面不闪，恢复才换；显式预乘解码有负对照。",
-      "next": "图集已实测；继续审计关联/循环、未知属性精确覆盖及声明子集，完整厂商格式与物理端未证。",
+      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵；两种格式 436 个实时采样对照固定官方运行时，覆盖 6 种缓动、乱序 seek、末帧和停驻。 两页图集真实异步加载/替换/销毁100轮，500个PNG位图关闭、600个GL句柄回收。 固定上游4页/96次检索逐项一致；37幅旋转裁边的浏览器成图与独立原始图素零差；第二槽缺图页面不闪，恢复才换；显式预乘解码有负对照。 固定源模型 6 个真实链接、3 个去重父网格，36/36 独立加权顶点对照；原创双槽同帧换装调层与隐藏/恢复，42 次倒寻/直达像素一致；错误递归归属会改变 2857 像素。",
+      "next": "声明的槽/链接子集已完成主机实测；未覆盖所有厂商资源、商业运行时或独立端设备签收。",
       "record": "reports/v1.0.1/host/runtime-source-audit.json",
       "rerun": "python -m unittest discover -s tests -p test_dragonbones_asset.py",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "reports/v1.0.1/host/dragonbones-source/axes.webp",
         "reports/v1.0.1/host/dragonbones-source/compare.json",
@@ -396,7 +400,11 @@
         "docs/ribbon-correctives-and-source-atlas-2027-01-01.md",
         "reports/v1.0.1/host/source-atlas/oracle.json",
         "reports/v1.0.1/host/source-atlas/report.json",
-        "reports/v1.0.1/host/source-atlas/wardrobe.webp"
+        "reports/v1.0.1/host/source-atlas/wardrobe.webp",
+        "docs/linked-meshes-2027-01-01.md",
+        "reports/v1.0.1/host/linked-meshes/source.json",
+        "reports/v1.0.1/host/linked-meshes/visual.json",
+        "reports/v1.0.1/host/linked-meshes/states.webp"
       ]
     },
     {
@@ -911,7 +919,11 @@
     "reports/v1.0.1/host/vrm-spring/contacts.webp": "670e4632b2a5b200e4019d73d1797241bc87dddf069306e46173968fc8ffae3e",
     "reports/v1.0.1/host/vrm-spring/failure.json": "97142d2997e03a402a44172cf67893ea23a604dd809e13642569645ed5c25038",
     "docs/motion3-curves-2027-01-01.md": "70f858fdf50cf559e221c651e9e584e2e3cdfd43de4553fb63f9fedd6a61d700",
-    "reports/v1.0.1/host/source-curves/report.json": "51e0959128c520c91a9e86fcca1f461a640e748b56e6309f6c7006872fbc533c"
+    "reports/v1.0.1/host/source-curves/report.json": "51e0959128c520c91a9e86fcca1f461a640e748b56e6309f6c7006872fbc533c",
+    "docs/linked-meshes-2027-01-01.md": "12e7380387d837eee1ddfbdc99e4be3778868d716fa5ade58dc392759845a85c",
+    "reports/v1.0.1/host/linked-meshes/source.json": "2c49471ae85e0bb961539cdda91ed819b1dc3b4deb57f082c683c70cac4ab7b8",
+    "reports/v1.0.1/host/linked-meshes/visual.json": "1441a75f6119789f5f574bb83684724c91473896958a00ef2f2d77ee341a4209",
+    "reports/v1.0.1/host/linked-meshes/states.webp": "46f9a28a4eec3de837dbf56292e4ae051b9eada06e4a7044e59d1babdbd652df"
   },
   "independent": {
     "devices": [],

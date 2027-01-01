@@ -1,0 +1,180 @@
+{
+  "source": "https://github.com/EsotericSoftware/spine-runtimes/blob/0cc0803ea7003a51a1939b87262c8bedb4986494/examples/mix-and-match/export/mix-and-match-pro.json",
+  "gitBlob": "1b98ebbedba4a09968a7a32175259d3e31a3c784",
+  "sourceVersion": "4.2.22",
+  "census": {
+    "linkedmesh": 6,
+    "mesh": 219,
+    "path": 4,
+    "region": 144
+  },
+  "totalSourceBones": 143,
+  "attachmentScope": 9,
+  "sourceLinks": 6,
+  "worldComparisons": 36,
+  "rows": [
+    {
+      "key": [
+        "clothes/hoodie-blue-and-scarf",
+        "arm-back",
+        "arm-back"
+      ],
+      "geometrySource": [
+        "full-skins/boy",
+        "arm-back",
+        "arm-back"
+      ],
+      "timelineBinding": [
+        "full-skins/boy",
+        "arm-back",
+        "arm-back"
+      ],
+      "vertices": 51,
+      "influences": 111,
+      "triangles": 64,
+      "deformFloats": 222,
+      "weightSumRange": [
+        0.99999,
+        1.00001
+      ],
+      "comparisons": 6,
+      "maxDelta": 0.0
+    },
+    {
+      "key": [
+        "clothes/hoodie-blue-and-scarf",
+        "sleeve-front",
+        "sleeve-front"
+      ],
+      "geometrySource": [
+        "full-skins/boy",
+        "sleeve-front",
+        "sleeve-front"
+      ],
+      "timelineBinding": [
+        "full-skins/boy",
+        "sleeve-front",
+        "sleeve-front"
+      ],
+      "vertices": 51,
+      "influences": 109,
+      "triangles": 64,
+      "deformFloats": 218,
+      "weightSumRange": [
+        1.0,
+        1.00001
+      ],
+      "comparisons": 6,
+      "maxDelta": 0.0
+    },
+    {
+      "key": [
+        "clothes/hoodie-orange",
+        "body",
+        "body"
+      ],
+      "geometrySource": [
+        "full-skins/girl",
+        "body",
+        "body"
+      ],
+      "timelineBinding": [
+        "full-skins/girl",
+        "body",
+        "body"
+      ],
+      "vertices": 59,
+      "influences": 105,
+      "triangles": 93,
+      "deformFloats": 210,
+      "weightSumRange": [
+        1.0,
+        1.0
+      ],
+      "comparisons": 6,
+      "maxDelta": 0.0
+    },
+    {
+      "key": [
+        "full-skins/boy",
+        "body",
+        "body"
+      ],
+      "geometrySource": [
+        "full-skins/girl",
+        "body",
+        "body"
+      ],
+      "timelineBinding": [
+        "full-skins/girl",
+        "body",
+        "body"
+      ],
+      "vertices": 59,
+      "influences": 105,
+      "triangles": 93,
+      "deformFloats": 210,
+      "weightSumRange": [
+        1.0,
+        1.0
+      ],
+      "comparisons": 6,
+      "maxDelta": 0.0
+    },
+    {
+      "key": [
+        "full-skins/girl",
+        "arm-back",
+        "arm-back"
+      ],
+      "geometrySource": [
+        "full-skins/boy",
+        "arm-back",
+        "arm-back"
+      ],
+      "timelineBinding": [
+        "full-skins/boy",
+        "arm-back",
+        "arm-back"
+      ],
+      "vertices": 51,
+      "influences": 111,
+      "triangles": 64,
+      "deformFloats": 222,
+      "weightSumRange": [
+        0.99999,
+        1.00001
+      ],
+      "comparisons": 6,
+      "maxDelta": 0.0
+    },
+    {
+      "key": [
+        "full-skins/girl",
+        "sleeve-front",
+        "sleeve-front"
+      ],
+      "geometrySource": [
+        "full-skins/boy",
+        "sleeve-front",
+        "sleeve-front"
+      ],
+      "timelineBinding": [
+        "full-skins/boy",
+        "sleeve-front",
+        "sleeve-front"
+      ],
+      "vertices": 51,
+      "influences": 109,
+      "triangles": 64,
+      "deformFloats": 218,
+      "weightSumRange": [
+        1.0,
+        1.00001
+      ],
+      "comparisons": 6,
+      "maxDelta": 0.0
+    }
+  ],
+  "limitations": "Six source-declared linked meshes only; named source bone indices and real authored influence/triangle data, but controlled affine poses and per-influence offsets, not a full source skeleton, clip, image, or vendor executable. No third-party data is bundled."
+}
