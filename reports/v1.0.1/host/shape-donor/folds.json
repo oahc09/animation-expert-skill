@@ -1,0 +1,1247 @@
+{
+  "scope": "Retrospective tests of a single CC0 authoring family. Each actual target excluded by label and normalized geometry; species-group folds additionally exclude the taxonomic group. No duplicate-color variants, no third-party blind evaluation.",
+  "groups": {
+    "Deer": "cervid",
+    "Stag": "cervid",
+    "Fox": "canid",
+    "Husky": "canid",
+    "ShibaInu": "canid",
+    "Wolf": "canid",
+    "Cow": "bovid",
+    "Bull": "bovid",
+    "Horse": "equid",
+    "Donkey": "equid",
+    "Alpaca": "camelid"
+  },
+  "perTarget": {
+    "Deer": {
+      "by-asset": {
+        "donor": {
+          "label": "Horse",
+          "distance": 0.3371920451306674
+        },
+        "sha256": "c9bcf95e6fa6861f510e1231a0df3c50425643a57e81687d3444378726f9a2a4",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Horse",
+          "distance": 0.3371920451306674
+        },
+        "sha256": "9c903a61da69d1deff8c84528941460474abfa05a2d2790712274f3760acec37",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Stag": {
+      "by-asset": {
+        "donor": {
+          "label": "Alpaca",
+          "distance": 0.7133829233122237
+        },
+        "sha256": "d75c49f3a788234b26839416864db3e21f2a36a9e36b8b0a5cc60e0ce901f436",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 5.551115123125783e-17,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Alpaca",
+          "distance": 0.7133829233122237
+        },
+        "sha256": "4ea355dbe4519b51e4af94512ebb025efbb722b03751c596b8390533174280d4",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 5.551115123125783e-17,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Fox": {
+      "by-asset": {
+        "donor": {
+          "label": "Wolf",
+          "distance": 0.29383963772367167
+        },
+        "sha256": "ee9476de84383febd85791c14963fe66151a6593c6b13c6291f537b6b1378b8f",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 1.1102230246251565e-16,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Cow",
+          "distance": 0.7042063665946304
+        },
+        "sha256": "d175067fcd2b88b7c2e7f752dccd334c4dccfcb304926ecf8aec538b9642d2e8",
+        "hits": 12,
+        "edges": 7,
+        "needsCorrection": [
+          "foreMinusBend",
+          "forePlusBend"
+        ],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Husky": {
+      "by-asset": {
+        "donor": {
+          "label": "ShibaInu",
+          "distance": 0.21403138741621708
+        },
+        "sha256": "c013c3f672a5422b9b16952cb1957eeb074e0fab9e65065eef0f82bd7cec322e",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 1.1102230246251565e-16,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Donkey",
+          "distance": 0.3967612258339878
+        },
+        "sha256": "a2fa72bf0fb55917131f5ddf5e593ee65ccb58c4c67be3ba00f5f3ee7dcc051b",
+        "hits": 12,
+        "edges": 7,
+        "needsCorrection": [
+          "foreMinusBend",
+          "forePlusBend"
+        ],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "ShibaInu": {
+      "by-asset": {
+        "donor": {
+          "label": "Husky",
+          "distance": 0.21403138741621708
+        },
+        "sha256": "a1eea122d4ff31ec9b7e7929a6333978748e6b503e8201af7ded2f92e55b4161",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Donkey",
+          "distance": 0.5028949482300483
+        },
+        "sha256": "385cf2bc92e8132911c81f3ff600e28324ac26b8c2a594391fae65aee2950303",
+        "hits": 12,
+        "edges": 7,
+        "needsCorrection": [
+          "foreMinusBend",
+          "forePlusBend"
+        ],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Wolf": {
+      "by-asset": {
+        "donor": {
+          "label": "Fox",
+          "distance": 0.29383963772367167
+        },
+        "sha256": "2fa92609d2725e44c15f57f7dcea0f61f56e7e8e591e4227d3e5506899d926b2",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.7755575615628914e-17,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Cow",
+          "distance": 0.5456223231270569
+        },
+        "sha256": "7164f4c213fe5c222b27f4d0adf895f466d1278fa7c43080441accfef1237003",
+        "hits": 10,
+        "edges": 5,
+        "needsCorrection": [
+          "foreMinusBend",
+          "forePlusBend",
+          "hindMinusBend",
+          "hindPlusBend"
+        ],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 5.551115123125783e-17,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Cow": {
+      "by-asset": {
+        "donor": {
+          "label": "Bull",
+          "distance": 0.22485669538424688
+        },
+        "sha256": "fa6cf4c82adf4d3e193636e27e2a1ff13e84ac92aafdf49fbeb21944bc5532df",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Donkey",
+          "distance": 0.5262419770927818
+        },
+        "sha256": "ccb36656aa97f4f9477f27ff64fc4ad3577d5924616ddb57239b46a1ddadddee",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 4.440892098500626e-16,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Bull": {
+      "by-asset": {
+        "donor": {
+          "label": "Cow",
+          "distance": 0.22485669538424688
+        },
+        "sha256": "5948cb4641773eb8715779617b5b6ecb90fb892cc4acff661e1d8c7ab84b67e6",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "ShibaInu",
+          "distance": 0.5940638075124787
+        },
+        "sha256": "b39a1fe6df4d2221793a279b17a93e80c3739d3a4701df4936a61f293ec546f1",
+        "hits": 10,
+        "edges": 2,
+        "needsCorrection": [
+          "chest",
+          "foreMinusBend",
+          "forePlusBend",
+          "pelvis"
+        ],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 2.220446049250313e-16,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Horse": {
+      "by-asset": {
+        "donor": {
+          "label": "Donkey",
+          "distance": 0.27555011836033644
+        },
+        "sha256": "9a6b70c9e62879d19c0fa877139e834353ab96b8ad9603d2b616bd94ea9d6f57",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 0,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Deer",
+          "distance": 0.3371920451306674
+        },
+        "sha256": "90c65a8b3d1b27ed2f59a6e698bec90084bb2e03c67f68a2ef9b0b7676a8cab9",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 4.163336342344337e-17,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Donkey": {
+      "by-asset": {
+        "donor": {
+          "label": "Horse",
+          "distance": 0.27555011836033644
+        },
+        "sha256": "b47c3e8d664f74e3b9d460b52fa17b121cc2e07e0d2527d88572abc6b7aebf30",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 1.3877787807814457e-17,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Deer",
+          "distance": 0.3408688001306069
+        },
+        "sha256": "2f68b74df024ff83e85cdd671127e3fc39b429bbd49dc6746205c335e760d0d1",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 1.3877787807814457e-17,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    },
+    "Alpaca": {
+      "by-asset": {
+        "donor": {
+          "label": "Deer",
+          "distance": 0.6288377268438361
+        },
+        "sha256": "cb3e73d82c089924fb61d40227ba5f2012db9c8916b7ee473ef479671de469ff",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 4.163336342344337e-17,
+          "textureOrNetworkRequests": 0
+        }
+      },
+      "by-group": {
+        "donor": {
+          "label": "Deer",
+          "distance": 0.6288377268438361
+        },
+        "sha256": "cb3e73d82c089924fb61d40227ba5f2012db9c8916b7ee473ef479671de469ff",
+        "hits": 14,
+        "edges": 9,
+        "needsCorrection": [],
+        "readback": {
+          "nodes": 14,
+          "independentControls": 4,
+          "deformEdges": [
+            [
+              "chest",
+              "pelvis"
+            ],
+            [
+              "hindMinusUpper",
+              "pelvis"
+            ],
+            [
+              "hindMinusBend",
+              "hindMinusUpper"
+            ],
+            [
+              "hindPlusUpper",
+              "pelvis"
+            ],
+            [
+              "hindPlusBend",
+              "hindPlusUpper"
+            ],
+            [
+              "foreMinusUpper",
+              "chest"
+            ],
+            [
+              "foreMinusBend",
+              "foreMinusUpper"
+            ],
+            [
+              "forePlusUpper",
+              "chest"
+            ],
+            [
+              "forePlusBend",
+              "forePlusUpper"
+            ]
+          ],
+          "worldReadbackMaxError": 4.163336342344337e-17,
+          "textureOrNetworkRequests": 0
+        }
+      }
+    }
+  }
+}
