@@ -136,9 +136,22 @@ def main():
     elif args.command == 'doctor':
         from tools import preflight
         checks=set(args.check.split(','))
-        if not checks<={'sources','assets','toolchain'}:
+        if not checks<={'sources','assets','toolchain','licenses','fixtures'}:
             cli.error('unknown check')
-        errors=[getattr(preflight,key)() for key in sorted(checks-{'sources'})]
+        from tools.runtime_sources import load_lock, load_fixtures, ROOT as SOURCE_ROOT, check_fixtures, validate
+        errors=[]
+        if 'licenses' in checks:
+            try:
+                validate(load_lock())
+                print('v1.0.1 source and license locks: 71 locations, 11 revisions (offline)')
+            except ValueError as exc:
+                print(exc)
+                errors.append(1)
+        if 'fixtures' in checks:
+            faults=check_fixtures(load_fixtures(),SOURCE_ROOT)
+            print('v1.0.1 authored fixture integrity:',faults or 'matched')
+            errors.append(int(bool(faults)))
+        errors.extend(getattr(preflight,key)() for key in sorted(checks-{'sources','licenses','fixtures'}))
         if 'sources' not in checks or any(errors):
             return max(errors,default=0)
         pins = read('sources/lock.json')

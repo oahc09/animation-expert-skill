@@ -1,0 +1,1101 @@
+{
+  "schema": 1,
+  "scope": "research-only",
+  "sources": [
+    {
+      "id": "R01",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/Skeleton.ts",
+      "lines": [
+        198,
+        375
+      ],
+      "expectedPrefix": "1d23b8a537fc",
+      "topic": "约束排序及后代失效",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "1d23b8a537fc8f216fdcc259223c702b5918be18"
+    },
+    {
+      "id": "R02",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/Bone.ts",
+      "lines": [
+        151,
+        257
+      ],
+      "expectedPrefix": "ac5dcb4d6613",
+      "topic": "继承模式与剪切",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "ac5dcb4d661348ba90a3cfef8b4daa0e53d7d47f"
+    },
+    {
+      "id": "R03",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/Slot.ts",
+      "lines": [
+        91,
+        101
+      ],
+      "expectedPrefix": "1d88d7d8692d",
+      "topic": "附件切换与形变所有权",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "1d88d7d8692d2393d106f36f57543f1977cb3d3f"
+    },
+    {
+      "id": "R04",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/Skin.ts",
+      "lines": [
+        191,
+        211
+      ],
+      "expectedPrefix": "8eb2d506aff0",
+      "topic": "旧皮肤匹配",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "8eb2d506aff0eb6f570db3209edb984bac2b67ca"
+    },
+    {
+      "id": "R05",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/attachments/Attachment.ts",
+      "lines": [
+        86,
+        149
+      ],
+      "expectedPrefix": "ffff260da349",
+      "topic": "加权顶点及步长",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "ffff260da349068298b0202dd01153ecf7b9da9a"
+    },
+    {
+      "id": "R06",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/Animation.ts",
+      "lines": [
+        223,
+        311
+      ],
+      "expectedPrefix": "3d55a9ca6f29",
+      "topic": "曲线分段与贝塞尔",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "3d55a9ca6f29c412913137d554692b149982128d"
+    },
+    {
+      "id": "R07",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/Animation.ts",
+      "lines": [
+        1343,
+        1465
+      ],
+      "expectedPrefix": "3d55a9ca6f29",
+      "topic": "DeformTimeline",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "3d55a9ca6f29c412913137d554692b149982128d"
+    },
+    {
+      "id": "R08",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/Animation.ts",
+      "lines": [
+        1599,
+        1695
+      ],
+      "expectedPrefix": "3d55a9ca6f29",
+      "topic": "事件及绘制顺序",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "3d55a9ca6f29c412913137d554692b149982128d"
+    },
+    {
+      "id": "R09",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/IkConstraint.ts",
+      "lines": [
+        118,
+        310
+      ],
+      "expectedPrefix": "4f8f0837741b",
+      "topic": "单骨与双骨求解",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "4f8f0837741b6c17242567d8e0c96b4731d25657"
+    },
+    {
+      "id": "R10",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/TransformConstraint.ts",
+      "lines": [
+        110,
+        293
+      ],
+      "expectedPrefix": "76b51df19751",
+      "topic": "四类变换约束",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "76b51df19751d92f7c8922f4612aa961f9fc8d80"
+    },
+    {
+      "id": "R11",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/PathConstraint.ts",
+      "lines": [
+        234,
+        497
+      ],
+      "expectedPrefix": "eb60da02cdb2",
+      "topic": "距离到曲线位置",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "eb60da02cdb254869edd11fe4dc75f309b677f8f"
+    },
+    {
+      "id": "R12",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/PhysicsConstraint.ts",
+      "lines": [
+        126,
+        248
+      ],
+      "expectedPrefix": "957e3c3cd632",
+      "topic": "惯性及子步积分",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "957e3c3cd632ceee82be2d07748be55acba007ea"
+    },
+    {
+      "id": "R13",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/AnimationState.ts",
+      "lines": [
+        251,
+        334
+      ],
+      "expectedPrefix": "1784e59adf65",
+      "topic": "混出链与事件阈值",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "1784e59adf65ff85bc186fac5c10cc5839518e37"
+    },
+    {
+      "id": "R14",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/AnimationState.ts",
+      "lines": [
+        725,
+        776
+      ],
+      "expectedPrefix": "1784e59adf65",
+      "topic": "属性保持",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "1784e59adf65ff85bc186fac5c10cc5839518e37"
+    },
+    {
+      "id": "R15",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/SkeletonClipping.ts",
+      "lines": [
+        47,
+        174
+      ],
+      "expectedPrefix": "8785ce208355",
+      "topic": "裁剪生命周期与三角化",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "8785ce208355281fd14ba1ff1aafe21f1b6de0c4"
+    },
+    {
+      "id": "R16",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/SkeletonBinary.ts",
+      "lines": [
+        67,
+        131
+      ],
+      "expectedPrefix": "b463b5a04a26",
+      "topic": "二进制头与数据",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "b463b5a04a267cdb49ce2664768d06be00282707"
+    },
+    {
+      "id": "R17",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-core/src/SkeletonJson.ts",
+      "lines": [
+        348,
+        375
+      ],
+      "expectedPrefix": "4f2cf1114b4b",
+      "topic": "延迟解析关联网格",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "4f2cf1114b4b65797525d711737635146ac66789"
+    },
+    {
+      "id": "R18",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "LICENSE",
+      "lines": [
+        1,
+        16
+      ],
+      "expectedPrefix": "517ff9fbf922",
+      "topic": "许可",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "517ff9fbf9225923c6f37b18a864255989dd7f3b"
+    },
+    {
+      "id": "R19",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/armature/Armature.ts",
+      "lines": [
+        293,
+        370
+      ],
+      "expectedPrefix": "f0ff50c90895",
+      "topic": "帧推进与排序",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "f0ff50c90895ef7518c21f46d928ceeed733f17f"
+    },
+    {
+      "id": "R20",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/armature/Bone.ts",
+      "lines": [
+        109,
+        228
+      ],
+      "expectedPrefix": "81f808c21c0a",
+      "topic": "父变换继承",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "81f808c21c0ad2773125244dcb1f04e6ba782fdd"
+    },
+    {
+      "id": "R21",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/armature/Slot.ts",
+      "lines": [
+        503,
+        584
+      ],
+      "expectedPrefix": "63b67e894bd0",
+      "topic": "显示切换及子骨架",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "63b67e894bd0ce63245249256ca260d8b025f555"
+    },
+    {
+      "id": "R22",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/factory/BaseFactory.ts",
+      "lines": [
+        860,
+        913
+      ],
+      "expectedPrefix": "378cacd2201e",
+      "topic": "换肤排除和回退",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "378cacd2201ea057f123a52cd16c9c5333d2e913"
+    },
+    {
+      "id": "R23",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/animation/TimelineState.ts",
+      "lines": [
+        636,
+        676
+      ],
+      "expectedPrefix": "931fb4a3c319",
+      "topic": "显示索引轨",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "931fb4a3c3192557df5edef1c32e59a4cfe8e1e4"
+    },
+    {
+      "id": "R24",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/animation/TimelineState.ts",
+      "lines": [
+        858,
+        957
+      ],
+      "expectedPrefix": "931fb4a3c319",
+      "topic": "形变数据段",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "931fb4a3c3192557df5edef1c32e59a4cfe8e1e4"
+    },
+    {
+      "id": "R25",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/animation/AnimationState.ts",
+      "lines": [
+        808,
+        896
+      ],
+      "expectedPrefix": "fda76b534af2",
+      "topic": "淡入淡出与缓存选择",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "fda76b534af218802f82aa70dc64e7ae339f2aa5"
+    },
+    {
+      "id": "R26",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/animation/AnimationState.ts",
+      "lines": [
+        1548,
+        1599
+      ],
+      "expectedPrefix": "fda76b534af2",
+      "topic": "分层剩余权重",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "fda76b534af218802f82aa70dc64e7ae339f2aa5"
+    },
+    {
+      "id": "R27",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/armature/Constraint.ts",
+      "lines": [
+        93,
+        199
+      ],
+      "expectedPrefix": "05642fdf5f79",
+      "topic": "双骨解",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "05642fdf5f79f0aabf6cd150b2f1ffb876d32fa7"
+    },
+    {
+      "id": "R28",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/armature/Constraint.ts",
+      "lines": [
+        357,
+        481
+      ],
+      "expectedPrefix": "05642fdf5f79",
+      "topic": "路径曲线处理",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "05642fdf5f79f0aabf6cd150b2f1ffb876d32fa7"
+    },
+    {
+      "id": "R29",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/animation/Animation.ts",
+      "lines": [
+        172,
+        255
+      ],
+      "expectedPrefix": "cca8d71b3814",
+      "topic": "单状态与多状态分流",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "cca8d71b3814aca1285749e7241c540f93bc6fe5"
+    },
+    {
+      "id": "R30",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/core/BaseObject.ts",
+      "lines": [
+        144,
+        186
+      ],
+      "expectedPrefix": "9a527c768baf",
+      "topic": "对象借还",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "9a527c768baf13f33f1a7f4ec83734142a4eb7d1"
+    },
+    {
+      "id": "R31",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/parser/BinaryDataParser.ts",
+      "lines": [
+        367,
+        417
+      ],
+      "expectedPrefix": "a132a5b62b9e",
+      "topic": "二进制视图与文件头",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "a132a5b62b9e7cd33e80f8304283cc28e6ea7c02"
+    },
+    {
+      "id": "R32",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/animation/WorldClock.ts",
+      "lines": [
+        97,
+        161
+      ],
+      "expectedPrefix": "20e86e757643",
+      "topic": "时钟推进",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "20e86e757643967c29634df1380c76f3232cbb0a"
+    },
+    {
+      "id": "R33",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/parser/ObjectDataParser.ts",
+      "lines": [
+        781,
+        856
+      ],
+      "expectedPrefix": "77621ebd5b05",
+      "topic": "网格与绑定数据",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "77621ebd5b05febecdccbeabedd581bcfd14ee73"
+    },
+    {
+      "id": "R34",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/parser/ObjectDataParser.ts",
+      "lines": [
+        1790,
+        1865
+      ],
+      "expectedPrefix": "77621ebd5b05",
+      "topic": "形变缺省及空间转换",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "77621ebd5b05febecdccbeabedd581bcfd14ee73"
+    },
+    {
+      "id": "R35",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/model/ArmatureData.ts",
+      "lines": [
+        282,
+        321
+      ],
+      "expectedPrefix": "11efd583ba8a",
+      "topic": "缓存矩阵和分量",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "11efd583ba8a26da7cf2123a163b0131a8d340d2"
+    },
+    {
+      "id": "R36",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/animation/BaseTimelineState.ts",
+      "lines": [
+        279,
+        362
+      ],
+      "expectedPrefix": "ebf52d7de000",
+      "topic": "缓动与曲线",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "ebf52d7de0004a5a614e325bc36a1ad233722fe5"
+    },
+    {
+      "id": "R37",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "DragonBones/src/dragonBones/model/AnimationData.ts",
+      "lines": [
+        235,
+        275
+      ],
+      "expectedPrefix": "baa38eb07c78",
+      "topic": "缓存索引分配",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "baa38eb07c7820a061e8da48843d78e5ab88c17c"
+    },
+    {
+      "id": "R38",
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "path": "LICENSE",
+      "lines": [
+        1,
+        19
+      ],
+      "expectedPrefix": "985d022249fb",
+      "topic": "许可",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "blob": "985d022249fb02760569fd2332fd32ff3c1be5b4"
+    },
+    {
+      "id": "R39",
+      "repo": "Live2D/CubismNativeFramework",
+      "ref": "develop",
+      "path": "src/Physics/CubismPhysics.cpp",
+      "lines": [
+        866,
+        1028
+      ],
+      "expectedPrefix": "0fa446a71974",
+      "topic": "物理余量与插值",
+      "commit": "34797240210b2ad77a17c7ab43aa6fb83be88a95",
+      "blob": "0fa446a7197425947d34b8265093badad008d2fc"
+    },
+    {
+      "id": "R40",
+      "repo": "Live2D/CubismNativeFramework",
+      "ref": "develop",
+      "path": "src/Motion/CubismMotion.cpp",
+      "lines": [
+        318,
+        453
+      ],
+      "expectedPrefix": "702f85a1a405",
+      "topic": "曲线参数更新",
+      "commit": "34797240210b2ad77a17c7ab43aa6fb83be88a95",
+      "blob": "702f85a1a4057dc695eba47088f9338409937bce"
+    },
+    {
+      "id": "R41",
+      "repo": "Live2D/CubismNativeFramework",
+      "ref": "develop",
+      "path": "src/Model/CubismModel.cpp",
+      "lines": [
+        275,
+        316
+      ],
+      "expectedPrefix": "a0c6e931b67a",
+      "topic": "参数限制与写入",
+      "commit": "34797240210b2ad77a17c7ab43aa6fb83be88a95",
+      "blob": "a0c6e931b67a987555a59e191073b83ebeaed22e"
+    },
+    {
+      "id": "R42",
+      "repo": "Live2D/CubismNativeFramework",
+      "ref": "develop",
+      "path": "src/Model/CubismModel.cpp",
+      "lines": [
+        1092,
+        1124
+      ],
+      "expectedPrefix": "a0c6e931b67a",
+      "topic": "参数保存恢复",
+      "commit": "34797240210b2ad77a17c7ab43aa6fb83be88a95",
+      "blob": "a0c6e931b67a987555a59e191073b83ebeaed22e"
+    },
+    {
+      "id": "R43",
+      "repo": "Live2D/CubismNativeFramework",
+      "ref": "develop",
+      "path": "README.md",
+      "lines": [
+        1,
+        52
+      ],
+      "expectedPrefix": "24b45ca8a006",
+      "topic": "Core边界",
+      "commit": "34797240210b2ad77a17c7ab43aa6fb83be88a95",
+      "blob": "24b45ca8a006be5fd79579e0df43beb5e097a156"
+    },
+    {
+      "id": "R44",
+      "repo": "Inochi2D/inochi2d",
+      "ref": "main",
+      "path": "source/inochi2d/puppet.d",
+      "lines": [
+        516,
+        548
+      ],
+      "expectedPrefix": "c6c0f7f09a75",
+      "topic": "Puppet更新",
+      "commit": "08aa172c65b2f908aa8393301ce6fa85415da4d7",
+      "blob": "c6c0f7f09a753e229339ab6c7140e5945889d81d"
+    },
+    {
+      "id": "R45",
+      "repo": "Inochi2D/inochi2d",
+      "ref": "main",
+      "path": "source/inochi2d/param/parameters/param2d.d",
+      "lines": [
+        165,
+        192
+      ],
+      "expectedPrefix": "5b425da655d8",
+      "topic": "参数定位与分发",
+      "commit": "08aa172c65b2f908aa8393301ce6fa85415da4d7",
+      "blob": "5b425da655d87903cc26b5e2e3a734ade09a9ffb"
+    },
+    {
+      "id": "R46",
+      "repo": "Inochi2D/inochi2d",
+      "ref": "v0.8.5",
+      "path": "source/inochi2d/core/param/binding.d",
+      "lines": [
+        726,
+        800
+      ],
+      "expectedPrefix": "40ced8e6bbef",
+      "topic": "旧版二维绑定插值",
+      "commit": "712f3ef0928b87dde98275d20ab8f715f5fec93a",
+      "blob": "40ced8e6bbef2888c14fce34464cbb8fe6943999"
+    },
+    {
+      "id": "R47",
+      "repo": "Inochi2D/inochi2d",
+      "ref": "main",
+      "path": "source/inochi2d/param/bindings/deform.d",
+      "lines": [
+        30,
+        65
+      ],
+      "expectedPrefix": "4f3aed70451d",
+      "topic": "当前分支注释区，仅用于边界核对",
+      "commit": "08aa172c65b2f908aa8393301ce6fa85415da4d7",
+      "blob": "4f3aed70451df24ccc71a6e1031b57b6d22181c4"
+    },
+    {
+      "id": "R48",
+      "repo": "rive-app/rive-runtime",
+      "ref": "main",
+      "path": "src/animation/state_machine_instance.cpp",
+      "lines": [
+        7185,
+        7254
+      ],
+      "expectedPrefix": "ea1a5207b4b0",
+      "topic": "延迟状态迁移",
+      "commit": "b54941983daf40b74ab4645605c107b55e20054d",
+      "blob": "ea1a5207b4b09e774c239f56f0fcb64de71d21db"
+    },
+    {
+      "id": "R49",
+      "repo": "rive-app/rive-runtime",
+      "ref": "main",
+      "path": "src/bones/skin.cpp",
+      "lines": [
+        43,
+        112
+      ],
+      "expectedPrefix": "79a74ed643bf",
+      "topic": "逆绑定与调色板",
+      "commit": "b54941983daf40b74ab4645605c107b55e20054d",
+      "blob": "79a74ed643bf4dba60bf9b30908f8ee60f1c2bc7"
+    },
+    {
+      "id": "R50",
+      "repo": "rive-app/rive-runtime",
+      "ref": "main",
+      "path": "src/bones/weight.cpp",
+      "lines": [
+        49,
+        89
+      ],
+      "expectedPrefix": "3f7bd0b55775",
+      "topic": "权重字节解码",
+      "commit": "b54941983daf40b74ab4645605c107b55e20054d",
+      "blob": "3f7bd0b557754043e8e6aef7e5173c8ba1904b27"
+    },
+    {
+      "id": "R51",
+      "repo": "rive-app/rive-runtime",
+      "ref": "main",
+      "path": "src/animation/linear_animation_instance.cpp",
+      "lines": [
+        390,
+        484
+      ],
+      "expectedPrefix": "3ad168ebbe86",
+      "topic": "循环与方向",
+      "commit": "b54941983daf40b74ab4645605c107b55e20054d",
+      "blob": "3ad168ebbe86df873b67ef4d6b34e3021402f164"
+    },
+    {
+      "id": "R52",
+      "repo": "cocos/cocos-engine",
+      "ref": "v3.8.6",
+      "path": "cocos/spine/skeleton-cache.ts",
+      "lines": [
+        130,
+        171
+      ],
+      "expectedPrefix": "a02690b3892b",
+      "topic": "动画帧缓存",
+      "commit": "d84d668450b628db22a6e96c089bea5151ace657",
+      "blob": "a02690b3892ba44e901b24d8e64f2f1538a28cea"
+    },
+    {
+      "id": "R53",
+      "repo": "cocos/cocos-engine",
+      "ref": "v3.8.6",
+      "path": "cocos/dragon-bones/ArmatureCache.ts",
+      "lines": [
+        366,
+        419
+      ],
+      "expectedPrefix": "dada8e53dcae",
+      "topic": "递归显示与透明度",
+      "commit": "d84d668450b628db22a6e96c089bea5151ace657",
+      "blob": "dada8e53dcae2bc231dc07553d26947e9bc5aa65"
+    },
+    {
+      "id": "R54",
+      "repo": "cocos/cocos-engine",
+      "ref": "v3.8.6",
+      "path": "cocos/dragon-bones/ArmatureCache.ts",
+      "lines": [
+        650,
+        666
+      ],
+      "expectedPrefix": "dada8e53dcae",
+      "topic": "缓存准入判断",
+      "commit": "d84d668450b628db22a6e96c089bea5151ace657",
+      "blob": "dada8e53dcae2bc231dc07553d26947e9bc5aa65"
+    },
+    {
+      "id": "R55",
+      "repo": "cocos/cocos-engine",
+      "ref": "v3.8.6",
+      "path": "cocos/spine/assembler/simple.ts",
+      "lines": [
+        167,
+        208
+      ],
+      "expectedPrefix": "47561c026a9b",
+      "topic": "材质与批处理坐标",
+      "commit": "d84d668450b628db22a6e96c089bea5151ace657",
+      "blob": "47561c026a9b14a0fbe4340c8accb620eabddc6e"
+    },
+    {
+      "id": "R56",
+      "repo": "godotengine/godot",
+      "ref": "master",
+      "path": "scene/2d/skeleton_2d.cpp",
+      "lines": [
+        546,
+        618
+      ],
+      "expectedPrefix": "57bf619378c5",
+      "topic": "静止逆矩阵与累积",
+      "commit": "b729a56c899680fdc5093270d727c5c8f31479a9",
+      "blob": "57bf619378c5241ad52fa95920920ab2aff433a8"
+    },
+    {
+      "id": "R57",
+      "repo": "godotengine/godot",
+      "ref": "master",
+      "path": "scene/resources/2d/skeleton/skeleton_modification_2d_fabrik.cpp",
+      "lines": [
+        158,
+        278
+      ],
+      "expectedPrefix": "493f3da0b0bd",
+      "topic": "FABRIK迭代",
+      "commit": "b729a56c899680fdc5093270d727c5c8f31479a9",
+      "blob": "493f3da0b0bda012dadb20012adb9edc997c4868"
+    },
+    {
+      "id": "R58",
+      "repo": "needle-mirror/com.unity.2d.animation",
+      "ref": "master",
+      "path": "Runtime/SpriteSkin.cs",
+      "lines": [
+        868,
+        959
+      ],
+      "expectedPrefix": "22adba2af89e",
+      "topic": "预览与变形缓存",
+      "commit": "6ae6efc725355a6aa543ec2151fa97f425695bce",
+      "blob": "22adba2af89e6427685ea06eab3e0f087cbc8a74"
+    },
+    {
+      "id": "R59",
+      "repo": "needle-mirror/com.unity.2d.animation",
+      "ref": "master",
+      "path": "Runtime/SpriteSkinUtility.cs",
+      "lines": [
+        178,
+        220
+      ],
+      "expectedPrefix": "bce59249fdc7",
+      "topic": "绑定校验",
+      "commit": "6ae6efc725355a6aa543ec2151fa97f425695bce",
+      "blob": "bce59249fdc7e06b5f0854d7e90ec13a5fc8099a"
+    },
+    {
+      "id": "R60",
+      "repo": "needle-mirror/com.unity.2d.animation",
+      "ref": "master",
+      "path": "Runtime/SpriteSkinUtility.cs",
+      "lines": [
+        346,
+        410
+      ],
+      "expectedPrefix": "bce59249fdc7",
+      "topic": "四影响顶点和切线",
+      "commit": "6ae6efc725355a6aa543ec2151fa97f425695bce",
+      "blob": "bce59249fdc7e06b5f0854d7e90ec13a5fc8099a"
+    },
+    {
+      "id": "R61",
+      "repo": "needle-mirror/com.unity.2d.animation",
+      "ref": "master",
+      "path": "package.json",
+      "lines": [
+        1,
+        1
+      ],
+      "expectedPrefix": "bc4924a01e8a",
+      "topic": "包版本",
+      "commit": "6ae6efc725355a6aa543ec2151fa97f425695bce",
+      "blob": "bc4924a01e8a3a2fdd13f80e2dacaac3ab57eb09"
+    },
+    {
+      "id": "R62",
+      "repo": "needle-mirror/com.unity.2d.animation",
+      "ref": "master",
+      "path": "LICENSE.md",
+      "lines": [
+        1,
+        5
+      ],
+      "expectedPrefix": "a7b12864a2fe",
+      "topic": "使用条款入口",
+      "commit": "6ae6efc725355a6aa543ec2151fa97f425695bce",
+      "blob": "a7b12864a2fe6eb83bf8cb42ebb664d2f1db34cf"
+    },
+    {
+      "id": "R63",
+      "repo": "pixijs-userland/spine",
+      "ref": "master",
+      "path": "packages/base/src/SpineBase.ts",
+      "lines": [
+        340,
+        415
+      ],
+      "expectedPrefix": "18752ea270aa",
+      "topic": "插槽网格更新",
+      "commit": "1c2ee012f0595301d232c0ad560a25346aae07ed",
+      "blob": "18752ea270aabc0495779c9301928e3d7448cc55"
+    },
+    {
+      "id": "R64",
+      "repo": "pixijs-userland/spine",
+      "ref": "master",
+      "path": "packages/base/src/SpineBase.ts",
+      "lines": [
+        602,
+        647
+      ],
+      "expectedPrefix": "18752ea270aa",
+      "topic": "图形遮罩",
+      "commit": "1c2ee012f0595301d232c0ad560a25346aae07ed",
+      "blob": "18752ea270aabc0495779c9301928e3d7448cc55"
+    },
+    {
+      "id": "R65",
+      "repo": "pixijs-userland/spine",
+      "ref": "master",
+      "path": "README.md",
+      "lines": [
+        1,
+        18
+      ],
+      "expectedPrefix": "6ded4ae5bd55",
+      "topic": "版本对照",
+      "commit": "1c2ee012f0595301d232c0ad560a25346aae07ed",
+      "blob": "6ded4ae5bd55e2f7f3db4180f8d14a9e84a8191c"
+    },
+    {
+      "id": "R66",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-pixi-v8/src/SpinePipe.ts",
+      "lines": [
+        87,
+        115
+      ],
+      "expectedPrefix": "ac23b44cf358",
+      "topic": "PixiJS8纹理与批次",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "ac23b44cf358fdac4f7561cef352755b0bda0759"
+    },
+    {
+      "id": "R67",
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "path": "spine-ts/spine-pixi-v8/src/SpinePipe.ts",
+      "lines": [
+        178,
+        230
+      ],
+      "expectedPrefix": "ac23b44cf358",
+      "topic": "PixiJS8槽位提交",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "blob": "ac23b44cf358fdac4f7561cef352755b0bda0759"
+    },
+    {
+      "id": "R68",
+      "repo": "kestrelm/Creature_WebGL",
+      "ref": "master",
+      "path": "CreatureMeshBone.js",
+      "lines": [
+        907,
+        987
+      ],
+      "expectedPrefix": "9de4d66264a1",
+      "topic": "局部偏移与双四元数",
+      "commit": "3d7f3563d183eef165aefeb6a3fbd9669b9f78af",
+      "blob": "9de4d66264a19f64f9d2f2ca18723d586ec02ea0"
+    },
+    {
+      "id": "R69",
+      "repo": "kestrelm/Creature_WebGL",
+      "ref": "master",
+      "path": "CreatureMeshBone.js",
+      "lines": [
+        3360,
+        3420
+      ],
+      "expectedPrefix": "9de4d66264a1",
+      "topic": "点缓存插值",
+      "commit": "3d7f3563d183eef165aefeb6a3fbd9669b9f78af",
+      "blob": "9de4d66264a19f64f9d2f2ca18723d586ec02ea0"
+    },
+    {
+      "id": "R70",
+      "repo": "kestrelm/Creature_WebGL",
+      "ref": "master",
+      "path": "CreatureMeshBone.js",
+      "lines": [
+        3990,
+        4040
+      ],
+      "expectedPrefix": "9de4d66264a1",
+      "topic": "缓存回放",
+      "commit": "3d7f3563d183eef165aefeb6a3fbd9669b9f78af",
+      "blob": "9de4d66264a19f64f9d2f2ca18723d586ec02ea0"
+    },
+    {
+      "id": "R71",
+      "repo": "kestrelm/Creature_WebGL",
+      "ref": "master",
+      "path": "CreaturePixiJSRenderer.js",
+      "lines": [
+        316,
+        367
+      ],
+      "expectedPrefix": "128282e6c092",
+      "topic": "渲染数据交接",
+      "commit": "3d7f3563d183eef165aefeb6a3fbd9669b9f78af",
+      "blob": "128282e6c0923b4a0568fde09e1296ce81d5a8b6"
+    }
+  ],
+  "licenses": [
+    {
+      "repo": "cocos/cocos-engine",
+      "ref": "v3.8.6",
+      "commit": "d84d668450b628db22a6e96c089bea5151ace657",
+      "path": "LICENSE.md",
+      "blob": "bc24fb9700aa43adf14d65a2ed53cafe6cd90f10",
+      "label": "MIT; not a blanket license for embedded runtime",
+      "scope": "research-only"
+    },
+    {
+      "repo": "DragonBones/DragonBonesJS",
+      "ref": "master",
+      "commit": "07615912ecb360437bc2eb7506cce46f49347094",
+      "path": "LICENSE",
+      "blob": "985d022249fb02760569fd2332fd32ff3c1be5b4",
+      "label": "MIT",
+      "scope": "research-only"
+    },
+    {
+      "repo": "EsotericSoftware/spine-runtimes",
+      "ref": "4.2",
+      "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+      "path": "LICENSE",
+      "blob": "517ff9fbf9225923c6f37b18a864255989dd7f3b",
+      "label": "Spine Runtimes License Agreement (2025-04-05)",
+      "scope": "research-only"
+    },
+    {
+      "repo": "godotengine/godot",
+      "ref": "master",
+      "commit": "b729a56c899680fdc5093270d727c5c8f31479a9",
+      "path": "LICENSE.txt",
+      "blob": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+      "label": "MIT; see third-party notices separately",
+      "scope": "research-only"
+    },
+    {
+      "repo": "Inochi2D/inochi2d",
+      "ref": "main",
+      "commit": "08aa172c65b2f908aa8393301ce6fa85415da4d7",
+      "path": "LICENSE",
+      "blob": "d99b267f67cf405a3257eeb333ef5df8ed5dd0b7",
+      "label": "BSD-2-Clause",
+      "scope": "research-only"
+    },
+    {
+      "repo": "Inochi2D/inochi2d",
+      "ref": "v0.8.5",
+      "commit": "712f3ef0928b87dde98275d20ab8f715f5fec93a",
+      "path": "LICENSE",
+      "blob": "a85cca725d656f0f8b08599fa3db5515965e95e7",
+      "label": "BSD-2-Clause",
+      "scope": "research-only"
+    },
+    {
+      "repo": "kestrelm/Creature_WebGL",
+      "ref": "master",
+      "commit": "3d7f3563d183eef165aefeb6a3fbd9669b9f78af",
+      "path": "LICENSE.md",
+      "blob": "008b00bfd5bff7804134bc9411c629ff55db31a3",
+      "label": "Apache-2.0; asset terms separate",
+      "scope": "research-only"
+    },
+    {
+      "repo": "Live2D/CubismNativeFramework",
+      "ref": "develop",
+      "commit": "34797240210b2ad77a17c7ab43aa6fb83be88a95",
+      "path": "LICENSE.md",
+      "blob": "3c7bb930d5652db41f0495457753307810b658ab",
+      "label": "Live2D Cubism Components; separate SDK release terms",
+      "scope": "research-only"
+    },
+    {
+      "repo": "needle-mirror/com.unity.2d.animation",
+      "ref": "master",
+      "commit": "6ae6efc725355a6aa543ec2151fa97f425695bce",
+      "path": "LICENSE.md",
+      "blob": "a7b12864a2fe6eb83bf8cb42ebb664d2f1db34cf",
+      "label": "Unity Companion License (Unity-dependent projects)",
+      "scope": "research-only"
+    },
+    {
+      "repo": "pixijs-userland/spine",
+      "ref": "master",
+      "commit": "1c2ee012f0595301d232c0ad560a25346aae07ed",
+      "path": "SPINE-LICENSE",
+      "blob": "cc862c144833dfe36b56432ffd985deb055d3165",
+      "label": "Spine Runtimes License Agreement (2020-01-01)",
+      "scope": "research-only"
+    },
+    {
+      "repo": "rive-app/rive-runtime",
+      "ref": "main",
+      "commit": "b54941983daf40b74ab4645605c107b55e20054d",
+      "path": "LICENSE",
+      "blob": "b4fb898d3e839091574e8ac28b7c10224d3ea88a",
+      "label": "MIT",
+      "scope": "research-only"
+    }
+  ]
+}

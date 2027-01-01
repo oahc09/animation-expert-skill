@@ -29,6 +29,7 @@ def build(out):
 
 - python -m tools.advisor select fixtures/selection.json
 - python -m tools.advisor diagnose 3d "支撑脚滑动"
+- python -m tools.runtime_sources --online --out out/runtime-sources.json
 - python -m tools.advisor import-check --profiles spine42,dragonbones --report out/coverage.json
 - python -m tools.advisor inspect-mask --case lamb
 - python -m tools.advisor propose-rig --case lamb
@@ -45,7 +46,8 @@ def build(out):
            'tools/verification.py','schemas/verification.json','requirements.txt',
            'routes/intents.yaml','routes/rules.yaml','fixtures/selection.json','sources/lock.json',
            'cases/README.md','docs/animation-expert-skill_v1.0.0_Development_Plan_2026-12-28.md']
-    files+=['tools/rig_commands.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
+    files+=['sources/runtime-v101-lock.json','sources/v101-fixtures.json','tools/runtime_sources.py',
+            'tools/rig_commands.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
             'tools/planar_binding.py','tools/silhouette.py','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge').glob('*/README.md'))
