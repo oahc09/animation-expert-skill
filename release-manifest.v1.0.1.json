@@ -78,10 +78,10 @@
     {
       "id": "T09",
       "scope": "unit",
-      "hostResult": "锁定首尾 19 键、两种非学习基线、编辑轨与真实 PNG 双导出",
-      "next": "真实授权动作模型、训练权利和后处理",
-      "record": "reports/v1.0.1/host/reference-edit/report.json",
-      "rerun": "python -m tools.reference_edit --out out/capability/T09",
+      "hostResult": "原作者 CC0 角色 12 个动作训练 187 个窗口，用 2 个留出动画验证、和样条及动作库比较，两份编辑结果重新解析 glTF。",
+      "next": "真实模型已有证据，但平均 16.38° 不如样条 9.69°；接地修正、像素域与独立评审分开验收",
+      "record": "reports/v1.0.1/host/learned-infill/report.json",
+      "rerun": "python -m tools.learned_motion_case --asset path/to/RobotExpressive.glb --out out/real-motion/results",
       "verdict": "PARTIAL"
     },
     {
@@ -462,7 +462,12 @@
     "reports/v1.0.1/host/browser/report.json": "2855b105d8450746caaa65a09adc4cdf74f359a85e2599495b58aeb8f5853600",
     "reports/v1.0.1/host/browser/browser.png": "4b8daa965811fb912553e0f65e391e80cce5791f869340d77a465bb550047f3e",
     "reports/v1.0.1/host/rig-embedding/manifest.json": "82f65175c774a051eda39c9ae9781eca23b27bbe27a0de47d7ad62ef45ab12b5",
-    "reports/v1.0.1/host/rig-embedding/overlay.png": "84afaf6eb6fdaff5c045c043ab7efb0132c93af2bbd84e837603b78e39a6f152"
+    "reports/v1.0.1/host/rig-embedding/overlay.png": "84afaf6eb6fdaff5c045c043ab7efb0132c93af2bbd84e837603b78e39a6f152",
+    "reports/v1.0.1/host/learned-infill/Walking-keys.json": "43a9701bc8de5e810f5e998f62091b28231569e4dd8e32362ca87a52c55aa107",
+    "reports/v1.0.1/host/learned-infill/WalkJump-keys.json": "0fdf40a25f101c36e77dd9a6da83a039447838f6c70f81593c0b5b54fbc90d29",
+    "reports/v1.0.1/host/learned-infill/comparison.png": "ecec59ebfc3b4125ee4cb0d1b25f873382d58eff0c173b76bb9c09236de3b06b",
+    "reports/v1.0.1/host/learned-infill/motion-prior.npz": "4f5c61ca7e38756f33c4e77f86752f543a495b074c14ab0a07e8719e86ef1fdc",
+    "reports/v1.0.1/host/learned-infill/report.json": "3ae4e2c6228ee6e93a3373d0abed875a72419d0164e2d2a533181b2fbb4d9939"
   },
   "independent": {
     "devices": [],

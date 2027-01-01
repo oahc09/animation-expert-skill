@@ -1,0 +1,340 @@
+{
+  "asset": "Quaternius RobotExpressive; CC0 1.0; glTF conversion Don McCurdy",
+  "license": "https://raw.githubusercontent.com/mrdoob/three.js/6d66eb5ce55167d65df7bdc71adde915581e47dc/examples/models/gltf/RobotExpressive/README.md",
+  "source": "https://raw.githubusercontent.com/mrdoob/three.js/6d66eb5ce55167d65df7bdc71adde915581e47dc/examples/models/gltf/RobotExpressive/RobotExpressive.glb",
+  "inputSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "trainWindows": 187,
+  "trainClips": {
+    "Dance": 34,
+    "Death": 9,
+    "Idle": 43,
+    "Jump": 5,
+    "No": 19,
+    "Punch": 7,
+    "Running": 9,
+    "Sitting": 1,
+    "Standing": 1,
+    "ThumbsUp": 18,
+    "Wave": 22,
+    "Yes": 19
+  },
+  "heldOut": [
+    "Walking",
+    "WalkJump"
+  ],
+  "joints": [
+    55,
+    57,
+    60,
+    62,
+    17,
+    19,
+    37,
+    39
+  ],
+  "fps": 30,
+  "frame": "glTF local xyzw; fixed rest-armature; positions in source scene units",
+  "rank": 14,
+  "ridge": 0.006,
+  "generated": "trained conditional principal-component reconstruction; observed mask True is immutable; posterior mean, no text/diffusion or external model inference",
+  "errors": "motion completion on withheld clips of the same artist/rig, not generalization to a new actor; ankle endpoint proxy, not physical contact; pixel interpolation and contact IK are separate",
+  "lockedMaxAbs": 0.0,
+  "rows": [
+    {
+      "clip": "Walking",
+      "firstFrame": 2,
+      "unknownRotationKeys": 54,
+      "metrics": {
+        "spline": {
+          "meanDeg": 7.0426305417515955,
+          "p95Deg": 23.036900546085487,
+          "maxDeg": 36.47838088268139,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 754.8742956399168,
+          "ankleP95SceneUnits": 0.45106926435577804,
+          "ankleContactPairs": 11,
+          "ankleContactMotionSceneUnits": 0.10201343221118121
+        },
+        "motionLibrary": {
+          "meanDeg": 24.499082212189954,
+          "p95Deg": 65.76561116685015,
+          "maxDeg": 79.01421856379251,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1429.3883199351949,
+          "ankleP95SceneUnits": 1.1618580599672366,
+          "ankleContactPairs": 11,
+          "ankleContactMotionSceneUnits": 0.15210054490822686
+        },
+        "trainedConditional": {
+          "meanDeg": 21.238684248205427,
+          "p95Deg": 51.27366574583469,
+          "maxDeg": 64.21941964131064,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1195.0323666626243,
+          "ankleP95SceneUnits": 0.7648180580462882,
+          "ankleContactPairs": 11,
+          "ankleContactMotionSceneUnits": 0.11438349575430617
+        },
+        "scrambledTraining": {
+          "meanDeg": 25.196046715156626,
+          "p95Deg": 59.76860375850778,
+          "maxDeg": 75.28447650713395,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1829.9514176992554,
+          "ankleP95SceneUnits": 1.3151297997361966,
+          "ankleContactPairs": 11,
+          "ankleContactMotionSceneUnits": 0.18110745211469112
+        }
+      },
+      "export": {
+        "name": "Walking__conditional_edit",
+        "bytes": 471348,
+        "sha256": "6b943ad3925686a918c7adbb9f65b91859fb4f615621455c7a7f1d62d2e215f2",
+        "outsideGridSamples": 194,
+        "outsideMaxDeg": 4.182619578303746e-06
+      }
+    },
+    {
+      "clip": "Walking",
+      "firstFrame": 8,
+      "unknownRotationKeys": 54,
+      "metrics": {
+        "spline": {
+          "meanDeg": 8.745070848645838,
+          "p95Deg": 35.629782654201335,
+          "maxDeg": 60.304243341011286,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 515.0025424628218,
+          "ankleP95SceneUnits": 0.5962492909788013,
+          "ankleContactPairs": 16,
+          "ankleContactMotionSceneUnits": 0.09218788374218262
+        },
+        "motionLibrary": {
+          "meanDeg": 23.356710571260187,
+          "p95Deg": 58.31457611032089,
+          "maxDeg": 71.2972426482042,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1970.3964908099288,
+          "ankleP95SceneUnits": 0.8473404130792633,
+          "ankleContactPairs": 16,
+          "ankleContactMotionSceneUnits": 0.07747158877672314
+        },
+        "trainedConditional": {
+          "meanDeg": 19.42415728884982,
+          "p95Deg": 57.67348661577101,
+          "maxDeg": 67.5798202626843,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1250.5881450219476,
+          "ankleP95SceneUnits": 0.5237484249230978,
+          "ankleContactPairs": 16,
+          "ankleContactMotionSceneUnits": 0.0699571336467073
+        },
+        "scrambledTraining": {
+          "meanDeg": 21.828620666801196,
+          "p95Deg": 58.204051247059354,
+          "maxDeg": 66.06802521475697,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1813.5199678065114,
+          "ankleP95SceneUnits": 0.6621060194168003,
+          "ankleContactPairs": 16,
+          "ankleContactMotionSceneUnits": 0.09574461143582746
+        }
+      }
+    },
+    {
+      "clip": "Walking",
+      "firstFrame": 14,
+      "unknownRotationKeys": 54,
+      "metrics": {
+        "spline": {
+          "meanDeg": 6.851194549765588,
+          "p95Deg": 22.96188613641283,
+          "maxDeg": 24.664170841283422,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 556.3951738612386,
+          "ankleP95SceneUnits": 0.26154682532090767,
+          "ankleContactPairs": 18,
+          "ankleContactMotionSceneUnits": 0.11605843299058567
+        },
+        "motionLibrary": {
+          "meanDeg": 21.367362372633156,
+          "p95Deg": 50.68306263896759,
+          "maxDeg": 55.24086955636584,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1316.2916144729938,
+          "ankleP95SceneUnits": 0.799944386881213,
+          "ankleContactPairs": 18,
+          "ankleContactMotionSceneUnits": 0.1548771338178752
+        },
+        "trainedConditional": {
+          "meanDeg": 19.484595070505666,
+          "p95Deg": 41.94207666671503,
+          "maxDeg": 43.88890767851821,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1139.1158329193356,
+          "ankleP95SceneUnits": 0.4949882406632495,
+          "ankleContactPairs": 18,
+          "ankleContactMotionSceneUnits": 0.1323645693651841
+        },
+        "scrambledTraining": {
+          "meanDeg": 20.377204046606238,
+          "p95Deg": 44.171395088642534,
+          "maxDeg": 48.1311956647676,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1280.5375524594906,
+          "ankleP95SceneUnits": 0.7464389118626288,
+          "ankleContactPairs": 18,
+          "ankleContactMotionSceneUnits": 0.1798746568640046
+        }
+      }
+    },
+    {
+      "clip": "WalkJump",
+      "firstFrame": 2,
+      "unknownRotationKeys": 54,
+      "metrics": {
+        "spline": {
+          "meanDeg": 13.983511699708174,
+          "p95Deg": 39.7331712154981,
+          "maxDeg": 60.15094040834097,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 839.5127674847033,
+          "ankleP95SceneUnits": 0.381462046187317,
+          "ankleContactPairs": 8,
+          "ankleContactMotionSceneUnits": 0.06814072475607821
+        },
+        "motionLibrary": {
+          "meanDeg": 9.357866672883377,
+          "p95Deg": 30.932874566092725,
+          "maxDeg": 35.8158435627439,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 965.6346581331014,
+          "ankleP95SceneUnits": 0.37088815830470157,
+          "ankleContactPairs": 8,
+          "ankleContactMotionSceneUnits": 0.17279787650204612
+        },
+        "trainedConditional": {
+          "meanDeg": 12.262937571152898,
+          "p95Deg": 32.783652520425306,
+          "maxDeg": 39.770370562837364,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 839.5127674847033,
+          "ankleP95SceneUnits": 0.46079440706471825,
+          "ankleContactPairs": 8,
+          "ankleContactMotionSceneUnits": 0.16161551266669696
+        },
+        "scrambledTraining": {
+          "meanDeg": 20.480841792145515,
+          "p95Deg": 57.7599104358797,
+          "maxDeg": 67.55119746490597,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 2005.1874863445962,
+          "ankleP95SceneUnits": 0.9669593733097723,
+          "ankleContactPairs": 8,
+          "ankleContactMotionSceneUnits": 0.32789559713418026
+        }
+      },
+      "export": {
+        "name": "WalkJump__conditional_edit",
+        "bytes": 470764,
+        "sha256": "8fc2b2316f07251a06251bebaf98833139754fac1b2d977d9c87614d34b36f60",
+        "outsideGridSamples": 180,
+        "outsideMaxDeg": 3.4150945850063755e-06
+      }
+    },
+    {
+      "clip": "WalkJump",
+      "firstFrame": 6,
+      "unknownRotationKeys": 54,
+      "metrics": {
+        "spline": {
+          "meanDeg": 14.252334777718337,
+          "p95Deg": 42.6566168522437,
+          "maxDeg": 52.63614501604751,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 839.5127674847033,
+          "ankleP95SceneUnits": 0.6459429318113091,
+          "ankleContactPairs": 2,
+          "ankleContactMotionSceneUnits": 0.1896993247793074
+        },
+        "motionLibrary": {
+          "meanDeg": 3.997043609310766,
+          "p95Deg": 16.891334673281452,
+          "maxDeg": 25.884071263382065,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 965.6346581331014,
+          "ankleP95SceneUnits": 0.25816207496068666,
+          "ankleContactPairs": 2,
+          "ankleContactMotionSceneUnits": 0.1896993247793074
+        },
+        "trainedConditional": {
+          "meanDeg": 11.802998872814417,
+          "p95Deg": 27.20747537273112,
+          "maxDeg": 35.10315636449188,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1064.8408752218195,
+          "ankleP95SceneUnits": 0.4116172109167562,
+          "ankleContactPairs": 2,
+          "ankleContactMotionSceneUnits": 0.1896993247793074
+        },
+        "scrambledTraining": {
+          "meanDeg": 16.085022641199274,
+          "p95Deg": 36.22270205740481,
+          "maxDeg": 44.035363835525644,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 954.1950850642517,
+          "ankleP95SceneUnits": 0.6481751353475742,
+          "ankleContactPairs": 2,
+          "ankleContactMotionSceneUnits": 0.1896993247793074
+        }
+      }
+    },
+    {
+      "clip": "WalkJump",
+      "firstFrame": 11,
+      "unknownRotationKeys": 54,
+      "metrics": {
+        "spline": {
+          "meanDeg": 7.260825403076516,
+          "p95Deg": 18.937886889876474,
+          "maxDeg": 21.77074014225339,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 609.0325703306529,
+          "ankleP95SceneUnits": 0.32712420550371907,
+          "ankleContactPairs": 12,
+          "ankleContactMotionSceneUnits": 0.11264962887460422
+        },
+        "motionLibrary": {
+          "meanDeg": 8.401530419293309,
+          "p95Deg": 21.85616501899471,
+          "maxDeg": 39.81989020083431,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1194.5837772197544,
+          "ankleP95SceneUnits": 0.40773506794010694,
+          "ankleContactPairs": 12,
+          "ankleContactMotionSceneUnits": 0.1415023549188396
+        },
+        "trainedConditional": {
+          "meanDeg": 14.067916449557167,
+          "p95Deg": 36.184821826518984,
+          "maxDeg": 40.4171728797173,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 633.3686994409666,
+          "ankleP95SceneUnits": 0.41544817928851846,
+          "ankleContactPairs": 12,
+          "ankleContactMotionSceneUnits": 0.15454588272309758
+        },
+        "scrambledTraining": {
+          "meanDeg": 14.114845442512738,
+          "p95Deg": 37.52973281891963,
+          "maxDeg": 42.105209898927725,
+          "lockedMaxAbs": 0.0,
+          "peakAngularSpeedDegSec": 1127.3664091458231,
+          "ankleP95SceneUnits": 0.8757819801933878,
+          "ankleContactPairs": 12,
+          "ankleContactMotionSceneUnits": 0.13550487504323164
+        }
+      }
+    }
+  ]
+}
