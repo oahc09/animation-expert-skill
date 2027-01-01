@@ -10,8 +10,10 @@ def draw(out):
     subprocess.run([str(ROOT/'out/cpu/affine_test'),str(csvfile)],check=True)
     with csvfile.open() as src: rows=list(csv.DictReader(src))
     image=Image.new('RGB',(640,164),'#172739');d=ImageDraw.Draw(image)
+    span=max(abs(float(q[c])) for q in rows for c in ('x0','x1','y0','y1'))
+    scale=48/max(1.,span)  # one shared scale; retain long basis tips on the canvas.
     for i,row in enumerate(rows):
-        x=i*160+80;y=80;scale=18
+        x=i*160+80;y=72
         d.line((x-64,y,x+64,y),fill='#445369');d.line((x,y-54,x,y+54),fill='#445369')
         for axis,color in [('x','#ffb36b'),('y','#65d4c3')]:
             dx=float(row[axis+'0'])*scale;dy=-float(row[axis+'1'])*scale
