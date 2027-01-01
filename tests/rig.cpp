@@ -84,7 +84,58 @@ void solver() {
     std::cout<<"IK 201 targets, max FK error="<<worst<<"\n";
     CHECK(worst<1e-4);
 }
+
+void slotRuntime() {
+    const std::string raw=R"({"version":1,"bones":[{"id":"root"}],
+      "slots":[{"id":"face","bone":"root","attachment":"face-a"},{"id":"trim","bone":"root","attachment":"trim"}],
+      "attachments":[{"id":"face-a","name":"same","owner":"face","topology":"tri","pointCount":3},
+       {"id":"face-link","name":"blue","owner":"face","topology":"tri","pointCount":3},
+       {"id":"costume","name":"same","owner":"cloth","topology":"tri","pointCount":3},
+       {"id":"same-owner-new-mesh","owner":"face","topology":"quad","pointCount":4},
+       {"id":"unloaded","ready":false},{"id":"trim"}]})";
+    auto rig=Rig2D::parse(raw);auto& r=rig.layers;
+    std::vector<V2> offsets{{1,0},{2,0},{3,0}};
+    r.setDeform("face","face","tri",offsets);
+    r.slots[0].sequence=7;r.change("face","face-link");
+    CHECK(r.slots[0].deform==offsets && r.slots[0].sequence==-1);
+    r.change("face","same-owner-new-mesh");CHECK(r.slots[0].deform.empty());
+    r.change("face","face-a");r.setDeform("face","face","tri",offsets);
+    r.change("face","costume");CHECK(r.slots[0].deform.empty());
+    rejects([&]{r.setDeform("face","face","tri",offsets);},"owner");
+    r.change("face","face-a");r.setDeform("face","face","tri",offsets);
+    SlotFrame invalid;invalid.attachments={{"face","costume"},{"trim","unloaded"}};
+    rejects([&]{r.apply(invalid);},"unavailable");
+    CHECK(r.slots[0].attachment=="face-a" && r.slots[0].deform==offsets);
+    SlotFrame duplicate;duplicate.drawOrder=Order{0,0};rejects([&]{r.apply(duplicate);},"order");
+    duplicate.drawOrder=Order{2,0};rejects([&]{r.apply(duplicate);},"order");
+    SlotFrame hide;hide.visibility["face"]=false;
+    SlotFrame change;change.attachments["face"]="costume";change.drawOrder=Order{1,0};
+    change.visibility["face"]=true;
+    std::vector<SlotKey> keys{{10,hide},{20,change}};
+    r.sample(keys,20);CHECK(r.draw().size()==2 && r.draw()[1].id=="face" && r.draw()[1].attachment=="costume");
+    r.sample(keys,10);CHECK(r.slots.size()==2 && r.draw().size()==1 && r.draw()[0].id=="trim");
+    r.sample(keys,0);CHECK(r.draw().size()==2 && r.draw()[0].attachment=="face-a");
+    r.slots[0].manual=true;r.apply(change,true);CHECK(r.slots[0].attachment=="face-a");
+    rejects([&]{r.sample({{20,change},{15,hide}},20);},"unordered");
+    CHECK(r.slots[0].manual && rig.world[0]==Mat(1));
+    r.slots[0].manual=false;
+    ResolvedSkin base{{"face","face-a"},{"trim","trim"}}, old=base;
+    r.composeSkin(SkinMatch::OldIdentity,old,{},{{{"face","face-link"}}});
+    CHECK(r.slots[0].attachment=="face-link" && r.appearanceRevision==1);
+    r.composeSkin(SkinMatch::OldIdentity,old,{},{{{"face","costume"}}});
+    CHECK(r.slots[0].attachment=="face-link" && r.appearanceRevision==1);
+    r.composeSkin(SkinMatch::DefaultFallback,{},base,{{{"face","costume"},{"trim","unloaded"}}},{"trim"});
+    CHECK(r.slots[0].attachment=="costume" && r.slots[1].attachment=="trim");
+    auto v=r.appearanceRevision;
+    rejects([&]{r.composeSkin(SkinMatch::Layered,{},base,{{{"trim","unloaded"}}});},"unavailable");
+    CHECK(r.appearanceRevision==v && r.slots[0].attachment=="costume");
+    r.composeSkin(SkinMatch::DefaultFallback,{},{{"face","face-a"}},{},{},true);
+    CHECK(r.draw().size()==1 && r.slots[1].attachment.empty());
+    r.composeSkin(SkinMatch::Layered,{},base,{{{"face","costume"}},{{"face","face-link"}}});
+    CHECK(r.slots[0].attachment=="face-link" && r.slots[1].attachment=="trim");
+}
+
 int main(int argc,char** argv) try {
     CHECK(argc==2);
-    arm(argv[1]);skin();solver();
+    arm(argv[1]);skin();solver();slotRuntime();
 } catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 1;}

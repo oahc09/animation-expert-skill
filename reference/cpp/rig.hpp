@@ -2,6 +2,7 @@
 #include "time.hpp"
 #include <glm/glm.hpp>
 #include <glm/gtc/quaternion.hpp>
+#include <map>
 #include <optional>
 #include <string>
 
@@ -29,13 +30,44 @@ struct Rig {
     void prepare();
     std::vector<Mat> fk(const Pose& pose) const;
 };
+struct Attachment2D {
+    std::string id, name, owner, topology; // ID, not displayed name, is identity.
+    std::size_t pointCount=0;
+    bool ready=true;
+};
 struct Slot {
     std::string id, attachment;
     std::size_t bone;
     bool visible=true;
+    std::vector<V2> deform;
+    int sequence=-1;
+    bool manual=false;
 };
+struct SlotFrame {
+    std::map<std::string,std::string> attachments;
+    std::map<std::string,bool> visibility;
+    std::optional<Order> drawOrder;
+};
+// A resolved attachment per slot: not a general DragonBones display-list importer.
+using ResolvedSkin=std::map<std::string,std::string>;
+enum class SkinMatch { Layered, OldIdentity, DefaultFallback };
+struct SlotKey { std::int64_t time; SlotFrame frame; };
 struct SlotResolver {
     std::vector<Slot> slots;
+    std::vector<Slot> setup;
+    std::map<std::string,Attachment2D> registry;
+    Order drawOrder;
+    std::uint64_t appearanceRevision=0;
+    void rememberSetup();
+    // Layers are applied in increasing priority; an explicitly empty attachment hides a slot.
+    // OldIdentity matches asset ID, not display name. DefaultFallback may clear omitted slots.
+    void composeSkin(SkinMatch profile,const ResolvedSkin& previous,const ResolvedSkin& base,
+                     const std::vector<ResolvedSkin>& layers,const std::vector<std::string>& excluded={},
+                     bool clearOmitted=false);
+    void apply(const SlotFrame& frame,bool respectLocks=false);
+    void setDeform(const std::string& slot,const std::string& owner,const std::string& topology,
+                   const std::vector<V2>& offsets);
+    void sample(const std::vector<SlotKey>& keys,std::int64_t time); // Absolute discrete seek.
     void change(const std::string& id,const std::string& attachment);
     std::vector<Slot> draw() const;
 };

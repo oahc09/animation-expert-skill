@@ -56,13 +56,111 @@ std::vector<Mat> Rig::fk(const Pose& pose) const {
     for(auto i:order) world[i]=(parent[i]<0?Mat(1):world.at(parent[i]))*pose[i].matrix();
     return world;
 }
-void SlotResolver::change(const std::string& id,const std::string& attachment) {
-    for(auto& slot:slots) if(slot.id==id) {slot.attachment=attachment;return;}
+static Slot& findSlot(std::vector<Slot>& slots,const std::string& id) {
+    for(auto& s:slots) if(s.id==id) return s;
     throw std::invalid_argument("missing slot "+id);
+}
+static const Attachment2D* findAttachment(const SlotResolver& layers,const std::string& id) {
+    if(id.empty() || layers.registry.empty()) return nullptr; // v1.0.0 free-form names
+    auto it=layers.registry.find(id);
+    require(it!=layers.registry.end(),"missing attachment "+id);
+    require(it->second.ready,"attachment unavailable "+id);
+    return &it->second;
+}
+void SlotResolver::rememberSetup() {
+    for(auto& s:slots) findAttachment(*this,s.attachment);
+    setup=slots;
+    drawOrder.clear();
+}
+void SlotResolver::change(const std::string& id,const std::string& attachment) {
+    auto& s=findSlot(slots,id);
+    const auto* to=findAttachment(*this,attachment);
+    if(s.attachment==attachment) return;
+    // A missing next resource aborts before any edit. A previously bound resource might
+    // meanwhile be unavailable, but it must still be possible to replace it.
+    auto previous=registry.find(s.attachment);
+    bool linked=to && previous!=registry.end() && !to->owner.empty()
+        && previous->second.owner==to->owner && previous->second.topology==to->topology
+        && previous->second.pointCount==to->pointCount;
+    if(!linked) s.deform.clear();
+    s.sequence=-1;
+    s.attachment=attachment;
+}
+void SlotResolver::composeSkin(SkinMatch mode,const ResolvedSkin& previous,const ResolvedSkin& base,
+                               const std::vector<ResolvedSkin>& layers,const std::vector<std::string>& excluded,
+                               bool clearOmitted) {
+    std::unordered_set<std::string> skip;
+    for(const auto& id:excluded) {findSlot(slots,id);skip.insert(id);}
+    // Validate logical slot names; content for an excluded slot may be intentionally unavailable.
+    for(const auto& p:base) findSlot(slots,p.first);
+    for(const auto& p:previous) findSlot(slots,p.first);
+    for(const auto& layer:layers) for(const auto& p:layer) findSlot(slots,p.first);
+    SlotFrame frame;
+    for(const auto& s:slots) {
+        if(s.manual || skip.count(s.id)) continue;
+        auto old=previous.find(s.id);
+        if(mode==SkinMatch::OldIdentity &&
+           (old==previous.end() || s.attachment!=old->second || s.attachment.empty())) continue;
+        std::optional<std::string> next;
+        if(mode!=SkinMatch::OldIdentity) {
+            auto def=base.find(s.id);
+            if(def!=base.end()) next=def->second;
+        }
+        for(const auto& layer:layers) {
+            auto it=layer.find(s.id);
+            if(it!=layer.end()) next=it->second;
+        }
+        if(!next && mode==SkinMatch::DefaultFallback && clearOmitted) next=std::string{};
+        if(next && *next!=s.attachment) frame.attachments.emplace(s.id,*next);
+    }
+    if(frame.attachments.empty()) return;
+    // apply preflights the entire frame before the first currently-visible resource changes.
+    apply(frame,true);
+    ++appearanceRevision;
+}
+void SlotResolver::setDeform(const std::string& id,const std::string& owner,const std::string& topology,
+                             const std::vector<V2>& offsets) {
+    auto& s=findSlot(slots,id);
+    auto a=findAttachment(*this,s.attachment);
+    require(a && !owner.empty() && a->owner==owner && !topology.empty() && a->topology==topology
+            && a->pointCount==offsets.size(),"deform owner, topology or length for "+id);
+    for(auto p:offsets) require(std::isfinite(p.x)&&std::isfinite(p.y),"invalid deform");
+    s.deform=offsets;
+}
+static void validateOrder(const Order& order,std::size_t n) {
+    require(order.size()==n,"draw order length");
+    std::vector<bool> seen(n);
+    for(auto ix:order) {require(ix<n && !seen[ix],"invalid draw order");seen[ix]=true;}
+}
+void SlotResolver::apply(const SlotFrame& frame,bool respectLocks) {
+    if(frame.drawOrder) validateOrder(*frame.drawOrder,slots.size());
+    for(auto& p:frame.attachments) {
+        auto& s=findSlot(slots,p.first);
+        if(!respectLocks || !s.manual) findAttachment(*this,p.second);
+    }
+    for(auto& p:frame.visibility) findSlot(slots,p.first);
+    for(auto& p:frame.attachments)
+        if(!respectLocks || !findSlot(slots,p.first).manual) change(p.first,p.second);
+    for(auto& p:frame.visibility)
+        if(!respectLocks || !findSlot(slots,p.first).manual) findSlot(slots,p.first).visible=p.second;
+    if(frame.drawOrder) drawOrder=*frame.drawOrder;
+}
+void SlotResolver::sample(const std::vector<SlotKey>& keys,std::int64_t t) {
+    require(setup.size()==slots.size(),"missing slot setup");
+    for(std::size_t i=1;i<keys.size();++i) require(keys[i].time>keys[i-1].time,"unordered slot keys");
+    // A seek must not inherit offsets, visibility, or a sequence from a later time.
+    SlotResolver staged=*this;
+    staged.slots=setup;
+    staged.drawOrder.clear();
+    for(const auto& key:keys) {if(key.time>t) break;staged.apply(key.frame);}
+    slots.swap(staged.slots);
+    drawOrder.swap(staged.drawOrder);
 }
 std::vector<Slot> SlotResolver::draw() const {
     std::vector<Slot> list;
-    for(auto& s:slots) if(s.visible && !s.attachment.empty()) list.push_back(s);
+    auto append=[&](const Slot& s){if(s.visible && !s.attachment.empty()) list.push_back(s);};
+    if(drawOrder.empty()) for(const auto& s:slots) append(s);
+    else {validateOrder(drawOrder,slots.size());for(auto ix:drawOrder) append(slots[ix]);}
     return list;
 }
 V2 Mesh2D::vertex(const std::vector<Mat>& world,std::size_t slot,V2 bind,

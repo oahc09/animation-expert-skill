@@ -33,6 +33,17 @@ Rig2D Rig2D::parse(const std::string& text) {
         result.layers.slots.push_back({names.back(),slot.at("attachment"),
             lookup(rig.ids,slot.at("bone")),slot.value("visible",true)});
     }
+    for(const auto& a:doc.value("attachments",Json::array())) {
+        Attachment2D entry{a.at("id"),a.value("name",std::string{}),a.value("owner",std::string{}),
+            a.value("topology",std::string{}),0,a.value("ready",true)};
+        auto count=a.value("pointCount",std::int64_t(0));
+        if(count<0 || (count>0 && (entry.owner.empty() || entry.topology.empty())))
+            throw std::invalid_argument("incomplete mesh attachment "+entry.id);
+        entry.pointCount=std::size_t(count);
+        if(entry.id.empty() || !result.layers.registry.emplace(entry.id,entry).second)
+            throw std::invalid_argument("duplicate/empty attachment "+entry.id);
+    }
+    result.layers.rememberSetup();
     sortDependencies(names,Dependencies(names.size()));
     names.clear();
     auto constraints=doc.value("constraints",Json::array());
