@@ -74,7 +74,8 @@ def check(path):
             raise ValueError('invalid unsigned gate: '+g['id'])
         if g['verdict']=='FAIL':faults.append('failed clause: '+g['id'])
         if g['verdict']!='READY_FOR_REVIEW':partial.append(g['id'])
-        if g.get('record') is not None and g['record'] not in doc['artifacts']:faults.append('unbound evidence '+g['id'])
+        linked=g.get('additionalEvidence',[])+([g['record']] if g.get('record') else [])
+        if any(not isinstance(r,str) or r not in doc['artifacts'] for r in linked):faults.append('unbound evidence '+g['id'])
     for rel,digest in doc['artifacts'].items():
         p=(root/rel).resolve()
         if not p.is_relative_to(root) or not re.fullmatch('[a-f0-9]{64}',digest):raise ValueError('invalid evidence locator')
@@ -102,7 +103,9 @@ def check(path):
                 and abs(v['effective']-.16)<1e-12 and 'star/scarf/lamb/star' in v['cycle'] and len(v['samples'])==8
                 and {r['hostUs'] for r in v['samples']}=={66668} and len({r['visibleHash'] for r in v['samples']})==8
                 and len({r['unchangedParentHash'] for r in v['samples']})==1 and min(r['visiblePixelCount'] for r in v['samples'])>10)
-    for rel,fn in [('reports/v1.0.1/host/child-clocks/report.json',child_clock),('reports/v1.0.1/host/window-handoff/report.json',window_handoff),('reports/v1.0.1/host/timeline-graph/report.json',time_graph),('reports/v1.0.1/host/continuity/report.json',continuity),('reports/v1.0.1/host/gaze-gait/report.json',gaze_gait),('reports/v1.0.1/host/full-transition/report.json',pose_cut),('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
+    from tools.host_evidence_v101 import CONTROLS
+    extra=[('reports/v1.0.1/host/'+k,f) for k,f in CONTROLS.items()]
+    for rel,fn in extra+[('reports/v1.0.1/host/child-clocks/report.json',child_clock),('reports/v1.0.1/host/window-handoff/report.json',window_handoff),('reports/v1.0.1/host/timeline-graph/report.json',time_graph),('reports/v1.0.1/host/continuity/report.json',continuity),('reports/v1.0.1/host/gaze-gait/report.json',gaze_gait),('reports/v1.0.1/host/full-transition/report.json',pose_cut),('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
         if rel not in doc['artifacts']:faults.append('required control missing '+rel);continue
         p=root/rel
         if not p.is_file():continue

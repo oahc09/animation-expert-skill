@@ -625,7 +625,8 @@
     "docs/camera-runtime-2027-01-01.md": "371b45df1ce8c8e7e2e81e2b4f801f0d2ec76d16e8251e777147cded113f3417",
     "reports/v1.0.1/host/camera-runtime/takes.webp": "6708987be19083c3ce3d0aa3d214c36722ddf0371de0791fad63dd2ee84a8a99",
     "reports/v1.0.1/host/camera-runtime/report.json": "2ebb1a165b73a5e198da1db4292c1ca1a88fbcb5c56b67f74bb57cb386730944",
-    "fixtures/camera/cast.json": "fef2c92433ec5adad868b88967563d2bde1c7f89733452b15ed236ff70ee34be"
+    "fixtures/camera/cast.json": "fef2c92433ec5adad868b88967563d2bde1c7f89733452b15ed236ff70ee34be",
+    "docs/mesh-rig-2027-01-01.md": "9937a5317cebf9e7ee9f5f18b35fbc77fb507dd40bb7bb6fdcd723d1d25a95d1"
   },
   "independent": {
     "devices": [],
