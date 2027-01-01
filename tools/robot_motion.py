@@ -44,7 +44,7 @@ def sample(g,acc,animation,times):
     rot*=np.where((rot[0]*rest).sum(-1)<0,-1,1)[None,:,None]
     return pos,rot,scl
 
-def positions(g,pose):
+def matrices(g,pose):
     p,q,s=pose;f,n,_=p.shape;global_=np.zeros((f,n,4,4))
     local=np.zeros_like(global_);local[:,:,:3,:3]=Rotation.from_quat(q.reshape(-1,4)).as_matrix().reshape(f,n,3,3)*s[:,:,None,:]
     local[:,:,:3,3]=p;local[:,:,3,3]=1
@@ -52,7 +52,10 @@ def positions(g,pose):
         global_[:,i]=local[:,i] if parent is None else global_[:,parent]@local[:,i]
         for j in g['nodes'][i].get('children',[]):visit(j,i)
     for i in g['scenes'][g.get('scene',0)]['nodes']:visit(i,None)
-    return global_[:,:,:3,3]
+    return global_
+
+def positions(g,pose):
+    return matrices(g,pose)[:,:,:3,3]
 
 def sequences(g,acc,fps=30):
     seq={}
