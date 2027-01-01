@@ -1,0 +1,1269 @@
+{
+  "browser": "159.0.8154.112",
+  "arcSteps": {
+    "native-adaptive": {
+      "relativeStepErrors": [
+        9.945256540522251e-07,
+        7.901894917727859e-06,
+        -3.05008084444669e-06,
+        -6.048302566785679e-06,
+        -2.9162786233660754e-06,
+        3.588859256442589e-07,
+        2.7559585169534273e-06,
+        -3.499072013102289e-05,
+        6.5640314372839015e-06,
+        2.3293375744692923e-05,
+        3.919998142531966e-06,
+        2.5059936155091833e-06,
+        2.468095481322763e-07,
+        -1.4968395093406528e-06,
+        -2.5194162659447628e-06,
+        3.017738746446952e-06,
+        -2.0945836936014928e-06,
+        -5.129245324031473e-06,
+        2.194470991367936e-06,
+        4.49178371497716e-06
+      ],
+      "maxAbsError": 3.499072013102289e-05
+    },
+    "source-authored": {
+      "relativeStepErrors": [
+        0.3072558672700727,
+        0.014489999856542646,
+        -0.20643095652800048,
+        -0.33481409367242965,
+        -0.36198180054015994,
+        -0.3123583595318542,
+        -0.22710826381950422,
+        -0.1367995675476682,
+        -0.057526298884950644,
+        0.003453336541029195,
+        0.04366857197513441,
+        0.06365511294275095,
+        0.06647597426568663,
+        0.057982009976103255,
+        0.047479999063173794,
+        0.04828386636147708,
+        0.0770532336888905,
+        0.15070728278279977,
+        0.28165218423441396,
+        0.47486190156648855
+      ],
+      "maxAbsError": 0.47486190156648855
+    },
+    "source-constant": {
+      "relativeStepErrors": [
+        0.1440880171751917,
+        -0.07939074244824273,
+        0.007448242759635182,
+        -0.06300915436764876,
+        0.013577397941621383,
+        -0.03929636259689384,
+        0.0245857618886951,
+        -0.015333278838267184,
+        0.015123501424798347,
+        -0.007141715293580653,
+        0.004971754512345106,
+        -0.00047229525558045715,
+        -0.007551390765672128,
+        -0.0016166655214557846,
+        -0.0005195722563455796,
+        -0.03333239271144994,
+        0.019989253951284702,
+        -0.05549336047147713,
+        -0.01869655931129366,
+        0.09206956018433354
+      ],
+      "maxAbsError": 0.1440880171751917
+    }
+  },
+  "scope": "original CPU/Web canvas host; true source weighted/unweighted profile is separate from native high-accuracy mode. No physical/Spine runtime claim.",
+  "source": [
+    {
+      "shift": [
+        0,
+        0
+      ],
+      "constantSpeed": false,
+      "weighted": false,
+      "finite": 0,
+      "count": 19,
+      "missingWorldScalars": 6,
+      "rows": []
+    },
+    {
+      "shift": [
+        0,
+        0
+      ],
+      "constantSpeed": true,
+      "weighted": false,
+      "finite": 0,
+      "count": 19,
+      "missingWorldScalars": 6,
+      "rows": []
+    },
+    {
+      "shift": [
+        0,
+        0
+      ],
+      "constantSpeed": false,
+      "weighted": true,
+      "finite": 19,
+      "count": 19,
+      "missingWorldScalars": 0,
+      "rows": [
+        {
+          "f": 0.05,
+          "independentSourceProfileErr": 1.7763568394002505e-15,
+          "exactArcPositionErr": 2.057016873078796,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 63.45280162465605
+        },
+        {
+          "f": 0.1,
+          "independentSourceProfileErr": 2.5121479338940403e-15,
+          "exactArcPositionErr": 2.153609635845942,
+          "directParameterErr": 1.9860273225978185e-15,
+          "directionErrDeg": 52.03397470250368
+        },
+        {
+          "f": 0.15,
+          "independentSourceProfileErr": 3.552713678800501e-15,
+          "exactArcPositionErr": 0.7719688227849111,
+          "directParameterErr": 8.881784197001252e-16,
+          "directionErrDeg": 35.25264282733568
+        },
+        {
+          "f": 0.2,
+          "independentSourceProfileErr": 3.972054645195637e-15,
+          "exactArcPositionErr": 1.4686063834403482,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 14.272820506510541
+        },
+        {
+          "f": 0.25,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 3.8855300319644943,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 5.388280462756074
+        },
+        {
+          "f": 0.3,
+          "independentSourceProfileErr": 3.552713678800501e-15,
+          "exactArcPositionErr": 5.977343187525409,
+          "directParameterErr": 5.0242958677880805e-15,
+          "directionErrDeg": 19.52058076845737
+        },
+        {
+          "f": 0.35,
+          "independentSourceProfileErr": 3.552713678800501e-15,
+          "exactArcPositionErr": 7.5017142212130405,
+          "directParameterErr": 7.105427357601002e-15,
+          "directionErrDeg": 28.312269022189454
+        },
+        {
+          "f": 0.4,
+          "independentSourceProfileErr": 7.105427357601002e-15,
+          "exactArcPositionErr": 8.420103266084856,
+          "directParameterErr": 7.944109290391274e-15,
+          "directionErrDeg": 33.31729150506982
+        },
+        {
+          "f": 0.45,
+          "independentSourceProfileErr": 7.105427357601002e-15,
+          "exactArcPositionErr": 8.80603530319674,
+          "directParameterErr": 7.105427357601002e-15,
+          "directionErrDeg": 35.715904703731674
+        },
+        {
+          "f": 0.5,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 8.7825908951121,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 36.17120326286056
+        },
+        {
+          "f": 0.55,
+          "independentSourceProfileErr": 7.944109290391274e-15,
+          "exactArcPositionErr": 8.489269198987234,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 34.98879400968326
+        },
+        {
+          "f": 0.6,
+          "independentSourceProfileErr": 7.944109290391274e-15,
+          "exactArcPositionErr": 8.061711381796755,
+          "directParameterErr": 1.0695084443661336e-14,
+          "directionErrDeg": 32.24022869500505
+        },
+        {
+          "f": 0.65,
+          "independentSourceProfileErr": 7.105427357601002e-15,
+          "exactArcPositionErr": 7.614848328840721,
+          "directParameterErr": 8.881784197001252e-15,
+          "directionErrDeg": 27.83798733884503
+        },
+        {
+          "f": 0.7,
+          "independentSourceProfileErr": 1.7763568394002505e-15,
+          "exactArcPositionErr": 7.224445073663179,
+          "directParameterErr": 1.7763568394002505e-15,
+          "directionErrDeg": 21.602814904640454
+        },
+        {
+          "f": 0.75,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 6.904459921501919,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 13.378178979839394
+        },
+        {
+          "f": 0.8,
+          "independentSourceProfileErr": 1.7763568394002505e-15,
+          "exactArcPositionErr": 6.58069289520016,
+          "directParameterErr": 2.6645352591003757e-15,
+          "directionErrDeg": 3.24010971836331
+        },
+        {
+          "f": 0.85,
+          "independentSourceProfileErr": 1.7763568394002505e-15,
+          "exactArcPositionErr": 6.067194928630922,
+          "directParameterErr": 1.432144669219779e-14,
+          "directionErrDeg": 8.254069309271276
+        },
+        {
+          "f": 0.9,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 5.062067558121034,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 20.047364508197514
+        },
+        {
+          "f": 0.95,
+          "independentSourceProfileErr": 1.7763568394002505e-15,
+          "exactArcPositionErr": 3.178848602748481,
+          "directParameterErr": 1.7763568394002505e-15,
+          "directionErrDeg": 31.001364343935805
+        }
+      ]
+    },
+    {
+      "shift": [
+        0,
+        0
+      ],
+      "constantSpeed": true,
+      "weighted": true,
+      "finite": 19,
+      "count": 19,
+      "missingWorldScalars": 0,
+      "rows": [
+        {
+          "f": 0.05,
+          "independentSourceProfileErr": 2.6478780359154455e-09,
+          "exactArcPositionErr": 0.9646899499272162,
+          "directParameterErr": 1.092424781945408,
+          "directionErrDeg": 65.69870765146966
+        },
+        {
+          "f": 0.1,
+          "independentSourceProfileErr": 4.24534655372425e-09,
+          "exactArcPositionErr": 0.4331593780579914,
+          "directParameterErr": 1.7207044436331729,
+          "directionErrDeg": 56.532861122875275
+        },
+        {
+          "f": 0.15,
+          "independentSourceProfileErr": 7.852800161370975e-09,
+          "exactArcPositionErr": 0.4830090103191467,
+          "directParameterErr": 0.2890240850592532,
+          "directionErrDeg": 38.298711004690716
+        },
+        {
+          "f": 0.2,
+          "independentSourceProfileErr": 9.498487790361217e-09,
+          "exactArcPositionErr": 0.06116991924134978,
+          "directParameterErr": 1.529649532488168,
+          "directionErrDeg": 6.989884186515255
+        },
+        {
+          "f": 0.25,
+          "independentSourceProfileErr": 1.0419259341412075e-08,
+          "exactArcPositionErr": 0.15207355763424912,
+          "directParameterErr": 4.036817742360738,
+          "directionErrDeg": 17.81005040981637
+        },
+        {
+          "f": 0.3,
+          "independentSourceProfileErr": 7.964364501032897e-09,
+          "exactArcPositionErr": 0.11102430363196154,
+          "directParameterErr": 5.866623697870771,
+          "directionErrDeg": 29.247515463090583
+        },
+        {
+          "f": 0.35,
+          "independentSourceProfileErr": 5.758507686215653e-09,
+          "exactArcPositionErr": 0.053582774283283625,
+          "directParameterErr": 7.555246265646164,
+          "directionErrDeg": 34.21838257916898
+        },
+        {
+          "f": 0.4,
+          "independentSourceProfileErr": 4.285048223514173e-09,
+          "exactArcPositionErr": 0.04907706180747324,
+          "directParameterErr": 8.371034303184194,
+          "directionErrDeg": 36.05250250537343
+        },
+        {
+          "f": 0.45,
+          "independentSourceProfileErr": 2.3703533335486006e-09,
+          "exactArcPositionErr": 0.052178482265980375,
+          "directParameterErr": 8.858213684210652,
+          "directionErrDeg": 35.97978441569084
+        },
+        {
+          "f": 0.5,
+          "independentSourceProfileErr": 7.410865594747692e-10,
+          "exactArcPositionErr": 0.004363591053721313,
+          "directParameterErr": 8.786953732471972,
+          "directionErrDeg": 34.44217200286026
+        },
+        {
+          "f": 0.55,
+          "independentSourceProfileErr": 8.677314110738795e-10,
+          "exactArcPositionErr": 0.037650090857268594,
+          "directParameterErr": 8.526898117717638,
+          "directionErrDeg": 31.529803886274255
+        },
+        {
+          "f": 0.6,
+          "independentSourceProfileErr": 2.194271087208208e-09,
+          "exactArcPositionErr": 0.034487838261441556,
+          "directParameterErr": 8.096159569567027,
+          "directionErrDeg": 27.13607469954498
+        },
+        {
+          "f": 0.65,
+          "independentSourceProfileErr": 3.491575857070302e-09,
+          "exactArcPositionErr": 0.016070300680812832,
+          "directParameterErr": 7.598809458701202,
+          "directionErrDeg": 21.04792085680148
+        },
+        {
+          "f": 0.7,
+          "independentSourceProfileErr": 4.0876593259386185e-09,
+          "exactArcPositionErr": 0.026894455581102896,
+          "directParameterErr": 7.197631002020348,
+          "directionErrDeg": 13.089662170801383
+        },
+        {
+          "f": 0.75,
+          "independentSourceProfileErr": 4.7566517509156904e-09,
+          "exactArcPositionErr": 0.03037302531885175,
+          "directParameterErr": 6.874207498216861,
+          "directionErrDeg": 3.403074529534361
+        },
+        {
+          "f": 0.8,
+          "independentSourceProfileErr": 4.171714239833493e-09,
+          "exactArcPositionErr": 0.2535404258217725,
+          "directParameterErr": 6.328186887991795,
+          "directionErrDeg": 7.258019378796874
+        },
+        {
+          "f": 0.85,
+          "independentSourceProfileErr": 3.933648297240259e-09,
+          "exactArcPositionErr": 0.11970826172732338,
+          "directParameterErr": 5.947873207346623,
+          "directionErrDeg": 17.67537298364346
+        },
+        {
+          "f": 0.9,
+          "independentSourceProfileErr": 2.4284332380996775e-09,
+          "exactArcPositionErr": 0.4912467029264308,
+          "directParameterErr": 4.571572031812212,
+          "directionErrDeg": 26.839393819232257
+        },
+        {
+          "f": 0.95,
+          "independentSourceProfileErr": 1.342753004053827e-09,
+          "exactArcPositionErr": 0.6164236406502045,
+          "directParameterErr": 2.5626361314207857,
+          "directionErrDeg": 34.37893042056807
+        }
+      ]
+    },
+    {
+      "shift": [
+        63,
+        -43
+      ],
+      "constantSpeed": false,
+      "weighted": false,
+      "finite": 0,
+      "count": 19,
+      "missingWorldScalars": 6,
+      "rows": []
+    },
+    {
+      "shift": [
+        63,
+        -43
+      ],
+      "constantSpeed": true,
+      "weighted": false,
+      "finite": 0,
+      "count": 19,
+      "missingWorldScalars": 6,
+      "rows": []
+    },
+    {
+      "shift": [
+        63,
+        -43
+      ],
+      "constantSpeed": false,
+      "weighted": true,
+      "finite": 19,
+      "count": 19,
+      "missingWorldScalars": 0,
+      "rows": [
+        {
+          "f": 0.05,
+          "independentSourceProfileErr": 7.105427357601002e-15,
+          "exactArcPositionErr": 2.057016873078806,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 81.33059673397143
+        },
+        {
+          "f": 0.1,
+          "independentSourceProfileErr": 1.4210854715202004e-14,
+          "exactArcPositionErr": 2.1536096358459353,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 69.91176981181269
+        },
+        {
+          "f": 0.15,
+          "independentSourceProfileErr": 3.552713678800501e-15,
+          "exactArcPositionErr": 0.771968822784905,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 53.130437936644995
+        },
+        {
+          "f": 0.2,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 1.4686063834403265,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 32.15061561582002
+        },
+        {
+          "f": 0.25,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 3.885530031964487,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 12.489514646553424
+        },
+        {
+          "f": 0.3,
+          "independentSourceProfileErr": 1.464821375527116e-14,
+          "exactArcPositionErr": 5.977343187525403,
+          "directParameterErr": 7.105427357601002e-15,
+          "directionErrDeg": 1.6427856591481456
+        },
+        {
+          "f": 0.35,
+          "independentSourceProfileErr": 3.552713678800501e-15,
+          "exactArcPositionErr": 7.501714221213054,
+          "directParameterErr": 1.5888218580782548e-14,
+          "directionErrDeg": 10.434473912880055
+        },
+        {
+          "f": 0.4,
+          "independentSourceProfileErr": 3.552713678800501e-15,
+          "exactArcPositionErr": 8.420103266084869,
+          "directParameterErr": 1.5888218580782548e-14,
+          "directionErrDeg": 15.439496395760381
+        },
+        {
+          "f": 0.45,
+          "independentSourceProfileErr": 1.464821375527116e-14,
+          "exactArcPositionErr": 8.806035303196738,
+          "directParameterErr": 3.552713678800501e-15,
+          "directionErrDeg": 17.838109594422225
+        },
+        {
+          "f": 0.5,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 8.782590895112099,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 18.293408153551123
+        },
+        {
+          "f": 0.55,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 8.489269198987232,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 17.11099890037384
+        },
+        {
+          "f": 0.6,
+          "independentSourceProfileErr": 1.5888218580782548e-14,
+          "exactArcPositionErr": 8.061711381796748,
+          "directParameterErr": 7.105427357601002e-15,
+          "directionErrDeg": 14.362433585695634
+        },
+        {
+          "f": 0.65,
+          "independentSourceProfileErr": 1.5888218580782548e-14,
+          "exactArcPositionErr": 7.614848328840721,
+          "directParameterErr": 2.929642751054232e-14,
+          "directionErrDeg": 9.960192229535593
+        },
+        {
+          "f": 0.7,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 7.224445073663194,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 3.725019795331067
+        },
+        {
+          "f": 0.75,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 6.904459921501905,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 4.499616129470128
+        },
+        {
+          "f": 0.8,
+          "independentSourceProfileErr": 7.105427357601002e-15,
+          "exactArcPositionErr": 6.58069289520019,
+          "directParameterErr": 1.4210854715202004e-14,
+          "directionErrDeg": 14.637685390946015
+        },
+        {
+          "f": 0.85,
+          "independentSourceProfileErr": 7.105427357601002e-15,
+          "exactArcPositionErr": 6.067194928630908,
+          "directParameterErr": 2.929642751054232e-14,
+          "directionErrDeg": 26.131864418580662
+        },
+        {
+          "f": 0.9,
+          "independentSourceProfileErr": 0.0,
+          "exactArcPositionErr": 5.062067558121024,
+          "directParameterErr": 0.0,
+          "directionErrDeg": 37.925159617506935
+        },
+        {
+          "f": 0.95,
+          "independentSourceProfileErr": 3.552713678800501e-15,
+          "exactArcPositionErr": 3.1788486027484817,
+          "directParameterErr": 3.552713678800501e-15,
+          "directionErrDeg": 48.879159453245244
+        }
+      ]
+    },
+    {
+      "shift": [
+        63,
+        -43
+      ],
+      "constantSpeed": true,
+      "weighted": true,
+      "finite": 19,
+      "count": 19,
+      "missingWorldScalars": 0,
+      "rows": [
+        {
+          "f": 0.05,
+          "independentSourceProfileErr": 2.6478793902246082e-09,
+          "exactArcPositionErr": 0.9646899499272225,
+          "directParameterErr": 1.0924247819454116,
+          "directionErrDeg": 83.5765027607767
+        },
+        {
+          "f": 0.1,
+          "independentSourceProfileErr": 4.245343853064177e-09,
+          "exactArcPositionErr": 0.4331593780579888,
+          "directParameterErr": 1.7207044436331684,
+          "directionErrDeg": 74.4106562321838
+        },
+        {
+          "f": 0.15,
+          "independentSourceProfileErr": 7.85279864142632e-09,
+          "exactArcPositionErr": 0.4830090103191471,
+          "directParameterErr": 0.2890240850592476,
+          "directionErrDeg": 56.176506113999906
+        },
+        {
+          "f": 0.2,
+          "independentSourceProfileErr": 9.498484014270266e-09,
+          "exactArcPositionErr": 0.0611699192413674,
+          "directParameterErr": 1.5296495324881632,
+          "directionErrDeg": 24.867679295824594
+        },
+        {
+          "f": 0.25,
+          "independentSourceProfileErr": 1.041928651984951e-08,
+          "exactArcPositionErr": 0.15207355763427072,
+          "directParameterErr": 4.0368177423607525,
+          "directionErrDeg": 0.0677446994877836
+        },
+        {
+          "f": 0.3,
+          "independentSourceProfileErr": 7.964368934415638e-09,
+          "exactArcPositionErr": 0.11102430363195924,
+          "directParameterErr": 5.866623697870764,
+          "directionErrDeg": 11.369720353781165
+        },
+        {
+          "f": 0.35,
+          "independentSourceProfileErr": 5.758514180460826e-09,
+          "exactArcPositionErr": 0.05358277428326631,
+          "directParameterErr": 7.555246265646174,
+          "directionErrDeg": 16.340587469859532
+        },
+        {
+          "f": 0.4,
+          "independentSourceProfileErr": 4.285033879947471e-09,
+          "exactArcPositionErr": 0.04907706180745581,
+          "directParameterErr": 8.371034303184208,
+          "directionErrDeg": 18.174707396064008
+        },
+        {
+          "f": 0.45,
+          "independentSourceProfileErr": 2.370346929311648e-09,
+          "exactArcPositionErr": 0.05217848226598678,
+          "directParameterErr": 8.858213684210654,
+          "directionErrDeg": 18.101989306381416
+        },
+        {
+          "f": 0.5,
+          "independentSourceProfileErr": 7.410663803256328e-10,
+          "exactArcPositionErr": 0.00436359105371986,
+          "directParameterErr": 8.78695373247197,
+          "directionErrDeg": 16.564376893550847
+        },
+        {
+          "f": 0.55,
+          "independentSourceProfileErr": 8.677456235431988e-10,
+          "exactArcPositionErr": 0.03765009085726955,
+          "directParameterErr": 8.526898117717636,
+          "directionErrDeg": 13.65200877696483
+        },
+        {
+          "f": 0.6,
+          "independentSourceProfileErr": 2.1942796866540987e-09,
+          "exactArcPositionErr": 0.034487838261427955,
+          "directParameterErr": 8.096159569567012,
+          "directionErrDeg": 9.258279590235563
+        },
+        {
+          "f": 0.65,
+          "independentSourceProfileErr": 3.491603281632628e-09,
+          "exactArcPositionErr": 0.016070300680812336,
+          "directParameterErr": 7.598809458701223,
+          "directionErrDeg": 3.1701257474920244
+        },
+        {
+          "f": 0.7,
+          "independentSourceProfileErr": 4.087673432169426e-09,
+          "exactArcPositionErr": 0.026894455581088876,
+          "directParameterErr": 7.197631002020376,
+          "directionErrDeg": 4.788132938508201
+        },
+        {
+          "f": 0.75,
+          "independentSourceProfileErr": 4.756666284216722e-09,
+          "exactArcPositionErr": 0.030373025318837853,
+          "directParameterErr": 6.874207498216861,
+          "directionErrDeg": 14.474720579775045
+        },
+        {
+          "f": 0.8,
+          "independentSourceProfileErr": 4.171759429285491e-09,
+          "exactArcPositionErr": 0.2535404258217855,
+          "directParameterErr": 6.328186887991809,
+          "directionErrDeg": 25.135814488106277
+        },
+        {
+          "f": 0.85,
+          "independentSourceProfileErr": 3.933671638679778e-09,
+          "exactArcPositionErr": 0.11970826172730076,
+          "directParameterErr": 5.947873207346622,
+          "directionErrDeg": 35.553168092952895
+        },
+        {
+          "f": 0.9,
+          "independentSourceProfileErr": 2.4284812414886306e-09,
+          "exactArcPositionErr": 0.4912467029264319,
+          "directParameterErr": 4.571572031812202,
+          "directionErrDeg": 44.717188928541695
+        },
+        {
+          "f": 0.95,
+          "independentSourceProfileErr": 1.34275423927713e-09,
+          "exactArcPositionErr": 0.6164236406501944,
+          "directParameterErr": 2.562636131420796,
+          "directionErrDeg": 52.2567255298775
+        }
+      ]
+    }
+  ],
+  "interactive": [
+    {
+      "id": "scarf",
+      "phase": "original",
+      "controls": [
+        [
+          90,
+          165
+        ],
+        [
+          180,
+          18
+        ],
+        [
+          240,
+          300
+        ],
+        [
+          390,
+          164
+        ],
+        [
+          454,
+          105
+        ],
+        [
+          515,
+          225
+        ],
+        [
+          570,
+          165
+        ]
+      ],
+      "generation": 2,
+      "rows": [
+        {
+          "f": 0,
+          "point": [
+            90,
+            165
+          ],
+          "nativePoint": [
+            90.0,
+            165.0
+          ],
+          "oraclePoint": [
+            90.0,
+            165.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.000539771178182491,
+          "length": 547.9551781100771,
+          "tangentDot": 0.9999999999999998
+        },
+        {
+          "f": 0.13,
+          "point": [
+            142.96431785666894,
+            121.35639897749589
+          ],
+          "nativePoint": [
+            142.9643178566689,
+            121.3563989774959
+          ],
+          "oraclePoint": [
+            142.96431451152844,
+            121.35639921851487
+          ],
+          "browserVsNative": 3.1776437161565096e-14,
+          "independentPositionPx": 3.353812026032019e-06,
+          "nativeLengthError": 0.000539771178182491,
+          "length": 547.9551781100771,
+          "tangentDot": 0.9999999999999967
+        },
+        {
+          "f": 0.43,
+          "point": [
+            284.9976113727581,
+            199.20198387658817
+          ],
+          "nativePoint": [
+            284.99761137275806,
+            199.20198387658814
+          ],
+          "oraclePoint": [
+            284.99763952956556,
+            199.20199128685033
+          ],
+          "browserVsNative": 6.355287432313019e-14,
+          "independentPositionPx": 2.911559360139323e-05,
+          "nativeLengthError": 0.000539771178182491,
+          "length": 547.9551781100771,
+          "tangentDot": 0.9999999999999568
+        },
+        {
+          "f": 0.77,
+          "point": [
+            455.33960606952576,
+            152.21401585574608
+          ],
+          "nativePoint": [
+            455.33960606952604,
+            152.2140158557462
+          ],
+          "oraclePoint": [
+            455.339744434132,
+            152.21406520197226
+          ],
+          "browserVsNative": 3.06111178766429e-13,
+          "independentPositionPx": 0.00014690069536556406,
+          "nativeLengthError": 0.000539771178182491,
+          "length": 547.9551781100771,
+          "tangentDot": 0.9999999999992685
+        },
+        {
+          "f": 1,
+          "point": [
+            570,
+            165
+          ],
+          "nativePoint": [
+            570.0,
+            165.0
+          ],
+          "oraclePoint": [
+            570.0,
+            165.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.000539771178182491,
+          "length": 547.9551781100771,
+          "tangentDot": 1.0
+        }
+      ]
+    },
+    {
+      "id": "scarf",
+      "phase": "dragged",
+      "controls": [
+        [
+          90,
+          165
+        ],
+        [
+          180,
+          18
+        ],
+        [
+          261.97802197802196,
+          260.43956043956047
+        ],
+        [
+          390,
+          164
+        ],
+        [
+          454,
+          105
+        ],
+        [
+          515,
+          225
+        ],
+        [
+          570,
+          165
+        ]
+      ],
+      "generation": 9,
+      "rows": [
+        {
+          "f": 0,
+          "point": [
+            90,
+            165
+          ],
+          "nativePoint": [
+            90.0,
+            165.0
+          ],
+          "oraclePoint": [
+            90.0,
+            165.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.0005605075223229505,
+          "length": 538.5192546886984,
+          "tangentDot": 0.9999999999999998
+        },
+        {
+          "f": 0.13,
+          "point": [
+            140.30118724150518,
+            118.53600128924519
+          ],
+          "nativePoint": [
+            140.3011872415051,
+            118.53600128924523
+          ],
+          "oraclePoint": [
+            140.30117354993075,
+            118.5360053323843
+          ],
+          "browserVsNative": 9.532931148469529e-14,
+          "independentPositionPx": 1.4276070330874595e-05,
+          "nativeLengthError": 0.0005605075223229505,
+          "length": 538.5192546886984,
+          "tangentDot": 0.9999999999999641
+        },
+        {
+          "f": 0.43,
+          "point": [
+            286.0331406446642,
+            179.0728235352757
+          ],
+          "nativePoint": [
+            286.0331406446639,
+            179.07282353527557
+          ],
+          "oraclePoint": [
+            286.03314295494886,
+            179.07282443742506
+          ],
+          "browserVsNative": 3.06111178766429e-13,
+          "independentPositionPx": 2.480179188537686e-06,
+          "nativeLengthError": 0.0005605075223229505,
+          "length": 538.5192546886984,
+          "tangentDot": 0.9999999999999999
+        },
+        {
+          "f": 0.77,
+          "point": [
+            457.3773060384103,
+            152.96074365979717
+          ],
+          "nativePoint": [
+            457.37730603841044,
+            152.96074365979723
+          ],
+          "oraclePoint": [
+            457.37746069628446,
+            152.96080181926462
+          ],
+          "browserVsNative": 1.2710574864626038e-13,
+          "independentPositionPx": 0.00016523190274552393,
+          "nativeLengthError": 0.0005605075223229505,
+          "length": 538.5192546886984,
+          "tangentDot": 0.9999999999992231
+        },
+        {
+          "f": 1,
+          "point": [
+            570,
+            165
+          ],
+          "nativePoint": [
+            570.0,
+            165.0
+          ],
+          "oraclePoint": [
+            570.0,
+            165.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.0005605075223229505,
+          "length": 538.5192546886984,
+          "tangentDot": 1.0
+        }
+      ],
+      "changedPixels": 16441
+    },
+    {
+      "id": "tail",
+      "phase": "original",
+      "controls": [
+        [
+          104,
+          220
+        ],
+        [
+          158,
+          110
+        ],
+        [
+          143,
+          59
+        ],
+        [
+          283,
+          105
+        ],
+        [
+          397,
+          164
+        ],
+        [
+          484,
+          105
+        ],
+        [
+          555,
+          54
+        ]
+      ],
+      "generation": 11,
+      "rows": [
+        {
+          "f": 0,
+          "point": [
+            104,
+            220
+          ],
+          "nativePoint": [
+            104.0,
+            220.0
+          ],
+          "oraclePoint": [
+            104.0,
+            220.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.0005351318852717668,
+          "length": 552.8929895038166,
+          "tangentDot": 1.0
+        },
+        {
+          "f": 0.13,
+          "point": [
+            132.91508963646612,
+            154.21023239593654
+          ],
+          "nativePoint": [
+            132.91508963646615,
+            154.21023239593652
+          ],
+          "oraclePoint": [
+            132.91481427433865,
+            154.21088557682043
+          ],
+          "browserVsNative": 4.0194366942304644e-14,
+          "independentPositionPx": 0.0007088508787603264,
+          "nativeLengthError": 0.0005351318852717668,
+          "length": 552.8929895038166,
+          "tangentDot": 0.9999999999998151
+        },
+        {
+          "f": 0.43,
+          "point": [
+            263.7436903678224,
+            99.00045627728447
+          ],
+          "nativePoint": [
+            263.7436903678226,
+            99.0004562772845
+          ],
+          "oraclePoint": [
+            263.7441098651418,
+            99.00057893632561
+          ],
+          "browserVsNative": 1.7288250917028504e-13,
+          "independentPositionPx": 0.000437062056641937,
+          "nativeLengthError": 0.0005351318852717668,
+          "length": 552.8929895038166,
+          "tangentDot": 0.9999999999996244
+        },
+        {
+          "f": 0.77,
+          "point": [
+            445.258561653585,
+            117.3855851500906
+          ],
+          "nativePoint": [
+            445.2585616535854,
+            117.38558515009044
+          ],
+          "oraclePoint": [
+            445.2585652873332,
+            117.38558385149778
+          ],
+          "browserVsNative": 4.3290658060549894e-13,
+          "independentPositionPx": 3.858817118541915e-06,
+          "nativeLengthError": 0.0005351318852717668,
+          "length": 552.8929895038166,
+          "tangentDot": 0.9999999999999999
+        },
+        {
+          "f": 1,
+          "point": [
+            555,
+            54
+          ],
+          "nativePoint": [
+            555.0,
+            54.0
+          ],
+          "oraclePoint": [
+            555.0,
+            54.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.0005351318852717668,
+          "length": 552.8929895038166,
+          "tangentDot": 1.0000000000000002
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "phase": "dragged",
+      "controls": [
+        [
+          104,
+          220
+        ],
+        [
+          158,
+          110
+        ],
+        [
+          164.97802734375,
+          19.43956312242445
+        ],
+        [
+          283,
+          105
+        ],
+        [
+          397,
+          164
+        ],
+        [
+          484,
+          105
+        ],
+        [
+          555,
+          54
+        ]
+      ],
+      "generation": 18,
+      "rows": [
+        {
+          "f": 0,
+          "point": [
+            104,
+            220
+          ],
+          "nativePoint": [
+            104.0,
+            220.0
+          ],
+          "oraclePoint": [
+            104.0,
+            220.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.0005599545074801426,
+          "length": 569.1620750791625,
+          "tangentDot": 1.0
+        },
+        {
+          "f": 0.13,
+          "point": [
+            134.23914712079534,
+            152.47873245077332
+          ],
+          "nativePoint": [
+            134.23914712079534,
+            152.47873245077332
+          ],
+          "oraclePoint": [
+            134.23900312033538,
+            152.47906280441995
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0003603743391393151,
+          "nativeLengthError": 0.0005599545074801426,
+          "length": 569.1620750791625,
+          "tangentDot": 0.9999999999999746
+        },
+        {
+          "f": 0.43,
+          "point": [
+            258.4473627803291,
+            88.76950853444674
+          ],
+          "nativePoint": [
+            258.4473627803291,
+            88.76950853444674
+          ],
+          "oraclePoint": [
+            258.4475591247124,
+            88.76962404805565
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.00022780366700332798,
+          "nativeLengthError": 0.0005599545074801426,
+          "length": 569.1620750791625,
+          "tangentDot": 0.9999999999995159
+        },
+        {
+          "f": 0.77,
+          "point": [
+            441.7252275795156,
+            118.61724277332563
+          ],
+          "nativePoint": [
+            441.72522757951606,
+            118.61724277332554
+          ],
+          "oraclePoint": [
+            441.72522321475077,
+            118.61724425631449
+          ],
+          "browserVsNative": 4.62671908852022e-13,
+          "independentPositionPx": 4.609818654502795e-06,
+          "nativeLengthError": 0.0005599545074801426,
+          "length": 569.1620750791625,
+          "tangentDot": 1.0
+        },
+        {
+          "f": 1,
+          "point": [
+            555,
+            54
+          ],
+          "nativePoint": [
+            555.0,
+            54.0
+          ],
+          "oraclePoint": [
+            555.0,
+            54.0
+          ],
+          "browserVsNative": 0.0,
+          "independentPositionPx": 0.0,
+          "nativeLengthError": 0.0005599545074801426,
+          "length": 569.1620750791625,
+          "tangentDot": 1.0000000000000002
+        }
+      ],
+      "changedPixels": 13026
+    }
+  ],
+  "unexpectedRequests": [],
+  "errors": []
+}

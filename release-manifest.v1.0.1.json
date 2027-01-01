@@ -231,20 +231,31 @@
     {
       "id": "SK08",
       "scope": "unit",
-      "hostResult": "局部/世界×绝对/相对；回写局部、剪切保留与静止 1000 帧；±170° 跨界",
+      "hostResult": "局部/世界×绝对/相对；回写局部、剪切保留与静止 1000 帧；±170° 跨界 修复绝对旋转把目标偏移排除在最短弧外的错误，实际半程 −95°→+85°，480 组独立局部/世界向量基准通过。",
       "next": "真实源约束导入、与其它阶段的冲突诊断",
       "record": "reports/v1.0.1/host/affine/axes.csv",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/path-accessories-2027-01-01.md",
+        "reports/v1.0.1/host/path-accessories/absolute-offset.json"
+      ]
     },
     {
       "id": "SK09",
       "scope": "unit",
-      "hostResult": "C++ 多段弧长链、闭环跨零切线、长度/伸缩、重建回滚、退化切线",
-      "next": "来源 profile 对照与可互动围巾/尾巴",
-      "record": null,
-      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
-      "verdict": "PARTIAL"
+      "hostResult": "原生多段、闭环及退化控制；可编辑围巾和尾巴两件浏览器实例，20 个稳定/拖动位置与真实 C++ 及独立积分核对。76 个有权源采样最大位置差 1.05e−8 px；本曲线20等距步误差0.00350%。",
+      "next": "等待独立复核。固定源的76个无权采样未成有限值；恒速近似与原生精确度分开，切线差异公开。非完整闭合源导入、物理设备或 Spine 运行时验收。",
+      "record": "reports/v1.0.1/host/path-accessories/comparison.json",
+      "rerun": "python -m tools.path_accessory_case --chrome CHROME --native out/cpu/path_samples --core DRAGONBONES_CORE --out out/path-accessories",
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/path-accessories-2027-01-01.md",
+        "reports/v1.0.1/host/path-accessories/comparison.json",
+        "reports/v1.0.1/host/path-accessories/official.json",
+        "reports/v1.0.1/host/path-accessories/accessories.webp",
+        "reports/v1.0.1/host/path-accessories/arc-error.webp"
+      ]
     },
     {
       "id": "SK10",
@@ -721,7 +732,13 @@
     "reports/v1.0.1/host/real-bbw/weights.webp": "d43c439c8c9c1925060ad5a6aafc493d6afa190eb007fa293d3b440326541c32",
     "reports/v1.0.1/host/track-consensus/comparison.json": "0499fbf121f19af7a75b09d2572fa45858fae237fbebd531a7ddb777fc748a02",
     "reports/v1.0.1/host/track-consensus/overview.webp": "52f794d91cead27e117c96f74024551f844f8e5765152b83f50dbd516a881412",
-    "docs/visible-tracks-2027-01-01.md": "623ca4622ffc34e559441c129a718679bbf3f31fae2375a8f00831d637770118"
+    "docs/visible-tracks-2027-01-01.md": "623ca4622ffc34e559441c129a718679bbf3f31fae2375a8f00831d637770118",
+    "docs/path-accessories-2027-01-01.md": "64a1176be4a052c29238f0e6abdc1dfc0f8d73b2d271c91835054d6ff732d054",
+    "reports/v1.0.1/host/path-accessories/comparison.json": "ebca50324192efe764e48fe1eb7447e1bba0765139229dd2fc3125c08f6fe95b",
+    "reports/v1.0.1/host/path-accessories/official.json": "e70d2758e6e9a0b5c475817a1ee4fe4413ff2e1a9a16c269a531bb4d79f503ae",
+    "reports/v1.0.1/host/path-accessories/accessories.webp": "6cd10063ae29644b5652891187c40627741438f6c8f61c07c81381e5587b14a2",
+    "reports/v1.0.1/host/path-accessories/arc-error.webp": "fcfcc4cf28c9c9166bd767b3151e8cdaeab26af3a9040f56a57245449c0ab555",
+    "reports/v1.0.1/host/path-accessories/absolute-offset.json": "d37996753bc0a302b5319b6d8fb142e652975c64f4d50f1408931235f2bbafde"
   },
   "independent": {
     "devices": [],

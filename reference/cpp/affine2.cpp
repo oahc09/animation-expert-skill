@@ -43,8 +43,8 @@ Applied2 apply2(const Constraint2& c,const std::string& id,const Affine2& b,cons
     auto current=c.inWorld?world:b,target=c.inWorld?tp.thenLocal(t):t,reference=c.inWorld?tp.thenLocal(rest):rest;
     auto a=qr(current),v=qr(target),r=qr(reference);if(!a||!v||(c.relative&&!r))return invalid();
     QR result=*a;V2 dest=target.point(c.localOffset);
-    const double rot=c.relative?angular(v->a-r->a):angular(v->a-a->a);
-    result.a+=c.weight.angle*(rot+c.rotationOffset+tau*c.extraTurns);
+    const double rot=c.relative?angular(v->a-r->a)+c.rotationOffset:angular(v->a+c.rotationOffset-a->a);
+    result.a+=c.weight.angle*(rot+tau*c.extraTurns);
     const double sx=c.relative?a->sx*v->sx/r->sx:v->sx,sy=c.relative?a->sy*v->sy/r->sy:v->sy;
     result.sx=add(a->sx,sx,c.weight.scale);result.sy=add(a->sy,sy,c.weight.scale);
     result.shear=add(a->shear,c.relative?a->shear+v->shear-r->shear:v->shear,c.weight.shear);
