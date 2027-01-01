@@ -1,0 +1,106 @@
+{
+  "forwardMs": [
+    20,
+    80,
+    120,
+    180,
+    220
+  ],
+  "reverseMs": [
+    220,
+    180,
+    120,
+    80,
+    20,
+    -20
+  ],
+  "layers": [
+    {
+      "layer": "high",
+      "key": "arm",
+      "kind": "first",
+      "weight": 0.6
+    },
+    {
+      "layer": "low",
+      "key": "arm",
+      "kind": "cover",
+      "weight": 0.2
+    },
+    {
+      "layer": "rest",
+      "key": "arm",
+      "kind": "rest",
+      "weight": 0.2
+    },
+    {
+      "layer": "rest",
+      "key": "head",
+      "kind": "rest",
+      "weight": 1
+    },
+    {
+      "layer": "add",
+      "key": "head",
+      "kind": "add",
+      "weight": 0.5
+    },
+    {
+      "layer": "rest",
+      "key": "foot",
+      "kind": "rest",
+      "weight": 1
+    }
+  ],
+  "interrupt": [
+    {
+      "arm": {
+        "x": 5.280000000000001,
+        "v": 21.6
+      },
+      "foot": {
+        "x": 4,
+        "v": 0
+      },
+      "body": {
+        "x": 3.520000000000001,
+        "v": 14.400000000000002
+      }
+    },
+    {
+      "arm": {
+        "x": 7.117500000000001,
+        "v": -3.1500000000000035
+      },
+      "foot": {
+        "x": 4,
+        "v": 0
+      },
+      "body": {
+        "x": 6.060104166666668,
+        "v": 6.389583333333328
+      }
+    }
+  ],
+  "missing": [
+    {
+      "key": "arm",
+      "kind": "hold",
+      "layer": "transition",
+      "weight": 1
+    },
+    {
+      "key": "foot",
+      "kind": "hold",
+      "layer": "transition",
+      "weight": 1
+    },
+    {
+      "key": "body",
+      "kind": "cover",
+      "layer": "transition",
+      "weight": 1
+    }
+  ],
+  "cubicRootOracleSamples": 2002
+}
