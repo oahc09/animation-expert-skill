@@ -249,7 +249,7 @@
     {
       "id": "SK16",
       "scope": "unit",
-      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵",
+      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵；两种格式 436 个实时采样对照固定官方运行时，覆盖 6 种缓动、乱序 seek、末帧和停驻。",
       "next": "拆分图集、更多曲线/运行时对比与资源销毁",
       "record": "reports/v1.0.1/host/runtime-source-audit.json",
       "rerun": "python -m unittest discover -s tests -p test_dragonbones_asset.py",
@@ -259,7 +259,10 @@
         "reports/v1.0.1/host/dragonbones-source/compare.json",
         "reports/v1.0.1/host/dragonbones-source/golden.npz",
         "reports/v1.0.1/host/dragonbones-source/verified.json",
-        "docs/dragonbones-inheritance-2027-01-01.md"
+        "docs/dragonbones-inheritance-2027-01-01.md",
+        "reports/v1.0.1/host/dragonbones-source/motion.json",
+        "docs/dragonbones-motion-2027-01-01.md",
+        "fixtures/import/dragonbones-ear-easing.json"
       ]
     },
     {
@@ -580,7 +583,10 @@
     "reports/v1.0.1/host/dragonbones-source/compare.json": "d553c46880d24e9312962141ae515251585665e6044acc79e0e3e4a0c6fc61b9",
     "reports/v1.0.1/host/dragonbones-source/golden.npz": "b94782f36634e330a2f01b43c46844b29687b512a999642856f6c40842d38337",
     "reports/v1.0.1/host/dragonbones-source/verified.json": "8f86e5218b5c8cceb22016ddf8a6711d2b7fb4c3749171674b2a85969f7d46b1",
-    "docs/dragonbones-inheritance-2027-01-01.md": "6a2e6e1344538ef2dd0bf94213ec43386258f30b88ecd2347a086ab10210a483"
+    "docs/dragonbones-inheritance-2027-01-01.md": "6a2e6e1344538ef2dd0bf94213ec43386258f30b88ecd2347a086ab10210a483",
+    "reports/v1.0.1/host/dragonbones-source/motion.json": "bda94242db426a17e1d5676c866fb2f603398d0a071b43fe9c12c323e064c744",
+    "docs/dragonbones-motion-2027-01-01.md": "a311219ec734b866149c5b9eee02a8a4ac20b5697594ba81f5429f1481be1f7c",
+    "fixtures/import/dragonbones-ear-easing.json": "e0fd2847137616e7c2606e7cf695f4fedfcd86e3fb53b138e79f7a810c224bed"
   },
   "independent": {
     "devices": [],

@@ -1,0 +1,82 @@
+{
+  "version": "5.5",
+  "compatibleVersion": "5.5",
+  "name": "authored-lamb",
+  "armature": [
+    {
+      "name": "lamb",
+      "bone": [
+        {
+          "name": "body",
+          "transform": {
+            "x": 10,
+            "y": -20,
+            "rotate": -90
+          }
+        },
+        {
+          "name": "ear",
+          "parent": "body",
+          "transform": {
+            "x": 3
+          }
+        }
+      ],
+      "animation": [
+        {
+          "name": "ear-nod",
+          "duration": 12,
+          "playTimes": 1,
+          "bone": [
+            {
+              "name": "ear",
+              "translateFrame": [
+                {
+                  "duration": 2,
+                  "x": 0,
+                  "y": 0,
+                  "tweenEasing": -0.706
+                },
+                {
+                  "duration": 2,
+                  "x": 5,
+                  "y": -6,
+                  "tweenEasing": 0.814
+                },
+                {
+                  "duration": 2,
+                  "x": 12,
+                  "y": 7,
+                  "tweenEasing": 1.556
+                },
+                {
+                  "duration": 2,
+                  "x": -8,
+                  "y": 4,
+                  "curve": [
+                    0.27,
+                    -0.32,
+                    0.63,
+                    1.18
+                  ]
+                },
+                {
+                  "duration": 2,
+                  "x": 9,
+                  "y": -4,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 2,
+                  "x": 0,
+                  "y": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "frameRate": 24
+}

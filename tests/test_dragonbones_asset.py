@@ -36,7 +36,7 @@ class DragonBonesBinaryMotion(unittest.TestCase):
         blob=SOURCES[1].read_bytes()
         with self.assertRaisesRegex(InputError,'/offset/'):decode(blob[:-4],[])
         doc=json.loads(SOURCES[0].read_text())
-        doc['armature'][0]['animation'][0]['bone'][0]['translateFrame'][0]['tweenEasing']=1
+        doc['armature'][0]['animation'][0]['bone'][0]['translateFrame'][0]['tweenEasing']=3
         with self.assertRaisesRegex(InputError,'tweenEasing'):decode(json.dumps(doc).encode(),[])
 
     def test_repeated_decodes_keep_no_source_or_clip_state(self):

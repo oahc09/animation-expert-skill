@@ -42,6 +42,47 @@ def finish(track,duration,path):
         raise InputError(path,'positions must increase from zero and end before duration')
     return track
 
+def bezier_samples(points,duration,path):
+    """5.5 omitted-endpoint cubic: the source stores a quantized LUT before interpolation."""
+    if not isinstance(points,list) or len(points)!=4 or any(type(x) not in (float,int) or not math.isfinite(x) for x in points):
+        raise InputError(path,'expected one finite normalized-time cubic with four control values')
+    x1,y1,x2,y2=points
+    if not 0<=x1<=x2<=1 or duration>8192:raise InputError(path,'unsupported nonmonotone controls or curve budget')
+    def axis(t,c1,c2):
+        u=1-t;return t*(3*u*u*c1+t*(3*u*c2+t))
+    table=[]
+    for i in range(1,duration+2):
+        target=i/(duration+2);lo,hi=0.,1.
+        # The input format quantizes control-time inversion to a fixed source precision.
+        while hi-lo>1e-4:
+            t=(lo+hi)/2
+            if axis(t,x1,x2)<target:lo=t
+            else:hi=t
+        n=math.floor(axis(t,y1,y2)*10000+.5)
+        if not -32768<=n<=32767:raise InputError(path,'source int16 curve range exceeded')
+        table.append(n)
+    return ['samples',table]
+
+def easing_json(k,frame_count,path):
+    if 'curve' in k:return bezier_samples(k['curve'],frame_count,path+'/curve')
+    v=k.get('tweenEasing',-2)
+    if type(v) not in (int,float) or not math.isfinite(v) or (v!=-2 and not -1<=v<=2):raise InputError(path+'/tweenEasing','expected -2 (hold) or a value in [-1,2]')
+    if v==-2:return 'hold'
+    if v==0:return 'linear'
+    flavor,weight=('in',-v) if v<0 else ('out',v) if v<=1 else ('inout',v-1)
+    return [flavor,math.floor(weight*100+.5)]
+
+def remap(v,mode):
+    if mode=='linear':return v
+    if mode=='hold':return 0.
+    kind,arg=mode
+    if kind=='samples':
+        col=v*(len(arg)+1);idx=min(math.floor(col),len(arg));t=col-idx
+        left=arg[idx-1] if idx else 0;right=arg[idx] if idx<len(arg) else 10000
+        return (left+(right-left)*t)/10000
+    target={'in':lambda:v*v,'out':lambda:1-(1-v)**2,'inout':lambda:(1-math.cos(math.pi*v))/2}[kind]()
+    return v+(target-v)*(arg/100)
+
 def binary_track(arr,offset,bases,duration,path):
     fval,frames,tl=arr[3:6]
     rd=lambda idx:item(tl,offset+idx,path)
@@ -50,21 +91,29 @@ def binary_track(arr,offset,bases,duration,path):
     out=[]
     for i in range(count):
         at=bases[2]+rd(5+i);pos=item(frames,at,path);mode=item(frames,at+1,path)
-        if mode not in (0,1):raise InputError(path,'only held and linear interpolation supported')
+        if mode in (0,1):kind='linear' if mode else 'hold'
+        elif mode in (3,4,5):
+            strength=item(frames,at+2,path)
+            if not 0<=strength<=100:raise InputError(path,'unsupported source tween strength')
+            kind=[{3:'in',4:'out',5:'inout'}[mode],strength]
+        elif mode==2:
+            count=item(frames,at+2,path)
+            if not 1<=count<=8193:raise InputError(path,'requires positive omitted-endpoint curve samples')
+            kind=['samples',[item(frames,at+3+j,path) for j in range(count)]]
+        else:raise InputError(path,'unsupported translation tween type')
         x,y=(item(fval,bases[1]+valbase+2*i+j,path) for j in (0,1))
         if not math.isfinite(x) or not math.isfinite(y):raise InputError(path,'nonfinite key')
-        out.append([pos,x,-y,'linear' if mode else 'hold'])
+        out.append([pos,x,-y,kind])
     return finish(out,duration,path)
 
 def json_track(frames,duration,path,rows):
     if not isinstance(frames,list) or not frames:raise InputError(path,'expected translation keys')
     out=[];pos=0
     for i,k in enumerate(frames):
-        p=f'{path}/{i}';keys(k,p,{x:'converted' for x in ['duration','x','y','tweenEasing']},rows)
-        mode=k.get('tweenEasing')
-        if mode is not None and (type(mode) not in (int,float) or mode!=0):raise InputError(p+'/tweenEasing','only absent (hold) or zero (linear) supported')
-        out.append([pos,number(k,'x',0,p),-number(k,'y',0,p),'hold' if mode is None else 'linear'])
-        pos+=integer(k.get('duration',1),p+'/duration',1)
+        p=f'{path}/{i}';keys(k,p,{x:'converted' for x in ['duration','x','y','tweenEasing','curve']},rows)
+        frame_count=integer(k.get('duration',1),p+'/duration',1)
+        out.append([pos,number(k,'x',0,p),-number(k,'y',0,p),easing_json(k,frame_count,p)])
+        pos+=frame_count
     if pos!=duration:raise InputError(path,'key durations must cover the authored animation')
     return finish(out,duration,path)
 
@@ -122,4 +171,4 @@ def sample_offset(clip,bone,at):
     t=min(clip['frames'],max(0,at));j=bisect.bisect_right([k[0] for k in track],t)-1
     a=track[j]
     if j+1==len(track) or a[3]=='hold':return tuple(a[1:3])
-    b=track[j+1];v=(t-a[0])/(b[0]-a[0]);return tuple(a[k]+(b[k]-a[k])*v for k in (1,2))
+    b=track[j+1];v=remap((t-a[0])/(b[0]-a[0]),a[3]);return tuple(a[k]+(b[k]-a[k])*v for k in (1,2))
