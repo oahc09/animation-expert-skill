@@ -120,9 +120,13 @@ def run(args):
                         entry=dict(deg=deg,method='bbw+arap',**mesh.metrics(correct,hold))
                         rows.append(entry)
                         if args.command=='bake-correctives':
-                            entry['postSkinOffsets']=(correct-posed).tolist() if entry['nonpositiveFaces']==0 else None
-                            entry['bakeStatus']='CANDIDATE' if entry['nonpositiveFaces']==0 else 'REJECTED_LOCAL_FOLD'
-            result.update(samples=rows,limitations='Local triangle sign is not a global intersection test.')
+                            from tools.planar_deform import surface, path_min_area_ratio
+                            check=surface(mesh,correct);interval=path_min_area_ratio(mesh,correct)
+                            good=not check['nonpositiveFaces'] and not check['overlapPairs'] and interval>1e-10
+                            entry['postSkinOffsets']=(correct-posed).tolist() if good else None
+                            entry['bakeStatus']='CANDIDATE' if good else 'REJECTED_GEOMETRY'
+                            entry['overlappingFaces']=check['overlapPairs'];entry['pathMinAreaRatio']=interval
+            result.update(samples=rows,limitations='Sweeps report local areas. Baking also checks static triangle overlap and the minimum oriented area along the linear step, not continuous inter-face collision.')
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf8')
     return 0

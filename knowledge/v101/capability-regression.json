@@ -12,10 +12,10 @@
     "knownGap": "孤立分量回到人工锚点；二维结果不推广到体素。"
   },
   "T03": {
-    "entry": "tests/test_planar_binding.py",
-    "command": "python -m unittest discover -s tests -p test_planar_binding.py",
+    "entry": "tools/deform_portfolio.py",
+    "command": "python -m tools.deform_portfolio --out out/deform",
     "check": "逐级加角，核验锚点残差、最小面面积和退出时的可行状态。",
-    "knownGap": "不可行退到上个有效解；全局自交不能由局部面积推断。"
+    "knownGap": "仅检查每个姿态的非局部三角形重叠及线性顶点步内的有向面积极小值；尚无三维或连续跨三角碰撞证明。"
   },
   "T04": {
     "entry": "tools/fullscreen_stream.py",

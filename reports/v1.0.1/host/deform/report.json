@@ -1,0 +1,822 @@
+{
+  "units": "original authored pixels",
+  "inputs": "same rectangular scarf mesh and four exact corner targets for every solver",
+  "rows": [
+    {
+      "method": "affine",
+      "cornerDragPx": 12,
+      "edgeStrainP95": 0.307585553985524,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.7128577765752406,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.7128577765752406
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.7128577765752406
+      }
+    },
+    {
+      "method": "similarity",
+      "cornerDragPx": 12,
+      "edgeStrainP95": 0.23635735479649853,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.641751472875451,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.641751472875451
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.641751472875451
+      }
+    },
+    {
+      "method": "rigid",
+      "cornerDragPx": 12,
+      "edgeStrainP95": 0.21606529590202675,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.7115777230384274,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.7115777230384274
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.7115777230384274
+      }
+    },
+    {
+      "method": "mvc",
+      "cornerDragPx": 12,
+      "edgeStrainP95": 0.2807104693214247,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.6997429414302223,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.6997429414302223
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.6997429414302223
+      }
+    },
+    {
+      "method": "laplacian",
+      "cornerDragPx": 12,
+      "edgeStrainP95": 0.20743764036535398,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.6622795325532894,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.6622795325532894
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.6622795325532894
+      }
+    },
+    {
+      "method": "arap",
+      "cornerDragPx": 12,
+      "edgeStrainP95": 0.1689323834624241,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.6113709406933185,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.6113709406933185
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.6113709406933185
+      }
+    },
+    {
+      "method": "affine",
+      "cornerDragPx": 32,
+      "edgeStrainP95": 0.4978299667456447,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.39151765719207704,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.3915176571920773
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.3915176571920773
+      }
+    },
+    {
+      "method": "similarity",
+      "cornerDragPx": 32,
+      "edgeStrainP95": 0.42941769303755606,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.2882027881239983,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.2882027881239983
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.2882027881239983
+      }
+    },
+    {
+      "method": "rigid",
+      "cornerDragPx": 32,
+      "edgeStrainP95": 0.4188984831393386,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.1609263245811464,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.16092632458114647
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.16092632458114647
+      }
+    },
+    {
+      "method": "mvc",
+      "cornerDragPx": 32,
+      "edgeStrainP95": 0.46023527828210337,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.39014210287613676,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.3901421028761367
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.3901421028761367
+      }
+    },
+    {
+      "method": "laplacian",
+      "cornerDragPx": 32,
+      "edgeStrainP95": 0.4111528835187994,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.3654475499585184,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.3654475499585184
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.3654475499585184
+      }
+    },
+    {
+      "method": "arap",
+      "cornerDragPx": 32,
+      "edgeStrainP95": 0.32956575627147144,
+      "status": "EXACT",
+      "step": 1.0,
+      "pathMinAreaRatio": 0.43263755581436825,
+      "anchorResidualPx": 0.0,
+      "proposal": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.4326375558143683
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.4326375558143683
+      }
+    },
+    {
+      "method": "affine",
+      "cornerDragPx": 62,
+      "edgeStrainP95": 0.4315662975001824,
+      "status": "PARTIAL_STEP_NOT_EXACT",
+      "step": 0.5,
+      "pathMinAreaRatio": 0.4660189491817407,
+      "anchorResidualPx": 31.575306807693888,
+      "proposal": {
+        "nonpositiveFaces": 10,
+        "overlapPairs": [
+          [
+            12,
+            33
+          ],
+          [
+            12,
+            50
+          ],
+          [
+            12,
+            51
+          ],
+          [
+            13,
+            33
+          ],
+          [
+            13,
+            50
+          ],
+          [
+            13,
+            51
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            32
+          ],
+          [
+            14,
+            33
+          ],
+          [
+            14,
+            50
+          ],
+          [
+            15,
+            32
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            50
+          ],
+          [
+            30,
+            33
+          ],
+          [
+            30,
+            50
+          ],
+          [
+            30,
+            51
+          ],
+          [
+            33,
+            51
+          ],
+          [
+            50,
+            51
+          ]
+        ],
+        "maxOverlapAreaPx2": 1.7405415493562941,
+        "minAreaRatio": -0.09850818260120513
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.4660189491817407
+      }
+    },
+    {
+      "method": "similarity",
+      "cornerDragPx": 62,
+      "edgeStrainP95": 0.36719326361972954,
+      "status": "PARTIAL_STEP_NOT_EXACT",
+      "step": 0.5,
+      "pathMinAreaRatio": 0.2988439547639237,
+      "anchorResidualPx": 31.575306807693888,
+      "proposal": {
+        "nonpositiveFaces": 3,
+        "overlapPairs": [
+          [
+            14,
+            35
+          ],
+          [
+            14,
+            52
+          ],
+          [
+            14,
+            53
+          ],
+          [
+            15,
+            32
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            35
+          ],
+          [
+            15,
+            50
+          ],
+          [
+            15,
+            52
+          ],
+          [
+            15,
+            53
+          ],
+          [
+            16,
+            34
+          ],
+          [
+            16,
+            35
+          ],
+          [
+            16,
+            52
+          ],
+          [
+            17,
+            34
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            17,
+            52
+          ],
+          [
+            17,
+            53
+          ],
+          [
+            32,
+            33
+          ],
+          [
+            32,
+            50
+          ],
+          [
+            32,
+            53
+          ],
+          [
+            34,
+            52
+          ],
+          [
+            34,
+            53
+          ],
+          [
+            35,
+            52
+          ],
+          [
+            35,
+            53
+          ]
+        ],
+        "maxOverlapAreaPx2": 11.93690418550159,
+        "minAreaRatio": -0.2972518745409634
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.2988439547639237
+      }
+    },
+    {
+      "method": "rigid",
+      "cornerDragPx": 62,
+      "edgeStrainP95": 0.3351013168185405,
+      "status": "PARTIAL_STEP_NOT_EXACT",
+      "step": 0.5,
+      "pathMinAreaRatio": 0.1703092131408711,
+      "anchorResidualPx": 31.575306807693888,
+      "proposal": {
+        "nonpositiveFaces": 3,
+        "overlapPairs": [
+          [
+            14,
+            35
+          ],
+          [
+            14,
+            52
+          ],
+          [
+            14,
+            53
+          ],
+          [
+            15,
+            32
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            35
+          ],
+          [
+            15,
+            50
+          ],
+          [
+            15,
+            52
+          ],
+          [
+            15,
+            53
+          ],
+          [
+            16,
+            34
+          ],
+          [
+            16,
+            35
+          ],
+          [
+            16,
+            52
+          ],
+          [
+            17,
+            34
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            17,
+            52
+          ],
+          [
+            17,
+            53
+          ],
+          [
+            32,
+            33
+          ],
+          [
+            32,
+            50
+          ],
+          [
+            32,
+            53
+          ],
+          [
+            34,
+            52
+          ],
+          [
+            34,
+            53
+          ],
+          [
+            35,
+            52
+          ],
+          [
+            35,
+            53
+          ]
+        ],
+        "maxOverlapAreaPx2": 20.907293730352194,
+        "minAreaRatio": -0.7308842900393033
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.1703092131408711
+      }
+    },
+    {
+      "method": "mvc",
+      "cornerDragPx": 62,
+      "edgeStrainP95": 0.3946513735649798,
+      "status": "PARTIAL_STEP_NOT_EXACT",
+      "step": 0.5,
+      "pathMinAreaRatio": 0.4705525329195501,
+      "anchorResidualPx": 31.575306807693888,
+      "proposal": {
+        "nonpositiveFaces": 4,
+        "overlapPairs": [
+          [
+            14,
+            35
+          ],
+          [
+            14,
+            52
+          ],
+          [
+            14,
+            53
+          ],
+          [
+            15,
+            35
+          ],
+          [
+            15,
+            52
+          ],
+          [
+            15,
+            53
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            34
+          ],
+          [
+            16,
+            35
+          ],
+          [
+            16,
+            52
+          ],
+          [
+            17,
+            34
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            17,
+            52
+          ],
+          [
+            32,
+            35
+          ],
+          [
+            32,
+            52
+          ],
+          [
+            32,
+            53
+          ],
+          [
+            35,
+            53
+          ],
+          [
+            52,
+            53
+          ]
+        ],
+        "maxOverlapAreaPx2": 2.165095779127114,
+        "minAreaRatio": -0.08874678601275278
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.4705525329195501
+      }
+    },
+    {
+      "method": "laplacian",
+      "cornerDragPx": 62,
+      "edgeStrainP95": 0.33586318593960646,
+      "status": "PARTIAL_STEP_NOT_EXACT",
+      "step": 0.5,
+      "pathMinAreaRatio": 0.4260157331652596,
+      "anchorResidualPx": 31.575306807693888,
+      "proposal": {
+        "nonpositiveFaces": 2,
+        "overlapPairs": [
+          [
+            17,
+            34
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            17,
+            52
+          ],
+          [
+            17,
+            53
+          ],
+          [
+            34,
+            35
+          ],
+          [
+            34,
+            52
+          ],
+          [
+            34,
+            53
+          ],
+          [
+            35,
+            52
+          ],
+          [
+            35,
+            53
+          ],
+          [
+            52,
+            53
+          ]
+        ],
+        "maxOverlapAreaPx2": 7.970048439715811,
+        "minAreaRatio": -0.1594009687943113
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.4260157331652596
+      }
+    },
+    {
+      "method": "arap",
+      "cornerDragPx": 62,
+      "edgeStrainP95": 0.2083841986746341,
+      "status": "PARTIAL_STEP_NOT_EXACT",
+      "step": 0.5,
+      "pathMinAreaRatio": 0.30242487569171395,
+      "anchorResidualPx": 31.575306807693888,
+      "proposal": {
+        "nonpositiveFaces": 1,
+        "overlapPairs": [
+          [
+            16,
+            52
+          ],
+          [
+            16,
+            53
+          ],
+          [
+            17,
+            52
+          ],
+          [
+            17,
+            53
+          ],
+          [
+            34,
+            52
+          ],
+          [
+            34,
+            53
+          ],
+          [
+            35,
+            52
+          ],
+          [
+            35,
+            53
+          ],
+          [
+            52,
+            53
+          ]
+        ],
+        "maxOverlapAreaPx2": 7.9155372516559055,
+        "minAreaRatio": -0.15831074503311662
+      },
+      "accepted": {
+        "nonpositiveFaces": 0,
+        "overlapPairs": [],
+        "maxOverlapAreaPx2": 0.0,
+        "minAreaRatio": 0.30242487569171395
+      }
+    }
+  ],
+  "positiveFaceOverlapControl": {
+    "status": "PARTIAL_STEP_NOT_EXACT",
+    "step": 0.5,
+    "pathMinAreaRatio": 1.0,
+    "anchorResidualPx": 2.0,
+    "proposal": {
+      "nonpositiveFaces": 0,
+      "overlapPairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "maxOverlapAreaPx2": 2.0,
+      "minAreaRatio": 1.0
+    },
+    "accepted": {
+      "nonpositiveFaces": 0,
+      "overlapPairs": [],
+      "maxOverlapAreaPx2": 0.0,
+      "minAreaRatio": 1.0
+    }
+  },
+  "limitations": [
+    "discrete inter-face overlap; no continuous inter-triangle collision proof",
+    "convex rest cage only; not a general SLIM implementation",
+    "orange targets are requested, not claimed achieved if step < 1"
+  ]
+}

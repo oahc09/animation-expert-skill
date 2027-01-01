@@ -24,7 +24,7 @@
   "T03": {
     "scope": "host-slice",
     "date": "2027-01-01",
-    "record": null,
+    "record": "reports/v1.0.1/host/deform/report.json",
     "recordMeaning": "Adjacent witness; does not imply the unit is fully accepted.",
     "physical": false,
     "independent": false,
