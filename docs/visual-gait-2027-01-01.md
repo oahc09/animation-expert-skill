@@ -1,0 +1,7 @@
+# T07 · gait, gaze and contact priority (2027-01-01)
+
+This is a visual controller, not a physics-based balance solver. The fixed 120 Hz contact/phase controller owns the root and feet. A separate head/eye aiming stage consumes a world-relative heading with a ±68° limit; it cannot write feet. The left and right ears and tail consume the actual visible neck motion using separate damped responses.
+
+Run `python -m tools.locomotion_case --out out/gait` for the fixed-phase vs coupled baseline, perturbed phase, slope, stop, moving platform, planted-foot and omitted-presentation assertions. Then run `python -m tools.gaze_gait --out out/gaze-gait` for the articulated upper layer. [Full response curves](../reports/v1.0.1/host/gaze-gait/response.csv), [12 poses](../reports/v1.0.1/host/gaze-gait/poses.webp) and [host measurements](../reports/v1.0.1/host/gaze-gait/report.json) are reproducible.
+
+The eyes reached half a 0.88-radian change in 6 ticks (50 ms), neck in 16 (133 ms). With the *same* gaze recovery, a unilateral touch changed the left ear by 0.192 rad and the right by exactly zero. Comparing before/after in one run is misleading because the gaze is already relaxing during that window. Ablating the entire accessory layer preserves every stance, swing and foot coordinate. Feet, head and props are checked against each diagram's frame. Testing 30/60/120 Hz presentation with skipped frames preserves the continuous simulation timeline and contact events; this does not measure screen presentation on hardware.

@@ -60,11 +60,11 @@
     {
       "id": "T07",
       "scope": "unit",
-      "hostResult": "双足/四足耦合相位、脚扰动、坡面和移动平台支撑、急停落地重启",
-      "next": "完整角色注视、附属反应与约束优先级",
-      "record": "reports/v1.0.1/host/locomotion/report.json",
-      "rerun": "python -m tools.locomotion_case --out out/capability/T07",
-      "verdict": "PARTIAL"
+      "hostResult": "双足/四足坡面移动平台及扰动、支撑护栏、限角注视、耳尾独立响应；丢帧条件三档回放一致",
+      "next": "待独立复跑视觉步态、注视与固定时钟；不声称动力学平衡或设备呈现",
+      "record": "reports/v1.0.1/host/gaze-gait/report.json",
+      "rerun": "python -m tools.gaze_gait --out out/gaze-gait",
+      "verdict": "READY_FOR_REVIEW"
     },
     {
       "id": "T08",
@@ -477,7 +477,10 @@
     "reports/v1.0.1/host/compression/clip-budget.json": "7c2a219bfdfe6f5d7e73e1e86903769446cd27460294e49b7e9335b9a5126044",
     "reports/v1.0.1/host/secondary/bend-contacts.json": "34104cd8d55ee08dbc34ff56ae755290fffbe9ae814ba20d17980d3f30e8d685",
     "reports/v1.0.1/host/full-transition/compared.webp": "7725865ee23efc889c379c24788db6d7a55631eb30a319179a121ea8d16b4e55",
-    "reports/v1.0.1/host/full-transition/report.json": "f5479fb746f903ee225558410f480d257dbb25e31d61cf402dd6e426f7776bf5"
+    "reports/v1.0.1/host/full-transition/report.json": "f5479fb746f903ee225558410f480d257dbb25e31d61cf402dd6e426f7776bf5",
+    "reports/v1.0.1/host/gaze-gait/response.csv": "22bb32c03cca8e272adde81353e441a554b7bd268121d1e200175d15a97570d5",
+    "reports/v1.0.1/host/gaze-gait/report.json": "2c7db500f9cfdfc2a330085da228fc17548a59f8fc21236aa30d71be86269710",
+    "reports/v1.0.1/host/gaze-gait/poses.webp": "53f91b719b82e335bb6f063cbe9a0a2f001bd0da1b65897c193f5d171d369ce4"
   },
   "independent": {
     "devices": [],

@@ -89,7 +89,9 @@ def check(path):
                 and all(0<r['evaluated']<=r['eligible'] and r['mode']['inertial']['angleJumpRad']<1e-7 and r['mode']['inertial']['angularVelocityJump']<.04
                         and r['mode']['inertial']['angularVelocityJump']<r['mode']['crossfade']['angularVelocityJump'] for r in v['transitions'])
                 and v['locksSpanningSwitch']>=2 and v['maxPlantedControlSlipM']<=.01<v['withoutLockSlipM'])
-    for rel,fn in [('reports/v1.0.1/host/full-transition/report.json',pose_cut),('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
+    def gaze_gait(v):
+        return set(v['models'])=={'2','4'} and all(a['numberOfTicks']==841 and 0<a['eyeHalfTicks']<a['headHalfTicks'] and a['leftEarTouchChange']>.15 and a['rightEarTouchChange']==0 and a['worldContact']['supportSlipMetres']<.01 and a['omittedPresentationRates']==[30,60,120] for a in v['models'].values())
+    for rel,fn in [('reports/v1.0.1/host/gaze-gait/report.json',gaze_gait),('reports/v1.0.1/host/full-transition/report.json',pose_cut),('reports/v1.0.1/host/secondary/bend-contacts.json',real_bend),(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
         if rel not in doc['artifacts']:faults.append('required control missing '+rel);continue
         p=root/rel
         if not p.is_file():continue

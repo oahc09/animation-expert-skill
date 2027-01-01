@@ -1,0 +1,57 @@
+{
+  "source": "Two original articulated visual rigs. Feet retain CPG support; constrained head/eye and ear/tail are non-owning upper-layer channels. No dynamic balance controller.",
+  "models": {
+    "2": {
+      "eyeHalfTicks": 6,
+      "headHalfTicks": 16,
+      "maxHeadAbs": 1.1842732297019782,
+      "unclampedTarget": 2.4,
+      "headAtLimit": 1.1842732297019782,
+      "leftEarTouchChange": 0.1920137821605811,
+      "rightEarTouchChange": 0.0,
+      "maxTailMotion": 0.08704263761304659,
+      "worldContact": {
+        "contacts": 20,
+        "supportSlipMetres": 4.440892098500626e-16,
+        "penetrationMetres": 5.551115123125783e-17,
+        "phaseRecoveryTicks": 121,
+        "speedAtFullStop": 0.0,
+        "allFeetSettled": true,
+        "speedAfterRestart": 0.88
+      },
+      "numberOfTicks": 841,
+      "omittedPresentationRates": [
+        30,
+        60,
+        120
+      ],
+      "contactEventDigest": "8e209138bf4ad829fb5c090cd227fd156d9dc8e606d2ee2b71ffe7b5f96cb39f"
+    },
+    "4": {
+      "eyeHalfTicks": 6,
+      "headHalfTicks": 16,
+      "maxHeadAbs": 1.1842732297019782,
+      "unclampedTarget": 2.4,
+      "headAtLimit": 1.1842732297019782,
+      "leftEarTouchChange": 0.1920137821605811,
+      "rightEarTouchChange": 0.0,
+      "maxTailMotion": 0.08684184475667289,
+      "worldContact": {
+        "contacts": 40,
+        "supportSlipMetres": 4.440892098500626e-16,
+        "penetrationMetres": 5.551115123125783e-17,
+        "phaseRecoveryTicks": 121,
+        "speedAtFullStop": 0.0,
+        "allFeetSettled": true,
+        "speedAfterRestart": 0.88
+      },
+      "numberOfTicks": 841,
+      "omittedPresentationRates": [
+        30,
+        60,
+        120
+      ],
+      "contactEventDigest": "52831b8e3287df95520a8e64768b3325dda0ab3777e8bddc378b15d230c8f05a"
+    }
+  }
+}
