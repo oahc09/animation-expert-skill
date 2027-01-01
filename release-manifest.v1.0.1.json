@@ -310,17 +310,22 @@
     {
       "id": "SK15",
       "scope": "unit",
-      "hostResult": "C++ 凹遮罩、UV/双色插值、镜像绕序，隐藏结束槽与 A/B/A 相邻合批；双向共288采样点",
-      "next": "实际 GLES 已回读；TS、旋转/裁边图集、嵌套透明与多 pass 仍缺",
+      "hostResult": "原生凹剪绘制流进入 GLES3 和 TS/WebGL2 两个真实后端；80 组旋转/裁边/镜像、双色、预乘、父子透明、4 混合及逐槽切换，各 81,920 像素独立判定，最大误差分别 2/255 和 0/255。",
+      "next": "主机候审；固定最近邻、非多重采样、给定混合方程，不代表设备与独立视觉签收。",
       "record": "reports/v1.0.1/host/draw-packets/report.json",
       "rerun": "python -m tools.gles_packet_probe --out out/capability/SK15",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/atlas-packets-2027-01-01.md",
+        "reports/v1.0.1/host/atlas-packets/report.json",
+        "reports/v1.0.1/host/atlas-packets/comparison.webp"
+      ]
     },
     {
       "id": "SK16",
       "scope": "unit",
-      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵；两种格式 436 个实时采样对照固定官方运行时，覆盖 6 种缓动、乱序 seek、末帧和停驻。",
-      "next": "拆分图集、更多曲线/运行时对比与资源销毁",
+      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵；两种格式 436 个实时采样对照固定官方运行时，覆盖 6 种缓动、乱序 seek、末帧和停驻。 两页图集真实异步加载/替换/销毁100轮，500个PNG位图关闭、600个GL句柄回收。",
+      "next": "已测双页图集消费者；来源侧区域列表/不同打包格式、未实现的动画属性及其兼容性仍不扩大。",
       "record": "reports/v1.0.1/host/runtime-source-audit.json",
       "rerun": "python -m unittest discover -s tests -p test_dragonbones_asset.py",
       "verdict": "PARTIAL",
@@ -332,7 +337,10 @@
         "docs/dragonbones-inheritance-2027-01-01.md",
         "reports/v1.0.1/host/dragonbones-source/motion.json",
         "docs/dragonbones-motion-2027-01-01.md",
-        "fixtures/import/dragonbones-ear-easing.json"
+        "fixtures/import/dragonbones-ear-easing.json",
+        "docs/atlas-packets-2027-01-01.md",
+        "reports/v1.0.1/host/atlas-packets/report.json",
+        "reports/v1.0.1/host/atlas-packets/comparison.webp"
       ]
     },
     {
@@ -751,7 +759,10 @@
     "reports/v1.0.1/host/path-accessories/absolute-offset.json": "d37996753bc0a302b5319b6d8fb142e652975c64f4d50f1408931235f2bbafde",
     "docs/full-character-passes-2027-01-01.md": "1123fc0d87924a27f839f1cca3e244828ec67bddc5e631fc223bda870a705c86",
     "reports/v1.0.1/host/full-character/pass-report.json": "56fc0fed2b5fff3df8e7c8d4d5a9efa3bb64a2450287b6bee89006b48795377b",
-    "reports/v1.0.1/host/full-character/passes.webp": "265f4dc4f5303248c956b40df711b5628defbb2fc457b7c4dbaab36e1254b3f0"
+    "reports/v1.0.1/host/full-character/passes.webp": "265f4dc4f5303248c956b40df711b5628defbb2fc457b7c4dbaab36e1254b3f0",
+    "docs/atlas-packets-2027-01-01.md": "c6fe1541a4f834aacec806fe6617806d47fcf11dfea9f4ce2f748809a8fd9fbe",
+    "reports/v1.0.1/host/atlas-packets/report.json": "edc3d0c82807e31c44a765df6e8ba011208cc79186b9f784346be8e7b5e6d38c",
+    "reports/v1.0.1/host/atlas-packets/comparison.webp": "a5e939df425d68d235995739ba0d717a24627d984e0876881aaaf8cbd4d73c44"
   },
   "independent": {
     "devices": [],

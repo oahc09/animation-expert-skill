@@ -1,0 +1,595 @@
+{
+  "gles": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "web": {
+    "resourceLifecycle": {
+      "cycles": 100,
+      "submittedDraws": 400,
+      "actualPngBitmapDecodes": 500,
+      "explicitBitmapCloses": 500,
+      "abortedPendingLoads": 100,
+      "nativeHandlesObservedReleased": 600,
+      "lastCycle": {
+        "closed": true,
+        "pages": 0,
+        "createdTextures": 3,
+        "releasedTextures": 3,
+        "activeDecoders": 0,
+        "cycle": 100
+      },
+      "scope": "100 real create/draw/replace/destroy; application objects and gl.is* after gl.finish(), not driver VRAM or JS heap census"
+    },
+    "version": "159.0.8154.112",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "reorderedPixels": 53,
+    "interactiveLabel": "4 \u4e2a\u76f8\u90bb\u7ed8\u5236\u6279\u6b21 \u00b7 screen \u00b7 \u7236\u00d7\u5b50\u900f\u660e\u5ea6 0.45"
+  },
+  "cases": [
+    {
+      "case": "0-upright-0-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-1-add",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-0-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-1-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-upright-1-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-1-add",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-0-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-1-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "0-cw-1-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-1-add",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-0-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-1-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-upright-1-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-1-add",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-0-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-0-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-0-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-0-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-0-screen",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-0-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-1-over",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-1-add",
+      "nativeVsOracleMax": 1,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 1,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-1-multiply",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-1-screen",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    },
+    {
+      "case": "1-cw-1-1-mixed",
+      "nativeVsOracleMax": 2,
+      "webVsOracleMax": 0,
+      "crossRendererMax": 2,
+      "maxCoverageMismatch": 0
+    }
+  ],
+  "uniqueCases": 80,
+  "rgbaPixelsPerBackend": 81920,
+  "boundaries": [
+    "fixed-function premultiplied equations; not artistic blend-mode certification",
+    "non-MSAA 32x32 nearest atlas, no mobile GPU",
+    "source atlas uses positive 90-degree storage rotation, logical bottom-left coordinates"
+  ]
+}
