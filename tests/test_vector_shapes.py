@@ -23,3 +23,8 @@ class VectorShapes(unittest.TestCase):
         self.assertEqual(repeat(p,.8,0,(0,0),0,1,0),[])
         r=repeat(p,3,.5,(4,0),15,1,.25);self.assertEqual([x['alpha'] for x in r],[.5,.75,1])
         with self.assertRaises(ValueError):repeat(p,129,0,(0,0),0,1,0)
+    def test_unequal_vertex_counts_do_not_swap_holes(self):
+        a=[rect(0,0,8,8),rect(2,2,2,2)];r=a[0]
+        five=[r[0],[4,0],*r[1:]];paired=match(a,[a[1][::-1],five],n=32)
+        self.assertEqual([x['to'] for x in paired],[1,0])
+        for x in paired:np.testing.assert_allclose(x['a'],x['b'],atol=1e-9)

@@ -273,15 +273,16 @@
     {
       "id": "T14",
       "scope": "unit",
-      "hostResult": "带双孔闭合曲线、弧长跨零修剪、渐变和亮度遮罩，独立 Inkscape 光栅回读；5种可编辑布尔结果，轮廓配对及三款真实播放器的原生/回退对照（54个帧观察）",
-      "next": "动态层级遮罩、表达式、逐轮廓/全局修剪与复杂资产边界仍待收敛。",
+      "hostResult": "带双孔闭合曲线、弧长跨零修剪、渐变和亮度遮罩，独立 Inkscape 光栅回读；5种可编辑布尔结果，轮廓配对及三款真实播放器的原生/回退对照（54个帧观察）；可编辑三次弧段、全局/逐轮廓、受限表达式、分层 alpha/luma 与变色渐变缓存涉 81920 浏览器实像素",
+      "next": "已具备 T14 宿主工程复核条件；仍须独立复核。未声明 AE 全功能、移动真机或跨播放器全格式像素一致。",
       "record": "reports/v1.0.1/host/vector/report.json",
       "rerun": "python -m tools.vector_case --out out/capability/T14",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "docs/vector-interoperability-2027-01-01.md",
         "reports/v1.0.1/host/vector-players/report.json",
-        "reports/v1.0.1/host/vector-boolean/report.json"
+        "reports/v1.0.1/host/vector-boolean/report.json",
+        "reports/v1.0.1/host/vector-nested/report.json"
       ]
     },
     {
@@ -522,7 +523,7 @@
     "reports/v1.0.1/host/visible-tracks/report.json": "68defc491989658212a860924a3d9d490eb0db0187422c3914f933666d657bd5",
     "reports/v1.0.1/host/visible-tracks/overlay.webp": "cfdb467b32b54da9ddfaf1a7085ce1471f96bb6e25a72d407a578489510a4f8d",
     "sources/vector-players-v101.json": "6aa2105e4aab25796d2852520066fc85806c31bcffbd37b9a0745ae5561fbffb",
-    "docs/vector-interoperability-2027-01-01.md": "51de93a312042d1c0b6a59c9f7c81084bd7e79bf82f40656bc0247f3e4a93c5a",
+    "docs/vector-interoperability-2027-01-01.md": "c9c3b5b09b62b4f07a04e82a89e5714c517e76ee643925e53ecfef6ee16c7269",
     "reports/v1.0.1/host/vector-players/players.webp": "135f722534b037e743be174cdfc3e0ea8d558506528a6e827f47062fa83d7826",
     "reports/v1.0.1/host/vector-players/subtract.json": "cd0b96f02f1d46c67ae8fc857cb000c3c79bbb939200a284915359db08ac81b7",
     "reports/v1.0.1/host/vector-players/solid.json": "a4305e18d01466d5192fe86b487e95d55acf48cd35d9aa2019afce37dda86614",
@@ -536,7 +537,10 @@
     "reports/v1.0.1/host/vector-players/baked-repeat.json": "e64109d642b3a5950d41ca7b78f0f108c377e7f2a679584e6c99deb4c90d7dd4",
     "reports/v1.0.1/host/vector-boolean/comparison.webp": "c7bdcb337e035c05bbf2d1c6d00ce1a7c8d4325e44d8ebc246dc98e66fcc6cf6",
     "reports/v1.0.1/host/vector-boolean/editable.json": "d65c73c7ee16510498cc1ed807a4139e482365fe9d247340a9ec2498bb2ff398",
-    "reports/v1.0.1/host/vector-boolean/report.json": "ca01e5e3730ddd62c3e5af268f496817443a22eb594b2d893f0fe1b7a683cb6a"
+    "reports/v1.0.1/host/vector-boolean/report.json": "ca01e5e3730ddd62c3e5af268f496817443a22eb594b2d893f0fe1b7a683cb6a",
+    "reports/v1.0.1/host/vector-nested/comparison.webp": "55af5a44c73e236e5fcceb128ec9f81cba27e53f9afde65f6c845908dfc6551c",
+    "reports/v1.0.1/host/vector-nested/curve.json": "1d14485be4af5bb566b4d5d4fdc2635f08fc7eccacb13c724c445748282c213a",
+    "reports/v1.0.1/host/vector-nested/report.json": "706cd7d4429685774a653986ce9bfffc2c1815214900aab00b4206ef5d52962c"
   },
   "independent": {
     "devices": [],

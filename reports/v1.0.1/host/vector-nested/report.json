@@ -1,0 +1,490 @@
+{
+  "backend": "Chrome 159.0.8154.112 regular SVG image and canvas readback, software",
+  "browserCubicLengths": [
+    422.12921142578125,
+    211.06454467773438
+  ],
+  "halfStrokeRelativeError": 2.8917760064306464e-07,
+  "rawFrames": [
+    {
+      "name": "plain-0",
+      "t": 0,
+      "mode": "plain",
+      "maxPremultipliedRGBAError": [
+        0.0,
+        0.0,
+        0.8000000000000043,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    },
+    {
+      "name": "alpha-0",
+      "t": 0,
+      "mode": "alpha",
+      "maxPremultipliedRGBAError": [
+        0.0,
+        0.3999999999999986,
+        0.40000000000000213,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 2048
+    },
+    {
+      "name": "luma-0",
+      "t": 0,
+      "mode": "luma",
+      "maxPremultipliedRGBAError": [
+        0.15058823529410859,
+        0.07529411764705429,
+        0.5662745098039235,
+        0.19999999999998863
+      ],
+      "mismatch": 0,
+      "visiblePixels": 2560
+    },
+    {
+      "name": "both-0",
+      "t": 0,
+      "mode": "both",
+      "maxPremultipliedRGBAError": [
+        0.1458823529411788,
+        0.5317647058823542,
+        0.19294117647058773,
+        0.5999999999999943
+      ],
+      "mismatch": 0,
+      "visiblePixels": 1024
+    },
+    {
+      "name": "reverse-0",
+      "t": 0,
+      "mode": "reverse",
+      "maxPremultipliedRGBAError": [
+        0.14588235294117524,
+        0.5945098039215679,
+        0.22431372549019635,
+        0.4000000000000057
+      ],
+      "mismatch": 0,
+      "visiblePixels": 1024
+    },
+    {
+      "name": "plain-1",
+      "t": 1,
+      "mode": "plain",
+      "maxPremultipliedRGBAError": [
+        0.0,
+        0.0,
+        0.8000000000000043,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    },
+    {
+      "name": "alpha-1",
+      "t": 1,
+      "mode": "alpha",
+      "maxPremultipliedRGBAError": [
+        0.0,
+        0.3999999999999986,
+        0.40000000000000213,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 2048
+    },
+    {
+      "name": "luma-1",
+      "t": 1,
+      "mode": "luma",
+      "maxPremultipliedRGBAError": [
+        0.15058823529410859,
+        0.07529411764705429,
+        0.5662745098039235,
+        0.19999999999998863
+      ],
+      "mismatch": 0,
+      "visiblePixels": 2560
+    },
+    {
+      "name": "both-1",
+      "t": 1,
+      "mode": "both",
+      "maxPremultipliedRGBAError": [
+        0.1458823529411788,
+        0.5317647058823542,
+        0.19294117647058773,
+        0.5999999999999943
+      ],
+      "mismatch": 0,
+      "visiblePixels": 1408
+    },
+    {
+      "name": "reverse-1",
+      "t": 1,
+      "mode": "reverse",
+      "maxPremultipliedRGBAError": [
+        0.14588235294117524,
+        0.5945098039215679,
+        0.22431372549019635,
+        0.4000000000000057
+      ],
+      "mismatch": 0,
+      "visiblePixels": 1408
+    },
+    {
+      "name": "plain-2",
+      "t": 2,
+      "mode": "plain",
+      "maxPremultipliedRGBAError": [
+        0.0,
+        0.0,
+        0.8000000000000043,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    },
+    {
+      "name": "alpha-2",
+      "t": 2,
+      "mode": "alpha",
+      "maxPremultipliedRGBAError": [
+        0.0,
+        0.3999999999999986,
+        0.40000000000000213,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 2048
+    },
+    {
+      "name": "luma-2",
+      "t": 2,
+      "mode": "luma",
+      "maxPremultipliedRGBAError": [
+        0.15058823529410859,
+        0.07529411764705429,
+        0.5662745098039235,
+        0.19999999999998863
+      ],
+      "mismatch": 0,
+      "visiblePixels": 2560
+    },
+    {
+      "name": "both-2",
+      "t": 2,
+      "mode": "both",
+      "maxPremultipliedRGBAError": [
+        0.1458823529411788,
+        0.5317647058823542,
+        0.19294117647058773,
+        0.5999999999999943
+      ],
+      "mismatch": 0,
+      "visiblePixels": 1792
+    },
+    {
+      "name": "reverse-2",
+      "t": 2,
+      "mode": "reverse",
+      "maxPremultipliedRGBAError": [
+        0.14588235294117524,
+        0.5945098039215679,
+        0.22431372549019635,
+        0.4000000000000057
+      ],
+      "mismatch": 0,
+      "visiblePixels": 1792
+    },
+    {
+      "t": 0,
+      "mode": "paint",
+      "kind": "linear",
+      "stops": [
+        [
+          0,
+          "#f02040"
+        ],
+        [
+          1,
+          "#2050e0"
+        ]
+      ],
+      "name": "gradient-0",
+      "maxPremultipliedRGBAError": [
+        0.6875,
+        0.6875,
+        0.625,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    },
+    {
+      "t": 0,
+      "mode": "paint",
+      "kind": "linear",
+      "stops": [
+        [
+          0,
+          "#209040"
+        ],
+        [
+          1,
+          "#d05020"
+        ]
+      ],
+      "name": "gradient-1",
+      "maxPremultipliedRGBAError": [
+        0.6875,
+        0.75,
+        0.875,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    },
+    {
+      "t": 0,
+      "mode": "paint",
+      "kind": "linear",
+      "stops": [
+        [
+          0,
+          "#f02040"
+        ],
+        [
+          1,
+          "#2050e0"
+        ]
+      ],
+      "name": "gradient-2",
+      "maxPremultipliedRGBAError": [
+        0.6875,
+        0.6875,
+        0.625,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    },
+    {
+      "t": 0,
+      "mode": "paint",
+      "kind": "radial",
+      "stops": [
+        [
+          0,
+          "#209040"
+        ],
+        [
+          1,
+          "#d05020"
+        ]
+      ],
+      "name": "gradient-3",
+      "maxPremultipliedRGBAError": [
+        0.9877237035956341,
+        0.9913780286484553,
+        0.9895923599143472,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    },
+    {
+      "t": 0,
+      "mode": "paint",
+      "kind": "radial",
+      "stops": [
+        [
+          0,
+          "#209040"
+        ],
+        [
+          1,
+          "#d05020"
+        ]
+      ],
+      "name": "gradient-4",
+      "maxPremultipliedRGBAError": [
+        0.9877237035956341,
+        0.9913780286484553,
+        0.9895923599143472,
+        0.0
+      ],
+      "mismatch": 0,
+      "visiblePixels": 4096
+    }
+  ],
+  "fullyComparedPixels": 81920,
+  "premultipliedTolerance": 1.6,
+  "geometry": {
+    "records": [
+      {
+        "name": "plain-0",
+        "t": 0,
+        "mode": "plain"
+      },
+      {
+        "name": "alpha-0",
+        "t": 0,
+        "mode": "alpha"
+      },
+      {
+        "name": "luma-0",
+        "t": 0,
+        "mode": "luma"
+      },
+      {
+        "name": "both-0",
+        "t": 0,
+        "mode": "both"
+      },
+      {
+        "name": "reverse-0",
+        "t": 0,
+        "mode": "reverse"
+      },
+      {
+        "name": "plain-1",
+        "t": 1,
+        "mode": "plain"
+      },
+      {
+        "name": "alpha-1",
+        "t": 1,
+        "mode": "alpha"
+      },
+      {
+        "name": "luma-1",
+        "t": 1,
+        "mode": "luma"
+      },
+      {
+        "name": "both-1",
+        "t": 1,
+        "mode": "both"
+      },
+      {
+        "name": "reverse-1",
+        "t": 1,
+        "mode": "reverse"
+      },
+      {
+        "name": "plain-2",
+        "t": 2,
+        "mode": "plain"
+      },
+      {
+        "name": "alpha-2",
+        "t": 2,
+        "mode": "alpha"
+      },
+      {
+        "name": "luma-2",
+        "t": 2,
+        "mode": "luma"
+      },
+      {
+        "name": "both-2",
+        "t": 2,
+        "mode": "both"
+      },
+      {
+        "name": "reverse-2",
+        "t": 2,
+        "mode": "reverse"
+      }
+    ],
+    "wrapping": [
+      60,
+      40
+    ],
+    "globalLength": 40,
+    "eachLength": 40,
+    "gradients": [
+      {
+        "kind": "linear",
+        "stops": [
+          [
+            0,
+            "#f02040"
+          ],
+          [
+            1,
+            "#2050e0"
+          ]
+        ],
+        "name": "gradient-0"
+      },
+      {
+        "kind": "linear",
+        "stops": [
+          [
+            0,
+            "#209040"
+          ],
+          [
+            1,
+            "#d05020"
+          ]
+        ],
+        "name": "gradient-1"
+      },
+      {
+        "kind": "linear",
+        "stops": [
+          [
+            0,
+            "#f02040"
+          ],
+          [
+            1,
+            "#2050e0"
+          ]
+        ],
+        "name": "gradient-2"
+      },
+      {
+        "kind": "radial",
+        "stops": [
+          [
+            0,
+            "#209040"
+          ],
+          [
+            1,
+            "#d05020"
+          ]
+        ],
+        "name": "gradient-3"
+      },
+      {
+        "kind": "radial",
+        "stops": [
+          [
+            0,
+            "#209040"
+          ],
+          [
+            1,
+            "#d05020"
+          ]
+        ],
+        "name": "gradient-4"
+      }
+    ],
+    "paintCache": {
+      "hits": 2,
+      "misses": 3,
+      "evictions": 1
+    }
+  },
+  "scope": "Original silent transparent card: black alpha, gray luminance in sRGB, moving boundaries, no masks and both layer orders. No hardware GPU coverage."
+}
