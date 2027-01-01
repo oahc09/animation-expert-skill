@@ -1,0 +1,968 @@
+{
+  "path": "native C++ pose/slot \u2192 CPU raster",
+  "seed": 42,
+  "physical": false,
+  "independentlyReviewed": false,
+  "captures": [
+    {
+      "file": "meadow-breathe-spring.png",
+      "sha256Pixels": "2620ace8832526606c64cef481b4f9b785d48d492fabe26dbed9e706a9f2d8c3",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "breathe",
+      "season": "spring",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-spring",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6257275427443453,
+        0.29241119380615,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-breathe-summer.png",
+      "sha256Pixels": "3f25e4043cc4cf88f5f4d9022b4d08103ae5db35fd2e14e8f3d0f544d1d523ce",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "breathe",
+      "season": "summer",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-summer",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6257275427443453,
+        0.29241119380615,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-breathe-autumn.png",
+      "sha256Pixels": "7d801d2f40b49d0773d672aa8a064848f0f9624b21d050a8da45ca5d86fc8ee7",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "breathe",
+      "season": "autumn",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-autumn",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6257275427443453,
+        0.29241119380615,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-breathe-winter.png",
+      "sha256Pixels": "6434bd731ae422df67c42f4580af34aa6c5a48f8569b5c1e25c36f5517fd2c61",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "breathe",
+      "season": "winter",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-winter",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6257275427443453,
+        0.29241119380615,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-wind-spring.png",
+      "sha256Pixels": "dae481b9d8f805dc8779990348feefb7b66bf93cb29d53e29487088f342aebf8",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "wind",
+      "season": "spring",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-spring",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.5813211120343247,
+        0.24180605182475345,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-wind-summer.png",
+      "sha256Pixels": "81293e7585ab9e7b023f7a4dd6ce7b9ab77ed440a299c8faad9335afb5c0c6ad",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "wind",
+      "season": "summer",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-summer",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.5813211120343247,
+        0.24180605182475345,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-wind-autumn.png",
+      "sha256Pixels": "d34fb424fcbc653fee26a1356743a39e5d8a76bde3d141e5a3f71df125742d2f",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "wind",
+      "season": "autumn",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-autumn",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.5813211120343247,
+        0.24180605182475345,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-wind-winter.png",
+      "sha256Pixels": "e21faa97236e77fb763da630624984847ea3304ff2f2c3b11ce7ff4d5bc958fc",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "wind",
+      "season": "winter",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-winter",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.5813211120343247,
+        0.24180605182475345,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-tap-spring.png",
+      "sha256Pixels": "f6b411e2bd3ba0b3cdcbce7ee7f89dd2707adea236ad2eca1688ceda43919584",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "tap",
+      "season": "spring",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-spring",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6044369639612635,
+        0.58078088364823,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-tap-summer.png",
+      "sha256Pixels": "4005b75cd41545ced68a379c8792f004030e9d9987b06de7cb902729649df94d",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "tap",
+      "season": "summer",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-summer",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6044369639612635,
+        0.58078088364823,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-tap-autumn.png",
+      "sha256Pixels": "13fa60673d5b1fd919885fa38d66590c08e1ee0a52d410df92a46b20f9587344",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "tap",
+      "season": "autumn",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-autumn",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6044369639612635,
+        0.58078088364823,
+        0.0
+      ]
+    },
+    {
+      "file": "meadow-tap-winter.png",
+      "sha256Pixels": "58181c414ec4c5ef4895a0b1ca93d215646850f939d5c9858829ab794b9db2b6",
+      "size": [
+        768,
+        960
+      ],
+      "role": "meadow",
+      "action": "tap",
+      "season": "winter",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-meadow",
+        "scarf-winter",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6044369639612635,
+        0.58078088364823,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-breathe-spring.png",
+      "sha256Pixels": "12fe0d343ca4041a3a86efe428c3a71d6d77e6c2d8a3f9779310e432dbef67bd",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "breathe",
+      "season": "spring",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-spring",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6987982583431898,
+        0.2836003753496855,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-breathe-summer.png",
+      "sha256Pixels": "e007ec673ee9b3a817d51c98c87b27dfb0af35de4b286928336a384a6eb290e2",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "breathe",
+      "season": "summer",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-summer",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6987982583431898,
+        0.2836003753496855,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-breathe-autumn.png",
+      "sha256Pixels": "3deb0965518d8d8692d8c174a711dd8072ccad83f64c9eaa6f87c4e5a92fb2cf",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "breathe",
+      "season": "autumn",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-autumn",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6987982583431898,
+        0.2836003753496855,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-breathe-winter.png",
+      "sha256Pixels": "4634aada05dbce540818c0b250ab5f5001b17d87d89b79b1cc11fae3b97cd1ce",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "breathe",
+      "season": "winter",
+      "atUs": "833334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-winter",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6987982583431898,
+        0.2836003753496855,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-wind-spring.png",
+      "sha256Pixels": "5895f2e6a5e831d11323735695dbf40fbc60beb9e9549e61fe273a70ad8fd98d",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "wind",
+      "season": "spring",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-spring",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6511939681279642,
+        0.21868151980100115,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-wind-summer.png",
+      "sha256Pixels": "c3a07263128458f8a5364fbd0ba00d095330c92a9d62fee553761f04b78854ed",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "wind",
+      "season": "summer",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-summer",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6511939681279642,
+        0.21868151980100115,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-wind-autumn.png",
+      "sha256Pixels": "f74e491416b78a6ed6a727e18e5136f88e705b39855616bd090d0509f6b6cb8c",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "wind",
+      "season": "autumn",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-autumn",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6511939681279642,
+        0.21868151980100115,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-wind-winter.png",
+      "sha256Pixels": "a713f7c38e1f5d1cbe69d98a779aaabe1366a7ba075b412edfc6dcccb69abda6",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "wind",
+      "season": "winter",
+      "atUs": "3366667",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-winter",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "leftTip": [
+        -0.6511939681279642,
+        0.21868151980100115,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-tap-spring.png",
+      "sha256Pixels": "6cbdb98a3c13b4ce427ea4c7e9d1dd7994e36b5c25442a58bb5cb13552fbbf9e",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "tap",
+      "season": "spring",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-spring",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6779446720892711,
+        0.577096206489016,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-tap-summer.png",
+      "sha256Pixels": "193b29707e3803091f72ed81f1d01d826137e934ff0484ef4d9d6a3d0eb94510",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "tap",
+      "season": "summer",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-summer",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6779446720892711,
+        0.577096206489016,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-tap-autumn.png",
+      "sha256Pixels": "826020dd87269ec86a8a372ff379a7ea1f34796d5236f776e977d32ccb9b14c1",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "tap",
+      "season": "autumn",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-autumn",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6779446720892711,
+        0.577096206489016,
+        0.0
+      ]
+    },
+    {
+      "file": "moor-tap-winter.png",
+      "sha256Pixels": "eb030ab8d55b3d96ffde2e0b52a709a9e69f2471de585adbf411e3a3de8a2c75",
+      "size": [
+        768,
+        960
+      ],
+      "role": "moor",
+      "action": "tap",
+      "season": "winter",
+      "atUs": "5433334",
+      "slots": [
+        "boots",
+        "wool-moor",
+        "scarf-winter",
+        "ears",
+        "smile",
+        "eyes"
+      ],
+      "rollback": true,
+      "poseUnchanged": true,
+      "root": {
+        "p": [
+          0.0,
+          0.27388145013064846,
+          0.0
+        ],
+        "q": [
+          0.0,
+          0.0,
+          -0.03659777872153414,
+          0.9993300768978435
+        ]
+      },
+      "leftTip": [
+        -0.6779446720892711,
+        0.577096206489016,
+        0.0
+      ]
+    }
+  ]
+}

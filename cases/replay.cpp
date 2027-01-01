@@ -15,6 +15,50 @@ namespace {
 using namespace lamb_scene;
 using biped_scene::Runner;
 using namespace pose_json;
+Json wardrobe(const std::string& source,unsigned seed) {
+    Json rows=Json::array();
+    for(const std::string role:{"meadow","moor"}) {
+        Json data=Json::parse(source);
+        if(role=="moor") for(auto& bone:data["bones"]) {
+            if(bone["id"]=="tipL" || bone["id"]=="tipR") bone["x"]=bone["x"].get<double>()*1.23;
+            if(bone["id"]=="tail") bone["y"]=bone["y"].get<double>()+.10;
+        }
+        for(const auto& s:data["slots"])
+            data["attachments"].push_back({{"id",s.at("attachment")}});
+        data["attachments"].push_back({{"id","mint"}});
+        for(auto name:{"wool-meadow","wool-moor","scarf-spring","scarf-summer","scarf-autumn","scarf-winter"})
+            data["attachments"].push_back({{"id",name}});
+        data["attachments"].push_back({{"id","unloaded-scarf"},{"ready",false}});
+        Lamb actor(data.dump(),seed,false);
+        for(int i=0;i<=163;++i) {
+            Time time=(i*1000000LL+29)/30;auto behavior=actor.sample(time);
+            if(i!=25 && i!=101 && i!=163) continue;
+            for(const std::string season:{"spring","summer","autumn","winter"}) {
+                Rig2D dressed=actor.rig;
+                auto& slots=dressed.layers;
+                auto& original=actor.rig.layers;
+                slots.composeSkin(SkinMatch::Layered,{},{},{{{"wool","wool-"+role},{"scarf","scarf-"+season}}});
+                auto snapshot=slots.draw();auto epoch=slots.appearanceRevision;bool rejected=false;
+                try {slots.composeSkin(SkinMatch::Layered,{},{},{{{"wool","cream"},{"scarf","unloaded-scarf"}}});}
+                catch(const std::invalid_argument&) {rejected=true;}
+                if(!rejected || slots.appearanceRevision!=epoch || snapshot.size()!=slots.draw().size())
+                    throw std::logic_error("non-atomic wardrobe rollback");
+                for(std::size_t j=0;j<snapshot.size();++j)
+                    if(snapshot[j].attachment!=slots.draw()[j].attachment) throw std::logic_error("partially applied wardrobe");
+                if(dressed.world!=actor.rig.world || original.slots.at(1).attachment!="cream")
+                    throw std::logic_error("wardrobe mutated pose or shared instance");
+                Json r={{"role",role},{"season",season},{"action",i==25?"breathe":i==101?"wind":"tap"},
+                    {"atUs",std::to_string(time)},{"state",actor.graph.state()},{"wind",behavior.wind},
+                    {"eye",behavior.blink?1:0},{"rollback",true},{"poseUnchanged",true},{"particles",Json::array()}};
+                addBones(r,dressed.bones,dressed.world);
+                for(auto& s:slots.draw()) r["slots"].push_back(s.attachment);
+                for(auto p:behavior.particles) r["particles"].push_back({p.x,p.y});
+                rows.push_back(std::move(r));
+            }
+        }
+    }
+    return rows;
+}
 Json replay(char id,unsigned seed,const std::string& lamb,const std::string& disabled) {
     Lamb sheep(lamb,seed,id=='D');
     Runner runner;
@@ -94,5 +138,6 @@ int main(int argc,char** argv) try {
     std::ifstream input(argv[3]);
     if(!input) throw std::invalid_argument("missing lamb rig");
     std::string text{std::istreambuf_iterator<char>(input),{}};
-    std::cout<<replay(argv[1][0],std::stoul(argv[2]),text,argv[4]).dump();
+    if(std::string(argv[1])=="wardrobe") std::cout<<wardrobe(text,std::stoul(argv[2])).dump();
+    else std::cout<<replay(argv[1][0],std::stoul(argv[2]),text,argv[4]).dump();
 } catch(const std::exception& e) {std::cerr<<e.what()<<"\n"; return 1;}
