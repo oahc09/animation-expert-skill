@@ -1,0 +1,68 @@
+{
+  "sourceCommit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
+  "rows": [
+    {
+      "model": "stretchyman",
+      "gitBlob": "5b897589693886f1754be18d557a19ab6c449b57",
+      "sourceVersion": "4.2.22",
+      "originalModes": {
+        "normal": 47,
+        "noScale": 6,
+        "onlyTranslation": 2
+      },
+      "results": [
+        {
+          "setup": "authored",
+          "worldBoneCount": 55,
+          "maxAbs": 5.684341886080802e-14,
+          "ordinaryMultiplicationDisagreements": 0
+        },
+        {
+          "setup": "mirror-nonuniform",
+          "worldBoneCount": 55,
+          "maxAbs": 8.526512829121202e-14,
+          "ordinaryMultiplicationDisagreements": 17
+        },
+        {
+          "setup": "double-negative",
+          "worldBoneCount": 55,
+          "maxAbs": 1.1368683772161603e-13,
+          "ordinaryMultiplicationDisagreements": 17
+        }
+      ],
+      "boundaries": "projected bone setup only; no conditional skins, IK, authored animation, commercial runtime, or rendering claimed"
+    },
+    {
+      "model": "raptor",
+      "gitBlob": "17fc3ae8a2c6762497cf28bd00b68011bfe7efe5",
+      "sourceVersion": "4.2.22",
+      "originalModes": {
+        "normal": 70,
+        "noScale": 2,
+        "noRotationOrReflection": 2,
+        "onlyTranslation": 2
+      },
+      "results": [
+        {
+          "setup": "authored",
+          "worldBoneCount": 76,
+          "maxAbs": 5.684341886080802e-14,
+          "ordinaryMultiplicationDisagreements": 5
+        },
+        {
+          "setup": "mirror-nonuniform",
+          "worldBoneCount": 76,
+          "maxAbs": 1.1368683772161603e-13,
+          "ordinaryMultiplicationDisagreements": 12
+        },
+        {
+          "setup": "double-negative",
+          "worldBoneCount": 76,
+          "maxAbs": 2.2737367544323206e-13,
+          "ordinaryMultiplicationDisagreements": 12
+        }
+      ],
+      "boundaries": "projected bone setup only; no conditional skins, IK, authored animation, commercial runtime, or rendering claimed"
+    }
+  ]
+}

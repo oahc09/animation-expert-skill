@@ -1,0 +1,110 @@
+{
+  "sourceGitBlob": "5b897589693886f1754be18d557a19ab6c449b57",
+  "results": [
+    {
+      "rootState": "as-authored",
+      "constraints": [
+        {
+          "bone": "back-foot1",
+          "constraint": "back-foot-position",
+          "order": 8,
+          "propagated": [
+            "back-foot2",
+            "back-foot3"
+          ],
+          "translationError": 0.0,
+          "unchangedXAxisError": 1.3877787807814457e-17,
+          "yLengthDelta": 0.0,
+          "yShearErrorRadians": -1.0863705768304754e-16,
+          "incorrectWorldSpaceOffsetError": 70.42609824757314
+        },
+        {
+          "bone": "front-foot1",
+          "constraint": "front-foot-position",
+          "order": 9,
+          "propagated": [
+            "front-foot2",
+            "front-foot3"
+          ],
+          "translationError": 7.105427357601002e-15,
+          "unchangedXAxisError": 2.7755575615628914e-17,
+          "yLengthDelta": 0.0,
+          "yShearErrorRadians": -1.0863705768304754e-16,
+          "incorrectWorldSpaceOffsetError": 67.67478269940149
+        }
+      ]
+    },
+    {
+      "rootState": "reflected-nonuniform",
+      "constraints": [
+        {
+          "bone": "back-foot1",
+          "constraint": "back-foot-position",
+          "order": 8,
+          "propagated": [
+            "back-foot2",
+            "back-foot3"
+          ],
+          "translationError": 7.105427357601002e-15,
+          "unchangedXAxisError": 1.3877787807814457e-17,
+          "yLengthDelta": 0.0,
+          "yShearErrorRadians": -3.3545215216701507e-16,
+          "incorrectWorldSpaceOffsetError": 37.62733475635999
+        },
+        {
+          "bone": "front-foot1",
+          "constraint": "front-foot-position",
+          "order": 9,
+          "propagated": [
+            "front-foot2",
+            "front-foot3"
+          ],
+          "translationError": 0.0,
+          "unchangedXAxisError": 2.7755575615628914e-17,
+          "yLengthDelta": 0.0,
+          "yShearErrorRadians": 1.0863705768304754e-16,
+          "incorrectWorldSpaceOffsetError": 34.993097978827876
+        }
+      ]
+    }
+  ],
+  "declaredStagesNotSolved": {
+    "ik": [
+      {
+        "name": "back-arm-ik",
+        "order": 3
+      },
+      {
+        "name": "back-leg-ik",
+        "order": 0
+      },
+      {
+        "name": "front-arm-ik",
+        "order": 2
+      },
+      {
+        "name": "front-leg-ik",
+        "order": 1
+      }
+    ],
+    "path": [
+      {
+        "name": "back-arm-path",
+        "order": 7
+      },
+      {
+        "name": "back-leg-path",
+        "order": 4
+      },
+      {
+        "name": "front-arm-path",
+        "order": 6
+      },
+      {
+        "name": "front-leg-path",
+        "order": 5
+      }
+    ]
+  },
+  "scope": "Actual authored world/absolute transform records and setup skeleton only. IK/path targets are not evaluated; not a reproduction of the entire commercial rig or an independently signed render."
+}

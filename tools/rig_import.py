@@ -76,12 +76,12 @@ def setup(doc, profile, rows):
         raise InputError("/profile", "unknown profile")
     if not isinstance(bones, list) or not bones:
         raise InputError(prefix, "expected nonempty bone array")
-    by_id = {}; dragon = {}; states = {}
+    by_id = {}; dragon = {}; spine = {}; states = {}
     for i, bone in enumerate(bones):
         path = f"{prefix}/{i}"
         common = {"name":"exact", "parent":"exact"}
         prop = ("x","y","rotation","shearX","shearY","scaleX","scaleY")
-        keys(bone, path, {**common, **({k:"converted" for k in prop} if profile == "spine42" else {k:"converted" for k in ("transform","inheritTranslation","inheritRotation","inheritScale","inheritReflection")})}, rows)
+        keys(bone, path, {**common, **({k:"converted" for k in (*prop,"inherit")} if profile == "spine42" else {k:"converted" for k in ("transform","inheritTranslation","inheritRotation","inheritScale","inheritReflection")})}, rows)
         name = ident(bone, "name", path)
         if name in by_id:
             raise InputError(path+"/name", f"duplicate ID {name}")
@@ -89,6 +89,10 @@ def setup(doc, profile, rows):
         if profile == "spine42":
             x,y,r,h,k,sx,sy = [number(bone, p, 1 if p.startswith("scale") else 0, path) for p in prop]
             mat = affine(x,y,r+h,r+k,sx,sy)
+            from tools.spine_inheritance import MODES
+            mode=bone.get('inherit','normal')
+            if mode not in MODES:raise InputError(path+'/inherit','outside declared 4.2 inheritance profile')
+            spine[name]=(mode,r,h,k,sx,sy)
         else:
             t = bone.get("transform", {})
             tp = path + "/transform"
@@ -121,6 +125,10 @@ def setup(doc, profile, rows):
                 from tools.db_inheritance import build
                 try:value,states[node]=build(local,dragon[node],world.get(par),states.get(par))
                 except ValueError as ex:raise InputError(path,str(ex)) from ex
+            elif par is not None and spine[node][0]!='normal':
+                from tools.spine_inheritance import frame
+                try:value=frame(world[par],local,*spine[node])
+                except ValueError as ex:raise InputError(path+'/inherit',f'{node}: {ex}') from ex
             else:value = compose(world[par] if par is not None else IDENTITY, local)
             if not all(map(math.isfinite, value)):
                 raise InputError(path, "nonfinite composed pose")
@@ -128,6 +136,7 @@ def setup(doc, profile, rows):
             order.append(node)
     result = dict(profile=profile, sourceVersion=version, coordinateSystem="Y_UP_PIXELS",
                   scope="setup-pose/normal-inheritance", order=order, world=world)
+    if profile=="spine42" and any(v[0]!="normal" for v in spine.values()):result["scope"]="setup-pose/declared-source-inheritance-unit-skeleton"
     if profile == "dragonbones":
         result['scope']='setup-pose/source-inheritance-4flags'
         result["armature"] = arms[0]["name"]

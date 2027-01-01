@@ -1,14 +1,15 @@
 {
   "scope": "Source observations and authored behaviors are not claims of vendor runtime compatibility.",
   "Spine42": {
-    "normal": "Full for the setup importer; transform constraint data not imported",
-    "onlyTranslation": "not imported",
-    "noScale": "not imported",
-    "noScaleOrReflection": "not imported"
+    "normal": "Setup parent-to-world composition.",
+    "onlyTranslation": "Transform the anchor, retain child-local axes.",
+    "noRotationOrReflection": "Transfer unsigned stretch in parent-axis coordinates; reject degenerate first axis in declared unit-skeleton profile.",
+    "noScale": "Normalize the parent-transformed rotated child axis; inherit handedness.",
+    "noScaleOrReflection": "Same axis direction, always use positive handedness."
   },
   "DragonBones55": {
     "normal": "Full in the supported authoring subset",
-    "booleanInheritanceFlags": "not imported; implicit full only"
+    "booleanInheritanceFlags": "Four distinct 5.5 source flags in the Python setup profile; checked against pinned DragonBones upstream."
   },
   "native": {
     "Full": "Parent matrix multiplies both basis and point.",

@@ -166,17 +166,19 @@
     {
       "id": "SK02",
       "scope": "unit",
-      "hostResult": "明确的原生仿射 4 模式；剪切、双负缩放、反射与近奇异保留；本地基向量图；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵",
-      "next": "Spine 特殊继承及两种格式更完整的动画时间域对照；普通骨 setup 差分不代表曲面骨或所有运行时。",
+      "hostResult": "明确的原生仿射 4 模式；剪切、双负缩放、反射与近奇异保留；本地基向量图；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵 两个真实商业公开示例的骨架段，3 套 setup 共 393 个世界矩阵独立几何对照，最大差 2.28e−13；含子轴归一与反射策略。",
+      "next": "单位骨架 setup 声明子集；源完整 IK/路径组合、厂商商业运行时与独立签收不在这次结论内。",
       "record": "reports/v1.0.1/host/affine/axes.csv",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "reports/v1.0.1/host/dragonbones-source/axes.webp",
         "reports/v1.0.1/host/dragonbones-source/compare.json",
         "reports/v1.0.1/host/dragonbones-source/golden.npz",
         "reports/v1.0.1/host/dragonbones-source/verified.json",
-        "docs/dragonbones-inheritance-2027-01-01.md"
+        "docs/dragonbones-inheritance-2027-01-01.md",
+        "docs/source-affine-constraints-2027-01-01.md",
+        "reports/v1.0.1/host/spine-inheritance/observations.json"
       ]
     },
     {
@@ -268,14 +270,16 @@
     {
       "id": "SK08",
       "scope": "unit",
-      "hostResult": "局部/世界×绝对/相对；回写局部、剪切保留与静止 1000 帧；±170° 跨界 修复绝对旋转把目标偏移排除在最短弧外的错误，实际半程 −95°→+85°，480 组独立局部/世界向量基准通过。",
-      "next": "真实源约束导入、与其它阶段的冲突诊断",
+      "hostResult": "局部/世界×绝对/相对；回写局部、剪切保留与静止 1000 帧；±170° 跨界 修复绝对旋转把目标偏移排除在最短弧外的错误，实际半程 −95°→+85°，480 组独立局部/世界向量基准通过。 原官方双足约束在两套实际骨架上求解，4 次脚目标误差≤7.11e−15，两级后代跟随；同序竞争、后代自依赖有定位诊断。",
+      "next": "单位骨架 setup 声明子集；源完整 IK/路径组合、厂商商业运行时与独立签收不在这次结论内。",
       "record": "reports/v1.0.1/host/affine/axes.csv",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "docs/path-accessories-2027-01-01.md",
-        "reports/v1.0.1/host/path-accessories/absolute-offset.json"
+        "reports/v1.0.1/host/path-accessories/absolute-offset.json",
+        "docs/source-affine-constraints-2027-01-01.md",
+        "reports/v1.0.1/host/spine-inheritance/constraints.json"
       ]
     },
     {
@@ -923,7 +927,10 @@
     "docs/linked-meshes-2027-01-01.md": "12e7380387d837eee1ddfbdc99e4be3778868d716fa5ade58dc392759845a85c",
     "reports/v1.0.1/host/linked-meshes/source.json": "2c49471ae85e0bb961539cdda91ed819b1dc3b4deb57f082c683c70cac4ab7b8",
     "reports/v1.0.1/host/linked-meshes/visual.json": "1441a75f6119789f5f574bb83684724c91473896958a00ef2f2d77ee341a4209",
-    "reports/v1.0.1/host/linked-meshes/states.webp": "46f9a28a4eec3de837dbf56292e4ae051b9eada06e4a7044e59d1babdbd652df"
+    "reports/v1.0.1/host/linked-meshes/states.webp": "46f9a28a4eec3de837dbf56292e4ae051b9eada06e4a7044e59d1babdbd652df",
+    "docs/source-affine-constraints-2027-01-01.md": "5d4385956038dc4534352135eb67079db0ab8dfdf6ff833bb943b4d0f49f3800",
+    "reports/v1.0.1/host/spine-inheritance/observations.json": "a2ba880229690ab10ccc16298f38d1dd2d418f941430a85139592e23dca6461b",
+    "reports/v1.0.1/host/spine-inheritance/constraints.json": "5150339df69d80069e5f5bb9daf05634b506a9e9dfbcf7ae8592e69c3c7fe7f9"
   },
   "independent": {
     "devices": [],
