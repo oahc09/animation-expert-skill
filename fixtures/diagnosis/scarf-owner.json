@@ -1,0 +1,51 @@
+{
+  "samples": [
+    {
+      "timeUs": "0",
+      "slot": "scarf",
+      "attachment": "red-3",
+      "owner": "scarf3",
+      "topology": "tri",
+      "pointCount": 3,
+      "deformOwner": "scarf3",
+      "deformCount": 3,
+      "world": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "poseEpoch": 13,
+      "cacheEpoch": 13,
+      "textureGeneration": 2,
+      "assetGeneration": 2
+    },
+    {
+      "timeUs": "16000",
+      "slot": "scarf",
+      "attachment": "red-4",
+      "owner": "scarf4",
+      "topology": "quad",
+      "pointCount": 4,
+      "deformOwner": "scarf3",
+      "deformCount": 3,
+      "world": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "poseEpoch": 13,
+      "cacheEpoch": 13,
+      "textureGeneration": 2,
+      "assetGeneration": 2
+    }
+  ],
+  "ablations": {
+    "noFFD": true
+  }
+}

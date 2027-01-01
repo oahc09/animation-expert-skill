@@ -21,7 +21,11 @@ def main():
     check.add_argument('--case',choices=list('ABCD'),required=True)
     for field in ('reference','actual','out'):
         check.add_argument('--'+field,type=Path,required=True)
+    from tools import rig_commands
+    rig_commands.register(commands)
     args=cli.parse_args()
+    if args.command in rig_commands.COMMANDS:
+        return rig_commands.run(args,cli)
     if args.command=='route':
         print(route(args.query))
     elif args.command=='reconstruct':
