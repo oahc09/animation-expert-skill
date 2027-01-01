@@ -1,25 +1,25 @@
 {
   "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
   "cameras": {
-    "WalkJump": [
-      34.07774194864182,
-      145.14742812132744,
-      199.2601554169307
+    "Punch": [
+      44.323464455573585,
+      140.60068898026685,
+      205.42202780476333
     ],
     "Walking": [
       43.55623243145824,
-      148.3065536065913,
+      131.5622195152275,
       203.42575328163764
     ],
     "Dance": [
-      24.57624474848617,
-      114.59117995683614,
-      162.90911119650426
+      40.39615617176339,
+      117.92327764857836,
+      196.96709935454373
     ],
-    "Punch": [
-      39.840772209450606,
-      167.920538526524,
-      195.77143777522076
+    "WalkJump": [
+      38.65846286910239,
+      127.77589574635441,
+      199.79304864540723
     ]
   },
   "scope": "artist-authored glTF poses, 3,237 actual indexed triangles; orthographic CPU flat shading and depth sorting; not PBR or physical GPU",
@@ -31,24 +31,24 @@
       "artistClip": "Walking",
       "middle": 8,
       "gapFrames": 4,
-      "foregroundUnion": 21641,
-      "newTrianglePixels": 42,
-      "lowConfidenceROI": 0.1659812393142646,
+      "foregroundUnion": 19258,
+      "newTrianglePixels": 36,
+      "lowConfidenceROI": 0.13199709211756153,
       "errors": {
         "hold": {
-          "foregroundMAE": 26.659612155938575,
-          "fullMAE": 10.926906565656566,
-          "newTriangleMAE": 45.74603174603175
+          "foregroundMAE": 27.196368608716725,
+          "fullMAE": 9.919463383838384,
+          "newTriangleMAE": 38.0462962962963
         },
         "blend": {
-          "foregroundMAE": 22.86243704080218,
-          "fullMAE": 9.370568181818182,
-          "newTriangleMAE": 34.94444444444444
+          "foregroundMAE": 22.32206528888427,
+          "fullMAE": 8.1416351010101,
+          "newTriangleMAE": 35.97222222222222
         },
         "bidirectional": {
-          "foregroundMAE": 18.000492891579256,
-          "fullMAE": 7.916212121212121,
-          "newTriangleMAE": 38.817460317460316
+          "foregroundMAE": 15.668553328486862,
+          "fullMAE": 6.026325757575758,
+          "newTriangleMAE": 44.75925925925926
         }
       }
     },
@@ -56,24 +56,24 @@
       "artistClip": "Walking",
       "middle": 16,
       "gapFrames": 4,
-      "foregroundUnion": 18297,
-      "newTrianglePixels": 67,
-      "lowConfidenceROI": 0.01743455211236815,
+      "foregroundUnion": 16904,
+      "newTrianglePixels": 58,
+      "lowConfidenceROI": 0.011535731187884524,
       "errors": {
         "hold": {
-          "foregroundMAE": 12.104698402288172,
-          "fullMAE": 4.1946906565656565,
-          "newTriangleMAE": 29.437810945273633
+          "foregroundMAE": 11.40254772046064,
+          "fullMAE": 3.6505429292929295,
+          "newTriangleMAE": 27.528735632183906
         },
         "blend": {
-          "foregroundMAE": 18.3796979468401,
-          "fullMAE": 6.369191919191919,
-          "newTriangleMAE": 26.53731343283582
+          "foregroundMAE": 17.200642845874743,
+          "fullMAE": 5.506811868686869,
+          "newTriangleMAE": 26.75862068965517
         },
         "bidirectional": {
-          "foregroundMAE": 17.864294693119092,
-          "fullMAE": 6.36354797979798,
-          "newTriangleMAE": 26.019900497512438
+          "foregroundMAE": 16.831381132670767,
+          "fullMAE": 5.531679292929293,
+          "newTriangleMAE": 29.735632183908045
         }
       }
     },
@@ -81,24 +81,24 @@
       "artistClip": "WalkJump",
       "middle": 8,
       "gapFrames": 4,
-      "foregroundUnion": 14548,
-      "newTrianglePixels": 328,
-      "lowConfidenceROI": 0.5868160571899917,
+      "foregroundUnion": 17523,
+      "newTrianglePixels": 406,
+      "lowConfidenceROI": 0.7694458711407864,
       "errors": {
         "hold": {
-          "foregroundMAE": 45.46929703968472,
-          "fullMAE": 12.528169191919192,
-          "newTriangleMAE": 50.639227642276424
+          "foregroundMAE": 46.14932755045749,
+          "fullMAE": 15.31580808080808,
+          "newTriangleMAE": 61.81937602627258
         },
         "blend": {
-          "foregroundMAE": 37.86428833287508,
-          "fullMAE": 10.432758838383839,
-          "newTriangleMAE": 63.77947154471545
+          "foregroundMAE": 38.430557933382794,
+          "fullMAE": 12.754141414141413,
+          "newTriangleMAE": 56.51149425287356
         },
         "bidirectional": {
-          "foregroundMAE": 30.32749060581065,
-          "fullMAE": 9.022619949494949,
-          "newTriangleMAE": 76.6930894308943
+          "foregroundMAE": 29.268009663489888,
+          "fullMAE": 10.241073232323233,
+          "newTriangleMAE": 59.414614121510674
         }
       }
     },
@@ -106,24 +106,24 @@
       "artistClip": "WalkJump",
       "middle": 16,
       "gapFrames": 4,
-      "foregroundUnion": 12630,
-      "newTrianglePixels": 281,
-      "lowConfidenceROI": 0.44956452889944576,
+      "foregroundUnion": 15613,
+      "newTrianglePixels": 371,
+      "lowConfidenceROI": 0.27867802472298725,
       "errors": {
         "hold": {
-          "foregroundMAE": 39.67144365267881,
-          "fullMAE": 9.489589646464646,
-          "newTriangleMAE": 82.18386714116251
+          "foregroundMAE": 40.09592433655714,
+          "fullMAE": 11.856395202020202,
+          "newTriangleMAE": 66.59119496855345
         },
         "blend": {
-          "foregroundMAE": 36.52676167854315,
-          "fullMAE": 8.737367424242425,
-          "newTriangleMAE": 72.66548042704626
+          "foregroundMAE": 35.15828689767074,
+          "fullMAE": 10.396332070707071,
+          "newTriangleMAE": 58.79424977538185
         },
         "bidirectional": {
-          "foregroundMAE": 21.678411190287676,
-          "fullMAE": 5.649823232323232,
-          "newTriangleMAE": 70.21233689205219
+          "foregroundMAE": 19.3441789961357,
+          "fullMAE": 6.467992424242424,
+          "newTriangleMAE": 58.144654088050316
         }
       }
     },
@@ -131,24 +131,24 @@
       "artistClip": "Dance",
       "middle": 24,
       "gapFrames": 6,
-      "foregroundUnion": 11190,
-      "newTrianglePixels": 97,
-      "lowConfidenceROI": 0.6258266309204648,
+      "foregroundUnion": 20911,
+      "newTrianglePixels": 65,
+      "lowConfidenceROI": 0.45478456314858207,
       "errors": {
         "hold": {
-          "foregroundMAE": 25.16881143878463,
-          "fullMAE": 5.33407196969697,
-          "newTriangleMAE": 76.82817869415807
+          "foregroundMAE": 22.30266366983884,
+          "fullMAE": 8.83278409090909,
+          "newTriangleMAE": 84.04102564102564
         },
         "blend": {
-          "foregroundMAE": 30.78159070598749,
-          "fullMAE": 6.523598484848485,
-          "newTriangleMAE": 76.55670103092784
+          "foregroundMAE": 22.85632761066743,
+          "fullMAE": 9.05205808080808,
+          "newTriangleMAE": 83.0051282051282
         },
         "bidirectional": {
-          "foregroundMAE": 29.0854036341972,
-          "fullMAE": 6.786445707070707,
-          "newTriangleMAE": 85.65292096219932
+          "foregroundMAE": 22.33051185181643,
+          "fullMAE": 9.211931818181819,
+          "newTriangleMAE": 82.81025641025641
         }
       }
     },
@@ -156,24 +156,24 @@
       "artistClip": "Dance",
       "middle": 48,
       "gapFrames": 6,
-      "foregroundUnion": 6842,
-      "newTrianglePixels": 17,
-      "lowConfidenceROI": 0.016515638702133878,
+      "foregroundUnion": 16528,
+      "newTrianglePixels": 11,
+      "lowConfidenceROI": 0.060866408518877056,
       "errors": {
         "hold": {
-          "foregroundMAE": 19.37659553736724,
-          "fullMAE": 2.5108838383838386,
-          "newTriangleMAE": 65.0
+          "foregroundMAE": 14.79261455308164,
+          "fullMAE": 4.630536616161616,
+          "newTriangleMAE": 45.121212121212125
         },
         "blend": {
-          "foregroundMAE": 13.114245347364319,
-          "fullMAE": 1.6993876262626262,
-          "newTriangleMAE": 50.13725490196079
+          "foregroundMAE": 9.744111003549532,
+          "fullMAE": 3.05020202020202,
+          "newTriangleMAE": 33.57575757575758
         },
         "bidirectional": {
-          "foregroundMAE": 13.494348631004579,
-          "fullMAE": 1.8944318181818183,
-          "newTriangleMAE": 53.294117647058826
+          "foregroundMAE": 10.32163601161665,
+          "fullMAE": 3.3299747474747474,
+          "newTriangleMAE": 30.454545454545453
         }
       }
     },
@@ -181,24 +181,24 @@
       "artistClip": "Punch",
       "middle": 12,
       "gapFrames": 6,
-      "foregroundUnion": 20615,
-      "newTrianglePixels": 94,
-      "lowConfidenceROI": 0.5278680572398738,
+      "foregroundUnion": 19580,
+      "newTrianglePixels": 88,
+      "lowConfidenceROI": 0.3104187946884576,
       "errors": {
         "hold": {
-          "foregroundMAE": 26.898617511520737,
-          "fullMAE": 10.50217803030303,
-          "newTriangleMAE": 71.91134751773049
+          "foregroundMAE": 22.3874531835206,
+          "fullMAE": 8.302013888888888,
+          "newTriangleMAE": 74.31439393939394
         },
         "blend": {
-          "foregroundMAE": 25.469383135257498,
-          "fullMAE": 9.94415404040404,
-          "newTriangleMAE": 56.91489361702128
+          "foregroundMAE": 22.404477357848144,
+          "fullMAE": 8.30832702020202,
+          "newTriangleMAE": 63.640151515151516
         },
         "bidirectional": {
-          "foregroundMAE": 17.821489206888188,
-          "fullMAE": 7.259936868686869,
-          "newTriangleMAE": 57.47517730496454
+          "foregroundMAE": 13.885274089206673,
+          "fullMAE": 5.416698232323232,
+          "newTriangleMAE": 74.23106060606061
         }
       }
     }

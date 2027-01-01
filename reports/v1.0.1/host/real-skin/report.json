@@ -1,0 +1,747 @@
+{
+  "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "rawWeightDiagnostics": [
+    {
+      "node": 72,
+      "rows": 256,
+      "correctedRows": 174,
+      "rawMin": 0.9999998807907104,
+      "rawMax": 1.755125992000103
+    },
+    {
+      "node": 72,
+      "rows": 298,
+      "correctedRows": 202,
+      "rawMin": 0.9999998807907104,
+      "rawMax": 1.7050874158740044
+    },
+    {
+      "node": 73,
+      "rows": 256,
+      "correctedRows": 174,
+      "rawMin": 0.9999998807907104,
+      "rawMax": 1.7362924329936504
+    },
+    {
+      "node": 73,
+      "rows": 298,
+      "correctedRows": 202,
+      "rawMin": 0.9999999403953552,
+      "rawMax": 1.7362924329936504
+    }
+  ],
+  "framesPerMethodPerHand": 20,
+  "clips": [
+    "ThumbsUp",
+    "Wave",
+    "Punch",
+    "Dance"
+  ],
+  "policy": "Given public hand subtree, bind matrices and unweighted geometry. Original weights are held out until assessment. CPU LBS; world-unit errors. Heatmap at frame index 13: 4/5 of Punch; teal = 0, orange >=0.25. No GPU/device sign-off.",
+  "rows": [
+    {
+      "hand": "L",
+      "resolution": 24,
+      "vertices": 554,
+      "triangles": 272,
+      "boneIds": [
+        19,
+        20,
+        24,
+        27,
+        31,
+        21,
+        25,
+        28,
+        32,
+        22,
+        29,
+        33
+      ],
+      "authoredInfluencesHistogram": [
+        0,
+        178,
+        136,
+        119,
+        121
+      ],
+      "volume": {
+        "resolution": 24,
+        "components": 1,
+        "surface": 762,
+        "sealed": 350,
+        "voxels": 1112,
+        "seeds": [
+          10,
+          8,
+          6,
+          10,
+          10,
+          4,
+          5,
+          7,
+          10,
+          4,
+          9,
+          9
+        ],
+        "maxVertexToVoxelWorldDistance": 0.0006318350662895943,
+        "footprint": 0.0007932572237526377
+      },
+      "methods": {
+        "authored": {
+          "authoredDominantAgreement": 1.0,
+          "unpackedAuthoredPositionP95": 0.0,
+          "unpackedAuthoredPositionMax": 0.0,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.03405997183051051,
+              "p95": 0.023943761757205553,
+              "restMaxDiag": 2.552782626809933e-07,
+              "lostMassP95": 0.21279878786912465,
+              "worstVertex": 11
+            },
+            {
+              "k": 4,
+              "max": 0.0005730199605474506,
+              "p95": 0.0003665416911188585,
+              "restMaxDiag": 2.552782626809933e-07,
+              "lostMassP95": 0.0,
+              "worstVertex": 445
+            },
+            {
+              "k": 8,
+              "max": 0.0005730199605474506,
+              "p95": 0.0003665416911188585,
+              "restMaxDiag": 2.552782626809933e-07,
+              "lostMassP95": 0.0,
+              "worstVertex": 445
+            }
+          ]
+        },
+        "segment": {
+          "authoredDominantAgreement": 0.9422382671480144,
+          "unpackedAuthoredPositionP95": 0.3796255367807429,
+          "unpackedAuthoredPositionMax": 0.4732527582340369,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.47325269071128273,
+              "p95": 0.37128055280221944,
+              "restMaxDiag": 2.3673837529916224e-07,
+              "lostMassP95": 0.6566592833203011,
+              "worstVertex": 258
+            },
+            {
+              "k": 4,
+              "max": 0.47325268433399814,
+              "p95": 0.38918678876511476,
+              "restMaxDiag": 1.8168278484610302e-07,
+              "lostMassP95": 0.4013717280584571,
+              "worstVertex": 258
+            },
+            {
+              "k": 8,
+              "max": 0.2983184387714558,
+              "p95": 0.2433591160052518,
+              "restMaxDiag": 1.6523530909401202e-07,
+              "lostMassP95": 0.1362047417342089,
+              "worstVertex": 258
+            }
+          ]
+        },
+        "volume": {
+          "authoredDominantAgreement": 0.779783393501805,
+          "unpackedAuthoredPositionP95": 0.4017230631602981,
+          "unpackedAuthoredPositionMax": 0.4762970348670917,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.4762969912036737,
+              "p95": 0.40172302473443056,
+              "restMaxDiag": 2.4247123216316295e-07,
+              "lostMassP95": 0.5790556754567509,
+              "worstVertex": 258
+            },
+            {
+              "k": 4,
+              "max": 0.45572296832238296,
+              "p95": 0.3838094531059673,
+              "restMaxDiag": 2.3513764609545017e-07,
+              "lostMassP95": 0.35640387046148475,
+              "worstVertex": 258
+            },
+            {
+              "k": 8,
+              "max": 0.300808701475763,
+              "p95": 0.2534808287081979,
+              "restMaxDiag": 2.2884253424166566e-07,
+              "lostMassP95": 0.12194038923313792,
+              "worstVertex": 202
+            }
+          ]
+        },
+        "heat": {
+          "authoredDominantAgreement": 0.8212996389891697,
+          "unpackedAuthoredPositionP95": 0.04951000883066691,
+          "unpackedAuthoredPositionMax": 0.06964412809011329,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.05359409891415087,
+              "p95": 0.048000061028512786,
+              "restMaxDiag": 2.5293658728546185e-07,
+              "lostMassP95": 0.4292164471849892,
+              "worstVertex": 7
+            },
+            {
+              "k": 4,
+              "max": 0.030170451119622268,
+              "p95": 0.020379188270775832,
+              "restMaxDiag": 2.5293658728546185e-07,
+              "lostMassP95": 0.1612010232918949,
+              "worstVertex": 87
+            },
+            {
+              "k": 8,
+              "max": 0.006739963088986723,
+              "p95": 0.0043183984497530865,
+              "restMaxDiag": 2.5293658728546185e-07,
+              "lostMassP95": 0.01995527654175011,
+              "worstVertex": 67
+            }
+          ]
+        }
+      }
+    },
+    {
+      "hand": "L",
+      "resolution": 40,
+      "vertices": 554,
+      "triangles": 272,
+      "boneIds": [
+        19,
+        20,
+        24,
+        27,
+        31,
+        21,
+        25,
+        28,
+        32,
+        22,
+        29,
+        33
+      ],
+      "authoredInfluencesHistogram": [
+        0,
+        178,
+        136,
+        119,
+        121
+      ],
+      "volume": {
+        "resolution": 40,
+        "components": 1,
+        "surface": 2064,
+        "sealed": 2139,
+        "voxels": 4203,
+        "seeds": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          9,
+          7,
+          10,
+          8,
+          10,
+          10
+        ],
+        "maxVertexToVoxelWorldDistance": 0.00038898871386733124,
+        "footprint": 0.00047595433425158263
+      },
+      "methods": {
+        "authored": {
+          "authoredDominantAgreement": 1.0,
+          "unpackedAuthoredPositionP95": 0.0,
+          "unpackedAuthoredPositionMax": 0.0,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.03405997183051051,
+              "p95": 0.023943761757205553,
+              "restMaxDiag": 2.552782626809933e-07,
+              "lostMassP95": 0.21279878786912465,
+              "worstVertex": 11
+            },
+            {
+              "k": 4,
+              "max": 0.0005730199605474506,
+              "p95": 0.0003665416911188585,
+              "restMaxDiag": 2.552782626809933e-07,
+              "lostMassP95": 0.0,
+              "worstVertex": 445
+            },
+            {
+              "k": 8,
+              "max": 0.0005730199605474506,
+              "p95": 0.0003665416911188585,
+              "restMaxDiag": 2.552782626809933e-07,
+              "lostMassP95": 0.0,
+              "worstVertex": 445
+            }
+          ]
+        },
+        "segment": {
+          "authoredDominantAgreement": 0.9422382671480144,
+          "unpackedAuthoredPositionP95": 0.3796255367807429,
+          "unpackedAuthoredPositionMax": 0.4732527582340369,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.47325269071128273,
+              "p95": 0.37128055280221944,
+              "restMaxDiag": 2.3673837529916224e-07,
+              "lostMassP95": 0.6566592833203011,
+              "worstVertex": 258
+            },
+            {
+              "k": 4,
+              "max": 0.47325268433399814,
+              "p95": 0.38918678876511476,
+              "restMaxDiag": 1.8168278484610302e-07,
+              "lostMassP95": 0.4013717280584571,
+              "worstVertex": 258
+            },
+            {
+              "k": 8,
+              "max": 0.2983184387714558,
+              "p95": 0.2433591160052518,
+              "restMaxDiag": 1.6523530909401202e-07,
+              "lostMassP95": 0.1362047417342089,
+              "worstVertex": 258
+            }
+          ]
+        },
+        "volume": {
+          "authoredDominantAgreement": 0.8465703971119134,
+          "unpackedAuthoredPositionP95": 0.4663180415919519,
+          "unpackedAuthoredPositionMax": 0.5028804852959621,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.5028805204539631,
+              "p95": 0.452266692590506,
+              "restMaxDiag": 2.273657755403447e-07,
+              "lostMassP95": 0.6142859029297585,
+              "worstVertex": 192
+            },
+            {
+              "k": 4,
+              "max": 0.48465607983530595,
+              "p95": 0.4523729036400155,
+              "restMaxDiag": 2.1668374320640041e-07,
+              "lostMassP95": 0.3712133519984158,
+              "worstVertex": 192
+            },
+            {
+              "k": 8,
+              "max": 0.31982398308576987,
+              "p95": 0.30174013368043034,
+              "restMaxDiag": 2.0332284177131678e-07,
+              "lostMassP95": 0.13116026595023797,
+              "worstVertex": 202
+            }
+          ]
+        },
+        "heat": {
+          "authoredDominantAgreement": 0.868231046931408,
+          "unpackedAuthoredPositionP95": 0.05680099882338202,
+          "unpackedAuthoredPositionMax": 0.06999209996176141,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.06999206850235827,
+              "p95": 0.052975586444320835,
+              "restMaxDiag": 2.459685610673123e-07,
+              "lostMassP95": 0.4977289104192636,
+              "worstVertex": 8
+            },
+            {
+              "k": 4,
+              "max": 0.06175921753836042,
+              "p95": 0.02801053426688292,
+              "restMaxDiag": 2.4347236739402486e-07,
+              "lostMassP95": 0.18973479243688451,
+              "worstVertex": 111
+            },
+            {
+              "k": 8,
+              "max": 0.01029007813921372,
+              "p95": 0.00891766640519333,
+              "restMaxDiag": 2.4247050708040377e-07,
+              "lostMassP95": 0.03110713353011263,
+              "worstVertex": 28
+            }
+          ]
+        }
+      }
+    },
+    {
+      "hand": "R",
+      "resolution": 24,
+      "vertices": 554,
+      "triangles": 272,
+      "boneIds": [
+        39,
+        40,
+        44,
+        47,
+        51,
+        41,
+        45,
+        48,
+        52,
+        42,
+        49,
+        53
+      ],
+      "authoredInfluencesHistogram": [
+        0,
+        178,
+        136,
+        123,
+        117
+      ],
+      "volume": {
+        "resolution": 24,
+        "components": 1,
+        "surface": 762,
+        "sealed": 350,
+        "voxels": 1112,
+        "seeds": [
+          10,
+          8,
+          6,
+          10,
+          9,
+          4,
+          5,
+          8,
+          10,
+          3,
+          8,
+          9
+        ],
+        "maxVertexToVoxelWorldDistance": 0.0006318350662895963,
+        "footprint": 0.0007932572237526377
+      },
+      "methods": {
+        "authored": {
+          "authoredDominantAgreement": 1.0,
+          "unpackedAuthoredPositionP95": 0.0,
+          "unpackedAuthoredPositionMax": 0.0,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.05444568435627906,
+              "p95": 0.02064525332861887,
+              "restMaxDiag": 9.081405000306812e-08,
+              "lostMassP95": 0.1974879296575961,
+              "worstVertex": 21
+            },
+            {
+              "k": 4,
+              "max": 0.0004676622754868121,
+              "p95": 0.0002726073067346795,
+              "restMaxDiag": 9.081405000306812e-08,
+              "lostMassP95": 0.0,
+              "worstVertex": 448
+            },
+            {
+              "k": 8,
+              "max": 0.0004676622754868121,
+              "p95": 0.0002726073067346795,
+              "restMaxDiag": 9.081405000306812e-08,
+              "lostMassP95": 0.0,
+              "worstVertex": 448
+            }
+          ]
+        },
+        "segment": {
+          "authoredDominantAgreement": 0.9097472924187726,
+          "unpackedAuthoredPositionP95": 0.3676565881932986,
+          "unpackedAuthoredPositionMax": 0.49108479247316356,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.4910847542319287,
+              "p95": 0.36768129841813235,
+              "restMaxDiag": 8.576695725806924e-08,
+              "lostMassP95": 0.6594151943779137,
+              "worstVertex": 259
+            },
+            {
+              "k": 4,
+              "max": 0.4910846882100799,
+              "p95": 0.35976545023612566,
+              "restMaxDiag": 8.370598885361069e-08,
+              "lostMassP95": 0.4005620243247592,
+              "worstVertex": 259
+            },
+            {
+              "k": 8,
+              "max": 0.3084020672941546,
+              "p95": 0.19851072806565023,
+              "restMaxDiag": 8.184952864045766e-08,
+              "lostMassP95": 0.13632036680999832,
+              "worstVertex": 259
+            }
+          ]
+        },
+        "volume": {
+          "authoredDominantAgreement": 0.7527075812274369,
+          "unpackedAuthoredPositionP95": 0.38285345658247605,
+          "unpackedAuthoredPositionMax": 0.5093028462626077,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.5093027734220384,
+              "p95": 0.3828533942634273,
+              "restMaxDiag": 8.909400420479054e-08,
+              "lostMassP95": 0.5751983365146541,
+              "worstVertex": 201
+            },
+            {
+              "k": 4,
+              "max": 0.5188211336314379,
+              "p95": 0.38292139437555117,
+              "restMaxDiag": 8.909400420479054e-08,
+              "lostMassP95": 0.3564038704614848,
+              "worstVertex": 259
+            },
+            {
+              "k": 8,
+              "max": 0.31098504443152136,
+              "p95": 0.20728733516939055,
+              "restMaxDiag": 8.909400420479054e-08,
+              "lostMassP95": 0.12194038923313792,
+              "worstVertex": 201
+            }
+          ]
+        },
+        "heat": {
+          "authoredDominantAgreement": 0.7978339350180506,
+          "unpackedAuthoredPositionP95": 0.04801068244092745,
+          "unpackedAuthoredPositionMax": 0.0923024010666648,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.06952051786717399,
+              "p95": 0.03094046660844648,
+              "restMaxDiag": 8.909400420479054e-08,
+              "lostMassP95": 0.45338425477962574,
+              "worstVertex": 65
+            },
+            {
+              "k": 4,
+              "max": 0.04472801697520551,
+              "p95": 0.023711569921191226,
+              "restMaxDiag": 8.909400420479054e-08,
+              "lostMassP95": 0.16308706546142904,
+              "worstVertex": 86
+            },
+            {
+              "k": 8,
+              "max": 0.006521494481298489,
+              "p95": 0.005608482430424808,
+              "restMaxDiag": 8.909400420479054e-08,
+              "lostMassP95": 0.016349512976255105,
+              "worstVertex": 201
+            }
+          ]
+        }
+      }
+    },
+    {
+      "hand": "R",
+      "resolution": 40,
+      "vertices": 554,
+      "triangles": 272,
+      "boneIds": [
+        39,
+        40,
+        44,
+        47,
+        51,
+        41,
+        45,
+        48,
+        52,
+        42,
+        49,
+        53
+      ],
+      "authoredInfluencesHistogram": [
+        0,
+        178,
+        136,
+        123,
+        117
+      ],
+      "volume": {
+        "resolution": 40,
+        "components": 1,
+        "surface": 2064,
+        "sealed": 2139,
+        "voxels": 4203,
+        "seeds": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          8,
+          6,
+          10,
+          8,
+          9,
+          10
+        ],
+        "maxVertexToVoxelWorldDistance": 0.00038898871386733335,
+        "footprint": 0.00047595433425158263
+      },
+      "methods": {
+        "authored": {
+          "authoredDominantAgreement": 1.0,
+          "unpackedAuthoredPositionP95": 0.0,
+          "unpackedAuthoredPositionMax": 0.0,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.05444568435627906,
+              "p95": 0.02064525332861887,
+              "restMaxDiag": 9.081405000306812e-08,
+              "lostMassP95": 0.1974879296575961,
+              "worstVertex": 21
+            },
+            {
+              "k": 4,
+              "max": 0.0004676622754868121,
+              "p95": 0.0002726073067346795,
+              "restMaxDiag": 9.081405000306812e-08,
+              "lostMassP95": 0.0,
+              "worstVertex": 448
+            },
+            {
+              "k": 8,
+              "max": 0.0004676622754868121,
+              "p95": 0.0002726073067346795,
+              "restMaxDiag": 9.081405000306812e-08,
+              "lostMassP95": 0.0,
+              "worstVertex": 448
+            }
+          ]
+        },
+        "segment": {
+          "authoredDominantAgreement": 0.9097472924187726,
+          "unpackedAuthoredPositionP95": 0.3676565881932986,
+          "unpackedAuthoredPositionMax": 0.49108479247316356,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.4910847542319287,
+              "p95": 0.36768129841813235,
+              "restMaxDiag": 8.576695725806924e-08,
+              "lostMassP95": 0.6594151943779137,
+              "worstVertex": 259
+            },
+            {
+              "k": 4,
+              "max": 0.4910846882100799,
+              "p95": 0.35976545023612566,
+              "restMaxDiag": 8.370598885361069e-08,
+              "lostMassP95": 0.4005620243247592,
+              "worstVertex": 259
+            },
+            {
+              "k": 8,
+              "max": 0.3084020672941546,
+              "p95": 0.19851072806565023,
+              "restMaxDiag": 8.184952864045766e-08,
+              "lostMassP95": 0.13632036680999832,
+              "worstVertex": 259
+            }
+          ]
+        },
+        "volume": {
+          "authoredDominantAgreement": 0.8465703971119134,
+          "unpackedAuthoredPositionP95": 0.4607435655492383,
+          "unpackedAuthoredPositionMax": 0.5440318223233132,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.5440317391512448,
+              "p95": 0.4607436933210411,
+              "restMaxDiag": 8.670153393483035e-08,
+              "lostMassP95": 0.6099429419565301,
+              "worstVertex": 201
+            },
+            {
+              "k": 4,
+              "max": 0.5539355714596182,
+              "p95": 0.4565507543202205,
+              "restMaxDiag": 8.617911761467189e-08,
+              "lostMassP95": 0.37121335199841576,
+              "worstVertex": 201
+            },
+            {
+              "k": 8,
+              "max": 0.32937918350621676,
+              "p95": 0.24911270828629084,
+              "restMaxDiag": 8.51574639451536e-08,
+              "lostMassP95": 0.13116026595023778,
+              "worstVertex": 201
+            }
+          ]
+        },
+        "heat": {
+          "authoredDominantAgreement": 0.8537906137184116,
+          "unpackedAuthoredPositionP95": 0.048150716583344515,
+          "unpackedAuthoredPositionMax": 0.07622361503873429,
+          "packed": [
+            {
+              "k": 2,
+              "max": 0.08066474062073946,
+              "p95": 0.04203700654325034,
+              "restMaxDiag": 8.700750525737142e-08,
+              "lostMassP95": 0.49836654842567896,
+              "worstVertex": 75
+            },
+            {
+              "k": 4,
+              "max": 0.07377865329843723,
+              "p95": 0.033722274157994524,
+              "restMaxDiag": 8.700750525737142e-08,
+              "lostMassP95": 0.19840126933605218,
+              "worstVertex": 90
+            },
+            {
+              "k": 8,
+              "max": 0.013925670550512984,
+              "p95": 0.008181869228331612,
+              "restMaxDiag": 8.688891609916553e-08,
+              "lostMassP95": 0.03287053713333177,
+              "worstVertex": 257
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

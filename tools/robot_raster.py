@@ -5,6 +5,14 @@ import numpy as np
 from tools import robot_motion as robot
 
 
+def decode_weights(values):
+    """The reference renderer needs affine (partition-of-unity) skin weights, including on malformed positive floats."""
+    w=np.asarray(values,float)
+    if w.ndim!=2 or w.shape[1]!=4 or not np.isfinite(w).all() or np.any(w<0):raise ValueError('invalid skin weights')
+    total=w.sum(1)
+    if np.any(total<=1e-12):raise ValueError('empty skin weight row')
+    return w/total[:,None],dict(rows=len(w),correctedRows=int(np.count_nonzero(abs(total-1)>1e-5)),rawMin=float(total.min()),rawMax=float(total.max()))
+
 class RobotRaster:
     def __init__(self,path,w=240,h=220):
         raw=path.read_bytes();self.g,self.acc=robot.load(path);g=self.g
@@ -15,7 +23,7 @@ class RobotRaster:
             dtype={5126:'<f4',5123:'<u2',5121:'u1',5125:'<u4'}[a['componentType']]
             width=widths[a['type']];n=a['count'];size=np.dtype(dtype).itemsize
             return np.ndarray((n,width),dtype,buffer=binary,offset=v.get('byteOffset',0)+a.get('byteOffset',0),strides=(v.get('byteStride',size*width),size)).copy()
-        self.seq=robot.sequences(g,self.acc);self.pr=[];off=0
+        self.weightStats=[];self.seq=robot.sequences(g,self.acc);self.pr=[];off=0
         self.mm={name:robot.matrices(g,pose) for name,(_,pose) in self.seq.items()}
         self.morph={}
         for a in g['animations']:
@@ -32,7 +40,8 @@ class RobotRaster:
                 skin=None
                 if 'skin' in node:
                     sk=g['skins'][node['skin']];inv=data(sk['inverseBindMatrices']).reshape(-1,4,4).transpose(0,2,1)
-                    skin=(sk['joints'],inv,data(attrs['JOINTS_0']).astype(int),data(attrs['WEIGHTS_0']).astype(float))
+                    weights,stats=decode_weights(data(attrs['WEIGHTS_0']));self.weightStats.append(dict(node=n,**stats))
+                    skin=(sk['joints'],inv,data(attrs['JOINTS_0']).astype(int),weights)
                 morph=[(data(t['POSITION']) if 'POSITION' in t else np.zeros_like(p)) for t in pr.get('targets',[])]
                 self.pr.append((n,p,tris,np.array(mat),skin,morph,np.arange(off,off+len(tris),dtype=np.int32)));off+=len(tris)
         self.eye=np.array([.48,.13,.867]);self.eye/=np.linalg.norm(self.eye)

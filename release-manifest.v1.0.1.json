@@ -20,11 +20,16 @@
     {
       "id": "T02",
       "scope": "unit",
-      "hostResult": "平面两组骨柄：直线、网格、扩散和有界双调和",
-      "next": "已补 5 骨联合 BBW 与 3D 小样；复杂真实角色、自动封口归因仍待验",
+      "hostResult": "平面两组骨柄：直线、网格、扩散和有界双调和；真实双手 1108 顶点、12 骨、三个非学习方法、双分辨率、20 帧、2/4/8 影响和原艺术家权重对照",
+      "next": "多层非水密服装、复杂肢体泄漏，以及独立资产复核仍待验；真实手部采用扩散及图距离，不是大规模体积 BBW。",
       "record": "reports/v1.0.1/host/volume/report.json",
       "rerun": "python animctl solve-volume --out out/volume",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/real-skin/report.json",
+        "reports/v1.0.1/host/real-skin/weights.bin",
+        "reports/v1.0.1/host/real-skin/correction.json"
+      ]
     },
     {
       "id": "T03",
@@ -473,15 +478,15 @@
     "reports/v1.0.1/host/learned-infill/comparison.png": "ecec59ebfc3b4125ee4cb0d1b25f873382d58eff0c173b76bb9c09236de3b06b",
     "reports/v1.0.1/host/learned-infill/motion-prior.npz": "4f5c61ca7e38756f33c4e77f86752f543a495b074c14ab0a07e8719e86ef1fdc",
     "reports/v1.0.1/host/learned-infill/report.json": "3ae4e2c6228ee6e93a3373d0abed875a72419d0164e2d2a533181b2fbb4d9939",
-    "reports/v1.0.1/host/pixel-infill/report.json": "1e6b0d64102592f1119f53a3d9e568f3ed1c1ad87109c2185aec88880c7935ba",
-    "reports/v1.0.1/host/pixel-infill/reference-vs-interpolation.webp": "914b61ad49399a12dacd1e13d4f812486d81f73bd1a99de7352b63572519b861",
+    "reports/v1.0.1/host/pixel-infill/report.json": "2fe85f2db438a89b756b27458fe390a6b31be32e85e7f167a8d3272dfd51a648",
+    "reports/v1.0.1/host/pixel-infill/reference-vs-interpolation.webp": "fee16143f013d4f28381e7c2047cf2332f88c051ec250194fb4c9aef2c4211a4",
     "reports/v1.0.1/host/foot-controls/report.json": "018eea51f5fccbdfd758a1a3d9c82ca9a1f29713520581a14c463994c9d5b868",
     "reports/v1.0.1/host/compression/WalkJump-budget.json": "c7fe6b56503ca43db4f8c645a99319424a0f08e7b6242cc9ee551bb873d4355c",
     "reports/v1.0.1/host/compression/Walking-budget.json": "215c32c8947ebe1a0cb17202901cf02d260bb268775f274a5205645fdb27d0e4",
     "reports/v1.0.1/host/compression/frame-seek.json": "b77600ab418a2c71f89e84a8b0ddb6abc5388993c0592523eb2a39342c9b2f5a",
     "reports/v1.0.1/host/compression/clip-budget.json": "7c2a219bfdfe6f5d7e73e1e86903769446cd27460294e49b7e9335b9a5126044",
     "reports/v1.0.1/host/secondary/bend-contacts.json": "34104cd8d55ee08dbc34ff56ae755290fffbe9ae814ba20d17980d3f30e8d685",
-    "reports/v1.0.1/host/full-transition/compared.webp": "7725865ee23efc889c379c24788db6d7a55631eb30a319179a121ea8d16b4e55",
+    "reports/v1.0.1/host/full-transition/compared.webp": "754fe67c4af3d4ba12438a18f6f099be593520c441ec92092b06112c5e27eea5",
     "reports/v1.0.1/host/full-transition/report.json": "f5479fb746f903ee225558410f480d257dbb25e31d61cf402dd6e426f7776bf5",
     "reports/v1.0.1/host/gaze-gait/response.csv": "22bb32c03cca8e272adde81353e441a554b7bd268121d1e200175d15a97570d5",
     "reports/v1.0.1/host/gaze-gait/report.json": "2c7db500f9cfdfc2a330085da228fc17548a59f8fc21236aa30d71be86269710",
@@ -493,7 +498,14 @@
     "reports/v1.0.1/host/timeline-graph/schedule.svg": "4a73fc25ee3732ccef60acf66cf0734bc6273c19f29c3587fe99df94cf2ef284",
     "reports/v1.0.1/host/timeline-graph/report.json": "80363552672068db19cc011bb8b2a25b78e2c43e57603e147bde24adc5e092ca",
     "reports/v1.0.1/host/window-handoff/report.json": "33b78c060d68d7e9699834a4d6ed630cebd0ab52fa791535b9ba99b2a2e17ed2",
-    "reports/v1.0.1/host/window-handoff/handoffs.webp": "101fbd7629bd476d597227e4c36b442292970aa16dc98255805796e7c5251fc6"
+    "reports/v1.0.1/host/window-handoff/handoffs.webp": "101fbd7629bd476d597227e4c36b442292970aa16dc98255805796e7c5251fc6",
+    "reports/v1.0.1/host/real-skin/correction.json": "0f4c46ebac169ff172d87cd23d9e253683c5c14e49906ee402c7caa99553531f",
+    "reports/v1.0.1/host/real-skin/heatmap.webp": "65cd5bf89a400b56ef8b1f2c60b2c2dbe3254b82d4040eef3ffa5215061c6d94",
+    "reports/v1.0.1/host/real-skin/weights.bin": "521c9431cae8177c42080eeb583c6b2cf13e882b04907aa374d04af18b0539df",
+    "reports/v1.0.1/host/real-skin/report.json": "ade724be460f09c6b2090f6f3ad1c25dba06e2fff73ea346ff3091058d7371a1",
+    "reports/v1.0.1/host/mesh-rig/report.json": "c3916b84c90b6de02a5ee365f1c6d45cfdca1ee14b3efa674218a1917bd6fc72",
+    "reports/v1.0.1/host/mesh-rig/rig-candidates.json": "4d3b88d32306d2f0176cb0c675a5f8e965394b0bc38a407146849a327db3bef5",
+    "reports/v1.0.1/host/mesh-rig/overlay.webp": "9193644c6e8d09c922db12897768183cc266aab9bf9085f9f188ba9a7fd1ee6f"
   },
   "independent": {
     "devices": [],
