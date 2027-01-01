@@ -1,0 +1,338 @@
+{
+  "controls": {
+    "identical": 0.9999999999999997,
+    "authoredAnticipation": "compared with same reference; not scored as defect",
+    "ambiguous": "competing causes; need independent controlled replay"
+  },
+  "tests": [
+    {
+      "injection": "position",
+      "frame": 12,
+      "result": [
+        {
+          "metric": "smoothness",
+          "first": 11,
+          "peak": 5750.0000000000055,
+          "layer": "curve"
+        },
+        {
+          "metric": "acceleration",
+          "first": 12,
+          "peak": 5749.999999999994,
+          "layer": "time"
+        },
+        {
+          "metric": "jerk",
+          "first": 12,
+          "peak": 431249.9999999994,
+          "layer": "time"
+        },
+        {
+          "metric": "position",
+          "first": 12,
+          "peak": 1.15,
+          "layer": "pose"
+        },
+        {
+          "metric": "velocity",
+          "first": 12,
+          "peak": 57.50000000000002,
+          "layer": "time"
+        }
+      ]
+    },
+    {
+      "injection": "velocity",
+      "frame": 15,
+      "result": [
+        {
+          "metric": "smoothness",
+          "first": 14,
+          "peak": 5750.000000000021,
+          "layer": "curve"
+        },
+        {
+          "metric": "acceleration",
+          "first": 15,
+          "peak": 5749.999999999998,
+          "layer": "time"
+        },
+        {
+          "metric": "jerk",
+          "first": 15,
+          "peak": 431250.00000000006,
+          "layer": "time"
+        },
+        {
+          "metric": "position",
+          "first": 15,
+          "peak": 1.15,
+          "layer": "pose"
+        },
+        {
+          "metric": "velocity",
+          "first": 15,
+          "peak": 57.50000000000011,
+          "layer": "time"
+        }
+      ]
+    },
+    {
+      "injection": "acceleration",
+      "frame": 18,
+      "result": [
+        {
+          "metric": "smoothness",
+          "first": 17,
+          "peak": 5750.000000000021,
+          "layer": "curve"
+        },
+        {
+          "metric": "acceleration",
+          "first": 18,
+          "peak": 5749.999999999998,
+          "layer": "time"
+        },
+        {
+          "metric": "jerk",
+          "first": 18,
+          "peak": 431250.00000000006,
+          "layer": "time"
+        },
+        {
+          "metric": "position",
+          "first": 18,
+          "peak": 1.15,
+          "layer": "pose"
+        },
+        {
+          "metric": "velocity",
+          "first": 18,
+          "peak": 57.50000000000011,
+          "layer": "time"
+        }
+      ]
+    },
+    {
+      "injection": "jerk",
+      "frame": 21,
+      "result": [
+        {
+          "metric": "smoothness",
+          "first": 20,
+          "peak": 5750.000000000021,
+          "layer": "curve"
+        },
+        {
+          "metric": "acceleration",
+          "first": 21,
+          "peak": 5749.999999999998,
+          "layer": "time"
+        },
+        {
+          "metric": "jerk",
+          "first": 21,
+          "peak": 431250.00000000006,
+          "layer": "time"
+        },
+        {
+          "metric": "position",
+          "first": 21,
+          "peak": 1.15,
+          "layer": "pose"
+        },
+        {
+          "metric": "velocity",
+          "first": 21,
+          "peak": 57.50000000000011,
+          "layer": "time"
+        }
+      ]
+    },
+    {
+      "injection": "luminance",
+      "frame": 24,
+      "result": [
+        {
+          "metric": "luminance",
+          "first": 24,
+          "peak": 0.15000000000000002,
+          "layer": "compositor"
+        }
+      ]
+    },
+    {
+      "injection": "smoothness",
+      "frame": 27,
+      "result": [
+        {
+          "metric": "smoothness",
+          "first": 26,
+          "peak": 5749.999999999989,
+          "layer": "curve"
+        },
+        {
+          "metric": "acceleration",
+          "first": 27,
+          "peak": 5749.999999999989,
+          "layer": "time"
+        },
+        {
+          "metric": "jerk",
+          "first": 27,
+          "peak": 431250.00000000204,
+          "layer": "time"
+        },
+        {
+          "metric": "position",
+          "first": 27,
+          "peak": 1.15,
+          "layer": "pose"
+        },
+        {
+          "metric": "velocity",
+          "first": 27,
+          "peak": 57.49999999999994,
+          "layer": "time"
+        }
+      ]
+    },
+    {
+      "injection": "foot-slip",
+      "frame": 30,
+      "result": [
+        {
+          "metric": "foot-slip",
+          "first": 30,
+          "peak": 0.08,
+          "layer": "contact"
+        }
+      ]
+    },
+    {
+      "injection": "signed-area",
+      "frame": 33,
+      "result": [
+        {
+          "metric": "distortion",
+          "first": 33,
+          "peak": 0.3999999999999999,
+          "layer": "deformer"
+        },
+        {
+          "metric": "signed-area",
+          "first": 33,
+          "peak": 1.2,
+          "layer": "deformer"
+        }
+      ]
+    },
+    {
+      "injection": "distortion",
+      "frame": 36,
+      "result": [
+        {
+          "metric": "distortion",
+          "first": 36,
+          "peak": 0.3999999999999999,
+          "layer": "deformer"
+        },
+        {
+          "metric": "signed-area",
+          "first": 36,
+          "peak": 1.2,
+          "layer": "deformer"
+        }
+      ]
+    },
+    {
+      "injection": "contact",
+      "frame": 39,
+      "result": [
+        {
+          "metric": "contact",
+          "first": 39,
+          "peak": 0.12,
+          "layer": "contact"
+        }
+      ]
+    },
+    {
+      "injection": "loop-seam",
+      "frame": 42,
+      "result": [
+        {
+          "metric": "loop-seam",
+          "first": 42,
+          "peak": 0.2,
+          "layer": "time"
+        }
+      ]
+    },
+    {
+      "injection": "perceptual",
+      "frame": 45,
+      "result": [
+        {
+          "metric": "perceptual",
+          "first": 45,
+          "peak": 0.9886601273844404,
+          "layer": "compositor"
+        }
+      ]
+    },
+    {
+      "injection": "cached-vs-uncached",
+      "frame": 48,
+      "result": [
+        {
+          "metric": "cached-vs-uncached",
+          "first": 48,
+          "peak": 0.9000000000000001,
+          "layer": "cache-or-downstream"
+        }
+      ]
+    }
+  ],
+  "predeclaredThresholds": {
+    "position": 0.75,
+    "velocity": 3.0,
+    "acceleration": 8.0,
+    "jerk": 20.0,
+    "luminance": 0.08,
+    "smoothness": 6.0,
+    "foot-slip": 0.012,
+    "signed-area": 0.18,
+    "distortion": 0.16,
+    "contact": 0.03,
+    "loop-seam": 0.05,
+    "perceptual": 0.1
+  },
+  "cacheBypass": "fault clears",
+  "tuning": {
+    "prior": 170,
+    "fitted": 200.00000000064907,
+    "selected": 200.00000000064907,
+    "accepted": true,
+    "trainCount": 45,
+    "holdoutCount": 16,
+    "beforeHoldoutRMSE": 31.62119542332326,
+    "afterHoldoutRMSE": 6.84137264583375e-10
+  },
+  "rollback": {
+    "prior": 200,
+    "fitted": 79.99999999985691,
+    "selected": 200,
+    "accepted": false,
+    "trainCount": 45,
+    "holdoutCount": 16,
+    "beforeHoldoutRMSE": 1.4210854715202004e-14,
+    "afterHoldoutRMSE": 126.48478169344388
+  },
+  "sourceRoutes": {
+    "curve/time": "D16a/D16b pixel SSIM and timestamp alignment; inspect input stamps before tuning",
+    "cache": "R09 + SK14 direct vs cached output; confirm via cache bypass, not cache identity alone",
+    "fit": "D16c/D16d residual scaling, bounds and holdout"
+  },
+  "limits": "Authored injection/control set; not independent blind acceptance; artistic judgment not automated"
+}
