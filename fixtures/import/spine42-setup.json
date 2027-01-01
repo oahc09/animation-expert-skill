@@ -1,0 +1,18 @@
+{
+  "skeleton": {
+    "spine": "4.2.0"
+  },
+  "bones": [
+    {
+      "name": "body",
+      "x": 10,
+      "y": 20,
+      "rotation": 90
+    },
+    {
+      "name": "ear",
+      "parent": "body",
+      "x": 3
+    }
+  ]
+}

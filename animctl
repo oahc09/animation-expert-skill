@@ -57,7 +57,19 @@ def main():
     studio=commands.add_parser('studio',help='render sheep expressions and 3D gait studies')
     studio.add_argument('--case',choices=['B','C','all'],default='all')
     studio.add_argument('--out',type=Path,default=Path('out/studio'))
+    imp=commands.add_parser('import-check',help='validate a setup-pose JSON against its named profile')
+    imp.add_argument('--profiles',default='spine42,dragonbones')
+    imp.add_argument('--input',type=Path,help='one JSON file (use one profile)')
+    imp.add_argument('--report',type=Path,default=Path('out/coverage.json'))
     args = cli.parse_args()
+    if args.command == 'import-check':
+        from tools.rig_import import InputError, run
+        if args.input and ',' in args.profiles:
+            cli.error('--input needs exactly one profile')
+        try:
+            return run(args)
+        except InputError as err:
+            cli.error(str(err))
     if args.command in ('studio','polish','verify','benchmark','capture','reconstruct','replay','doctor') or (args.command=='evaluate' and 'reconstruction' in args.suite):
         local=ROOT/'out/venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
         if local.exists() and Path(sys.prefix).resolve()!=(ROOT/'out/venv').resolve():
