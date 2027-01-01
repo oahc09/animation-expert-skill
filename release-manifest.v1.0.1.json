@@ -110,7 +110,7 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。",
       "next": "默认不变：Dance头/躯干仍无可信重现，P95 5.07→7.34px；Walking误报6→11。完整跨域与盲评仍缺。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
@@ -128,7 +128,10 @@
         "reports/v1.0.1/host/track-consensus/overview.webp",
         "docs/source-layer-budget-and-tracking-2027-01-01.md",
         "reports/v1.0.1/host/temporal-bank/comparison.json",
-        "reports/v1.0.1/host/temporal-bank/same-frame.webp"
+        "reports/v1.0.1/host/temporal-bank/same-frame.webp",
+        "docs/video-endpoint-tracking-2027-01-01.md",
+        "reports/v1.0.1/host/endpoint-tracks/five-clips.json",
+        "reports/v1.0.1/host/endpoint-tracks/dance.webp"
       ]
     },
     {
@@ -629,7 +632,7 @@
     {
       "id": "E",
       "scope": "case",
-      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。",
+      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。",
       "next": "需独立视觉/盲评；无足压真值、跨域预训练及遮挡视频到任意3D角色完整重建未证。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "verdict": "PARTIAL",
@@ -643,7 +646,10 @@
         "reports/v1.0.1/host/fox-edit/Walk-model-edit.json",
         "reports/v1.0.1/host/fox-edit/Walk-prior.npz",
         "reports/v1.0.1/host/fox-edit/poses.webp",
-        "reports/v1.0.1/host/fox-edit/report.json"
+        "reports/v1.0.1/host/fox-edit/report.json",
+        "docs/video-endpoint-tracking-2027-01-01.md",
+        "reports/v1.0.1/host/endpoint-tracks/five-clips.json",
+        "reports/v1.0.1/host/endpoint-tracks/dance.webp"
       ]
     },
     {

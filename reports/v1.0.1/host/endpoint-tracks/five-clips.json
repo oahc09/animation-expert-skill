@@ -1,0 +1,995 @@
+[
+  {
+    "clip": "Dance",
+    "sourceSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "frames": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "firstPins": 24,
+    "lastPins": 14,
+    "heldoutScoring": [
+      18,
+      32
+    ],
+    "lockSource": "score generator simulates a correctly labeled visible last frame, rounded to whole pixels; guided upper-bound, not human input or inference",
+    "results": {
+      "unassisted-first-only": {
+        "interior": {
+          "allPoints": 720,
+          "visible": 470,
+          "knownVisible": 116,
+          "invisibleEmitted": 11,
+          "medianPx": 1.0960144224688442,
+          "p95Px": 5.071811076582896
+        },
+        "afterOcclusion": {
+          "allPoints": 360,
+          "visible": 255,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 120,
+            "visible": 105,
+            "knownVisible": 0,
+            "invisibleEmitted": 0,
+            "medianPx": null,
+            "p95Px": null
+          },
+          "torso": {
+            "allPoints": 120,
+            "visible": 90,
+            "knownVisible": 0,
+            "invisibleEmitted": 0,
+            "medianPx": null,
+            "p95Px": null
+          },
+          "hands": {
+            "allPoints": 120,
+            "visible": 60,
+            "knownVisible": 0,
+            "invisibleEmitted": 0,
+            "medianPx": null,
+            "p95Px": null
+          }
+        }
+      },
+      "two-locked-endpoints": {
+        "interior": {
+          "allPoints": 720,
+          "visible": 470,
+          "knownVisible": 335,
+          "invisibleEmitted": 17,
+          "medianPx": 0.5335606537531005,
+          "p95Px": 3.4646986965181785
+        },
+        "afterOcclusion": {
+          "allPoints": 360,
+          "visible": 255,
+          "knownVisible": 197,
+          "invisibleEmitted": 0,
+          "medianPx": 0.4561664072178225,
+          "p95Px": 0.7648004025823129
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 120,
+            "visible": 105,
+            "knownVisible": 105,
+            "invisibleEmitted": 0,
+            "medianPx": 0.37659075003822723,
+            "p95Px": 0.5810152566108973
+          },
+          "torso": {
+            "allPoints": 120,
+            "visible": 90,
+            "knownVisible": 85,
+            "invisibleEmitted": 0,
+            "medianPx": 0.4771123569426036,
+            "p95Px": 0.5878610014867942
+          },
+          "hands": {
+            "allPoints": 120,
+            "visible": 60,
+            "knownVisible": 7,
+            "invisibleEmitted": 0,
+            "medianPx": 2.637813868209911,
+            "p95Px": 2.77540952520104
+          }
+        }
+      },
+      "two-locked-consensus": {
+        "interior": {
+          "allPoints": 720,
+          "visible": 470,
+          "knownVisible": 304,
+          "invisibleEmitted": 11,
+          "medianPx": 0.5116967348352285,
+          "p95Px": 2.777954195664971
+        },
+        "afterOcclusion": {
+          "allPoints": 360,
+          "visible": 255,
+          "knownVisible": 193,
+          "invisibleEmitted": 0,
+          "medianPx": 0.4382597425542358,
+          "p95Px": 0.5978978872043264
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 120,
+            "visible": 105,
+            "knownVisible": 105,
+            "invisibleEmitted": 0,
+            "medianPx": 0.37659075003822723,
+            "p95Px": 0.5810152566108973
+          },
+          "torso": {
+            "allPoints": 120,
+            "visible": 90,
+            "knownVisible": 85,
+            "invisibleEmitted": 0,
+            "medianPx": 0.4771123569426036,
+            "p95Px": 0.5878610014867942
+          },
+          "hands": {
+            "allPoints": 120,
+            "visible": 60,
+            "knownVisible": 3,
+            "invisibleEmitted": 0,
+            "medianPx": 1.7494287477657455,
+            "p95Px": 2.327564007605735
+          }
+        }
+      }
+    }
+  },
+  {
+    "clip": "Wave",
+    "sourceSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "frames": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "firstPins": 24,
+    "lastPins": 17,
+    "heldoutScoring": [
+      18,
+      32
+    ],
+    "lockSource": "score generator simulates a correctly labeled visible last frame, rounded to whole pixels; guided upper-bound, not human input or inference",
+    "results": {
+      "unassisted-first-only": {
+        "interior": {
+          "allPoints": 720,
+          "visible": 495,
+          "knownVisible": 317,
+          "invisibleEmitted": 0,
+          "medianPx": 0.2456181892006824,
+          "p95Px": 1.144307025599196
+        },
+        "afterOcclusion": {
+          "allPoints": 360,
+          "visible": 267,
+          "knownVisible": 124,
+          "invisibleEmitted": 0,
+          "medianPx": 0.2538591808527326,
+          "p95Px": 0.9437844416418687
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 120,
+            "visible": 91,
+            "knownVisible": 32,
+            "invisibleEmitted": 0,
+            "medianPx": 0.4190422053142763,
+            "p95Px": 1.0698295710183503
+          },
+          "torso": {
+            "allPoints": 120,
+            "visible": 101,
+            "knownVisible": 62,
+            "invisibleEmitted": 0,
+            "medianPx": 0.1610403665980662,
+            "p95Px": 0.5521221069587241
+          },
+          "hands": {
+            "allPoints": 120,
+            "visible": 75,
+            "knownVisible": 30,
+            "invisibleEmitted": 0,
+            "medianPx": 0.23165892406530447,
+            "p95Px": 0.7609209798736021
+          }
+        }
+      },
+      "two-locked-endpoints": {
+        "interior": {
+          "allPoints": 720,
+          "visible": 495,
+          "knownVisible": 409,
+          "invisibleEmitted": 0,
+          "medianPx": 0.3201889176251401,
+          "p95Px": 1.1060094080109661
+        },
+        "afterOcclusion": {
+          "allPoints": 360,
+          "visible": 267,
+          "knownVisible": 214,
+          "invisibleEmitted": 0,
+          "medianPx": 0.34854387968822453,
+          "p95Px": 0.7786902129671271
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 120,
+            "visible": 91,
+            "knownVisible": 90,
+            "invisibleEmitted": 0,
+            "medianPx": 0.45136356070423955,
+            "p95Px": 0.9734840240045649
+          },
+          "torso": {
+            "allPoints": 120,
+            "visible": 101,
+            "knownVisible": 90,
+            "invisibleEmitted": 0,
+            "medianPx": 0.3163429394413112,
+            "p95Px": 0.5112672886535353
+          },
+          "hands": {
+            "allPoints": 120,
+            "visible": 75,
+            "knownVisible": 34,
+            "invisibleEmitted": 0,
+            "medianPx": 0.2635364605307233,
+            "p95Px": 0.5704924133981997
+          }
+        }
+      },
+      "two-locked-consensus": {
+        "interior": {
+          "allPoints": 720,
+          "visible": 495,
+          "knownVisible": 403,
+          "invisibleEmitted": 0,
+          "medianPx": 0.3138650382367127,
+          "p95Px": 0.9753593254759868
+        },
+        "afterOcclusion": {
+          "allPoints": 360,
+          "visible": 267,
+          "knownVisible": 214,
+          "invisibleEmitted": 0,
+          "medianPx": 0.34854387968822453,
+          "p95Px": 0.7786902129671271
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 120,
+            "visible": 91,
+            "knownVisible": 90,
+            "invisibleEmitted": 0,
+            "medianPx": 0.45136356070423955,
+            "p95Px": 0.9734840240045649
+          },
+          "torso": {
+            "allPoints": 120,
+            "visible": 101,
+            "knownVisible": 90,
+            "invisibleEmitted": 0,
+            "medianPx": 0.3163429394413112,
+            "p95Px": 0.5112672886535353
+          },
+          "hands": {
+            "allPoints": 120,
+            "visible": 75,
+            "knownVisible": 34,
+            "invisibleEmitted": 0,
+            "medianPx": 0.2635364605307233,
+            "p95Px": 0.5704924133981997
+          }
+        }
+      }
+    }
+  },
+  {
+    "clip": "Walking",
+    "sourceSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "frames": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "firstPins": 24,
+    "lastPins": 24,
+    "heldoutScoring": [
+      18,
+      27
+    ],
+    "lockSource": "score generator simulates a correctly labeled visible last frame, rounded to whole pixels; guided upper-bound, not human input or inference",
+    "results": {
+      "unassisted-first-only": {
+        "interior": {
+          "allPoints": 600,
+          "visible": 441,
+          "knownVisible": 220,
+          "invisibleEmitted": 6,
+          "medianPx": 0.6059979049634912,
+          "p95Px": 1.4651108574022216
+        },
+        "afterOcclusion": {
+          "allPoints": 240,
+          "visible": 218,
+          "knownVisible": 56,
+          "invisibleEmitted": 0,
+          "medianPx": 0.6932014702132927,
+          "p95Px": 1.3397901029481505
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 80,
+            "visible": 75,
+            "knownVisible": 46,
+            "invisibleEmitted": 0,
+            "medianPx": 0.7552911197684511,
+            "p95Px": 1.3854657855832921
+          },
+          "torso": {
+            "allPoints": 80,
+            "visible": 67,
+            "knownVisible": 8,
+            "invisibleEmitted": 0,
+            "medianPx": 0.6488900119418988,
+            "p95Px": 0.9631537074099995
+          },
+          "hands": {
+            "allPoints": 80,
+            "visible": 76,
+            "knownVisible": 2,
+            "invisibleEmitted": 0,
+            "medianPx": 0.16674291166247457,
+            "p95Px": 0.22780196837883154
+          }
+        }
+      },
+      "two-locked-endpoints": {
+        "interior": {
+          "allPoints": 600,
+          "visible": 441,
+          "knownVisible": 319,
+          "invisibleEmitted": 11,
+          "medianPx": 0.677240389967343,
+          "p95Px": 1.836862785195019
+        },
+        "afterOcclusion": {
+          "allPoints": 240,
+          "visible": 218,
+          "knownVisible": 159,
+          "invisibleEmitted": 5,
+          "medianPx": 0.7438298839307312,
+          "p95Px": 1.8836331931152477
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 80,
+            "visible": 75,
+            "knownVisible": 75,
+            "invisibleEmitted": 5,
+            "medianPx": 0.7646022237562061,
+            "p95Px": 1.8444962531629983
+          },
+          "torso": {
+            "allPoints": 80,
+            "visible": 67,
+            "knownVisible": 41,
+            "invisibleEmitted": 0,
+            "medianPx": 0.5980563812797437,
+            "p95Px": 1.5222012406641385
+          },
+          "hands": {
+            "allPoints": 80,
+            "visible": 76,
+            "knownVisible": 43,
+            "invisibleEmitted": 0,
+            "medianPx": 1.0614558799080964,
+            "p95Px": 2.219802293738875
+          }
+        }
+      },
+      "two-locked-consensus": {
+        "interior": {
+          "allPoints": 600,
+          "visible": 441,
+          "knownVisible": 292,
+          "invisibleEmitted": 11,
+          "medianPx": 0.6538216211267436,
+          "p95Px": 1.7315433305740437
+        },
+        "afterOcclusion": {
+          "allPoints": 240,
+          "visible": 218,
+          "knownVisible": 138,
+          "invisibleEmitted": 5,
+          "medianPx": 0.7063333900625782,
+          "p95Px": 1.8395771453668666
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 80,
+            "visible": 75,
+            "knownVisible": 67,
+            "invisibleEmitted": 5,
+            "medianPx": 0.7646022237562061,
+            "p95Px": 1.8548468142941157
+          },
+          "torso": {
+            "allPoints": 80,
+            "visible": 67,
+            "knownVisible": 35,
+            "invisibleEmitted": 0,
+            "medianPx": 0.5248005889421635,
+            "p95Px": 0.8942804800845694
+          },
+          "hands": {
+            "allPoints": 80,
+            "visible": 76,
+            "knownVisible": 36,
+            "invisibleEmitted": 0,
+            "medianPx": 0.8464201379441498,
+            "p95Px": 1.8856408641685225
+          }
+        }
+      }
+    }
+  },
+  {
+    "clip": "Running",
+    "sourceSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "frames": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "firstPins": 24,
+    "lastPins": 22,
+    "heldoutScoring": [
+      18,
+      27
+    ],
+    "lockSource": "score generator simulates a correctly labeled visible last frame, rounded to whole pixels; guided upper-bound, not human input or inference",
+    "results": {
+      "unassisted-first-only": {
+        "interior": {
+          "allPoints": 600,
+          "visible": 308,
+          "knownVisible": 154,
+          "invisibleEmitted": 13,
+          "medianPx": 0.6918141887335105,
+          "p95Px": 2.974372899972819
+        },
+        "afterOcclusion": {
+          "allPoints": 240,
+          "visible": 138,
+          "knownVisible": 27,
+          "invisibleEmitted": 3,
+          "medianPx": 1.046976582260782,
+          "p95Px": 3.1438259028155175
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 80,
+            "visible": 67,
+            "knownVisible": 24,
+            "invisibleEmitted": 3,
+            "medianPx": 1.3008875628458783,
+            "p95Px": 3.1675914884022927
+          },
+          "torso": {
+            "allPoints": 80,
+            "visible": 51,
+            "knownVisible": 3,
+            "invisibleEmitted": 0,
+            "medianPx": 0.4943689519529341,
+            "p95Px": 0.6102128739318347
+          },
+          "hands": {
+            "allPoints": 80,
+            "visible": 20,
+            "knownVisible": 0,
+            "invisibleEmitted": 0,
+            "medianPx": null,
+            "p95Px": null
+          }
+        }
+      },
+      "two-locked-endpoints": {
+        "interior": {
+          "allPoints": 600,
+          "visible": 308,
+          "knownVisible": 220,
+          "invisibleEmitted": 19,
+          "medianPx": 0.6159006911335541,
+          "p95Px": 1.992651507904503
+        },
+        "afterOcclusion": {
+          "allPoints": 240,
+          "visible": 138,
+          "knownVisible": 94,
+          "invisibleEmitted": 1,
+          "medianPx": 0.7517784751997648,
+          "p95Px": 2.8945317524850713
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 80,
+            "visible": 67,
+            "knownVisible": 56,
+            "invisibleEmitted": 0,
+            "medianPx": 0.6997422809872407,
+            "p95Px": 1.6285135031732219
+          },
+          "torso": {
+            "allPoints": 80,
+            "visible": 51,
+            "knownVisible": 35,
+            "invisibleEmitted": 0,
+            "medianPx": 1.053295333511206,
+            "p95Px": 4.49010434747874
+          },
+          "hands": {
+            "allPoints": 80,
+            "visible": 20,
+            "knownVisible": 3,
+            "invisibleEmitted": 1,
+            "medianPx": 0.2947135504234207,
+            "p95Px": 1.2560940955642186
+          }
+        }
+      },
+      "two-locked-consensus": {
+        "interior": {
+          "allPoints": 600,
+          "visible": 308,
+          "knownVisible": 190,
+          "invisibleEmitted": 7,
+          "medianPx": 0.5843439420767464,
+          "p95Px": 1.7599675505419525
+        },
+        "afterOcclusion": {
+          "allPoints": 240,
+          "visible": 138,
+          "knownVisible": 77,
+          "invisibleEmitted": 0,
+          "medianPx": 0.7011707021710634,
+          "p95Px": 2.668890040634382
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 80,
+            "visible": 67,
+            "knownVisible": 45,
+            "invisibleEmitted": 0,
+            "medianPx": 0.675957967749734,
+            "p95Px": 1.480760678031465
+          },
+          "torso": {
+            "allPoints": 80,
+            "visible": 51,
+            "knownVisible": 30,
+            "invisibleEmitted": 0,
+            "medianPx": 1.080315338639899,
+            "p95Px": 4.686473927121611
+          },
+          "hands": {
+            "allPoints": 80,
+            "visible": 20,
+            "knownVisible": 2,
+            "invisibleEmitted": 0,
+            "medianPx": 0.24089541558992283,
+            "p95Px": 0.2893317369400709
+          }
+        }
+      }
+    }
+  },
+  {
+    "clip": "Jump",
+    "sourceSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "frames": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "firstPins": 24,
+    "lastPins": 21,
+    "heldoutScoring": [
+      18,
+      20
+    ],
+    "lockSource": "score generator simulates a correctly labeled visible last frame, rounded to whole pixels; guided upper-bound, not human input or inference",
+    "results": {
+      "unassisted-first-only": {
+        "interior": {
+          "allPoints": 432,
+          "visible": 259,
+          "knownVisible": 52,
+          "invisibleEmitted": 12,
+          "medianPx": 1.0238705392495189,
+          "p95Px": 8.739923171790617
+        },
+        "afterOcclusion": {
+          "allPoints": 72,
+          "visible": 68,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 24,
+            "visible": 22,
+            "knownVisible": 0,
+            "invisibleEmitted": 0,
+            "medianPx": null,
+            "p95Px": null
+          },
+          "torso": {
+            "allPoints": 24,
+            "visible": 23,
+            "knownVisible": 0,
+            "invisibleEmitted": 0,
+            "medianPx": null,
+            "p95Px": null
+          },
+          "hands": {
+            "allPoints": 24,
+            "visible": 23,
+            "knownVisible": 0,
+            "invisibleEmitted": 0,
+            "medianPx": null,
+            "p95Px": null
+          }
+        }
+      },
+      "two-locked-endpoints": {
+        "interior": {
+          "allPoints": 432,
+          "visible": 259,
+          "knownVisible": 85,
+          "invisibleEmitted": 8,
+          "medianPx": 0.9854410359387461,
+          "p95Px": 4.884934799558959
+        },
+        "afterOcclusion": {
+          "allPoints": 72,
+          "visible": 68,
+          "knownVisible": 40,
+          "invisibleEmitted": 0,
+          "medianPx": 0.9945145733876746,
+          "p95Px": 3.2953859129279097
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 24,
+            "visible": 22,
+            "knownVisible": 21,
+            "invisibleEmitted": 0,
+            "medianPx": 1.7021368285372973,
+            "p95Px": 3.5923179489240042
+          },
+          "torso": {
+            "allPoints": 24,
+            "visible": 23,
+            "knownVisible": 11,
+            "invisibleEmitted": 0,
+            "medianPx": 0.5895350028117794,
+            "p95Px": 1.6324135971735685
+          },
+          "hands": {
+            "allPoints": 24,
+            "visible": 23,
+            "knownVisible": 8,
+            "invisibleEmitted": 0,
+            "medianPx": 0.7900892811897646,
+            "p95Px": 1.6984782971019485
+          }
+        }
+      },
+      "two-locked-consensus": {
+        "interior": {
+          "allPoints": 432,
+          "visible": 259,
+          "knownVisible": 68,
+          "invisibleEmitted": 8,
+          "medianPx": 0.7572451171427015,
+          "p95Px": 4.2654529709557805
+        },
+        "afterOcclusion": {
+          "allPoints": 72,
+          "visible": 68,
+          "knownVisible": 33,
+          "invisibleEmitted": 0,
+          "medianPx": 0.793905262756423,
+          "p95Px": 2.8134086139657333
+        },
+        "fullOccluder": {
+          "allPoints": 120,
+          "visible": 0,
+          "knownVisible": 0,
+          "invisibleEmitted": 0,
+          "medianPx": null,
+          "p95Px": null
+        },
+        "layers": {
+          "head": {
+            "allPoints": 24,
+            "visible": 22,
+            "knownVisible": 17,
+            "invisibleEmitted": 0,
+            "medianPx": 1.0756996657100215,
+            "p95Px": 3.283814873954021
+          },
+          "torso": {
+            "allPoints": 24,
+            "visible": 23,
+            "knownVisible": 11,
+            "invisibleEmitted": 0,
+            "medianPx": 0.5895350028117794,
+            "p95Px": 1.6324135971735685
+          },
+          "hands": {
+            "allPoints": 24,
+            "visible": 23,
+            "knownVisible": 5,
+            "invisibleEmitted": 0,
+            "medianPx": 0.5958278616845568,
+            "p95Px": 1.6126058567079526
+          }
+        }
+      }
+    }
+  }
+]
