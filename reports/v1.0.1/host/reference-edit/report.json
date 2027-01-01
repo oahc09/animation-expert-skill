@@ -1,0 +1,46 @@
+{
+  "input": "original procedurally animated ship and camera; first-frame manual ROIs",
+  "frames": 61,
+  "tuning": {
+    "prior": 165.0,
+    "fitted": 200.01127359688533,
+    "selected": 200.01127359688533,
+    "accepted": true,
+    "trainCount": 45,
+    "holdoutCount": 16,
+    "beforeHoldoutRMSE": 30.74593538942409,
+    "afterHoldoutRMSE": 0.26368756293061163
+  },
+  "regressionControl": {
+    "prior": 200,
+    "fitted": 100.00525653283911,
+    "selected": 200,
+    "accepted": false,
+    "trainCount": 45,
+    "holdoutCount": 16,
+    "beforeHoldoutRMSE": 0.26357584297503467,
+    "afterHoldoutRMSE": 87.83440888343978
+  },
+  "fullOcclusions": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "coverage": 0.8852459016393442,
+  "flatFramesRejected": 61,
+  "measuredMaxPointErrorPx": 0.0,
+  "measuredMaxCameraErrorPx": 0.0,
+  "preserveMask": "true means keep",
+  "lockedKeys": 19,
+  "preservedExactly": true,
+  "midpointLibraryVsSplineY": -5.991996538445681,
+  "model": "NOT_RUN; interpolation and owned motion sample are not AI inference",
+  "exports": [
+    "editable-clip.json",
+    "sprite-strip.png"
+  ]
+}
