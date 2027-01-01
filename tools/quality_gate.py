@@ -2,7 +2,7 @@
 Numbers here are host fixture thresholds, not universal perception requirements.
 """
 import argparse
-import json
+import json,math
 from pathlib import Path
 import numpy as np
 
@@ -30,9 +30,9 @@ def metrics(ref,cur):
     # Backwards finite derivatives attributed to the latest sample in their support.
     diff=dx
     for n in (1,2,3):
-        diff=np.diff(diff)/np.diff(t)[n-1:];res[n:,n]=np.abs(diff)
+        diff=np.diff(diff)/(t[n:]-t[:-n]);res[n:,n]=math.factorial(n)*np.abs(diff)
     res[:,4]=np.abs(cur['luma'].mean((1,2))-ref['luma'].mean((1,2)))
-    res[1:-1,5]=np.abs(np.diff(dx,2))/(np.diff(t)[:-1]**2)
+    res[1:-1,5]=2*np.abs(np.diff(np.diff(dx)/np.diff(t)))/(t[2:]-t[:-2])
     stance=ref['stance'] & cur['stance'];res[1:,6]=np.where(stance[1:]&stance[:-1],np.linalg.norm(np.diff(cur['feet'],axis=0)-np.diff(ref['feet'],axis=0),axis=1),0)
     def geom(m):
         u=m[:,1]-m[:,0];v=m[:,2]-m[:,0];a=(u[:,0]*v[:,1]-u[:,1]*v[:,0])*.5

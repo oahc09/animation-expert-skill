@@ -297,11 +297,16 @@
     {
       "id": "T16",
       "scope": "unit",
-      "hostResult": "训练/留出隔离、有界鲁棒拟合，留出变坏时保留旧参数",
-      "next": "全部 12 类质量指标、故障定位、感知与艺术性",
+      "hostResult": "12 项注入和缓存旁路，真实作者动画第 12 帧错帧/闪烁辨别、不可见区分报、变步长解析验算、连续留出及锁键/事件/接触回滚，TRF 与 GP 双搜索。",
+      "next": "宿主确定性/受控扰动符合专项工程复核条件，真实主观艺术性与独立盲测未签收。",
       "record": "reports/v1.0.1/host/quality/quality.json",
       "rerun": "python -m tools.quality_gate --out out/capability/T16",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/quality-attribution-2027-01-01.md",
+        "reports/v1.0.1/host/quality-robot/report.json",
+        "reports/v1.0.1/host/quality-robot/pulse.webp"
+      ]
     },
     {
       "id": "T17",
@@ -427,7 +432,12 @@
       "hostResult": "带阴性对照的 12 指标、缓存旁路和留出回滚",
       "next": "冻结独立故障集与跨角色盲测",
       "record": "reports/v1.0.1/host/quality/quality.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/quality-attribution-2027-01-01.md",
+        "reports/v1.0.1/host/quality-robot/report.json",
+        "reports/v1.0.1/host/quality-robot/pulse.webp"
+      ]
     },
     {
       "id": "J",
@@ -540,7 +550,10 @@
     "reports/v1.0.1/host/vector-boolean/report.json": "ca01e5e3730ddd62c3e5af268f496817443a22eb594b2d893f0fe1b7a683cb6a",
     "reports/v1.0.1/host/vector-nested/comparison.webp": "55af5a44c73e236e5fcceb128ec9f81cba27e53f9afde65f6c845908dfc6551c",
     "reports/v1.0.1/host/vector-nested/curve.json": "1d14485be4af5bb566b4d5d4fdc2635f08fc7eccacb13c724c445748282c213a",
-    "reports/v1.0.1/host/vector-nested/report.json": "706cd7d4429685774a653986ce9bfffc2c1815214900aab00b4206ef5d52962c"
+    "reports/v1.0.1/host/vector-nested/report.json": "706cd7d4429685774a653986ce9bfffc2c1815214900aab00b4206ef5d52962c",
+    "docs/quality-attribution-2027-01-01.md": "246a92e051003afd4224f4e15faebba7ce94cc37731b7023dc0b57a227a350fc",
+    "reports/v1.0.1/host/quality-robot/report.json": "7408e97c28d93fbe3baf2d1d057e3682413122096b7ea9bcacab70b5edd6dc50",
+    "reports/v1.0.1/host/quality-robot/pulse.webp": "280b0bff5388a7f2ec39ad5d89ad7171eeb893749077747d349cab898621a83e"
   },
   "independent": {
     "devices": [],

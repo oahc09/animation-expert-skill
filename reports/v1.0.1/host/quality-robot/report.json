@@ -1,0 +1,790 @@
+{
+  "source": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "clip": "Wave",
+  "baseFrames": 32,
+  "host": "CC0 original animation CPU readback; introduced corruptions are labeled, not naturally observed defects",
+  "normalization": "gray / 255, common camera translation; only shared foreground triangle IDs scored; changing / unobservable pixels reported separately per frame",
+  "lag": {
+    "unshiftedMAE": 0.007070589435284517,
+    "secondaryOneFrameHypothesis": 0.0,
+    "rawMAE": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.00988672090623275,
+      0.0050820793433652535,
+      0.004462164302685579,
+      0.003472292221662227,
+      0.005330837353301174,
+      0.011557587539299684,
+      0.005284877720978232,
+      0.010687954496364028,
+      0.010141358869129048,
+      0.0040242878056975535,
+      0.010739434084527325,
+      0.006281109751121992,
+      0.0044774041807665544,
+      0.004849041207670338,
+      0.008338493292053663,
+      0.004634122927016583,
+      0.0102140782873737,
+      0.004673722610219118,
+      0.00945892432860537,
+      0.007815297477620178
+    ],
+    "compensated": [
+      {
+        "frame": 1,
+        "qualified": 7230,
+        "unknown": 25450,
+        "mean": 0.0
+      },
+      {
+        "frame": 2,
+        "qualified": 6706,
+        "unknown": 25974,
+        "mean": 0.0
+      },
+      {
+        "frame": 3,
+        "qualified": 6481,
+        "unknown": 26199,
+        "mean": 0.0
+      },
+      {
+        "frame": 4,
+        "qualified": 6282,
+        "unknown": 26398,
+        "mean": 0.0
+      },
+      {
+        "frame": 5,
+        "qualified": 6213,
+        "unknown": 26467,
+        "mean": 0.0
+      },
+      {
+        "frame": 6,
+        "qualified": 5984,
+        "unknown": 26696,
+        "mean": 0.0
+      },
+      {
+        "frame": 7,
+        "qualified": 6013,
+        "unknown": 26667,
+        "mean": 0.0
+      },
+      {
+        "frame": 8,
+        "qualified": 6032,
+        "unknown": 26648,
+        "mean": 0.0
+      },
+      {
+        "frame": 9,
+        "qualified": 6044,
+        "unknown": 26636,
+        "mean": 0.0
+      },
+      {
+        "frame": 10,
+        "qualified": 6100,
+        "unknown": 26580,
+        "mean": 0.0
+      },
+      {
+        "frame": 11,
+        "qualified": 6290,
+        "unknown": 26390,
+        "mean": 0.0
+      },
+      {
+        "frame": 12,
+        "qualified": 6544,
+        "unknown": 26136,
+        "mean": 0.02105206385732777
+      },
+      {
+        "frame": 13,
+        "qualified": 6537,
+        "unknown": 26143,
+        "mean": 0.023297249142888
+      },
+      {
+        "frame": 14,
+        "qualified": 6590,
+        "unknown": 26090,
+        "mean": 0.008798833645749652
+      },
+      {
+        "frame": 15,
+        "qualified": 6740,
+        "unknown": 25940,
+        "mean": 0.009341362657822778
+      },
+      {
+        "frame": 16,
+        "qualified": 6424,
+        "unknown": 26256,
+        "mean": 0.0075409615901154995
+      },
+      {
+        "frame": 17,
+        "qualified": 6372,
+        "unknown": 26308,
+        "mean": 0.021972969978952032
+      },
+      {
+        "frame": 18,
+        "qualified": 6346,
+        "unknown": 26334,
+        "mean": 0.027232222860779986
+      },
+      {
+        "frame": 19,
+        "qualified": 6420,
+        "unknown": 26260,
+        "mean": 0.022141591839227905
+      },
+      {
+        "frame": 20,
+        "qualified": 6598,
+        "unknown": 26082,
+        "mean": 0.009592924772212612
+      },
+      {
+        "frame": 21,
+        "qualified": 6593,
+        "unknown": 26087,
+        "mean": 0.025980615209833368
+      },
+      {
+        "frame": 22,
+        "qualified": 6380,
+        "unknown": 26300,
+        "mean": 0.021842768455344524
+      },
+      {
+        "frame": 23,
+        "qualified": 6538,
+        "unknown": 26142,
+        "mean": 0.02699872240116603
+      },
+      {
+        "frame": 24,
+        "qualified": 7106,
+        "unknown": 25574,
+        "mean": 0.008898307423166284
+      },
+      {
+        "frame": 25,
+        "qualified": 6542,
+        "unknown": 26138,
+        "mean": 0.006697598024229565
+      },
+      {
+        "frame": 26,
+        "qualified": 7058,
+        "unknown": 25622,
+        "mean": 0.02442673867506765
+      },
+      {
+        "frame": 27,
+        "qualified": 6850,
+        "unknown": 25830,
+        "mean": 0.021806211535709174
+      },
+      {
+        "frame": 28,
+        "qualified": 6965,
+        "unknown": 25715,
+        "mean": 0.025853637937587094
+      },
+      {
+        "frame": 29,
+        "qualified": 7021,
+        "unknown": 25659,
+        "mean": 0.023096536720371104
+      },
+      {
+        "frame": 30,
+        "qualified": 7071,
+        "unknown": 25609,
+        "mean": 0.023959780489766266
+      },
+      {
+        "frame": 31,
+        "qualified": 7362,
+        "unknown": 25318,
+        "mean": 0.006496529608855224
+      }
+    ],
+    "rawFirst": 12,
+    "compFirst": 12
+  },
+  "pulse": {
+    "rawMAE": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.019368421052631576,
+      0.0,
+      0.019358629130966948,
+      0.0,
+      0.019358629130966948,
+      0.0,
+      0.019275397796817622,
+      0.0,
+      0.019287637698898408,
+      0.0,
+      0.019613219094247243,
+      0.0,
+      0.01964993880048959,
+      0.0,
+      0.019703794369645037,
+      0.0,
+      0.01969889840881273,
+      0.0,
+      0.019566707466340268,
+      0.0
+    ],
+    "compensated": [
+      {
+        "frame": 1,
+        "qualified": 7230,
+        "unknown": 25450,
+        "mean": 0.0
+      },
+      {
+        "frame": 2,
+        "qualified": 6706,
+        "unknown": 25974,
+        "mean": 0.0
+      },
+      {
+        "frame": 3,
+        "qualified": 6481,
+        "unknown": 26199,
+        "mean": 0.0
+      },
+      {
+        "frame": 4,
+        "qualified": 6282,
+        "unknown": 26398,
+        "mean": 0.0
+      },
+      {
+        "frame": 5,
+        "qualified": 6213,
+        "unknown": 26467,
+        "mean": 0.0
+      },
+      {
+        "frame": 6,
+        "qualified": 5984,
+        "unknown": 26696,
+        "mean": 0.0
+      },
+      {
+        "frame": 7,
+        "qualified": 6013,
+        "unknown": 26667,
+        "mean": 0.0
+      },
+      {
+        "frame": 8,
+        "qualified": 6032,
+        "unknown": 26648,
+        "mean": 0.0
+      },
+      {
+        "frame": 9,
+        "qualified": 6044,
+        "unknown": 26636,
+        "mean": 0.0
+      },
+      {
+        "frame": 10,
+        "qualified": 6100,
+        "unknown": 26580,
+        "mean": 0.0
+      },
+      {
+        "frame": 11,
+        "qualified": 6290,
+        "unknown": 26390,
+        "mean": 0.0
+      },
+      {
+        "frame": 12,
+        "qualified": 6544,
+        "unknown": 26136,
+        "mean": 0.08
+      },
+      {
+        "frame": 13,
+        "qualified": 6537,
+        "unknown": 26143,
+        "mean": 0.08
+      },
+      {
+        "frame": 14,
+        "qualified": 6590,
+        "unknown": 26090,
+        "mean": 0.07999999999999999
+      },
+      {
+        "frame": 15,
+        "qualified": 6740,
+        "unknown": 25940,
+        "mean": 0.08
+      },
+      {
+        "frame": 16,
+        "qualified": 6424,
+        "unknown": 26256,
+        "mean": 0.07999999999999997
+      },
+      {
+        "frame": 17,
+        "qualified": 6372,
+        "unknown": 26308,
+        "mean": 0.07999999999999997
+      },
+      {
+        "frame": 18,
+        "qualified": 6346,
+        "unknown": 26334,
+        "mean": 0.07999999999999999
+      },
+      {
+        "frame": 19,
+        "qualified": 6420,
+        "unknown": 26260,
+        "mean": 0.07999999999999999
+      },
+      {
+        "frame": 20,
+        "qualified": 6598,
+        "unknown": 26082,
+        "mean": 0.07999999999999999
+      },
+      {
+        "frame": 21,
+        "qualified": 6593,
+        "unknown": 26087,
+        "mean": 0.07999999999999999
+      },
+      {
+        "frame": 22,
+        "qualified": 6380,
+        "unknown": 26300,
+        "mean": 0.08
+      },
+      {
+        "frame": 23,
+        "qualified": 6538,
+        "unknown": 26142,
+        "mean": 0.07999999999999999
+      },
+      {
+        "frame": 24,
+        "qualified": 7106,
+        "unknown": 25574,
+        "mean": 0.07999999999999999
+      },
+      {
+        "frame": 25,
+        "qualified": 6542,
+        "unknown": 26138,
+        "mean": 0.08
+      },
+      {
+        "frame": 26,
+        "qualified": 7058,
+        "unknown": 25622,
+        "mean": 0.08
+      },
+      {
+        "frame": 27,
+        "qualified": 6850,
+        "unknown": 25830,
+        "mean": 0.08
+      },
+      {
+        "frame": 28,
+        "qualified": 6965,
+        "unknown": 25715,
+        "mean": 0.08
+      },
+      {
+        "frame": 29,
+        "qualified": 7021,
+        "unknown": 25659,
+        "mean": 0.08000000000000002
+      },
+      {
+        "frame": 30,
+        "qualified": 7071,
+        "unknown": 25609,
+        "mean": 0.08000000000000002
+      },
+      {
+        "frame": 31,
+        "qualified": 7362,
+        "unknown": 25318,
+        "mean": 0.07999999999999999
+      }
+    ],
+    "rawFirst": 12,
+    "compFirst": 12
+  },
+  "clean": {
+    "rawMAE": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "compensated": [
+      {
+        "frame": 1,
+        "qualified": 7230,
+        "unknown": 25450,
+        "mean": 0.0
+      },
+      {
+        "frame": 2,
+        "qualified": 6706,
+        "unknown": 25974,
+        "mean": 0.0
+      },
+      {
+        "frame": 3,
+        "qualified": 6481,
+        "unknown": 26199,
+        "mean": 0.0
+      },
+      {
+        "frame": 4,
+        "qualified": 6282,
+        "unknown": 26398,
+        "mean": 0.0
+      },
+      {
+        "frame": 5,
+        "qualified": 6213,
+        "unknown": 26467,
+        "mean": 0.0
+      },
+      {
+        "frame": 6,
+        "qualified": 5984,
+        "unknown": 26696,
+        "mean": 0.0
+      },
+      {
+        "frame": 7,
+        "qualified": 6013,
+        "unknown": 26667,
+        "mean": 0.0
+      },
+      {
+        "frame": 8,
+        "qualified": 6032,
+        "unknown": 26648,
+        "mean": 0.0
+      },
+      {
+        "frame": 9,
+        "qualified": 6044,
+        "unknown": 26636,
+        "mean": 0.0
+      },
+      {
+        "frame": 10,
+        "qualified": 6100,
+        "unknown": 26580,
+        "mean": 0.0
+      },
+      {
+        "frame": 11,
+        "qualified": 6290,
+        "unknown": 26390,
+        "mean": 0.0
+      },
+      {
+        "frame": 12,
+        "qualified": 6544,
+        "unknown": 26136,
+        "mean": 0.0
+      },
+      {
+        "frame": 13,
+        "qualified": 6537,
+        "unknown": 26143,
+        "mean": 0.0
+      },
+      {
+        "frame": 14,
+        "qualified": 6590,
+        "unknown": 26090,
+        "mean": 0.0
+      },
+      {
+        "frame": 15,
+        "qualified": 6740,
+        "unknown": 25940,
+        "mean": 0.0
+      },
+      {
+        "frame": 16,
+        "qualified": 6424,
+        "unknown": 26256,
+        "mean": 0.0
+      },
+      {
+        "frame": 17,
+        "qualified": 6372,
+        "unknown": 26308,
+        "mean": 0.0
+      },
+      {
+        "frame": 18,
+        "qualified": 6346,
+        "unknown": 26334,
+        "mean": 0.0
+      },
+      {
+        "frame": 19,
+        "qualified": 6420,
+        "unknown": 26260,
+        "mean": 0.0
+      },
+      {
+        "frame": 20,
+        "qualified": 6598,
+        "unknown": 26082,
+        "mean": 0.0
+      },
+      {
+        "frame": 21,
+        "qualified": 6593,
+        "unknown": 26087,
+        "mean": 0.0
+      },
+      {
+        "frame": 22,
+        "qualified": 6380,
+        "unknown": 26300,
+        "mean": 0.0
+      },
+      {
+        "frame": 23,
+        "qualified": 6538,
+        "unknown": 26142,
+        "mean": 0.0
+      },
+      {
+        "frame": 24,
+        "qualified": 7106,
+        "unknown": 25574,
+        "mean": 0.0
+      },
+      {
+        "frame": 25,
+        "qualified": 6542,
+        "unknown": 26138,
+        "mean": 0.0
+      },
+      {
+        "frame": 26,
+        "qualified": 7058,
+        "unknown": 25622,
+        "mean": 0.0
+      },
+      {
+        "frame": 27,
+        "qualified": 6850,
+        "unknown": 25830,
+        "mean": 0.0
+      },
+      {
+        "frame": 28,
+        "qualified": 6965,
+        "unknown": 25715,
+        "mean": 0.0
+      },
+      {
+        "frame": 29,
+        "qualified": 7021,
+        "unknown": 25659,
+        "mean": 0.0
+      },
+      {
+        "frame": 30,
+        "qualified": 7071,
+        "unknown": 25609,
+        "mean": 0.0
+      },
+      {
+        "frame": 31,
+        "qualified": 7362,
+        "unknown": 25318,
+        "mean": 0.0
+      }
+    ],
+    "rawFirst": null,
+    "compFirst": null
+  },
+  "constantSSIM": 0.9999999999999386,
+  "artisticHold": "HUMAN_REVIEW: frame 6 held through 12; never scored as corruption merely for zero derivative",
+  "search": {
+    "train": [
+      0,
+      52
+    ],
+    "holdout": [
+      53,
+      80
+    ],
+    "bounds": [
+      -1,
+      1
+    ],
+    "normalization": 0.02,
+    "budget": 24,
+    "protectedKeys": [
+      0,
+      16,
+      40,
+      80
+    ],
+    "protectedContact": [
+      59,
+      64
+    ],
+    "events": [
+      14,
+      32,
+      63
+    ],
+    "results": {
+      "boundedTRF": {
+        "q": [
+          0.4199999999999964,
+          -0.2600000000000002
+        ],
+        "gates": {
+          "old": 0.3302999259786236,
+          "new": 2.2547760067517984e-15,
+          "reasons": [],
+          "accepted": true
+        },
+        "evaluations": 9,
+        "selected": "candidate"
+      },
+      "boundedGP": {
+        "q": [
+          0.40000000000000013,
+          -0.29999999999999993
+        ],
+        "gates": {
+          "old": 0.3302999259786236,
+          "new": 0.028946573754291702,
+          "reasons": [],
+          "accepted": true
+        },
+        "evaluations": 24,
+        "selected": "candidate"
+      }
+    },
+    "failedCandidates": {
+      "contact": {
+        "old": 0.3302999259786236,
+        "new": 0.0015118578920369102,
+        "reasons": [
+          "contact"
+        ],
+        "accepted": false
+      },
+      "locked-key": {
+        "old": 0.3302999259786236,
+        "new": 2.2547760067517984e-15,
+        "reasons": [
+          "locked-key"
+        ],
+        "accepted": false
+      },
+      "event-times": {
+        "old": 0.3302999259786236,
+        "new": 2.2547760067517984e-15,
+        "reasons": [
+          "event-times"
+        ],
+        "accepted": false
+      },
+      "holdout-not-improved": {
+        "old": 0.3302999259786236,
+        "new": 0.3302999259786236,
+        "reasons": [
+          "holdout-not-improved"
+        ],
+        "accepted": false
+      }
+    }
+  },
+  "irregularClockRegression": {
+    "input": "periodic dt [0.01,0.045,0.017,0.025]; x=t\u00b2, t\u00b3",
+    "oldAccelerationMaxError": 1.6470588235293557,
+    "new": "absolute+relative tolerance \u22642e-7; all interior values match 2 and 6",
+    "oldUniformGate": "same 12 named injections and cache bypass independently rerun"
+  }
+}
