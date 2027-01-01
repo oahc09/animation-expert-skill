@@ -1,0 +1,250 @@
+{
+  "version": "5.5",
+  "compatibleVersion": "5.5",
+  "name": "cheek-cards",
+  "frameRate": 24,
+  "armature": [
+    {
+      "name": "mask",
+      "type": "Armature",
+      "frameRate": 24,
+      "bone": [
+        {
+          "name": "head",
+          "transform": {
+            "x": 4,
+            "y": -2
+          }
+        },
+        {
+          "name": "jaw",
+          "parent": "head",
+          "transform": {
+            "x": 5,
+            "y": 2,
+            "skX": 20,
+            "skY": 20
+          }
+        }
+      ],
+      "slot": [
+        {
+          "name": "face",
+          "parent": "head",
+          "displayIndex": 0
+        }
+      ],
+      "skin": [
+        {
+          "name": "default",
+          "slot": [
+            {
+              "name": "face",
+              "display": [
+                {
+                  "vertices": [
+                    0,
+                    0,
+                    8,
+                    0,
+                    7,
+                    7,
+                    0,
+                    6
+                  ],
+                  "triangles": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    2,
+                    3
+                  ],
+                  "uvs": [
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    1,
+                    0,
+                    1
+                  ],
+                  "type": "mesh",
+                  "name": "plain"
+                },
+                {
+                  "vertices": [
+                    0,
+                    0,
+                    8,
+                    0,
+                    7,
+                    7,
+                    0,
+                    6
+                  ],
+                  "triangles": [
+                    0,
+                    1,
+                    2,
+                    0,
+                    2,
+                    3
+                  ],
+                  "uvs": [
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    1,
+                    0,
+                    1
+                  ],
+                  "type": "mesh",
+                  "name": "cheek",
+                  "weights": [
+                    1,
+                    0,
+                    1,
+                    2,
+                    0,
+                    0.3,
+                    1,
+                    0.7,
+                    2,
+                    0,
+                    0.6,
+                    1,
+                    0.4,
+                    1,
+                    1,
+                    1
+                  ],
+                  "slotPose": [
+                    1,
+                    0.25,
+                    -0.2,
+                    1,
+                    3,
+                    -2
+                  ],
+                  "bonePose": [
+                    1,
+                    0,
+                    1,
+                    -1,
+                    0,
+                    8,
+                    4,
+                    0,
+                    1,
+                    0,
+                    0.25,
+                    1,
+                    4,
+                    -2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animation": [
+        {
+          "name": "switch",
+          "duration": 12,
+          "playTimes": 1,
+          "slot": [
+            {
+              "name": "face",
+              "displayFrame": [
+                {
+                  "duration": 3,
+                  "value": 0
+                },
+                {
+                  "duration": 5,
+                  "value": 1
+                },
+                {
+                  "duration": 4,
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "ffd": [
+            {
+              "skin": "default",
+              "slot": "face",
+              "name": "plain",
+              "frame": [
+                {
+                  "duration": 4,
+                  "tweenEasing": 0,
+                  "offset": 3,
+                  "vertices": [
+                    3,
+                    2
+                  ]
+                },
+                {
+                  "duration": 4,
+                  "tweenEasing": 0,
+                  "offset": 2,
+                  "vertices": [
+                    -1,
+                    4
+                  ]
+                },
+                {
+                  "duration": 4,
+                  "tweenEasing": 0,
+                  "offset": 0,
+                  "vertices": []
+                }
+              ]
+            },
+            {
+              "skin": "default",
+              "slot": "face",
+              "name": "cheek",
+              "frame": [
+                {
+                  "duration": 4,
+                  "tweenEasing": 0,
+                  "offset": 3,
+                  "vertices": [
+                    0.4,
+                    2,
+                    -1
+                  ]
+                },
+                {
+                  "duration": 4,
+                  "tweenEasing": 0,
+                  "offset": 2,
+                  "vertices": [
+                    1,
+                    -0.5,
+                    -2,
+                    2
+                  ]
+                },
+                {
+                  "duration": 4,
+                  "tweenEasing": 0,
+                  "offset": 0,
+                  "vertices": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

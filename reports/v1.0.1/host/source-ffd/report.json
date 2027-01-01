@@ -1,0 +1,25 @@
+{
+  "source": "07615912ecb360437bc2eb7506cce46f49347094",
+  "pixiSlot": "263a1f5c443d80cad07c70c3d71f2385a34a3dec",
+  "fixtureSHA256": "bc633dc494aa5027c497115814b3c16e9f039eaf5a49f22e8cb19d49547d6c5e",
+  "profiles": [
+    "base (all FFD zero)",
+    "authored",
+    "stress (double second weighted key)"
+  ],
+  "samplesPerProfile": 24,
+  "vertexComparisons": 288,
+  "maxOfficialDeltaError": 1.9073486345888568e-07,
+  "maxOfficialWorldVertexError": 7.800399828283844e-07,
+  "oldOwnerRejections": 7,
+  "authoredFaceCounts": {
+    "OK": 46,
+    "NEAR_COLLAPSED": 2
+  },
+  "stressFaceCounts": {
+    "OK": 39,
+    "FLIPPED": 9
+  },
+  "minimumRatio": 0.05,
+  "limits": "two original authored meshes in DragonBones 5.5 JSON; headless official CPU timeline and Pixi CPU mesh arithmetic; no production atlas, GPU or source export application assessed"
+}

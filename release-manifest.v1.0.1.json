@@ -195,11 +195,17 @@
     {
       "id": "SK06",
       "scope": "unit",
-      "hostResult": "C++ 稀疏段、非均匀二维参数格、绝对绑定／逐影响局部增量／世界修正数值对照",
-      "next": "真实输入时间轨、与极端姿态逐面检测串联",
+      "hostResult": "原生 C++ 三空间变形与不规则参数格、固定 DragonBonesJS + Pixi 8 源码实算；3 种形变 × 24 时间点、288 个世界顶点最大差 7.81e−7。原轨 2 个近退化面、倍幅 9 个反转面均被检出；旧 owner 拒绝，未伪造通过。",
+      "next": "等待独立复核本专项；仅验证所述 mesh JSON 轨及 CPU 顶点，不能代表 DBDT、Spine 所有字段、移动 GPU 或连续时间完全无反转。",
       "record": "reports/v1.0.1/host/wardrobe-manifest.json",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/dragonbones-ffd-and-winding-2027-01-01.md",
+        "reports/v1.0.1/host/source-ffd/faces.webp",
+        "reports/v1.0.1/host/source-ffd/report.json",
+        "reports/v1.0.1/host/source-ffd/samples.json"
+      ]
     },
     {
       "id": "SK07",
@@ -688,7 +694,11 @@
     "reports/v1.0.1/host/rig-connectors/overlay.webp": "3a0c65b5aabe79ba1b98e02642043472cf9446247ddfa20f2c8108be93fbd126",
     "reports/v1.0.1/host/rig-connectors/package-check.json": "e953866f9c7daafe9c1c849b10e82625041f1a6bb1262dc8d54e7c1e47c39049",
     "reports/v1.0.1/host/rig-connectors/report.json": "03df0ceec219d929277a322aca8ebb4c71bafccfe011cb27b984967c9272fb39",
-    "docs/rig-connectors-and-portable-check-2027-01-01.md": "96120b467ee53ac757a1e1aef92c46c2474b1a1050738babd53db90b0788057c"
+    "docs/rig-connectors-and-portable-check-2027-01-01.md": "96120b467ee53ac757a1e1aef92c46c2474b1a1050738babd53db90b0788057c",
+    "docs/dragonbones-ffd-and-winding-2027-01-01.md": "b8ed6919db1efe412ee84ec1f9bc8ef69cdc6bfbf137ad97c465957001d2be5e",
+    "reports/v1.0.1/host/source-ffd/faces.webp": "ac48d7e764645baae574f0e7f133eb24c5e380baa2c82688ec23644c2d87a63a",
+    "reports/v1.0.1/host/source-ffd/report.json": "2ee5e583ab494b37786821b14eae7b600613727a34288976725e497bdb5c69be",
+    "reports/v1.0.1/host/source-ffd/samples.json": "4220e5fdcbf742eb2fed4226c3f37db85f8969640af781b57e077ad47e80d0b7"
   },
   "independent": {
     "devices": [],
