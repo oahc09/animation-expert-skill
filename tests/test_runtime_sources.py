@@ -15,7 +15,8 @@ class RuntimeSources(unittest.TestCase):
                          'locations':71,'licenseRevisions':11,'networkVerified':False})
         self.assertEqual(check_fixtures(load_fixtures(),ROOT),[])
         with TemporaryDirectory() as tmp:
-            self.assertEqual(len(check_fixtures(load_fixtures(),Path(tmp))),4)
+            self.assertCountEqual(check_fixtures(load_fixtures(),Path(tmp)),['missing '+name for name in load_fixtures()])
+            self.assertEqual(len(load_fixtures()),6)
 
     def test_mutated_lock_rejected(self):
         for mutate in (lambda s:s['sources'].pop(),lambda s:s['licenses'].pop(),

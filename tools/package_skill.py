@@ -31,6 +31,7 @@ def build(out):
 - python -m tools.advisor diagnose 3d "支撑脚滑动"
 - python -m tools.runtime_sources --online --out out/runtime-sources.json
 - python -m tools.advisor import-check --profiles spine42,dragonbones --report out/coverage.json
+- python -m tools.advisor import-check --profiles dragonbones --input fixtures/import/dragonbones-ear.dbbin --report out/ear.json
 - python -m tools.advisor inspect-mask --case lamb
 - python -m tools.advisor propose-rig --case lamb
 - python -m tools.advisor deform-sweep --case lamb --angles 20,50,80
@@ -47,6 +48,7 @@ def build(out):
            'routes/intents.yaml','routes/rules.yaml','fixtures/selection.json','sources/lock.json',
            'cases/README.md','docs/animation-expert-skill_v1.0.0_Development_Plan_2026-12-28.md']
     files+=['sources/runtime-v101-lock.json','sources/v101-fixtures.json','tools/runtime_sources.py',
+            'tools/dragonbones_asset.py','fixtures/import/dragonbones-ear.json','fixtures/import/dragonbones-ear.dbbin',
             'tools/rig_commands.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
             'tools/planar_binding.py','tools/silhouette.py','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
@@ -55,6 +57,8 @@ def build(out):
         src=ROOT/rel
         target=dest/rel
         target.parent.mkdir(parents=True,exist_ok=True)
+        if src.suffix=='.dbbin':
+            target.write_bytes(src.read_bytes());continue
         text=src.read_text('utf8')
         if src.suffix=='.md':
             def external(m):

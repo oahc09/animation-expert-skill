@@ -11,7 +11,7 @@ from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECTS = set(["EsotericSoftware/spine-runtimes","DragonBones/DragonBonesJS","Live2D/CubismNativeFramework","Inochi2D/inochi2d","rive-app/rive-runtime","godotengine/godot","cocos/cocos-engine","needle-mirror/com.unity.2d.animation","pixijs-userland/spine","kestrelm/Creature_WebGL"])
-FIXTURES = set(["fixtures/import/dragonbones-setup.json","fixtures/import/spine42-setup.json","fixtures/diagnosis/scarf-owner.json","fixtures/binding/lamb.json"])
+FIXTURES = set(["fixtures/import/dragonbones-ear.json","fixtures/import/dragonbones-ear.dbbin","fixtures/import/dragonbones-setup.json","fixtures/import/spine42-setup.json","fixtures/diagnosis/scarf-owner.json","fixtures/binding/lamb.json"])
 
 
 def load_lock():
@@ -30,8 +30,10 @@ def check_fixtures(entries, root):
         path = root/name
         if not path.is_file():
             faults.append('missing ' + name)
-        elif hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest() != expected:
-            faults.append('changed ' + name)
+        else:
+            raw=path.read_bytes()
+            if path.suffix=='.json':raw=raw.replace(b'\r\n',b'\n')
+            if hashlib.sha256(raw).hexdigest()!=expected:faults.append('changed '+name)
     return faults
 
 

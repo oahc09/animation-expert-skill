@@ -29,12 +29,14 @@ class PortableRigTests(unittest.TestCase):
             p=base/'elsewhere/animation-expert-skill'
             for cmd,args in [
                     ('import-check',['--report','import.json']),
+                    ('import-check',['--profiles','dragonbones','--input','fixtures/import/dragonbones-ear.dbbin','--report','dbdt.json']),
                     ('inspect-slot',['fixtures/diagnosis/scarf-owner.json','--out','slot.json']),
                     ('solve-weights',['--methods','graph,heat,bbw','--out','weights.json'])]:
                 # The subprocess resolves its package solely from the extracted release, not the checkout.
                 import os
                 env=dict(os.environ);env.pop('PYTHONPATH',None)
                 subprocess.run([sys.executable,'-m','tools.advisor',cmd,*args],cwd=p,env=env,check=True)
+            self.assertEqual(json.loads((p/'dbdt.json').read_bytes())[0]['ir']['clips']['ear-nod']['frames'],12)
             self.assertEqual(json.loads((p/'slot.json').read_bytes())['conclusion'],'SK03/06')
             self.assertTrue(all(r['status']=='PASS' for r in json.loads((p/'import.json').read_bytes())))
             self.assertEqual(len(json.loads((p/'weights.json').read_bytes())['vertices']),148)

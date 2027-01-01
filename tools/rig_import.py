@@ -138,9 +138,15 @@ def run(args):
             raise InputError("/report", "must not overwrite input")
         row = {"input": str(path), "profile":profile, "coverage":[]}
         try:
+            if path.stat().st_size>16*1024*1024:raise InputError("/", "asset outside 16MiB import budget")
             raw = path.read_bytes()
             row["sha256"] = hashlib.sha256(raw).hexdigest()
-            row["ir"] = setup(json.loads(raw), profile, row["coverage"])
+            if profile=="dragonbones":
+                from tools.dragonbones_asset import decode
+                row["format"]="DBDT" if raw.startswith(b"DBDT") else "JSON"
+                row["ir"]=decode(raw,row["coverage"])
+            else:
+                row["ir"] = setup(json.loads(raw), profile, row["coverage"])
             row["status"] = "PASS"
         except (InputError, OSError, UnicodeError, ValueError, OverflowError) as e:
             row.update(status="FAIL", error=str(e))
