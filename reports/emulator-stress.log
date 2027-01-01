@@ -1,0 +1,614 @@
+--------- beginning of main
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+mode=0 v=0 expected=-0.79478043,-0.010805366 actual=-0.79478043,-0.010805368
+mode=0 v=55 expected=-0.12481741,0.21022059 actual=-0.12481741,0.2102206
+mode=0 v=129 expected=0.8038507,0.15579629 actual=0.8038507,0.15579627
+mode=1 v=0 expected=-0.79478043,-0.010805366 actual=-0.79478043,-0.010805368
+mode=1 v=55 expected=-0.12481741,0.21022059 actual=-0.12481741,0.2102206
+mode=1 v=129 expected=0.8038507,0.15579629 actual=0.8038507,0.15579627
+feedback uniform+texture 100 samples  /  130 vertices  /  1.25e-07 m
+created generation=1 glObjects=5
+draw generation=1 scene=0
+switch scene=1 generation=2
+draw generation=2 scene=1
+switch scene=0 generation=3
+draw generation=3 scene=0
+switch scene=1 generation=4
+draw generation=4 scene=1
+switch scene=0 generation=5
+draw generation=5 scene=0
+switch scene=1 generation=6
+draw generation=6 scene=1
+switch scene=0 generation=7
+draw generation=7 scene=0
+switch scene=1 generation=8
+draw generation=8 scene=1
+switch scene=0 generation=9
+draw generation=9 scene=0
+switch scene=1 generation=10
+draw generation=10 scene=1
+switch scene=0 generation=11
+draw generation=11 scene=0
+switch scene=1 generation=12
+draw generation=12 scene=1
+switch scene=0 generation=13
+draw generation=13 scene=0
+switch scene=1 generation=14
+draw generation=14 scene=1
+switch scene=0 generation=15
+draw generation=15 scene=0
+switch scene=1 generation=16
+draw generation=16 scene=1
+switch scene=0 generation=17
+draw generation=17 scene=0
+switch scene=1 generation=18
+draw generation=18 scene=1
+switch scene=0 generation=19
+draw generation=19 scene=0
+switch scene=1 generation=20
+draw generation=20 scene=1
+switch scene=0 generation=21
+draw generation=21 scene=0
+switch scene=1 generation=22
+draw generation=22 scene=1
+switch scene=0 generation=23
+draw generation=23 scene=0
+switch scene=1 generation=24
+draw generation=24 scene=1
+switch scene=0 generation=25
+draw generation=25 scene=0
+switch scene=1 generation=26
+draw generation=26 scene=1
+switch scene=0 generation=27
+draw generation=27 scene=0
+switch scene=1 generation=28
+draw generation=28 scene=1
+switch scene=0 generation=29
+draw generation=29 scene=0
+switch scene=1 generation=30
+draw generation=30 scene=1
+switch scene=0 generation=31
+draw generation=31 scene=0
+switch scene=1 generation=32
+draw generation=32 scene=1
+switch scene=0 generation=33
+draw generation=33 scene=0
+switch scene=1 generation=34
+draw generation=34 scene=1
+switch scene=0 generation=35
+draw generation=35 scene=0
+switch scene=1 generation=36
+draw generation=36 scene=1
+switch scene=0 generation=37
+draw generation=37 scene=0
+switch scene=1 generation=38
+draw generation=38 scene=1
+switch scene=0 generation=39
+draw generation=39 scene=0
+switch scene=1 generation=40
+draw generation=40 scene=1
+switch scene=0 generation=41
+draw generation=41 scene=0
+switch scene=1 generation=42
+draw generation=42 scene=1
+switch scene=0 generation=43
+draw generation=43 scene=0
+switch scene=1 generation=44
+draw generation=44 scene=1
+switch scene=0 generation=45
+draw generation=45 scene=0
+switch scene=1 generation=46
+draw generation=46 scene=1
+switch scene=0 generation=47
+draw generation=47 scene=0
+switch scene=1 generation=48
+draw generation=48 scene=1
+switch scene=0 generation=49
+draw generation=49 scene=0
+switch scene=1 generation=50
+draw generation=50 scene=1
+switch scene=0 generation=51
+draw generation=51 scene=0
+switch scene=1 generation=52
+draw generation=52 scene=1
+switch scene=0 generation=53
+draw generation=53 scene=0
+switch scene=1 generation=54
+draw generation=54 scene=1
+switch scene=0 generation=55
+draw generation=55 scene=0
+switch scene=1 generation=56
+draw generation=56 scene=1
+switch scene=0 generation=57
+draw generation=57 scene=0
+switch scene=1 generation=58
+draw generation=58 scene=1
+switch scene=0 generation=59
+draw generation=59 scene=0
+switch scene=1 generation=60
+draw generation=60 scene=1
+switch scene=0 generation=61
+draw generation=61 scene=0
+switch scene=1 generation=62
+draw generation=62 scene=1
+switch scene=0 generation=63
+draw generation=63 scene=0
+switch scene=1 generation=64
+draw generation=64 scene=1
+switch scene=0 generation=65
+draw generation=65 scene=0
+switch scene=1 generation=66
+draw generation=66 scene=1
+switch scene=0 generation=67
+draw generation=67 scene=0
+switch scene=1 generation=68
+draw generation=68 scene=1
+switch scene=0 generation=69
+draw generation=69 scene=0
+switch scene=1 generation=70
+draw generation=70 scene=1
+switch scene=0 generation=71
+draw generation=71 scene=0
+switch scene=1 generation=72
+draw generation=72 scene=1
+switch scene=0 generation=73
+draw generation=73 scene=0
+switch scene=1 generation=74
+draw generation=74 scene=1
+switch scene=0 generation=75
+draw generation=75 scene=0
+switch scene=1 generation=76
+draw generation=76 scene=1
+switch scene=0 generation=77
+draw generation=77 scene=0
+switch scene=1 generation=78
+draw generation=78 scene=1
+switch scene=0 generation=79
+draw generation=79 scene=0
+switch scene=1 generation=80
+draw generation=80 scene=1
+switch scene=0 generation=81
+draw generation=81 scene=0
+switch scene=1 generation=82
+draw generation=82 scene=1
+switch scene=0 generation=83
+draw generation=83 scene=0
+switch scene=1 generation=84
+draw generation=84 scene=1
+switch scene=0 generation=85
+draw generation=85 scene=0
+switch scene=1 generation=86
+draw generation=86 scene=1
+switch scene=0 generation=87
+draw generation=87 scene=0
+switch scene=1 generation=88
+draw generation=88 scene=1
+switch scene=0 generation=89
+draw generation=89 scene=0
+switch scene=1 generation=90
+draw generation=90 scene=1
+switch scene=0 generation=91
+draw generation=91 scene=0
+switch scene=1 generation=92
+draw generation=92 scene=1
+switch scene=0 generation=93
+draw generation=93 scene=0
+switch scene=1 generation=94
+draw generation=94 scene=1
+switch scene=0 generation=95
+draw generation=95 scene=0
+switch scene=1 generation=96
+draw generation=96 scene=1
+switch scene=0 generation=97
+draw generation=97 scene=0
+switch scene=1 generation=98
+draw generation=98 scene=1
+switch scene=0 generation=99
+draw generation=99 scene=0
+switch scene=1 generation=100
+draw generation=100 scene=1
+switch scene=0 generation=101
+draw generation=101 scene=0
+release generation=102 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=103 glObjects=5
+draw generation=103 scene=0
+release generation=104 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=105 glObjects=5
+draw generation=105 scene=0
+release generation=106 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=107 glObjects=5
+draw generation=107 scene=0
+release generation=108 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=109 glObjects=5
+draw generation=109 scene=0
+release generation=110 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=111 glObjects=5
+draw generation=111 scene=0
+release generation=112 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=113 glObjects=5
+draw generation=113 scene=0
+release generation=114 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=115 glObjects=5
+draw generation=115 scene=0
+release generation=116 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=117 glObjects=5
+draw generation=117 scene=0
+release generation=118 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=119 glObjects=5
+draw generation=119 scene=0
+release generation=120 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=121 glObjects=5
+draw generation=121 scene=0
+release generation=122 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=123 glObjects=5
+draw generation=123 scene=0
+release generation=124 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=125 glObjects=5
+draw generation=125 scene=0
+release generation=126 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=127 glObjects=5
+draw generation=127 scene=0
+release generation=128 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=129 glObjects=5
+draw generation=129 scene=0
+release generation=130 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=131 glObjects=5
+draw generation=131 scene=0
+release generation=132 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=133 glObjects=5
+draw generation=133 scene=0
+release generation=134 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=135 glObjects=5
+draw generation=135 scene=0
+release generation=136 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=137 glObjects=5
+draw generation=137 scene=0
+release generation=138 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=139 glObjects=5
+draw generation=139 scene=0
+release generation=140 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=141 glObjects=5
+draw generation=141 scene=0
+release generation=142 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=143 glObjects=5
+draw generation=143 scene=0
+release generation=144 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=145 glObjects=5
+draw generation=145 scene=0
+release generation=146 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=147 glObjects=5
+draw generation=147 scene=0
+release generation=148 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=149 glObjects=5
+draw generation=149 scene=0
+release generation=150 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=151 glObjects=5
+draw generation=151 scene=0
+release generation=152 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=153 glObjects=5
+draw generation=153 scene=0
+release generation=154 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=155 glObjects=5
+draw generation=155 scene=0
+release generation=156 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=157 glObjects=5
+draw generation=157 scene=0
+release generation=158 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=159 glObjects=5
+draw generation=159 scene=0
+release generation=160 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=161 glObjects=5
+draw generation=161 scene=0
+release generation=162 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=163 glObjects=5
+draw generation=163 scene=0
+release generation=164 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=165 glObjects=5
+draw generation=165 scene=0
+release generation=166 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=167 glObjects=5
+draw generation=167 scene=0
+release generation=168 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=169 glObjects=5
+draw generation=169 scene=0
+release generation=170 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=171 glObjects=5
+draw generation=171 scene=0
+release generation=172 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=173 glObjects=5
+draw generation=173 scene=0
+release generation=174 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=175 glObjects=5
+draw generation=175 scene=0
+release generation=176 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=177 glObjects=5
+draw generation=177 scene=0
+release generation=178 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=179 glObjects=5
+draw generation=179 scene=0
+release generation=180 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=181 glObjects=5
+draw generation=181 scene=0
+release generation=182 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=183 glObjects=5
+draw generation=183 scene=0
+release generation=184 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=185 glObjects=5
+draw generation=185 scene=0
+release generation=186 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=187 glObjects=5
+draw generation=187 scene=0
+release generation=188 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=189 glObjects=5
+draw generation=189 scene=0
+release generation=190 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=191 glObjects=5
+draw generation=191 scene=0
+release generation=192 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=193 glObjects=5
+draw generation=193 scene=0
+release generation=194 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=195 glObjects=5
+draw generation=195 scene=0
+release generation=196 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=197 glObjects=5
+draw generation=197 scene=0
+release generation=198 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=199 glObjects=5
+draw generation=199 scene=0
+release generation=200 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=201 glObjects=5
+draw generation=201 scene=0
+release generation=202 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=203 glObjects=5
+draw generation=203 scene=0
+release generation=204 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=205 glObjects=5
+draw generation=205 scene=0
+release generation=206 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=207 glObjects=5
+draw generation=207 scene=0
+release generation=208 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=209 glObjects=5
+draw generation=209 scene=0
+release generation=210 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=211 glObjects=5
+draw generation=211 scene=0
+release generation=212 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=213 glObjects=5
+draw generation=213 scene=0
+release generation=214 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=215 glObjects=5
+draw generation=215 scene=0
+release generation=216 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=217 glObjects=5
+draw generation=217 scene=0
+release generation=218 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=219 glObjects=5
+draw generation=219 scene=0
+release generation=220 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=221 glObjects=5
+draw generation=221 scene=0
+release generation=222 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=223 glObjects=5
+draw generation=223 scene=0
+release generation=224 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=225 glObjects=5
+draw generation=225 scene=0
+release generation=226 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=227 glObjects=5
+draw generation=227 scene=0
+release generation=228 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=229 glObjects=5
+draw generation=229 scene=0
+release generation=230 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=231 glObjects=5
+draw generation=231 scene=0
+release generation=232 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=233 glObjects=5
+draw generation=233 scene=0
+release generation=234 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=235 glObjects=5
+draw generation=235 scene=0
+release generation=236 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=237 glObjects=5
+draw generation=237 scene=0
+release generation=238 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=239 glObjects=5
+draw generation=239 scene=0
+release generation=240 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=241 glObjects=5
+draw generation=241 scene=0
+release generation=242 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=243 glObjects=5
+draw generation=243 scene=0
+release generation=244 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=245 glObjects=5
+draw generation=245 scene=0
+release generation=246 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=247 glObjects=5
+draw generation=247 scene=0
+release generation=248 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=249 glObjects=5
+draw generation=249 scene=0
+release generation=250 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=251 glObjects=5
+draw generation=251 scene=0
+release generation=252 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=253 glObjects=5
+draw generation=253 scene=0
+release generation=254 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=255 glObjects=5
+draw generation=255 scene=0
+release generation=256 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=257 glObjects=5
+draw generation=257 scene=0
+release generation=258 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=259 glObjects=5
+draw generation=259 scene=0
+release generation=260 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=261 glObjects=5
+draw generation=261 scene=0
+release generation=262 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=263 glObjects=5
+draw generation=263 scene=0
+release generation=264 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=265 glObjects=5
+draw generation=265 scene=0
+release generation=266 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=267 glObjects=5
+draw generation=267 scene=0
+release generation=268 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=269 glObjects=5
+draw generation=269 scene=0
+release generation=270 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=271 glObjects=5
+draw generation=271 scene=0
+release generation=272 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=273 glObjects=5
+draw generation=273 scene=0
+release generation=274 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=275 glObjects=5
+draw generation=275 scene=0
+release generation=276 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=277 glObjects=5
+draw generation=277 scene=0
+release generation=278 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=279 glObjects=5
+draw generation=279 scene=0
+release generation=280 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=281 glObjects=5
+draw generation=281 scene=0
+release generation=282 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=283 glObjects=5
+draw generation=283 scene=0
+release generation=284 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=285 glObjects=5
+draw generation=285 scene=0
+release generation=286 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=287 glObjects=5
+draw generation=287 scene=0
+release generation=288 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=289 glObjects=5
+draw generation=289 scene=0
+release generation=290 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=291 glObjects=5
+draw generation=291 scene=0
+release generation=292 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=293 glObjects=5
+draw generation=293 scene=0
+release generation=294 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=295 glObjects=5
+draw generation=295 scene=0
+release generation=296 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=297 glObjects=5
+draw generation=297 scene=0
+release generation=298 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=299 glObjects=5
+draw generation=299 scene=0
+release generation=300 glObjects=0
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=0
+created generation=301 glObjects=5
+draw generation=301 scene=0
+draw generation=302 scene=0
+release generation=303 glObjects=0
+destroy inFlight=0 packets=0

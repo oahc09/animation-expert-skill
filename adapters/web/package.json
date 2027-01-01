@@ -1,0 +1,11 @@
+{
+  "name": "animation-lab-reference",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --strict --target es2020 --module es2020 --outDir dist timeline.ts",
+    "test": "node check.mjs"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}

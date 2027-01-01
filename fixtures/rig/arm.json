@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "bones": [
+    {"id":"tip","parent":"upper","x":3},
+    {"id":"upper","x":10,"y":20,"angle":1.5707963267948966}
+  ],
+  "slots": [
+    {"id":"body","bone":"upper","attachment":"coat"},
+    {"id":"hand","bone":"tip","attachment":"glove"}
+  ],
+  "constraints": [
+    {"id":"follow","after":["reach"]},
+    {"id":"reach"}
+  ]
+}

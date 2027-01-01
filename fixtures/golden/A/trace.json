@@ -1,0 +1,1674 @@
+{
+  "meta": {
+    "case": "A",
+    "seedId": "42",
+    "path": "cpu",
+    "colorSpace": "sRGB",
+    "alpha": "straight",
+    "camera": "ortho",
+    "assetHash": "8feb7f3c80ed0c4b6773e4cb06794ec59a421c657060bbeadd8d5f2f2e536075",
+    "layoutHash": "73b2334feb416dd146ee41b478eef03981e1e5d803128eb5e7fd0eeafe940d6c",
+    "size": [
+      1264,
+      2800
+    ],
+    "oracle": "analytic-A-v1"
+  },
+  "frames": [
+    {
+      "atUs": "0",
+      "logicalUs": "0",
+      "frame": 0,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1074,
+          812
+        ]
+      },
+      "image": "00.png"
+    },
+    {
+      "atUs": "33334",
+      "logicalUs": "33334",
+      "frame": 1,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1072,
+          847
+        ]
+      },
+      "image": "01.png"
+    },
+    {
+      "atUs": "66667",
+      "logicalUs": "66667",
+      "frame": 2,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1065,
+          882
+        ]
+      },
+      "image": "02.png"
+    },
+    {
+      "atUs": "100000",
+      "logicalUs": "100000",
+      "frame": 3,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1053,
+          916
+        ]
+      },
+      "image": "03.png"
+    },
+    {
+      "atUs": "133334",
+      "logicalUs": "133334",
+      "frame": 4,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1036,
+          949
+        ]
+      },
+      "image": "04.png"
+    },
+    {
+      "atUs": "166667",
+      "logicalUs": "166667",
+      "frame": 5,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1015,
+          980
+        ]
+      },
+      "image": "05.png"
+    },
+    {
+      "atUs": "200000",
+      "logicalUs": "200000",
+      "frame": 6,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          990,
+          1009
+        ]
+      },
+      "image": "06.png"
+    },
+    {
+      "atUs": "233334",
+      "logicalUs": "233334",
+      "frame": 7,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          961,
+          1037
+        ]
+      },
+      "image": "07.png"
+    },
+    {
+      "atUs": "266667",
+      "logicalUs": "266667",
+      "frame": 8,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          928,
+          1062
+        ]
+      },
+      "image": "08.png"
+    },
+    {
+      "atUs": "300000",
+      "logicalUs": "300000",
+      "frame": 9,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          892,
+          1084
+        ]
+      },
+      "image": "09.png"
+    },
+    {
+      "atUs": "333334",
+      "logicalUs": "333334",
+      "frame": 10,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          853,
+          1103
+        ]
+      },
+      "image": "10.png"
+    },
+    {
+      "atUs": "366667",
+      "logicalUs": "366667",
+      "frame": 11,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          812,
+          1119
+        ]
+      },
+      "image": "11.png"
+    },
+    {
+      "atUs": "400000",
+      "logicalUs": "400000",
+      "frame": 12,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          769,
+          1132
+        ]
+      },
+      "image": "12.png"
+    },
+    {
+      "atUs": "433334",
+      "logicalUs": "433334",
+      "frame": 13,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          724,
+          1141
+        ]
+      },
+      "image": "13.png"
+    },
+    {
+      "atUs": "466667",
+      "logicalUs": "466667",
+      "frame": 14,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          678,
+          1146
+        ]
+      },
+      "image": "14.png"
+    },
+    {
+      "atUs": "500000",
+      "logicalUs": "500000",
+      "frame": 15,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          632,
+          1148
+        ]
+      },
+      "image": "15.png"
+    },
+    {
+      "atUs": "533334",
+      "logicalUs": "533334",
+      "frame": 16,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          586,
+          1146
+        ]
+      },
+      "image": "16.png"
+    },
+    {
+      "atUs": "566667",
+      "logicalUs": "566667",
+      "frame": 17,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          540,
+          1141
+        ]
+      },
+      "image": "17.png"
+    },
+    {
+      "atUs": "600000",
+      "logicalUs": "600000",
+      "frame": 18,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          495,
+          1132
+        ]
+      },
+      "image": "18.png"
+    },
+    {
+      "atUs": "633334",
+      "logicalUs": "633334",
+      "frame": 19,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          452,
+          1119
+        ]
+      },
+      "image": "19.png"
+    },
+    {
+      "atUs": "666667",
+      "logicalUs": "666667",
+      "frame": 20,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          411,
+          1103
+        ]
+      },
+      "image": "20.png"
+    },
+    {
+      "atUs": "700000",
+      "logicalUs": "700000",
+      "frame": 21,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          372,
+          1084
+        ]
+      },
+      "image": "21.png"
+    },
+    {
+      "atUs": "733334",
+      "logicalUs": "733334",
+      "frame": 22,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          336,
+          1062
+        ]
+      },
+      "image": "22.png"
+    },
+    {
+      "atUs": "766667",
+      "logicalUs": "766667",
+      "frame": 23,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          303,
+          1037
+        ]
+      },
+      "image": "23.png"
+    },
+    {
+      "atUs": "800000",
+      "logicalUs": "800000",
+      "frame": 24,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [
+        "reverse"
+      ],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          274,
+          1009
+        ]
+      },
+      "image": "24.png"
+    },
+    {
+      "atUs": "833333",
+      "logicalUs": "766667",
+      "frame": 23,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          303,
+          1037
+        ]
+      },
+      "image": "23.png"
+    },
+    {
+      "atUs": "866666",
+      "logicalUs": "733334",
+      "frame": 22,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          336,
+          1062
+        ]
+      },
+      "image": "22.png"
+    },
+    {
+      "atUs": "900000",
+      "logicalUs": "700000",
+      "frame": 21,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          372,
+          1084
+        ]
+      },
+      "image": "21.png"
+    },
+    {
+      "atUs": "933333",
+      "logicalUs": "666667",
+      "frame": 20,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          411,
+          1103
+        ]
+      },
+      "image": "20.png"
+    },
+    {
+      "atUs": "966666",
+      "logicalUs": "633334",
+      "frame": 19,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          452,
+          1119
+        ]
+      },
+      "image": "19.png"
+    },
+    {
+      "atUs": "1000000",
+      "logicalUs": "600000",
+      "frame": 18,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          495,
+          1132
+        ]
+      },
+      "image": "18.png"
+    },
+    {
+      "atUs": "1033333",
+      "logicalUs": "566667",
+      "frame": 17,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          540,
+          1141
+        ]
+      },
+      "image": "17.png"
+    },
+    {
+      "atUs": "1066666",
+      "logicalUs": "533334",
+      "frame": 16,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          586,
+          1146
+        ]
+      },
+      "image": "16.png"
+    },
+    {
+      "atUs": "1100000",
+      "logicalUs": "500000",
+      "frame": 15,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          632,
+          1148
+        ]
+      },
+      "image": "15.png"
+    },
+    {
+      "atUs": "1133333",
+      "logicalUs": "466667",
+      "frame": 14,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          678,
+          1146
+        ]
+      },
+      "image": "14.png"
+    },
+    {
+      "atUs": "1166666",
+      "logicalUs": "433334",
+      "frame": 13,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          724,
+          1141
+        ]
+      },
+      "image": "13.png"
+    },
+    {
+      "atUs": "1200000",
+      "logicalUs": "1600000",
+      "frame": 48,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [
+        "seek"
+      ],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          769,
+          492
+        ]
+      },
+      "image": "48.png"
+    },
+    {
+      "atUs": "1233334",
+      "logicalUs": "1633334",
+      "frame": 49,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          812,
+          505
+        ]
+      },
+      "image": "49.png"
+    },
+    {
+      "atUs": "1266667",
+      "logicalUs": "1666667",
+      "frame": 50,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          853,
+          521
+        ]
+      },
+      "image": "50.png"
+    },
+    {
+      "atUs": "1300000",
+      "logicalUs": "1700000",
+      "frame": 51,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          892,
+          540
+        ]
+      },
+      "image": "51.png"
+    },
+    {
+      "atUs": "1333334",
+      "logicalUs": "1733334",
+      "frame": 52,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          928,
+          562
+        ]
+      },
+      "image": "52.png"
+    },
+    {
+      "atUs": "1366667",
+      "logicalUs": "1766667",
+      "frame": 53,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          961,
+          587
+        ]
+      },
+      "image": "53.png"
+    },
+    {
+      "atUs": "1400000",
+      "logicalUs": "1800000",
+      "frame": 54,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          990,
+          615
+        ]
+      },
+      "image": "54.png"
+    },
+    {
+      "atUs": "1433334",
+      "logicalUs": "1833334",
+      "frame": 55,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1015,
+          644
+        ]
+      },
+      "image": "55.png"
+    },
+    {
+      "atUs": "1466667",
+      "logicalUs": "1866667",
+      "frame": 56,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1036,
+          675
+        ]
+      },
+      "image": "56.png"
+    },
+    {
+      "atUs": "1500000",
+      "logicalUs": "1900000",
+      "frame": 57,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1053,
+          708
+        ]
+      },
+      "image": "57.png"
+    },
+    {
+      "atUs": "1533334",
+      "logicalUs": "1933334",
+      "frame": 58,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1065,
+          742
+        ]
+      },
+      "image": "58.png"
+    },
+    {
+      "atUs": "1566667",
+      "logicalUs": "1966667",
+      "frame": 59,
+      "generation": 1,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1072,
+          777
+        ]
+      },
+      "image": "59.png"
+    },
+    {
+      "atUs": "1600000",
+      "logicalUs": "2000000",
+      "frame": 0,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [
+        "surface"
+      ],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1074,
+          812
+        ]
+      },
+      "image": "00.png"
+    },
+    {
+      "atUs": "1633334",
+      "logicalUs": "2033334",
+      "frame": 1,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1072,
+          847
+        ]
+      },
+      "image": "01.png"
+    },
+    {
+      "atUs": "1666667",
+      "logicalUs": "2066667",
+      "frame": 2,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1065,
+          882
+        ]
+      },
+      "image": "02.png"
+    },
+    {
+      "atUs": "1700000",
+      "logicalUs": "2100000",
+      "frame": 3,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1053,
+          916
+        ]
+      },
+      "image": "03.png"
+    },
+    {
+      "atUs": "1733334",
+      "logicalUs": "2133334",
+      "frame": 4,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1036,
+          949
+        ]
+      },
+      "image": "04.png"
+    },
+    {
+      "atUs": "1766667",
+      "logicalUs": "2166667",
+      "frame": 5,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          1015,
+          980
+        ]
+      },
+      "image": "05.png"
+    },
+    {
+      "atUs": "1800000",
+      "logicalUs": "2200000",
+      "frame": 6,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          990,
+          1009
+        ]
+      },
+      "image": "06.png"
+    },
+    {
+      "atUs": "1833334",
+      "logicalUs": "2233334",
+      "frame": 7,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          961,
+          1037
+        ]
+      },
+      "image": "07.png"
+    },
+    {
+      "atUs": "1866667",
+      "logicalUs": "2266667",
+      "frame": 8,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          928,
+          1062
+        ]
+      },
+      "image": "08.png"
+    },
+    {
+      "atUs": "1900000",
+      "logicalUs": "2300000",
+      "frame": 9,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          892,
+          1084
+        ]
+      },
+      "image": "09.png"
+    },
+    {
+      "atUs": "1933334",
+      "logicalUs": "2333334",
+      "frame": 10,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          853,
+          1103
+        ]
+      },
+      "image": "10.png"
+    },
+    {
+      "atUs": "1966667",
+      "logicalUs": "2366667",
+      "frame": 11,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          812,
+          1119
+        ]
+      },
+      "image": "11.png"
+    },
+    {
+      "atUs": "2000000",
+      "logicalUs": "2400000",
+      "frame": 12,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          769,
+          1132
+        ]
+      },
+      "image": "12.png"
+    },
+    {
+      "atUs": "2033334",
+      "logicalUs": "2433334",
+      "frame": 13,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          724,
+          1141
+        ]
+      },
+      "image": "13.png"
+    },
+    {
+      "atUs": "2066667",
+      "logicalUs": "2466667",
+      "frame": 14,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          678,
+          1146
+        ]
+      },
+      "image": "14.png"
+    },
+    {
+      "atUs": "2100000",
+      "logicalUs": "2500000",
+      "frame": 15,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          632,
+          1148
+        ]
+      },
+      "image": "15.png"
+    },
+    {
+      "atUs": "2133334",
+      "logicalUs": "2533334",
+      "frame": 16,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          586,
+          1146
+        ]
+      },
+      "image": "16.png"
+    },
+    {
+      "atUs": "2166667",
+      "logicalUs": "2566667",
+      "frame": 17,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          540,
+          1141
+        ]
+      },
+      "image": "17.png"
+    },
+    {
+      "atUs": "2200000",
+      "logicalUs": "2600000",
+      "frame": 18,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          495,
+          1132
+        ]
+      },
+      "image": "18.png"
+    },
+    {
+      "atUs": "2233334",
+      "logicalUs": "2633334",
+      "frame": 19,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          452,
+          1119
+        ]
+      },
+      "image": "19.png"
+    },
+    {
+      "atUs": "2266667",
+      "logicalUs": "2666667",
+      "frame": 20,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          411,
+          1103
+        ]
+      },
+      "image": "20.png"
+    },
+    {
+      "atUs": "2300000",
+      "logicalUs": "2700000",
+      "frame": 21,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          372,
+          1084
+        ]
+      },
+      "image": "21.png"
+    },
+    {
+      "atUs": "2333334",
+      "logicalUs": "2733334",
+      "frame": 22,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          336,
+          1062
+        ]
+      },
+      "image": "22.png"
+    },
+    {
+      "atUs": "2366667",
+      "logicalUs": "2766667",
+      "frame": 23,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          303,
+          1037
+        ]
+      },
+      "image": "23.png"
+    },
+    {
+      "atUs": "2400000",
+      "logicalUs": "2800000",
+      "frame": 24,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          274,
+          1009
+        ]
+      },
+      "image": "24.png"
+    },
+    {
+      "atUs": "2433334",
+      "logicalUs": "2833334",
+      "frame": 25,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          249,
+          980
+        ]
+      },
+      "image": "25.png"
+    },
+    {
+      "atUs": "2466667",
+      "logicalUs": "2866667",
+      "frame": 26,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          228,
+          949
+        ]
+      },
+      "image": "26.png"
+    },
+    {
+      "atUs": "2500000",
+      "logicalUs": "2900000",
+      "frame": 27,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          211,
+          916
+        ]
+      },
+      "image": "27.png"
+    },
+    {
+      "atUs": "2533334",
+      "logicalUs": "2933334",
+      "frame": 28,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          199,
+          882
+        ]
+      },
+      "image": "28.png"
+    },
+    {
+      "atUs": "2566667",
+      "logicalUs": "2966667",
+      "frame": 29,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          192,
+          847
+        ]
+      },
+      "image": "29.png"
+    },
+    {
+      "atUs": "2600000",
+      "logicalUs": "3000000",
+      "frame": 30,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          190,
+          812
+        ]
+      },
+      "image": "30.png"
+    },
+    {
+      "atUs": "2633334",
+      "logicalUs": "3033334",
+      "frame": 31,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          192,
+          777
+        ]
+      },
+      "image": "31.png"
+    },
+    {
+      "atUs": "2666667",
+      "logicalUs": "3066667",
+      "frame": 32,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          199,
+          742
+        ]
+      },
+      "image": "32.png"
+    },
+    {
+      "atUs": "2700000",
+      "logicalUs": "3100000",
+      "frame": 33,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          211,
+          708
+        ]
+      },
+      "image": "33.png"
+    },
+    {
+      "atUs": "2733334",
+      "logicalUs": "3133334",
+      "frame": 34,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          228,
+          675
+        ]
+      },
+      "image": "34.png"
+    },
+    {
+      "atUs": "2766667",
+      "logicalUs": "3166667",
+      "frame": 35,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          249,
+          644
+        ]
+      },
+      "image": "35.png"
+    },
+    {
+      "atUs": "2800000",
+      "logicalUs": "3200000",
+      "frame": 36,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          274,
+          615
+        ]
+      },
+      "image": "36.png"
+    },
+    {
+      "atUs": "2833334",
+      "logicalUs": "3233334",
+      "frame": 37,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          303,
+          587
+        ]
+      },
+      "image": "37.png"
+    },
+    {
+      "atUs": "2866667",
+      "logicalUs": "3266667",
+      "frame": 38,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          336,
+          562
+        ]
+      },
+      "image": "38.png"
+    },
+    {
+      "atUs": "2900000",
+      "logicalUs": "3300000",
+      "frame": 39,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          372,
+          540
+        ]
+      },
+      "image": "39.png"
+    },
+    {
+      "atUs": "2933334",
+      "logicalUs": "3333334",
+      "frame": 40,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          411,
+          521
+        ]
+      },
+      "image": "40.png"
+    },
+    {
+      "atUs": "2966667",
+      "logicalUs": "3366667",
+      "frame": 41,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          452,
+          505
+        ]
+      },
+      "image": "41.png"
+    },
+    {
+      "atUs": "3000000",
+      "logicalUs": "3400000",
+      "frame": 42,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          495,
+          492
+        ]
+      },
+      "image": "42.png"
+    },
+    {
+      "atUs": "3033334",
+      "logicalUs": "3433334",
+      "frame": 43,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          540,
+          483
+        ]
+      },
+      "image": "43.png"
+    },
+    {
+      "atUs": "3066667",
+      "logicalUs": "3466667",
+      "frame": 44,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          586,
+          478
+        ]
+      },
+      "image": "44.png"
+    },
+    {
+      "atUs": "3100000",
+      "logicalUs": "3500000",
+      "frame": 45,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          632,
+          476
+        ]
+      },
+      "image": "45.png"
+    },
+    {
+      "atUs": "3133334",
+      "logicalUs": "3533334",
+      "frame": 46,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          678,
+          478
+        ]
+      },
+      "image": "46.png"
+    },
+    {
+      "atUs": "3166667",
+      "logicalUs": "3566667",
+      "frame": 47,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          724,
+          483
+        ]
+      },
+      "image": "47.png"
+    },
+    {
+      "atUs": "3200000",
+      "logicalUs": "3600000",
+      "frame": 48,
+      "generation": 2,
+      "dispose": "keep",
+      "mask": [],
+      "events": [],
+      "joints": {},
+      "keypoints": {
+        "comet": [
+          769,
+          492
+        ]
+      },
+      "image": "48.png"
+    }
+  ]
+}

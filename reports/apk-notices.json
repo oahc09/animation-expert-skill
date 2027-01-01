@@ -1,0 +1,15 @@
+{
+  "apk": "96427564f4259d6bfc6e9cef1fc9bd217c5ad4d8b9a3b92827952e08c507f221",
+  "ndk": "29.0.14206865",
+  "assets": {
+    "licenses/THIRD_PARTY_NOTICES.txt": "b11ce99689006f3651f7bbf74d97cec1ddf8523f3d23052785ce60daf3ea3ee2",
+    "licenses/NOTICE": "faf0dc52cf6ce9ab09a04b0c074a378dd2565ee1ed9bc1179d83793bcdba012e",
+    "licenses/NOTICE.toolchain": "789714a9076571c580cf531bdcebec776a4d889c12c3c1108adafc6e4338710a",
+    "lamb.json": "b82d71ae8bc9b0d55603761bcf5cefe50e8f05ef91971c0c5240139b4bfa0791",
+    "sky.png": "1488b0c8d0e854214de4cb3724ac65821596cb5ba92b7f06ed50551afe700790",
+    "stars.png": "7903c69cd0994c56e7e56a6525469e886d260ff30bda02c990acaf60c2fe03db",
+    "stars.txt": "4b115bf1830b8a36652f32b9727b15949240dba20bf9d5ddb4503423e437d72c",
+    "atlas.png": "df2d4fc959ccd9fe83c4241df1455ba9af7ecca35f44b1a9874816a93107fca2",
+    "quadrants.webp": "910d19175ace66c01126cdaddccacd590c0a9a29231a79f71132b9bee9904617"
+  }
+}

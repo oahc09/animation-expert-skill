@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "case": "A",
+  "scope": "motion",
+  "command": [
+    "animctl",
+    "verify",
+    "--case",
+    "all",
+    "--scope",
+    "motion",
+    "--actual",
+    "out/acceptance-replay",
+    "--out",
+    "out/acceptance-motion"
+  ],
+  "status": "PASS",
+  "samples": 97,
+  "issues": [],
+  "inputs": {
+    "actual": "4faae11fe62e0272cd917125aec5fb97042edb84f13399ebd0d9671e2d74b155",
+    "oracle": "c2268b02e00d31db3658c93307cb20c45b5d167330ad26200ad8ae6c95b163f7",
+    "rig": "b82d71ae8bc9b0d55603761bcf5cefe50e8f05ef91971c0c5240139b4bfa0791",
+    "reference": "fa694f81f2102f39716d169bc62584cae902e82252309d78ae52d7aecc91f5bf"
+  },
+  "maxima": {
+    "keypointPx": {
+      "value": 0.0,
+      "atUs": "0",
+      "element": "comet"
+    }
+  },
+  "build": "65b4f86e445ba0e6a0a46b287f63111df24dab4b27e569f05fd990bed2af432c",
+  "disabled": "none"
+}

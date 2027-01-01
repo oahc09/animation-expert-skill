@@ -1,0 +1,21 @@
+--------- beginning of main
+created generation=1 scene=B bones2d=20 vertices=0 bones3d=0
+tick=0 us=0 frame=0 tipL=-0.62572753,0.28241122 eye=0 mint=0 events=null generation=1
+draw generation=1 tick=0 us=0
+tick=1 us=33334 frame=1 tipL=-0.62572753,0.28450185 eye=0 mint=0 events=null generation=1
+tick=15 us=500000 frame=15 tipL=-0.62572753,0.30241123 eye=0 mint=0 events=null generation=1
+tick=30 us=1000000 frame=30 tipL=-0.62572753,0.28241122 eye=0 mint=0 events=null generation=1
+tick=45 us=1500000 frame=45 tipL=-0.62572753,0.26241124 eye=0 mint=0 events=null generation=1
+tick=60 us=2000000 frame=0 tipL=-0.62572753,0.28241122 eye=1 mint=0 events=2000000:blink generation=1
+tick=75 us=2500000 frame=15 tipL=-0.62572753,0.30241123 eye=0 mint=0 events=null generation=1
+tick=90 us=3000000 frame=30 tipL=-0.6257302,0.28244016 eye=0 mint=0 events=3000000:wind generation=1
+tick=105 us=3500000 frame=45 tipL=-0.55259156,0.21442108 eye=0 mint=0 events=null generation=1
+tick=120 us=4000000 frame=0 tipL=-0.58210105,0.27783236 eye=0 mint=1 events=outfit generation=1
+tick=129 us=4300000 frame=9 tipL=-0.59499055,0.3146437 eye=0 mint=1 events=4300000:return generation=1
+tick=135 us=4500000 frame=15 tipL=-0.58632857,0.27639055 eye=0 mint=1 events=null generation=1
+tick=150 us=5000000 frame=30 tipL=-0.6435893,0.3341303 eye=1 mint=1 events=5000000:blink,touch generation=1
+tick=165 us=5500000 frame=45 tipL=-0.6194189,0.5291941 eye=0 mint=1 events=null generation=1
+tick=180 us=6000000 frame=0 tipL=-0.6234019,0.27735627 eye=0 mint=1 events=settle generation=1
+tick=195 us=6500000 frame=15 tipL=-0.6309617,0.31468922 eye=0 mint=1 events=null generation=1
+tick=210 us=7000000 frame=30 tipL=-0.62110704,0.2725736 eye=0 mint=1 events=null generation=1
+add3adcf1276846d done 210 768x960

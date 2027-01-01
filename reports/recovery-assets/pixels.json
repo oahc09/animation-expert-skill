@@ -1,0 +1,160 @@
+{
+  "device": "sdk_gphone64_x86_64-5e6f2505624f",
+  "soc": "ranchu",
+  "os": "google/sdk_gphone64_x86_64/emu64xa:17/CE2A.260420.051.A2/16418371:user/release-keys",
+  "build": "2a95545096dc2c9d5f6ea64b1cf8bb1a81343d42fcc84707fd411112e16c860b",
+  "physical": false,
+  "scope": "pixels",
+  "quick": true,
+  "results": {
+    "A": {
+      "trace": "e4e1400194f6c2d38c163440b07d4f03e12c03916c15ff4141d5f1ea907704e5",
+      "size": [
+        1264,
+        2800
+      ],
+      "samples": [
+        {
+          "tick": 36,
+          "reference": "7b0cd76c98b77bc823c9f5e2df97ff40eb5a7a840901c8e0b58ca2c4434b552b",
+          "actual": "f1933b39fc5d49844b53c8d5a2986a932d7d5933bd65860d4f027353d1c0a4fd",
+          "roi": {
+            "edge": [
+              344,
+              448,
+              469,
+              110
+            ]
+          },
+          "within": {
+            "edge": 1.0
+          }
+        }
+      ],
+      "failed": 0,
+      "worst": {
+        "edge": 1
+      }
+    },
+    "B": {
+      "trace": "793ef77d4cbe4cf024e7271fc21fa59389d7eb875ab9c62c06fc3ff9dfd2f767",
+      "size": [
+        768,
+        960
+      ],
+      "samples": [
+        {
+          "tick": 75,
+          "reference": "eb4715f311bfbc4c04dd35600da0407d52bc68e26cbd79fead03bc5d7606838c",
+          "actual": "d178fb2e9115cc237f76e2eb0e0f72d257ebcbeddc7e1f618159fa10233b39f0",
+          "roi": {
+            "edge": [
+              135,
+              235,
+              500,
+              540
+            ],
+            "occlusion": [
+              235,
+              465,
+              310,
+              138
+            ]
+          },
+          "within": {
+            "edge": 0.9992111111111112,
+            "occlusion": 0.9976624590930341
+          }
+        }
+      ],
+      "failed": 0,
+      "worst": {
+        "edge": 0.9992111111111112,
+        "occlusion": 0.9976624590930341
+      }
+    },
+    "C": {
+      "trace": "c4012c42844945aa81410e6c9de13a71a0092659499ff408e75da91184a5e674",
+      "size": [
+        1200,
+        800
+      ],
+      "samples": [
+        {
+          "tick": 60,
+          "reference": "d0940578c6c32592a363722b25e2691764a3422cf1bdbeca38d571e894c87a1d",
+          "actual": "856422cfd188ee2683c838779a762c9fbc5f4c4491e07e3fff1cac081db83a12",
+          "roi": {
+            "standard": [
+              40,
+              85,
+              505,
+              625
+            ],
+            "long": [
+              625,
+              40,
+              555,
+              670
+            ]
+          },
+          "within": {
+            "standard": 0.997699801980198,
+            "long": 0.9979965039666532
+          }
+        }
+      ],
+      "failed": 0,
+      "worst": {
+        "standard": 0.997699801980198,
+        "long": 0.9979965039666532
+      }
+    },
+    "D": {
+      "trace": "00f0044b381a7831879aa666e86dd2f298ca8de964d33b3e1c8ea447147208a5",
+      "size": [
+        768,
+        960
+      ],
+      "samples": [
+        {
+          "tick": 75,
+          "reference": "3721bb2a29c8c10b6c622eb6b5eb41031e5969cca218f2aaa85ecedaea03e4cb",
+          "actual": "09b52c90c0ac128383f5557b89c89bbac4ba4feb65ed32a51ea47a49944b8bda",
+          "roi": {
+            "edge": [
+              135,
+              235,
+              500,
+              540
+            ],
+            "occlusion": [
+              235,
+              465,
+              310,
+              138
+            ],
+            "crystal": [
+              549,
+              138,
+              180,
+              180
+            ]
+          },
+          "within": {
+            "edge": 0.9985074074074074,
+            "occlusion": 0.9968910705937354,
+            "crystal": 0.9987962962962963
+          }
+        }
+      ],
+      "failed": 0,
+      "worst": {
+        "edge": 0.9985074074074074,
+        "occlusion": 0.9968910705937354,
+        "crystal": 0.9987962962962963
+      }
+    }
+  },
+  "status": "BLOCKED"
+}

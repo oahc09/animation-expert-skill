@@ -1,0 +1,19 @@
+--------- beginning of main
+created generation=1 scene=C
+C tick=60 root=0.18913293,0.22695951 slip=2.71948E-16 baked=0 run=1 steps=4 gpuError=7.289798226035365E-8 solveNs=505656300
+draw gen=1 tick=60 w=2400 h=1080 crc=3577877297 textures=4249600 buffers=78624 decodePeak=3840000 uploadPeak=3840000 submitted=4312000 pss=35354624 javaHeap=3134848 nativeHeap=21360672 sharedDirty=25100288 sharedClean=88842240 graphicsKiB=0 error=0
+draw generation=1 tick=60 scene=C
+released generation=1
+release gen=1 cause=trim10 remaining=0 pss=38468608 javaHeap=3446144 nativeHeap=21552352 sharedDirty=27140096 sharedClean=89239552 graphicsKiB=0 error=0
+created generation=2 scene=C
+C tick=60 root=0.18913293,0.22695951 slip=2.71948E-16 baked=0 run=1 steps=4 gpuError=7.289798226035365E-8 solveNs=267863300
+draw gen=2 tick=60 w=2400 h=1080 crc=3577877297 textures=4249600 buffers=78624 decodePeak=3840000 uploadPeak=3840000 submitted=4312000 pss=44780544 javaHeap=3540352 nativeHeap=22246384 sharedDirty=29380608 sharedClean=89554944 graphicsKiB=0 error=0
+draw generation=2 tick=60 scene=C
+released generation=2
+release gen=2 cause=pause remaining=0 pss=38350848 javaHeap=3851648 nativeHeap=21973312 sharedDirty=31125504 sharedClean=89559040 graphicsKiB=0 error=0
+created generation=3 scene=C
+C tick=60 root=0.18913293,0.22695951 slip=2.71948E-16 baked=0 run=1 steps=4 gpuError=7.289798226035365E-8 solveNs=352605300
+draw gen=3 tick=60 w=2400 h=1080 crc=3577877297 textures=4249600 buffers=78624 decodePeak=3840000 uploadPeak=3840000 submitted=4312000 pss=38915072 javaHeap=3978720 nativeHeap=22728576 sharedDirty=33320960 sharedClean=89735168 graphicsKiB=0 error=0
+draw generation=3 tick=60 scene=C
+released generation=3
+release gen=3 cause=pause remaining=0 pss=39238656 javaHeap=4290016 nativeHeap=22452528 sharedDirty=33320960 sharedClean=89735168 graphicsKiB=0 error=0

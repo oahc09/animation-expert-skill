@@ -1,0 +1,160 @@
+Start testing: Dec 30 01:43 中国标准时间
+----------------------------------------------------------
+1/8 Testing: optimize
+1/8 Test: optimize
+Command: "$PROJECT/out/fresh/out/cpu/Release/optimize_test.exe"
+Directory: $PROJECT/out/fresh/out/cpu
+"optimize" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+linear 101 -> 2, scale -> 1, payload=200 events=10
+high keys=101 payload=2180 tip=0.000463445 m angle=0.0246637 deg
+rejected: invalid bake size
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"optimize" end time: Dec 30 01:43 中国标准时间
+"optimize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/8 Testing: graph
+2/8 Test: graph
+Command: "$PROJECT/out/fresh/out/cpu/Release/graph_test.exe"
+Directory: $PROJECT/out/fresh/out/cpu
+"graph" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+rejected: layer size
+held tap pose: immediate transitions exceeded: tap -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk
+rejected: unknown state idle -> missing
+interrupt x=1.5 -> 1.5 transitions=3
+rejected: missing joint pelvis
+root 0.3 -> 0.36 m, max locked slip=4.26389e-16 m
+rejected: path topology, winding or start mismatch: align and resample
+rejected: path topology, winding or start mismatch: align and resample
+XPBD 60 Hz max relative stretch=0.0030554
+XPBD 120 Hz max relative stretch=0.000765197
+XPBD 240 Hz max relative stretch=0.000191469
+rejected: invalid substep
+nonfinite constraint rejected, pose and next step intact
+10 replays matched, fallback and secondary switch OK
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"graph" end time: Dec 30 01:43 中国标准时间
+"graph" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/8 Testing: rig
+3/8 Test: rig
+Command: "$PROJECT/out/fresh/out/cpu/Release/rig_test.exe" "$PROJECT/out/fresh/fixtures/rig"
+Directory: $PROJECT/out/fresh/out/cpu
+"rig" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+rejected: unsupported rig.version=99 expected 1
+rejected: cycle: a -> b -> c -> a
+2D pivot (10,23), reflected (10,17), layers and deformation OK
+rejected: zero or overflowing weight sum
+rejected: invalid weight
+rejected: singular transform
+truncation error=1 CPU fallback, twist radius=6.12323e-17
+rejected: invalid IK inputs or zero length
+IK 201 targets, max FK error=1.44196e-13
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"rig" end time: Dec 30 01:43 中国标准时间
+"rig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/8 Testing: pose
+4/8 Test: pose
+Command: "$PROJECT/out/fresh/out/cpu/Release/pose_test.exe" "$PROJECT/out/fresh/fixtures/rig"
+Directory: $PROJECT/out/fresh/out/cpu
+"pose" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+1000 seeks, cached == baseline, max polynomial error=2.22045e-16
+rejected: glTF: byteStride
+rejected: glTF: parse or index error
+rejected: glTF: JOINTS index at vertex 0
+rejected: glTF: unsupported required extension EXT_unknown
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"pose" end time: Dec 30 01:43 中国标准时间
+"pose" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/8 Testing: math
+5/8 Test: math
+Command: "$PROJECT/out/fresh/out/cpu/Release/curve_test.exe"
+Directory: $PROJECT/out/fresh/out/cpu
+"math" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+max relative arc error: 0.000167577
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"math" end time: Dec 30 01:43 中国标准时间
+"math" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: frame
+6/8 Test: frame
+Command: "$PROJECT/out/fresh/out/cpu/Release/frame_test.exe" "$PROJECT/out/fresh/fixtures/images"
+Directory: $PROJECT/out/fresh/out/cpu
+"frame" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+canvas=14156800 minimum=42470400 checkpoints=1
+100 seeks matched, partial decodes=366
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"frame" end time: Dec 30 01:43 中国标准时间
+"frame" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/8 Testing: time
+7/8 Test: time
+Command: "$PROJECT/out/fresh/out/cpu/Release/time_test.exe"
+Directory: $PROJECT/out/fresh/out/cpu
+"time" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+60 Hz: 72000 events
+90 Hz: 72000 events
+120 Hz: 72000 events
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"time" end time: Dec 30 01:43 中国标准时间
+"time" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: time_vectors
+8/8 Test: time_vectors
+Command: "$HOME/.local/bin/python3.14.exe" "$PROJECT/out/fresh/tests/check_clock.py" "$PROJECT/out/fresh/out/cpu/Release/time_test.exe" "$PROJECT/out/fresh/fixtures/clock_vectors.json"
+Directory: $PROJECT/out/fresh/out/cpu
+"time_vectors" start time: Dec 30 01:43 中国标准时间
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"time_vectors" end time: Dec 30 01:43 中国标准时间
+"time_vectors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 30 01:43 中国标准时间

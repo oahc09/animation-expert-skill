@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "case": "C",
+  "scope": "motion",
+  "command": [
+    "animctl",
+    "verify",
+    "--case",
+    "all",
+    "--scope",
+    "motion",
+    "--out",
+    "out/verify-motion"
+  ],
+  "status": "PASS",
+  "samples": 121,
+  "issues": [],
+  "inputs": {
+    "actual": "cfbf36f9c0db57d297c5c6be45c00d26fe58ead324c2a6b28834a531498ec759",
+    "oracle": "b5f25853487de541e5e394b120140bc6711220d2ea0b22f7c9ff4b47b395b736",
+    "rig": "b82d71ae8bc9b0d55603761bcf5cefe50e8f05ef91971c0c5240139b4bfa0791",
+    "reference": "c4f13eb3dba87c74645f0e9bb6aaded347e8ed9e232221f0eafce7c678e1b0d2"
+  },
+  "maxima": {
+    "jointM": {
+      "value": 1.6016674704581467e-15,
+      "atUs": "2933334",
+      "element": "long.LFoot"
+    },
+    "jointDeg": {
+      "value": 1.53679256325287e-05,
+      "atUs": "2300000",
+      "element": "base.LHip"
+    },
+    "armM": {
+      "value": 0.00048367669241114773,
+      "atUs": "3633334",
+      "element": "long.RHand"
+    },
+    "armDeg": {
+      "value": 0.051319692699602674,
+      "atUs": "2133334",
+      "element": "base.LShoulder"
+    },
+    "rootM": {
+      "value": 2.3914935841127266e-15,
+      "atUs": "4000000",
+      "element": "long."
+    },
+    "rootDeg": {
+      "value": 0.0,
+      "atUs": "0",
+      "element": "base."
+    }
+  },
+  "build": "799a4e7a2b0ed462c85413121d35b0964f5f30ad891fa2e500ca1d5281bf4e2a",
+  "disabled": "none"
+}

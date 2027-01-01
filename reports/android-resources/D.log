@@ -1,0 +1,24 @@
+--------- beginning of main
+created generation=1 scene=D bones2d=20 vertices=10000 bones3d=64
+tick=0 us=0 frame=0 tipL=-0.62572753,0.28241122 eye=0 mint=0 events=null generation=1
+tick=1 us=33334 frame=1 tipL=-0.62572753,0.28450185 eye=0 mint=0 events=null generation=1
+tick=3 us=100000 frame=3 tipL=-0.625728,0.2885966 eye=0 mint=0 events=100000:wind generation=1
+tick=15 us=500000 frame=15 tipL=-0.6112148,0.29726237 eye=0 mint=0 events=null generation=1
+tick=30 us=1000000 frame=30 tipL=-0.5570916,0.24247858 eye=0 mint=0 events=null generation=1
+tick=45 us=1500000 frame=45 tipL=-0.5809127,0.26105946 eye=0 mint=0 events=null generation=1
+tick=60 us=1500000 frame=45 tipL=-0.5809127,0.26105946 eye=0 mint=0 events=null generation=1
+tick=75 us=2000000 frame=0 tipL=-0.59737486,0.27118403 eye=1 mint=0 events=2000000:calm,2000000:blink generation=1
+draw gen=1 tick=75 w=1080 h=2400 crc=3990614668 textures=9773056 buffers=152712 decodePeak=6823936 uploadPeak=6823936 submitted=9928072 pss=32635904 javaHeap=3199680 nativeHeap=20589152 sharedDirty=23363584 sharedClean=85958656 graphicsKiB=0 error=0
+draw generation=1 tick=75 us=2000000
+released generation=1
+release gen=1 cause=trim10 remaining=0 pss=34325504 javaHeap=3371712 nativeHeap=20878496 sharedDirty=24625152 sharedClean=86745088 graphicsKiB=0 error=0
+created generation=2 scene=D bones2d=20 vertices=10000 bones3d=64
+draw gen=2 tick=75 w=1080 h=2400 crc=3990614668 textures=9773056 buffers=152712 decodePeak=6823936 uploadPeak=6823936 submitted=9928072 pss=35280896 javaHeap=3596992 nativeHeap=21061632 sharedDirty=25198592 sharedClean=86941696 graphicsKiB=0 error=0
+draw generation=2 tick=75 us=2000000
+released generation=2
+release gen=2 cause=pause remaining=0 pss=38344704 javaHeap=3736256 nativeHeap=20860688 sharedDirty=27992064 sharedClean=87011328 graphicsKiB=0 error=0
+created generation=3 scene=D bones2d=20 vertices=10000 bones3d=64
+draw gen=3 tick=75 w=1080 h=2400 crc=3990614668 textures=9773056 buffers=152712 decodePeak=6823936 uploadPeak=6823936 submitted=9928072 pss=43782144 javaHeap=3969728 nativeHeap=21056464 sharedDirty=32120832 sharedClean=87502848 graphicsKiB=0 error=0
+draw generation=3 tick=75 us=2000000
+released generation=3
+release gen=3 cause=pause remaining=0 pss=44307456 javaHeap=4108992 nativeHeap=20866576 sharedDirty=32743424 sharedClean=87515136 graphicsKiB=0 error=0

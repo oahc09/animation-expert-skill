@@ -1,0 +1,46 @@
+{
+  "scope": "motion-review",
+  "status": "NOT_RUN",
+  "device": "sdk_gphone64_x86_64-5e6f2505624f",
+  "physical": false,
+  "build": "1e7887ba77854b5196c7b4cac58f72e1f7e171d2aa21641fb22ba3114a42668d",
+  "fps": 30,
+  "clips": {
+    "A": {
+      "frames": 97,
+      "size": [
+        1264,
+        2800
+      ],
+      "video": "156b5a87e836cef50895a77c6dda376076af7b324179d0da0304507e527c5e38",
+      "trace": "bcda136c61e1b0112f0f9b52835c1c397560c187ce4cf9ccc6b90de29478124c"
+    },
+    "B": {
+      "frames": 211,
+      "size": [
+        768,
+        960
+      ],
+      "video": "985efbf6e0e39c147bc606b6303499cce032fbdb9cfb8d17a3ea804a6ec2c9ae",
+      "trace": "cf7a2e7aec16c4ab8629b0e0e986b360713122ebf183b69a06223c2e5460e586"
+    },
+    "C": {
+      "frames": 121,
+      "size": [
+        1200,
+        800
+      ],
+      "video": "3ba5e7977cca9ff39a362c418e9e457ab3f388a8461fcb7c92e5d2b7d20f77cb",
+      "trace": "4e41582b5220f8317948735fe1c33c90965cf0c1f2049aa28aa915bba2cbb413"
+    },
+    "D": {
+      "frames": 211,
+      "size": [
+        768,
+        960
+      ],
+      "video": "f640c16f1765c8ec0d7e7866c1edfa6d4e79f7b5e851f7d6a3ca5e1afcb572b3",
+      "trace": "b52fcc0f0eeb34c448b8c47f00ba0197de9b206609edc52f7c10bbcf39216dc2"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "command": [
+    "$PROJECT\\tools\\scene_smoke.py",
+    "--serial",
+    "emulator-5580"
+  ],
+  "device": "sdk_gphone64_x86_64",
+  "sdk": "37",
+  "emulator": true,
+  "checkpoints": [
+    {
+      "name": "B-90",
+      "tipError": 9.982600358174503e-09,
+      "pixels": "8d115738fde0841633756dc33d051323b3a6e3d21594cd3c93215de3a34e6e94"
+    },
+    {
+      "name": "B-165",
+      "tipError": 1.4546983167929262e-08,
+      "pixels": "49160a5ca66e70e17a3755b8b1a85b8ef1ae022689c16ff3968aeb6fb7bdb085"
+    },
+    {
+      "name": "D-45",
+      "tipError": 1.2984746348999467e-08,
+      "pixels": "e78b9b81c2f9fe2b81284f213f91ca88eac3fd9b645d32f078e6f332f70d1a3f"
+    },
+    {
+      "name": "D-60",
+      "tipError": 1.2984746348999467e-08,
+      "pixels": "e78b9b81c2f9fe2b81284f213f91ca88eac3fd9b645d32f078e6f332f70d1a3f"
+    },
+    {
+      "name": "D-75",
+      "tipError": 1.793020829001004e-08,
+      "pixels": "19a50bac48458d76dab25ccd4bcab92853c219dbe7f9f0d803012c562109e8e0"
+    },
+    {
+      "name": "D-180",
+      "tipError": 4.606376401734399e-08,
+      "pixels": "6eb7bf746c4065a2f4a7da8cf491e7e8ca7c0f92cdac708f597459b29fe06b9f"
+    },
+    {
+      "name": "D-180-hidden",
+      "tipError": 4.606376401734399e-08,
+      "pixels": "e4144cae93fd2e3c0bace731537fdaff5aa14707545031d5613ef76702ade986"
+    }
+  ],
+  "recovery": "same pixels after trim and resume, blink delivered once",
+  "crystalDifferenceRect": [
+    884,
+    256,
+    1026,
+    484
+  ],
+  "sha256": {
+    "adapters/android/build/outputs/apk/debug/AnimationLab-debug.apk": "a0fa43055779398ea6b7d99f29ac88b8459271860c8d0c83393f69b69cc1580b",
+    "out/replay/B/trace.json": "7921b1497a254ed6cba250935a4edb8c71c13635ed5804e3ced8639749f3c485",
+    "out/replay/D/trace.json": "db121204bfe0e133bdc86cfb29ad4e23fd933349571ab2cd2a6a424033864d9d",
+    "out/scene-smoke/continuous.log": "45080473fa533ff970de64455a8f532316f6211a75a16b56c618e495fa775852"
+  }
+}

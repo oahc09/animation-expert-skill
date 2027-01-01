@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "bones": [
+    {"id":"body"},
+    {"id":"head","parent":"body","y":0.34},
+    {"id":"earL","parent":"head","x":-0.32,"y":0.08},
+    {"id":"earR","parent":"head","x":0.32,"y":0.08},
+    {"id":"tipL","parent":"earL","x":-0.32,"y":-0.10},
+    {"id":"tipR","parent":"earR","x":0.32,"y":-0.10},
+    {"id":"footL","parent":"body","x":-0.20,"y":-0.45},
+    {"id":"footR","parent":"body","x":0.20,"y":-0.45},
+    {"id":"scarf","parent":"body","y":0.016},
+    {"id":"eyes","parent":"head","y":-0.038},
+    {"id":"lock0","parent":"head","x":-0.33,"y":0.20},
+    {"id":"lock1","parent":"head","x":-0.19,"y":0.325},
+    {"id":"lock2","parent":"head","y":0.355},
+    {"id":"lock3","parent":"head","x":0.19,"y":0.325},
+    {"id":"lock4","parent":"head","x":0.33,"y":0.20},
+    {"id":"hoofL","parent":"footL","y":-0.075},
+    {"id":"hoofR","parent":"footR","y":-0.075},
+    {"id":"nose","parent":"head","y":-0.12},
+    {"id":"tail","parent":"body","x":0.435,"y":-0.18},
+    {"id":"knot","parent":"scarf","x":0.245,"y":-0.055}
+  ],
+  "slots": [
+    {"id":"feet","bone":"body","attachment":"boots"},
+    {"id":"wool","bone":"body","attachment":"cream"},
+    {"id":"scarf","bone":"scarf","attachment":"coral"},
+    {"id":"ears","bone":"head","attachment":"ears"},
+    {"id":"face","bone":"head","attachment":"smile"},
+    {"id":"eyes","bone":"eyes","attachment":"eyes"}
+  ]
+}

@@ -1,0 +1,24 @@
+test_display_clock (test_benchmark.BenchmarkTest.test_display_clock) ... ok
+test_short_run (test_benchmark.BenchmarkTest.test_short_run) ... benchmark BLOCKED [{'atUs': None, 'reason': 'legacy data without raw presentation evidence', 'file': 'input.json'}]
+benchmark FAIL [{'atUs': None, 'reason': 'legacy data without raw presentation evidence', 'file': 'input.json'}]
+ok
+test_evidence_integrity (test_release.ReleaseTest.test_evidence_integrity) ... ok
+test_drift_and_missing_source (test_sources.SourceTest.test_drift_and_missing_source) ... S01 offline
+ok
+test_manifest (test_trackfit.TrackTest.test_manifest) ... ok
+test_faults (test_verify.CheckEvidence.test_faults) ... control PASS []
+wrong_frame FAIL [{'atUs': '20000', 'reason': 'frame', 'expected': 0, 'observed': 1}]
+wrong_clock FAIL [{'atUs': '20000', 'reason': 'logicalUs', 'expected': '0', 'observed': '1'}]
+bone FAIL [{'atUs': '20000', 'reason': 'joint', 'joint': 'arm', 'position': 1.0, 'degrees': 0.0}]
+dispose FAIL [{'atUs': '20000', 'reason': 'dispose', 'expected': 'previous', 'observed': 'keep'}]
+generation FAIL [{'atUs': '20000', 'reason': 'stale upload'}]
+mask FAIL [{'atUs': '20000', 'reason': 'mask', 'expected': [1, 0], 'observed': [1, 1]}]
+missing BLOCKED [{'atUs': '20000', 'reason': 'missing screenshot'}]
+pixel FAIL [{'atUs': '20000', 'reason': 'pixel mismatch', 'roi': 'canvas', 'within': 0.0, 'maxChannel': 255, 'heatmap': 'heat-20000.png'}]
+device BLOCKED [{'atUs': None, 'reason': 'missing physical device evidence'}]
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.518s
+
+OK

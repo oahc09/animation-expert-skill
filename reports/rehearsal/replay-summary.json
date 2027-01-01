@@ -1,0 +1,75 @@
+{
+  "A": {
+    "samples": 97,
+    "build": "799a4e7a2b0ed462c85413121d35b0964f5f30ad891fa2e500ca1d5281bf4e2a",
+    "assetHash": "8feb7f3c80ed0c4b6773e4cb06794ec59a421c657060bbeadd8d5f2f2e536075",
+    "seed": "42",
+    "traceHash": "7b6d1acf418998ab4cc2625511c885382720f46b7f055e576714dc17d4d5f82c",
+    "imageSet": "20052d8bd7e4b9532697c4e7f78f1058435366ae4cd9cf72d6c144c467755f1c",
+    "pixelLedger": {
+      "fullResidentBytes": 849408000,
+      "rollingPeakBytes": 42470400,
+      "layeredPeakBytes": 14548268,
+      "rollingPayloadBytes": 1344896000,
+      "layeredPayloadBytes": 55591564,
+      "loads": 95,
+      "seekDecodeMs": 9.3059,
+      "fullFramesCompared": 60
+    }
+  },
+  "B": {
+    "samples": 211,
+    "build": "799a4e7a2b0ed462c85413121d35b0964f5f30ad891fa2e500ca1d5281bf4e2a",
+    "assetHash": "8feb7f3c80ed0c4b6773e4cb06794ec59a421c657060bbeadd8d5f2f2e536075",
+    "seed": "42",
+    "traceHash": "24e79b5f0793685a7c47086a352538c4071d0081dc4a54282f5a678fd6b7b840",
+    "imageSet": "0ea07a78a976b3c238806cbfb8314d851a3fee074c8352c3ebc1870d6b49490e",
+    "windTipTravelPx": 31.52130498748218,
+    "outfitStepPx": 2.9461038971728093
+  },
+  "C": {
+    "samples": 121,
+    "build": "799a4e7a2b0ed462c85413121d35b0964f5f30ad891fa2e500ca1d5281bf4e2a",
+    "assetHash": "8feb7f3c80ed0c4b6773e4cb06794ec59a421c657060bbeadd8d5f2f2e536075",
+    "seed": "42",
+    "traceHash": "cfbf36f9c0db57d297c5c6be45c00d26fe58ead324c2a6b28834a531498ec759",
+    "imageSet": "cc05cf00649e99d572b1d6dc926eaeab4d0063a0a64f1cc86186dbda98e1506e",
+    "maxSlipM": 6.843874359417885e-16,
+    "boundaryStepM": 0.031552446750310846,
+    "ikOff": {
+      "maxSlipM": 0.46697015881278636,
+      "root": [
+        2.2867351438432895,
+        0.0,
+        2.454641298208207
+      ],
+      "maxDeltaM": 0.46697015881278636
+    },
+    "compressionOff": {
+      "maxSlipM": 6.843874359417885e-16,
+      "root": [
+        2.2867351438432895,
+        0.0,
+        2.454641298208207
+      ],
+      "maxDeltaM": 0.0004836766924109571
+    },
+    "rootOff": {
+      "maxSlipM": 2.618455766672135e-16,
+      "root": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxDeltaM": 0.2200269382703726
+    }
+  },
+  "D": {
+    "samples": 211,
+    "build": "799a4e7a2b0ed462c85413121d35b0964f5f30ad891fa2e500ca1d5281bf4e2a",
+    "assetHash": "8feb7f3c80ed0c4b6773e4cb06794ec59a421c657060bbeadd8d5f2f2e536075",
+    "seed": "42",
+    "traceHash": "73f886b517dee470de861e3a38f97078409165f6163d8d9c505df8ec2424458c",
+    "imageSet": "a4d356c5d12928ef51ead0955eaf059f7304e1e2c3aa5ec03525722b9b0ee961"
+  }
+}

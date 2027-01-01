@@ -1,0 +1,23 @@
+[
+  {
+    "atUs": "0",
+    "from": "idle",
+    "priority": 1,
+    "reason": "go",
+    "to": "walk"
+  },
+  {
+    "atUs": "100000",
+    "from": "walk",
+    "priority": 2,
+    "reason": "fast",
+    "to": "run"
+  },
+  {
+    "atUs": "150000",
+    "from": "run",
+    "priority": 3,
+    "reason": "click",
+    "to": "tap"
+  }
+]

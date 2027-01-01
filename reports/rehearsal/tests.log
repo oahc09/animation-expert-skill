@@ -1,0 +1,21 @@
+Test project $PROJECT/out/fresh/out/cpu
+    Start 1: optimize
+1/8 Test #1: optimize .........................   Passed    0.03 sec
+    Start 2: graph
+2/8 Test #2: graph ............................   Passed    0.02 sec
+    Start 3: rig
+3/8 Test #3: rig ..............................   Passed    0.02 sec
+    Start 4: pose
+4/8 Test #4: pose .............................   Passed    0.01 sec
+    Start 5: math
+5/8 Test #5: math .............................   Passed    0.01 sec
+    Start 6: frame
+6/8 Test #6: frame ............................   Passed    0.05 sec
+    Start 7: time
+7/8 Test #7: time .............................   Passed    0.03 sec
+    Start 8: time_vectors
+8/8 Test #8: time_vectors .....................   Passed    0.09 sec
+
+100% tests passed out of 8
+
+Total Test time (real) =   0.29 sec

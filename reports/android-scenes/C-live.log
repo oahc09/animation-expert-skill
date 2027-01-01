@@ -1,0 +1,10 @@
+--------- beginning of main
+created generation=1 scene=C
+C tick=0 root=0.0,0.0 slip=1.5700924E-16 baked=0 run=0 steps=0 gpuError=7.123488392142427E-8 solveNs=267476800
+draw generation=1 tick=0 scene=C
+C tick=30 root=0.0,0.0 slip=1.110223E-16 baked=1 run=0 steps=2 gpuError=7.796480488618195E-8 solveNs=197700
+C tick=60 root=0.18913293,0.22695951 slip=2.71948E-16 baked=0 run=1 steps=4 gpuError=7.289798226035365E-8 solveNs=943900
+C tick=90 root=1.0518334,1.2622 slip=2.4825342E-16 baked=0 run=1 steps=8 gpuError=7.54493803460617E-8 solveNs=481300
+C tick=120 root=2.286735,2.7440822 slip=2.220446E-16 baked=0 run=1 steps=12 gpuError=8.185874747384774E-8 solveNs=473800
+C tick=0 root=0.0,0.0 slip=1.5700924E-16 baked=0 run=0 steps=0 gpuError=7.123488392142427E-8 solveNs=488600
+C tick=30 root=0.0,0.0 slip=1.110223E-16 baked=1 run=0 steps=2 gpuError=7.796480488618195E-8 solveNs=258200

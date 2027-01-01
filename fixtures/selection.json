@@ -1,0 +1,5 @@
+{
+  "assets":["flat","layers"],
+  "features":["wind","outfit","eyeFrames"],
+  "budgetBytes":67108864
+}

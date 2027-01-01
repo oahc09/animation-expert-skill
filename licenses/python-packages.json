@@ -1,0 +1,82 @@
+[
+  {
+    "name": "jsonschema",
+    "version": "4.26.0",
+    "license": "MIT",
+    "files": [
+      "COPYING"
+    ]
+  },
+  {
+    "name": "numpy",
+    "version": "2.6.0",
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0",
+    "files": [
+      "LICENSE.txt",
+      "numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "numpy/_core/src/highway/LICENSE",
+      "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "numpy/_core/src/umath/svml/LICENSE",
+      "numpy/fft/pocketfft/LICENSE.md",
+      "numpy/linalg/lapack_lite/LICENSE.txt",
+      "numpy/ma/LICENSE",
+      "numpy/random/LICENSE.md",
+      "numpy/random/src/distributions/LICENSE.md",
+      "numpy/random/src/mt19937/LICENSE.md",
+      "numpy/random/src/pcg64/LICENSE.md",
+      "numpy/random/src/philox/LICENSE.md",
+      "numpy/random/src/sfc64/LICENSE.md",
+      "numpy/random/src/splitmix64/LICENSE.md"
+    ]
+  },
+  {
+    "name": "opencv-python-headless",
+    "version": "5.1.0.95",
+    "license": "Apache 2.0",
+    "files": [
+      "LICENSE-3RD-PARTY.txt",
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "name": "Pillow",
+    "version": "13.0.0",
+    "license": "MIT-CMU",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "attrs",
+    "version": "26.1.0",
+    "license": "MIT",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "rpds-py",
+    "version": "2026.12.2",
+    "license": "MIT",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "referencing",
+    "version": "0.37.0",
+    "license": "MIT",
+    "files": [
+      "COPYING"
+    ]
+  },
+  {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "license": "MIT",
+    "files": [
+      "COPYING"
+    ]
+  }
+]

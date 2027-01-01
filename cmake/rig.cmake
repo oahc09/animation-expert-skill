@@ -1,0 +1,27 @@
+# Header-only dependencies. Allow a hash-checked offline copy in out/.
+function(rig_dep name filename url sha)
+  if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/out/${filename}")
+    set(url "${CMAKE_CURRENT_SOURCE_DIR}/out/${filename}")
+  endif()
+  if(filename MATCHES "[.]gz$")
+    set(extra SOURCE_SUBDIR header_only)
+  else()
+    set(extra DOWNLOAD_NO_EXTRACT TRUE)
+  endif()
+  FetchContent_Declare(${name} URL "${url}" URL_HASH SHA256=${sha} ${extra})
+  FetchContent_MakeAvailable(${name})
+  if(name STREQUAL "glm_headers")
+    target_include_directories(animation PUBLIC "${${name}_SOURCE_DIR}")
+  else()
+    if(name STREQUAL "json_headers")
+      set(RIG_JSON_INCLUDE "${${name}_SOURCE_DIR}" PARENT_SCOPE)
+    endif()
+    target_include_directories(animation PRIVATE "${${name}_SOURCE_DIR}")
+  endif()
+endfunction()
+rig_dep(glm_headers glm.tar.gz https://codeload.github.com/g-truc/glm/tar.gz/0af55ccecd98d4e5a8d1fad7de25ba429d60e863
+  E7F187D83523F505EB38DD25D297EA6C0D4ED856D733E808F18253F5A8FA88A0)
+rig_dep(cgltf_headers cgltf.h https://raw.githubusercontent.com/jkuhlmann/cgltf/360db1a95480fe102ae9c69b27c5d101167ff5ba/cgltf.h
+  E378A21C084BF1F288BB799DE827BB26906EFB024255F1ECF1705EA13F11C6EC)
+rig_dep(json_headers json.hpp https://raw.githubusercontent.com/nlohmann/json/55f93686c01528224f448c19128836e7df245f72/single_include/nlohmann/json.hpp
+  AAF127C04CB31C406E5B04A63F1AE89369FCCDE6D8FA7CDDA1ED4F32DFC5DE63)

@@ -1,0 +1,921 @@
+{
+  "first": 20,
+  "top3": 21,
+  "missing": 3,
+  "predictions": {
+    "o24qv9m6": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 3,
+          "evidence": [
+            "每圈",
+            "收尾",
+            "连续"
+          ],
+          "cause": "尾帧重复",
+          "source": "S07",
+          "experiment": "核对周期前后两次索引并检查素材哈希",
+          "alternative": "末帧源图重复",
+          "fix": "循环时间先取非负余数",
+          "retest": "跨过循环端点，确认端点进入下一圈零帧"
+        }
+      ],
+      "next": "核对周期前后两次索引并检查素材哈希"
+    },
+    "54q775ja": {
+      "status": "补证",
+      "candidates": [
+        {
+          "score": 1,
+          "evidence": [
+            "秒"
+          ],
+          "cause": "切线漏乘秒数",
+          "source": "S17",
+          "experiment": "复核切线单位并与手算中点比较",
+          "alternative": "时间单位错误",
+          "fix": "切线乘实际段长秒数",
+          "retest": "采样两秒三次样条，确认中点为 0.75"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "前进"
+          ],
+          "cause": "根位移重复",
+          "source": "S20",
+          "experiment": "分别关闭外部平移和姿态根平移",
+          "alternative": "步幅缩放错误",
+          "fix": "消费后移除已用根分量",
+          "retest": "行走同时消费根运动，确认世界前进一个步幅"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "同一"
+          ],
+          "cause": "共享游标串扰",
+          "source": "S03",
+          "experiment": "分别单独采样和交错采样",
+          "alternative": "异步写入",
+          "fix": "将游标按实例和版本隔离",
+          "retest": "两个实例交错采样同片段，确认各实例结果等于独立采样"
+        }
+      ],
+      "next": "提供绑定姿态、轨道及同一时刻的 CPU 和 GPU 顶点。"
+    },
+    "tw78ucfn": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 5,
+          "evidence": [
+            "内存",
+            "预算",
+            "MiB",
+            "池",
+            "占用"
+          ],
+          "cause": "缓存超限",
+          "source": "S02",
+          "experiment": "按 4WH 逐项核算 CPU、GPU 和在途资源",
+          "alternative": "解码器泄漏",
+          "fix": "削减驻留并预留解码画布",
+          "retest": "限制 RGBA 缓存预算，确认峰值不超过预登记上限"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "上传"
+          ],
+          "cause": "旧帧迟到",
+          "source": "S02",
+          "experiment": "记录任务创建、完成与显示代次",
+          "alternative": "缓存未失效",
+          "fix": "发布和绘制两次核对代次",
+          "retest": "切换资源且后台有未完成任务，确认只显示当前代次"
+        }
+      ],
+      "next": "按 4WH 逐项核算 CPU、GPU 和在途资源"
+    },
+    "d9ltdn1d": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 3,
+          "evidence": [
+            "摆",
+            "松手",
+            "摆动"
+          ],
+          "cause": "弹簧重启",
+          "source": "S11",
+          "experiment": "记录切目标前后速度",
+          "alternative": "阻尼过大",
+          "fix": "更新目标时保留位置速度",
+          "retest": "弹性目标改变，确认保持当前速度"
+        },
+        {
+          "score": 2,
+          "evidence": [
+            "突然",
+            "相位"
+          ],
+          "cause": "速度突变",
+          "source": "S07",
+          "experiment": "比较切速前后的相位和瞬时速度",
+          "alternative": "过渡权重不连续",
+          "fix": "以旧速率结算再重设锚点",
+          "retest": "修改播放速率，确认相位连续且速度符合目标"
+        },
+        {
+          "score": 2,
+          "evidence": [
+            "相位",
+            "帽"
+          ],
+          "cause": "换装重置",
+          "source": "S13",
+          "experiment": "只改 attachment 并核对实例编号",
+          "alternative": "状态机主动回待机",
+          "fix": "复用实例与游标",
+          "retest": "步行中替换附件，确认动作相位和时钟不变"
+        }
+      ],
+      "next": "记录切目标前后速度"
+    },
+    "7byal339": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "位移",
+            "衔接"
+          ],
+          "cause": "速度突变",
+          "source": "S07",
+          "experiment": "比较切速前后的相位和瞬时速度",
+          "alternative": "过渡权重不连续",
+          "fix": "以旧速率结算再重设锚点",
+          "retest": "修改播放速率，确认相位连续且速度符合目标"
+        }
+      ],
+      "next": "比较切速前后的相位和瞬时速度"
+    },
+    "xtennkk8": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "绘制",
+            "单独"
+          ],
+          "cause": "插槽遮挡",
+          "source": "S13",
+          "experiment": "检查同一时刻绘制列表与附件可见性",
+          "alternative": "透明度为零",
+          "fix": "按 slot 顺序绘制",
+          "retest": "切换围巾图层，确认前景在身体前绘制"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "突然"
+          ],
+          "cause": "速度突变",
+          "source": "S07",
+          "experiment": "比较切速前后的相位和瞬时速度",
+          "alternative": "过渡权重不连续",
+          "fix": "以旧速率结算再重设锚点",
+          "retest": "修改播放速率，确认相位连续且速度符合目标"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "相反"
+          ],
+          "cause": "镜像弯曲反向",
+          "source": "S12",
+          "experiment": "固定目标只改父骨尺度符号",
+          "alternative": "极向量共线",
+          "fix": "转换极向量到一致空间",
+          "retest": "水平翻转两骨 IK，确认肘部保持指定侧"
+        }
+      ],
+      "next": "检查同一时刻绘制列表与附件可见性"
+    },
+    "8h7irrdw": {
+      "status": "补证",
+      "candidates": [],
+      "next": "提供异常前后帧号、时间戳、透明边缘截图和资源代次。"
+    },
+    "gmxjra6o": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "远处",
+            "脚步"
+          ],
+          "cause": "LOD 漏事件",
+          "source": "S07",
+          "experiment": "全速对照逻辑事件区间",
+          "alternative": "触发器被提前消费",
+          "fix": "按完整逻辑时间收集事件",
+          "retest": "远景降频经过标记，确认事件数与全频一致"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "秒"
+          ],
+          "cause": "切线漏乘秒数",
+          "source": "S17",
+          "experiment": "复核切线单位并与手算中点比较",
+          "alternative": "时间单位错误",
+          "fix": "切线乘实际段长秒数",
+          "retest": "采样两秒三次样条，确认中点为 0.75"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "骨架"
+          ],
+          "cause": "调色板越界",
+          "source": "S21",
+          "experiment": "对照上限和上限加一的同一网格",
+          "alternative": "逆绑定错序",
+          "fix": "按设备容量选择调色板路径",
+          "retest": "骨数超过硬件容量，确认切纹理或回 CPU"
+        }
+      ],
+      "next": "全速对照逻辑事件区间"
+    },
+    "vq6hy5b2": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 4,
+          "evidence": [
+            "标记",
+            "两声",
+            "派发",
+            "循环"
+          ],
+          "cause": "事件重复",
+          "source": "S07",
+          "experiment": "记录游标区间与标记唯一编号",
+          "alternative": "监听器重复注册",
+          "fix": "前进左开右闭并去重消费",
+          "retest": "跨圈触发音效，确认每个时间标记只派发一次"
+        }
+      ],
+      "next": "记录游标区间与标记唯一编号"
+    },
+    "q82nk4xj": {
+      "status": "补证",
+      "candidates": [
+        {
+          "score": 1,
+          "evidence": [
+            "跟随"
+          ],
+          "cause": "约束乱序",
+          "source": "S12",
+          "experiment": "打印约束依赖与更新后代的时刻",
+          "alternative": "输入时钟延迟",
+          "fix": "按依赖排序并更新受影响子树",
+          "retest": "串联两个依赖的约束，确认后续读取本轮更新结果"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "目标"
+          ],
+          "cause": "弹簧重启",
+          "source": "S11",
+          "experiment": "记录切目标前后速度",
+          "alternative": "阻尼过大",
+          "fix": "更新目标时保留位置速度",
+          "retest": "弹性目标改变，确认保持当前速度"
+        }
+      ],
+      "next": "提供触发输入、前后两次局部姿态、约束与插槽顺序。"
+    },
+    "d0tfzk09": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "偏移",
+            "网格"
+          ],
+          "cause": "变形数组误用",
+          "source": "S13",
+          "experiment": "给单点加单位偏移并查绑定坐标",
+          "alternative": "权重归一错误",
+          "fix": "按顶点类型区分替换和偏移",
+          "retest": "切换加权与普通网格，确认无权重坐标替换、加权偏移叠加"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "帽"
+          ],
+          "cause": "换装重置",
+          "source": "S13",
+          "experiment": "只改 attachment 并核对实例编号",
+          "alternative": "状态机主动回待机",
+          "fix": "复用实例与游标",
+          "retest": "步行中替换附件，确认动作相位和时钟不变"
+        }
+      ],
+      "next": "给单点加单位偏移并查绑定坐标"
+    },
+    "b33wyr5i": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 3,
+          "evidence": [
+            "前进",
+            "世界",
+            "路程"
+          ],
+          "cause": "根位移重复",
+          "source": "S20",
+          "experiment": "分别关闭外部平移和姿态根平移",
+          "alternative": "步幅缩放错误",
+          "fix": "消费后移除已用根分量",
+          "retest": "行走同时消费根运动，确认世界前进一个步幅"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "秒"
+          ],
+          "cause": "切线漏乘秒数",
+          "source": "S17",
+          "experiment": "复核切线单位并与手算中点比较",
+          "alternative": "时间单位错误",
+          "fix": "切线乘实际段长秒数",
+          "retest": "采样两秒三次样条，确认中点为 0.75"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "节点"
+          ],
+          "cause": "逆绑定错序",
+          "source": "S08",
+          "experiment": "打印 joint 到 inverseBind 映射",
+          "alternative": "网格空间未还原",
+          "fix": "按 skin.joints 顺序组装矩阵",
+          "retest": "打乱 skin 关节顺序，确认绑定姿态恢复原顶点"
+        }
+      ],
+      "next": "分别关闭外部平移和姿态根平移"
+    },
+    "fcxfmi0i": {
+      "status": "补证",
+      "candidates": [
+        {
+          "score": 1,
+          "evidence": [
+            "循环"
+          ],
+          "cause": "尾帧重复",
+          "source": "S07",
+          "experiment": "核对周期前后两次索引并检查素材哈希",
+          "alternative": "末帧源图重复",
+          "fix": "循环时间先取非负余数",
+          "retest": "跨过循环端点，确认端点进入下一圈零帧"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "打包"
+          ],
+          "cause": "图集旋转错误",
+          "source": "S01",
+          "experiment": "关闭图集旋转后对照四角标志",
+          "alternative": "裁边偏移",
+          "fix": "先逆旋转再还原裁切",
+          "retest": "读取顺时针打包的子图，确认恢复原方向与尺寸"
+        }
+      ],
+      "next": "提供异常前后帧号、时间戳、透明边缘截图和资源代次。"
+    },
+    "2a40jhsu": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "透明边",
+            "去掉"
+          ],
+          "cause": "裁切锚点错误",
+          "source": "S01",
+          "experiment": "保持旋转不变只切换裁边",
+          "alternative": "图集旋转未还原",
+          "fix": "先还原原图再减 pivot",
+          "retest": "同轴心不同裁边，确认原图轴心静止"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "第二张"
+          ],
+          "cause": "错帧长",
+          "source": "S01",
+          "experiment": "逐帧对照累计时间表和帧号",
+          "alternative": "时钟倍率错误",
+          "fix": "按时长前缀取 upper_bound",
+          "retest": "长短帧混排回放，确认在累计结束时刻切换"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "透明"
+          ],
+          "cause": "漏处置",
+          "source": "S02",
+          "experiment": "对照处置前后画布与顺序解码",
+          "alternative": "延迟上传",
+          "fix": "缓存处置后画布",
+          "retest": "播放局部更新动图，确认局部区域在下一帧按规则清空"
+        }
+      ],
+      "next": "保持旋转不变只切换裁边"
+    },
+    "5kws71l0": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 4,
+          "evidence": [
+            "影响",
+            "六个",
+            "顶点",
+            "CPU"
+          ],
+          "cause": "权重截断",
+          "source": "S21",
+          "experiment": "全量与前四归一结果逐点对比",
+          "alternative": "调色板错误",
+          "fix": "超预算回完整 CPU 路径",
+          "retest": "多影响点改为四影响 GPU 路径，确认全量误差不超预算"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "秒"
+          ],
+          "cause": "切线漏乘秒数",
+          "source": "S17",
+          "experiment": "复核切线单位并与手算中点比较",
+          "alternative": "时间单位错误",
+          "fix": "切线乘实际段长秒数",
+          "retest": "采样两秒三次样条，确认中点为 0.75"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "关节"
+          ],
+          "cause": "逆绑定错序",
+          "source": "S08",
+          "experiment": "打印 joint 到 inverseBind 映射",
+          "alternative": "网格空间未还原",
+          "fix": "按 skin.joints 顺序组装矩阵",
+          "retest": "打乱 skin 关节顺序，确认绑定姿态恢复原顶点"
+        }
+      ],
+      "next": "全量与前四归一结果逐点对比"
+    },
+    "hvvfuym9": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "秒",
+            "中点"
+          ],
+          "cause": "切线漏乘秒数",
+          "source": "S17",
+          "experiment": "复核切线单位并与手算中点比较",
+          "alternative": "时间单位错误",
+          "fix": "切线乘实际段长秒数",
+          "retest": "采样两秒三次样条，确认中点为 0.75"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "四元数"
+          ],
+          "cause": "旋转长弧",
+          "source": "S17",
+          "experiment": "核对相邻键点积和中点姿态",
+          "alternative": "欧拉角越界",
+          "fix": "线性模式先统一半球再 SLERP",
+          "retest": "线性插值相反符号四元数，确认沿短弧旋转"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "四个"
+          ],
+          "cause": "权重截断",
+          "source": "S21",
+          "experiment": "全量与前四归一结果逐点对比",
+          "alternative": "调色板错误",
+          "fix": "超预算回完整 CPU 路径",
+          "retest": "多影响点改为四影响 GPU 路径，确认全量误差不超预算"
+        }
+      ],
+      "next": "复核切线单位并与手算中点比较"
+    },
+    "oop9gi4e": {
+      "status": "补证",
+      "candidates": [
+        {
+          "score": 1,
+          "evidence": [
+            "盖"
+          ],
+          "cause": "插槽遮挡",
+          "source": "S13",
+          "experiment": "检查同一时刻绘制列表与附件可见性",
+          "alternative": "透明度为零",
+          "fix": "按 slot 顺序绘制",
+          "retest": "切换围巾图层，确认前景在身体前绘制"
+        }
+      ],
+      "next": "提供触发输入、前后两次局部姿态、约束与插槽顺序。"
+    },
+    "9vmcbfdc": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 4,
+          "evidence": [
+            "翻转",
+            "肘",
+            "另一侧",
+            "scale"
+          ],
+          "cause": "镜像弯曲反向",
+          "source": "S12",
+          "experiment": "固定目标只改父骨尺度符号",
+          "alternative": "极向量共线",
+          "fix": "转换极向量到一致空间",
+          "retest": "水平翻转两骨 IK，确认肘部保持指定侧"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "坐标"
+          ],
+          "cause": "变形数组误用",
+          "source": "S13",
+          "experiment": "给单点加单位偏移并查绑定坐标",
+          "alternative": "权重归一错误",
+          "fix": "按顶点类型区分替换和偏移",
+          "retest": "切换加权与普通网格，确认无权重坐标替换、加权偏移叠加"
+        }
+      ],
+      "next": "固定目标只改父骨尺度符号"
+    },
+    "a777ptis": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 4,
+          "evidence": [
+            "任务",
+            "闪",
+            "回调",
+            "拖动"
+          ],
+          "cause": "旧帧迟到",
+          "source": "S02",
+          "experiment": "记录任务创建、完成与显示代次",
+          "alternative": "缓存未失效",
+          "fix": "发布和绘制两次核对代次",
+          "retest": "切换资源且后台有未完成任务，确认只显示当前代次"
+        }
+      ],
+      "next": "记录任务创建、完成与显示代次"
+    },
+    "79hi35rs": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 3,
+          "evidence": [
+            "静止姿态",
+            "索引",
+            "骨骼"
+          ],
+          "cause": "逆绑定错序",
+          "source": "S08",
+          "experiment": "打印 joint 到 inverseBind 映射",
+          "alternative": "网格空间未还原",
+          "fix": "按 skin.joints 顺序组装矩阵",
+          "retest": "打乱 skin 关节顺序，确认绑定姿态恢复原顶点"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "秒"
+          ],
+          "cause": "切线漏乘秒数",
+          "source": "S17",
+          "experiment": "复核切线单位并与手算中点比较",
+          "alternative": "时间单位错误",
+          "fix": "切线乘实际段长秒数",
+          "retest": "采样两秒三次样条，确认中点为 0.75"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "相反"
+          ],
+          "cause": "旋转长弧",
+          "source": "S17",
+          "experiment": "核对相邻键点积和中点姿态",
+          "alternative": "欧拉角越界",
+          "fix": "线性模式先统一半球再 SLERP",
+          "retest": "线性插值相反符号四元数，确认沿短弧旋转"
+        }
+      ],
+      "next": "打印 joint 到 inverseBind 映射"
+    },
+    "oyip5cp2": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "黑",
+            "轮廓"
+          ],
+          "cause": "Alpha 黑边",
+          "source": "S02",
+          "experiment": "恒定背景比较单个半透明像素及混合因子",
+          "alternative": "源图污染",
+          "fix": "匹配预乘标志和混合因子",
+          "retest": "半透明图叠亮底，确认边缘与线性预乘参考一致"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "透明"
+          ],
+          "cause": "漏处置",
+          "source": "S02",
+          "experiment": "对照处置前后画布与顺序解码",
+          "alternative": "延迟上传",
+          "fix": "缓存处置后画布",
+          "retest": "播放局部更新动图，确认局部区域在下一帧按规则清空"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "上传"
+          ],
+          "cause": "旧帧迟到",
+          "source": "S02",
+          "experiment": "记录任务创建、完成与显示代次",
+          "alternative": "缓存未失效",
+          "fix": "发布和绘制两次核对代次",
+          "retest": "切换资源且后台有未完成任务，确认只显示当前代次"
+        }
+      ],
+      "next": "恒定背景比较单个半透明像素及混合因子"
+    },
+    "pimisbzg": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 6,
+          "evidence": [
+            "矩阵",
+            "着色器",
+            "批次",
+            "引用索引不小于上传矩阵数"
+          ],
+          "cause": "调色板越界",
+          "source": "S21",
+          "experiment": "对照上限和上限加一的同一网格",
+          "alternative": "逆绑定错序",
+          "fix": "按设备容量选择调色板路径",
+          "retest": "骨数超过硬件容量，确认切纹理或回 CPU"
+        },
+        {
+          "score": 3,
+          "evidence": [
+            "影响",
+            "顶点",
+            "着色器"
+          ],
+          "cause": "权重截断",
+          "source": "S21",
+          "experiment": "全量与前四归一结果逐点对比",
+          "alternative": "调色板错误",
+          "fix": "超预算回完整 CPU 路径",
+          "retest": "多影响点改为四影响 GPU 路径，确认全量误差不超预算"
+        },
+        {
+          "score": 2,
+          "evidence": [
+            "索引",
+            "骨骼"
+          ],
+          "cause": "逆绑定错序",
+          "source": "S08",
+          "experiment": "打印 joint 到 inverseBind 映射",
+          "alternative": "网格空间未还原",
+          "fix": "按 skin.joints 顺序组装矩阵",
+          "retest": "打乱 skin 关节顺序，确认绑定姿态恢复原顶点"
+        }
+      ],
+      "next": "对照上限和上限加一的同一网格"
+    },
+    "87c8v2kg": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "归零",
+            "衣"
+          ],
+          "cause": "换装重置",
+          "source": "S13",
+          "experiment": "只改 attachment 并核对实例编号",
+          "alternative": "状态机主动回待机",
+          "fix": "复用实例与游标",
+          "retest": "步行中替换附件，确认动作相位和时钟不变"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "时间"
+          ],
+          "cause": "速度突变",
+          "source": "S07",
+          "experiment": "比较切速前后的相位和瞬时速度",
+          "alternative": "过渡权重不连续",
+          "fix": "以旧速率结算再重设锚点",
+          "retest": "修改播放速率，确认相位连续且速度符合目标"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "衣服"
+          ],
+          "cause": "插槽遮挡",
+          "source": "S13",
+          "experiment": "检查同一时刻绘制列表与附件可见性",
+          "alternative": "透明度为零",
+          "fix": "按 slot 顺序绘制",
+          "retest": "切换围巾图层，确认前景在身体前绘制"
+        }
+      ],
+      "next": "只改 attachment 并核对实例编号"
+    },
+    "uodpydat": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "停留",
+            "提前"
+          ],
+          "cause": "错帧长",
+          "source": "S01",
+          "experiment": "逐帧对照累计时间表和帧号",
+          "alternative": "时钟倍率错误",
+          "fix": "按时长前缀取 upper_bound",
+          "retest": "长短帧混排回放，确认在累计结束时刻切换"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "换图"
+          ],
+          "cause": "旧帧迟到",
+          "source": "S02",
+          "experiment": "记录任务创建、完成与显示代次",
+          "alternative": "缓存未失效",
+          "fix": "发布和绘制两次核对代次",
+          "retest": "切换资源且后台有未完成任务，确认只显示当前代次"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "纹理"
+          ],
+          "cause": "缓存超限",
+          "source": "S02",
+          "experiment": "按 4WH 逐项核算 CPU、GPU 和在途资源",
+          "alternative": "解码器泄漏",
+          "fix": "削减驻留并预留解码画布",
+          "retest": "限制 RGBA 缓存预算，确认峰值不超过预登记上限"
+        }
+      ],
+      "next": "逐帧对照累计时间表和帧号"
+    },
+    "3z5mojjg": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 4,
+          "evidence": [
+            "导数",
+            "CUBICSPLINE",
+            "秒",
+            "中点"
+          ],
+          "cause": "切线漏乘秒数",
+          "source": "S17",
+          "experiment": "复核切线单位并与手算中点比较",
+          "alternative": "时间单位错误",
+          "fix": "切线乘实际段长秒数",
+          "retest": "采样两秒三次样条，确认中点为 0.75"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "位移"
+          ],
+          "cause": "根位移重复",
+          "source": "S20",
+          "experiment": "分别关闭外部平移和姿态根平移",
+          "alternative": "步幅缩放错误",
+          "fix": "消费后移除已用根分量",
+          "retest": "行走同时消费根运动，确认世界前进一个步幅"
+        }
+      ],
+      "next": "复核切线单位并与手算中点比较"
+    },
+    "arlelohw": {
+      "status": "候选",
+      "candidates": [
+        {
+          "score": 2,
+          "evidence": [
+            "还在",
+            "局部"
+          ],
+          "cause": "漏处置",
+          "source": "S02",
+          "experiment": "对照处置前后画布与顺序解码",
+          "alternative": "延迟上传",
+          "fix": "缓存处置后画布",
+          "retest": "播放局部更新动图，确认局部区域在下一帧按规则清空"
+        },
+        {
+          "score": 1,
+          "evidence": [
+            "旧"
+          ],
+          "cause": "旧帧迟到",
+          "source": "S02",
+          "experiment": "记录任务创建、完成与显示代次",
+          "alternative": "缓存未失效",
+          "fix": "发布和绘制两次核对代次",
+          "retest": "切换资源且后台有未完成任务，确认只显示当前代次"
+        }
+      ],
+      "next": "对照处置前后画布与顺序解码"
+    },
+    "936ykspa": {
+      "status": "补证",
+      "candidates": [
+        {
+          "score": 1,
+          "evidence": [
+            "远景"
+          ],
+          "cause": "LOD 漏事件",
+          "source": "S07",
+          "experiment": "全速对照逻辑事件区间",
+          "alternative": "触发器被提前消费",
+          "fix": "按完整逻辑时间收集事件",
+          "retest": "远景降频经过标记，确认事件数与全频一致"
+        }
+      ],
+      "next": "提供绑定姿态、轨道及同一时刻的 CPU 和 GPU 顶点。"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+--------- beginning of main
+created generation=1 scene=B bones2d=20 vertices=0 bones3d=0
+asset generation=1 tick=0 action=placeholder reason=lamb.json unsupported rig.version=99 expected 1
+tick=0 us=0 frame=0 tipL=-0.62572753,0.28241122 eye=0 mint=0 events=null generation=1
+tick=1 us=33334 frame=1 tipL=-0.62572753,0.28450185 eye=0 mint=0 events=null generation=1
+draw generation=1 tick=1 us=33334
+asset restored generation=1 tick=1
+f7cbbeb7f485bc1e done 1 768x960

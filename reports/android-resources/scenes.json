@@ -1,0 +1,274 @@
+{
+  "command": [
+    "$PROJECT\\tools\\scene_smoke.py",
+    "--serial",
+    "emulator-5580",
+    "--cases",
+    "all",
+    "--out",
+    "out/scenes-after-resource"
+  ],
+  "device": "sdk_gphone64_x86_64",
+  "sdk": "37",
+  "emulator": true,
+  "checkpoints": [
+    {
+      "name": "A-36",
+      "pixels": "b2b134bcdd8b0fc5240ea288cea8d0334c41a2e9c1080fa3a1e2ab9d945f8853",
+      "data": {
+        "tick": "36",
+        "frame": "48",
+        "rolling": "false",
+        "payload": "14367808",
+        "decodeSubmitNs": "1700100"
+      },
+      "thumbnailMeanAbs": [
+        0.04891500904159132,
+        0.04269439421338155,
+        0.027902350813743218
+      ]
+    },
+    {
+      "name": "A-36-rolling",
+      "pixels": "b2b134bcdd8b0fc5240ea288cea8d0334c41a2e9c1080fa3a1e2ab9d945f8853",
+      "data": {
+        "tick": "36",
+        "frame": "48",
+        "rolling": "true",
+        "payload": "28313600",
+        "decodeSubmitNs": "26388100"
+      },
+      "thumbnailMeanAbs": [
+        0.04891500904159132,
+        0.04269439421338155,
+        0.027902350813743218
+      ]
+    },
+    {
+      "name": "C-0",
+      "pixels": "3a7ef28f916bb473c4d7755e34adafbd40b53c9f3c231b6af3edd6091b4d4a82",
+      "data": {
+        "tick": "0",
+        "root": "0.0,0.0",
+        "slip": "1.5700924E-16",
+        "baked": "0",
+        "run": "0",
+        "steps": "0",
+        "gpuError": "7.123488392142427E-8",
+        "solveNs": "455616700"
+      },
+      "thumbnailMeanAbs": [
+        0.6277333333333334,
+        0.6170666666666667,
+        0.5654
+      ]
+    },
+    {
+      "name": "C-30",
+      "pixels": "1c7571e357c0c019c2480dd67c981e812bdad6bb6d186eb2ac8d5be7b4ee08e5",
+      "data": {
+        "tick": "30",
+        "root": "0.0,0.0",
+        "slip": "1.110223E-16",
+        "baked": "1",
+        "run": "0",
+        "steps": "2",
+        "gpuError": "7.796480488618195E-8",
+        "solveNs": "311304700"
+      },
+      "thumbnailMeanAbs": [
+        0.7298,
+        0.7672,
+        0.6460666666666667
+      ]
+    },
+    {
+      "name": "C-60",
+      "pixels": "6620a3ca06e3d91c70776ae3e72bfc2e7d5319c566105782f8536fbbfb2226d0",
+      "data": {
+        "tick": "60",
+        "root": "0.18913293,0.22695951",
+        "slip": "2.71948E-16",
+        "baked": "0",
+        "run": "1",
+        "steps": "4",
+        "gpuError": "7.289798226035365E-8",
+        "solveNs": "527236500"
+      },
+      "thumbnailMeanAbs": [
+        0.7240666666666666,
+        0.6972,
+        0.6114
+      ]
+    },
+    {
+      "name": "C-120",
+      "pixels": "eb8b1c2c64bb8d10cbd56fff336155e7c728a8d25cfd2f6bed1f1340165ced3a",
+      "data": {
+        "tick": "120",
+        "root": "2.286735,2.7440822",
+        "slip": "2.220446E-16",
+        "baked": "0",
+        "run": "1",
+        "steps": "12",
+        "gpuError": "8.185874747384774E-8",
+        "solveNs": "510186500"
+      },
+      "thumbnailMeanAbs": [
+        0.6804,
+        0.6550666666666667,
+        0.6274666666666666
+      ]
+    },
+    {
+      "name": "C-75-ik",
+      "pixels": "bb1805d79f7ee9ca3386908bb08b115f22f66fdfae30a2fada8b68cde4b0a928",
+      "data": {
+        "tick": "75",
+        "root": "0.5505041,0.66060495",
+        "slip": "0.30979824",
+        "baked": "0",
+        "run": "1",
+        "steps": "6",
+        "gpuError": "7.676691926251035E-8",
+        "solveNs": "369842700"
+      }
+    },
+    {
+      "name": "C-75-compression",
+      "pixels": "b687a6fd999cc342aa8b376c3c1a3ea378af4e56c450f9008f287efed17f5894",
+      "data": {
+        "tick": "75",
+        "root": "0.5505041,0.66060495",
+        "slip": "2.71948E-16",
+        "baked": "0",
+        "run": "1",
+        "steps": "6",
+        "gpuError": "7.676691926251035E-8",
+        "solveNs": "372158700"
+      },
+      "thumbnailMeanAbs": [
+        0.7033333333333334,
+        0.6714666666666667,
+        0.6035333333333334
+      ]
+    },
+    {
+      "name": "C-75-root",
+      "pixels": "42d68cacc949fed87f08213656c98f2f84af39fe405ab973ef19467f66e3a409",
+      "data": {
+        "tick": "75",
+        "root": "0.0,0.0",
+        "slip": "2.001483E-16",
+        "baked": "0",
+        "run": "1",
+        "steps": "6",
+        "gpuError": "7.099114995070642E-8",
+        "solveNs": "370639900"
+      }
+    },
+    {
+      "name": "B-90",
+      "tipError": 9.982600358174503e-09,
+      "pixels": "8d115738fde0841633756dc33d051323b3a6e3d21594cd3c93215de3a34e6e94"
+    },
+    {
+      "name": "B-165",
+      "tipError": 1.4546983167929262e-08,
+      "pixels": "49160a5ca66e70e17a3755b8b1a85b8ef1ae022689c16ff3968aeb6fb7bdb085"
+    },
+    {
+      "name": "D-45",
+      "tipError": 1.2984746348999467e-08,
+      "pixels": "e78b9b81c2f9fe2b81284f213f91ca88eac3fd9b645d32f078e6f332f70d1a3f"
+    },
+    {
+      "name": "D-60",
+      "tipError": 1.2984746348999467e-08,
+      "pixels": "e78b9b81c2f9fe2b81284f213f91ca88eac3fd9b645d32f078e6f332f70d1a3f"
+    },
+    {
+      "name": "D-75",
+      "tipError": 1.793020829001004e-08,
+      "pixels": "19a50bac48458d76dab25ccd4bcab92853c219dbe7f9f0d803012c562109e8e0"
+    },
+    {
+      "name": "D-180",
+      "tipError": 4.606376401734399e-08,
+      "pixels": "6eb7bf746c4065a2f4a7da8cf491e7e8ca7c0f92cdac708f597459b29fe06b9f"
+    },
+    {
+      "name": "D-180-reuse",
+      "tipError": 4.606376401734399e-08,
+      "pixels": "6eb7bf746c4065a2f4a7da8cf491e7e8ca7c0f92cdac708f597459b29fe06b9f"
+    },
+    {
+      "name": "D-180-hidden",
+      "tipError": 4.606376401734399e-08,
+      "pixels": "e4144cae93fd2e3c0bace731537fdaff5aa14707545031d5613ef76702ade986"
+    }
+  ],
+  "A-reverse": [
+    [
+      24,
+      24
+    ],
+    [
+      25,
+      23
+    ],
+    [
+      26,
+      22
+    ],
+    [
+      27,
+      21
+    ],
+    [
+      28,
+      20
+    ],
+    [
+      29,
+      19
+    ],
+    [
+      30,
+      18
+    ],
+    [
+      31,
+      17
+    ],
+    [
+      32,
+      16
+    ],
+    [
+      33,
+      15
+    ],
+    [
+      34,
+      14
+    ],
+    [
+      35,
+      13
+    ],
+    [
+      36,
+      48
+    ]
+  ],
+  "A-mode-max-channel": 0,
+  "recovery": "same pixels after trim and resume, blink delivered once",
+  "reuse": "same pixels after reusing 2D batch",
+  "crystalDifferenceRect": [
+    884,
+    256,
+    1026,
+    484
+  ]
+}

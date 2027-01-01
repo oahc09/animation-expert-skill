@@ -1,0 +1,22 @@
+{
+  "status": "NOT_RUN",
+  "reviews": [
+    {
+      "name": "",
+      "anticipation": null,
+      "timing": null,
+      "balance": null,
+      "followThrough": null,
+      "transition": null
+    },
+    {
+      "name": "",
+      "anticipation": null,
+      "timing": null,
+      "balance": null,
+      "followThrough": null,
+      "transition": null
+    }
+  ],
+  "rechecked": {}
+}

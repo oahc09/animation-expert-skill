@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+import argparse
+import os
+import subprocess
+import json
+import sys
+from pathlib import Path
+from tools.routing import ROOT, evaluate, route, read
+from tools.lock_sources import entries, inspect
+
+
+def main():
+    os.chdir(ROOT)
+    cli = argparse.ArgumentParser()
+    commands = cli.add_subparsers(dest='command',required=True)
+    commands.add_parser('release-check').add_argument('--manifest',type=Path,required=True)
+    commands.add_parser('route').add_argument('query')
+    commands.add_parser('evaluate').add_argument('--suite',required=True)
+    diag=commands.add_parser('diagnose')
+    diag.add_argument('domain',choices=['frame','2d','3d'])
+    diag.add_argument('query')
+    commands.add_parser('select').add_argument('spec',type=Path)
+    track=commands.add_parser('reconstruct')
+    track.add_argument('manifest',type=Path)
+    track.add_argument('--out',type=Path,default=Path('out/track'))
+    replay=commands.add_parser('replay')
+    replay.add_argument('--case',choices=['A','B','C','D','all'],required=True)
+    replay.add_argument('--seed',type=int,default=42)
+    replay.add_argument('--trace',type=Path)
+    replay.add_argument('--out',type=Path)
+    replay.add_argument('--disable',choices=['ik','root','compression','crystal','none'],default='none')
+    verify=commands.add_parser('verify')
+    verify.add_argument('--case',choices=['A','B','C','D','all'],required=True)
+    verify.add_argument('--scope',choices=['full','motion'],default='full')
+    verify.add_argument('--reference',type=Path)
+    verify.add_argument('--actual',type=Path,default=Path('out/replay'))
+    verify.add_argument('--out',type=Path)
+    bench=commands.add_parser('benchmark')
+    capture=commands.add_parser('capture')
+    capture.add_argument('--serial',required=True)
+    capture.add_argument('--out',type=Path,required=True)
+    capture.add_argument('--budget-bytes',type=int,required=True)
+    capture.add_argument('--runs',type=int,default=5)
+    capture.add_argument('--seconds',type=int,default=60)
+    capture.add_argument('--warmup',type=int,default=15)
+    bench.add_argument('--target',choices=['android'],required=True)
+    bench.add_argument('--runs',type=int,default=5)
+    bench.add_argument('--seconds',type=int,default=60)
+    bench.add_argument('--captures',type=Path,default=Path('out/captures'))
+    bench.add_argument('--out',type=Path,default=Path('out/benchmark'))
+    commands.add_parser('doctor').add_argument('--check',required=True)
+    commands.add_parser('build').add_argument('--target',required=True)
+    commands.add_parser('test').add_argument('--suite',required=True)
+    polish=commands.add_parser('polish',help='compare sheep motion with case B')
+    polish.add_argument('--strength',type=float,default=1.)
+    polish.add_argument('--out',type=Path,default=Path('out/polish'))
+    studio=commands.add_parser('studio',help='render sheep expressions and 3D gait studies')
+    studio.add_argument('--case',choices=['B','C','all'],default='all')
+    studio.add_argument('--out',type=Path,default=Path('out/studio'))
+    args = cli.parse_args()
+    if args.command in ('studio','polish','verify','benchmark','capture','reconstruct','replay','doctor') or (args.command=='evaluate' and 'reconstruction' in args.suite):
+        local=ROOT/'out/venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
+        if local.exists() and Path(sys.prefix).resolve()!=(ROOT/'out/venv').resolve():
+            return subprocess.call([str(local),*sys.argv])
+    if args.command == 'studio':
+        from tools.studio import run
+        return run(args)
+    if args.command == 'polish':
+        from tools.polish import run
+        return run(args)
+    if args.command == 'release-check':
+        from tools.release import audit
+        return audit(args.manifest)
+    if args.command == 'route':
+        print(route(args.query))
+    elif args.command == 'evaluate':
+        suites=args.suite.split(',')
+        if not set(suites)<={'routing','diagnosis','reconstruction'}:
+            cli.error('unknown evaluation suite')
+        status=[]
+        if 'routing' in suites:
+            status.append(evaluate())
+        if 'diagnosis' in suites:
+            from tools import decision
+            for suite in ('blind','holdout','forward','recheck'):
+                print(suite,end=' ')
+                status.append(decision.evaluate(Path('out')/f'diagnosis-{suite}.json',suite))
+        if 'reconstruction' in suites:
+            from tools import trackfit
+            status.append(trackfit.evaluate())
+        return max(status)
+    elif args.command == 'diagnose':
+        from tools.decision import diagnose
+        print(json.dumps(diagnose(args.domain,args.query),ensure_ascii=False,indent=2))
+    elif args.command == 'select':
+        from tools.decision import select
+        print(json.dumps(select(read(args.spec)),ensure_ascii=False,indent=2))
+    elif args.command == 'reconstruct':
+        from tools.trackfit import reconstruct
+        return reconstruct(args.manifest,args.out)
+    elif args.command == 'replay':
+        from tools.replay import render
+        if args.trace and args.case=='all':
+            cli.error('--trace requires one case')
+        base=args.out or Path('out/replay' if args.disable=='none' else 'out/without-'+args.disable)
+        for case in ('ABCD' if args.case=='all' else args.case):
+            render(case,args.seed,base/case,args.trace,args.disable)
+    elif args.command == 'verify':
+        from tools.verification import verify
+        cases='ABCD' if args.case=='all' else args.case
+        if args.scope=='motion':
+            from tools.motion_check import verify_motion
+            if args.reference:
+                cli.error('motion uses analytical references, omit --reference')
+            out=args.out or Path('out/verify-motion')
+            results=[verify_motion(case,args.actual/case,out/case) for case in cases]
+        else:
+            ref=args.reference or Path('fixtures/golden')
+            out=args.out or Path('out/verify')
+            results=[verify(case,ref/case,args.actual/case,out/case) for case in cases]
+        return 1 if 1 in results else max(results)
+    elif args.command == 'capture':
+        from tools.capture import collect
+        return collect(args)
+    elif args.command == 'benchmark':
+        from tools.benchmark import measure
+        return measure(args.captures,args.out,args.runs,args.seconds)
+    elif args.command == 'doctor':
+        from tools import preflight
+        checks=set(args.check.split(','))
+        if not checks<={'sources','assets','toolchain'}:
+            cli.error('unknown check')
+        errors=[getattr(preflight,key)() for key in sorted(checks-{'sources'})]
+        if 'sources' not in checks or any(errors):
+            return max(errors,default=0)
+        pins = read('sources/lock.json')
+        plan = list(entries())
+        if len(pins)!=24 or len(plan)!=24 or len({p['id'] for p in pins})!=24:
+            return 1
+        for item, expected in zip(pins,plan):
+            if any(item.get(k)!=v for k,v in expected.items()):
+                print(item['id'],'REVIEW')
+                return 3
+        ids = {p['id'] for p in pins}
+        seen = set()
+        for topic in read('index/topics.json'):
+            if (topic['topic_id'] in seen or not set(topic['requires']) <= seen
+                    or not set(topic['sources']) <= ids
+                    or not all((ROOT/topic[k]).is_file() for k in ('card','implementation','test'))):
+                print('broken topic',topic['topic_id'])
+                return 1
+            seen.add(topic['topic_id'])
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(5) as pool:
+            results = list(pool.map(inspect,pins))
+        for item in results:
+            print(item['id'],item['status'])
+        return 3 if any(i['status']!='MATCH' for i in results) else 0
+    elif args.command == 'build':
+        targets = args.target.split(',')
+        if not set(targets) <= {'cpu','web','android'}:
+            cli.error('unknown build target')
+        if 'cpu' in targets:
+            subprocess.run(['cmake','-S','.','-B','out/cpu'],check=True)
+            subprocess.run(['cmake','--build','out/cpu','--config','Release'],check=True)
+        if 'web' in targets:
+            npm='npm.cmd' if os.name=='nt' else 'npm'
+            for params in (['ci','--ignore-scripts','--no-audit','--no-fund'],['run','build'],['test']):
+                subprocess.run([npm,*params],cwd='adapters/web',check=True)
+        if 'android' in targets:
+            wrapper = [str(ROOT/'adapters/android/gradlew.bat')] if os.name=='nt' else ['sh','gradlew']
+            subprocess.run([*wrapper,'assembleDebug'],cwd='adapters/android',check=True)
+    elif args.command == 'test':
+        suites = args.suite.split(',')
+        if not set(suites) <= {'time','frame','math','rig','pose','graph','optimize'}:
+            cli.error('unknown suite')
+        pattern = '^(' + '|'.join(suites) + ')(_vectors)?$'
+        subprocess.run(['ctest','--test-dir','out/cpu','-C','Release','-R',pattern,
+                        '--no-tests=error','--output-on-failure'],check=True)
+    return 0
+
+
+try:
+    raise SystemExit(main())
+except (OSError,ImportError,ValueError,KeyError) as error:
+    print(error)
+    raise SystemExit(2)
+except subprocess.CalledProcessError:
+    raise SystemExit(1)

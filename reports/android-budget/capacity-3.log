@@ -1,0 +1,12 @@
+--------- beginning of main
+renderer=Android Emulator OpenGL ES Translator (Google SwiftShader) vectors=256 textureSize=8192 vertexUnits=16 path=3 available=3 forced=3 reassess=surface
+capacity test=0 slots=4 route=0 samples=100 vertices=130 error=1.2489448945403256E-7
+capacity test=1 slots=3 route=1 samples=100 vertices=130 error=1.2489448945403256E-7
+capacity test=2 slots=3 route=3 samples=100 vertices=130 error=1.2489448945403256E-7
+capacity test=3 slots=1 route=3 samples=100 vertices=130 error=1.2489448945403256E-7
+capacity test=4 slots=0 route=2 samples=100 vertices=130 error=1.2489448945403256E-7
+capacity test=5 slots=4 route=0 samples=100 vertices=130 error=1.2489448945403256E-7
+feedback uniform+texture 100 samples  /  130 vertices  /  1.25e-07 m
+created generation=1 glObjects=5
+draw generation=1 scene=0
+release generation=2 glObjects=0

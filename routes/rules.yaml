@@ -1,0 +1,59 @@
+{
+  "minScore": 2,
+  "candidates": [
+    {
+      "id": "frames",
+      "source": "S02",
+      "requires": [
+        "flat"
+      ],
+      "features": [
+        "seek"
+      ],
+      "edit": 1
+    },
+    {
+      "id": "rig2d",
+      "source": "S12",
+      "requires": [
+        "layers"
+      ],
+      "features": [
+        "seek",
+        "wind",
+        "outfit"
+      ],
+      "edit": 3
+    },
+    {
+      "id": "rig3d",
+      "source": "S08",
+      "requires": [
+        "mesh",
+        "rest"
+      ],
+      "features": [
+        "seek",
+        "wind",
+        "outfit",
+        "turn3d"
+      ],
+      "edit": 2
+    },
+    {
+      "id": "hybrid",
+      "source": "S01",
+      "requires": [
+        "layers",
+        "flat"
+      ],
+      "features": [
+        "seek",
+        "wind",
+        "outfit",
+        "eyeFrames"
+      ],
+      "edit": 3
+    }
+  ]
+}

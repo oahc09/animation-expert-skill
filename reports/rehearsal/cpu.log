@@ -1,0 +1,333 @@
+-- Building for: Visual Studio 18 2026
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- The C compiler identification is MSVC 19.51.36260.0
+-- The CXX compiler identification is MSVC 19.51.36260.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test HAVE_BUILTIN_BSWAP16
+-- Performing Test HAVE_BUILTIN_BSWAP16 - Failed
+-- Performing Test HAVE_BUILTIN_BSWAP32
+-- Performing Test HAVE_BUILTIN_BSWAP32 - Failed
+-- Performing Test HAVE_BUILTIN_BSWAP64
+-- Performing Test HAVE_BUILTIN_BSWAP64 - Failed
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Found OpenGL: opengl32
+-- Performing Test HAVE_MATH_LIBRARY
+-- Performing Test HAVE_MATH_LIBRARY - Success
+-- Looking for include file GLUT/glut.h
+-- Looking for include file GLUT/glut.h - not found
+-- Looking for include file GL/glut.h
+-- Looking for include file GL/glut.h - not found
+-- Looking for include file OpenGL/glut.h
+-- Looking for include file OpenGL/glut.h - not found
+-- Looking for include file shlwapi.h
+-- Looking for include file shlwapi.h - found
+-- Looking for include file unistd.h
+-- Looking for include file unistd.h - not found
+-- Looking for include file wincodec.h
+-- Looking for include file wincodec.h - found
+-- Looking for include file windows.h
+-- Looking for include file windows.h - found
+-- Performing Test WEBP_HAVE_FLAG_AVX2
+-- Performing Test WEBP_HAVE_FLAG_AVX2 - Success
+-- Performing Test WEBP_HAVE_FLAG_SSE41
+-- Performing Test WEBP_HAVE_FLAG_SSE41 - Success
+-- Performing Test WEBP_HAVE_FLAG_SSE2
+-- Performing Test WEBP_HAVE_FLAG_SSE2 - Success
+-- Performing Test WEBP_HAVE_FLAG_MIPS32
+-- Performing Test WEBP_HAVE_FLAG_MIPS32 - Failed
+-- Performing Test WEBP_HAVE_FLAG_MIPS32
+-- Performing Test WEBP_HAVE_FLAG_MIPS32 - Failed
+-- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2
+-- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2 - Failed
+-- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2
+-- Performing Test WEBP_HAVE_FLAG_MIPS_DSP_R2 - Failed
+-- Performing Test WEBP_HAVE_FLAG_NEON
+-- Performing Test WEBP_HAVE_FLAG_NEON - Failed
+-- Performing Test WEBP_HAVE_FLAG_NEON
+-- Performing Test WEBP_HAVE_FLAG_NEON - Failed
+-- Performing Test WEBP_HAVE_FLAG_MSA
+-- Performing Test WEBP_HAVE_FLAG_MSA - Failed
+-- Performing Test WEBP_HAVE_FLAG_MSA
+-- Performing Test WEBP_HAVE_FLAG_MSA - Failed
+-- Found Python3: $HOME/.local/bin/python3.14.exe (found version "3.14.4") found components: Interpreter
+-- Configuring done (37.8s)
+-- Generating done (0.6s)
+-- Build files have been written to: $PROJECT/out/fresh/out/cpu
+适用于 .NET Framework MSBuild 版本 18.11.0-1.26475.11+3cde5c8ec
+
+  1>Checking Build System
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  alpha_dec.c
+  buffer_dec.c
+  frame_dec.c
+  idec_dec.c
+  io_dec.c
+  quant_dec.c
+  tree_dec.c
+  vp8_dec.c
+  vp8l_dec.c
+  webp_dec.c
+  正在生成代码...
+  webpdecode.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\webpdecode.dir\Release\webpdecode.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  alpha_processing.c
+  cpu.c
+  dec.c
+  dec_clip_tables.c
+  filters.c
+  lossless.c
+  rescaler.c
+  upsampling.c
+  yuv.c
+  lossless_avx2.c
+  alpha_processing_sse41.c
+  dec_sse41.c
+  lossless_sse41.c
+  upsampling_sse41.c
+  yuv_sse41.c
+  alpha_processing_sse2.c
+  dec_sse2.c
+  filters_sse2.c
+  lossless_sse2.c
+  rescaler_sse2.c
+  正在生成代码...
+  正在编译...
+  upsampling_sse2.c
+  yuv_sse2.c
+  alpha_processing_neon.c
+  dec_neon.c
+  filters_neon.c
+  lossless_neon.c
+  rescaler_neon.c
+  upsampling_neon.c
+  yuv_neon.c
+  dec_msa.c
+  filters_msa.c
+  lossless_msa.c
+  rescaler_msa.c
+  upsampling_msa.c
+  dec_mips32.c
+  rescaler_mips32.c
+  yuv_mips32.c
+  alpha_processing_mips_dsp_r2.c
+  dec_mips_dsp_r2.c
+  filters_mips_dsp_r2.c
+  正在生成代码...
+  正在编译...
+  lossless_mips_dsp_r2.c
+  rescaler_mips_dsp_r2.c
+  upsampling_mips_dsp_r2.c
+  yuv_mips_dsp_r2.c
+  cost.c
+  enc.c
+  lossless_enc.c
+  ssim.c
+  cost_sse2.c
+  enc_sse2.c
+  lossless_enc_sse2.c
+  ssim_sse2.c
+  enc_sse41.c
+  lossless_enc_sse41.c
+  lossless_enc_avx2.c
+  cost_neon.c
+  enc_neon.c
+  lossless_enc_neon.c
+  enc_msa.c
+  lossless_enc_msa.c
+  正在生成代码...
+  正在编译...
+  cost_mips32.c
+  enc_mips32.c
+  lossless_enc_mips32.c
+  cost_mips_dsp_r2.c
+  enc_mips_dsp_r2.c
+  lossless_enc_mips_dsp_r2.c
+  正在生成代码...
+  webpdsp.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\webpdsp.dir\Release\webpdsp.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  alpha_processing.c
+  cpu.c
+  dec.c
+  dec_clip_tables.c
+  filters.c
+  lossless.c
+  rescaler.c
+  upsampling.c
+  yuv.c
+  lossless_avx2.c
+  alpha_processing_sse41.c
+  dec_sse41.c
+  lossless_sse41.c
+  upsampling_sse41.c
+  yuv_sse41.c
+  alpha_processing_sse2.c
+  dec_sse2.c
+  filters_sse2.c
+  lossless_sse2.c
+  rescaler_sse2.c
+  正在生成代码...
+  正在编译...
+  upsampling_sse2.c
+  yuv_sse2.c
+  alpha_processing_neon.c
+  dec_neon.c
+  filters_neon.c
+  lossless_neon.c
+  rescaler_neon.c
+  upsampling_neon.c
+  yuv_neon.c
+  dec_msa.c
+  filters_msa.c
+  lossless_msa.c
+  rescaler_msa.c
+  upsampling_msa.c
+  dec_mips32.c
+  rescaler_mips32.c
+  yuv_mips32.c
+  alpha_processing_mips_dsp_r2.c
+  dec_mips_dsp_r2.c
+  filters_mips_dsp_r2.c
+  正在生成代码...
+  正在编译...
+  lossless_mips_dsp_r2.c
+  rescaler_mips_dsp_r2.c
+  upsampling_mips_dsp_r2.c
+  yuv_mips_dsp_r2.c
+  正在生成代码...
+  webpdspdecode.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\webpdspdecode.dir\Release\webpdspdecode.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  alpha_enc.c
+  analysis_enc.c
+  backward_references_cost_enc.c
+  backward_references_enc.c
+  config_enc.c
+  cost_enc.c
+  filter_enc.c
+  frame_enc.c
+  histogram_enc.c
+  iterator_enc.c
+  near_lossless_enc.c
+  picture_enc.c
+  picture_csp_enc.c
+  picture_psnr_enc.c
+  picture_rescale_enc.c
+  picture_tools_enc.c
+  predictor_enc.c
+  quant_enc.c
+  syntax_enc.c
+  token_enc.c
+  正在生成代码...
+  正在编译...
+  tree_enc.c
+  vp8l_enc.c
+  webp_enc.c
+  正在生成代码...
+  webpencode.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\webpencode.dir\Release\webpencode.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  bit_reader_utils.c
+  color_cache_utils.c
+  filters_utils.c
+  huffman_utils.c
+  palette.c
+  quant_levels_dec_utils.c
+  rescaler_utils.c
+  random_utils.c
+  thread_utils.c
+  utils.c
+  bit_writer_utils.c
+  huffman_encode_utils.c
+  quant_levels_utils.c
+  正在生成代码...
+  webputils.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\webputils.dir\Release\webputils.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  bit_reader_utils.c
+  color_cache_utils.c
+  filters_utils.c
+  huffman_utils.c
+  palette.c
+  quant_levels_dec_utils.c
+  rescaler_utils.c
+  random_utils.c
+  thread_utils.c
+  utils.c
+  正在生成代码...
+  webputilsdecode.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\webputilsdecode.dir\Release\webputilsdecode.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  sharpyuv_sse2.c
+  sharpyuv_neon.c
+  sharpyuv_cpu.c
+  sharpyuv_csp.c
+  sharpyuv_dsp.c
+  sharpyuv_gamma.c
+  sharpyuv.c
+  正在生成代码...
+  sharpyuv.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\Release\libsharpyuv.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  webp.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\Release\libwebp.lib
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  anim_decode.c
+  demux.c
+  正在生成代码...
+  webpdemux.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\Release\libwebpdemux.lib
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  time.cpp
+  frame.cpp
+  images.cpp
+  curve.cpp
+  rig.cpp
+  rig2d.cpp
+  gltf.cpp
+  motion.cpp
+  deform.cpp
+  dynamics.cpp
+  optimize.cpp
+  正在生成代码...
+  animation.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\animation.lib
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  atlas_inspect.cpp
+  atlas_inspect.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\atlas_inspect.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  replay.cpp
+  case_replay.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\case_replay.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  curve.cpp
+  curve_test.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\curve_test.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  frame.cpp
+  frame_test.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\frame_test.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  graph.cpp
+  graph_test.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\graph_test.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  optimize.cpp
+  optimize_test.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\optimize_test.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  pose.cpp
+  pose_test.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\pose_test.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  rig_inspect.cpp
+  rig_inspect.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\rig_inspect.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  rig.cpp
+  rig_test.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\rig_test.exe
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt
+  time.cpp
+  time_test.vcxproj -> $PROJECT\out\fresh\out\cpu\Release\time_test.exe
+  Building Custom Rule $PROJECT/out/fresh/out/cpu/_deps/webp_src-src/CMakeLists.txt
+  webpdecoder.vcxproj -> $PROJECT\out\fresh\out\cpu\_deps\webp_src-build\Release\libwebpdecoder.lib
+  Building Custom Rule $PROJECT/out/fresh/CMakeLists.txt

@@ -1,0 +1,31 @@
+--------- beginning of main
+created generation=1 scene=D bones2d=20 vertices=10000 bones3d=64
+tick=0 us=0 frame=0 tipL=-0.62572753,0.28241122 eye=0 mint=0 events=null generation=1
+draw generation=1 tick=0 us=0
+tick=1 us=33334 frame=1 tipL=-0.62572753,0.28450185 eye=0 mint=0 events=null generation=1
+tick=3 us=100000 frame=3 tipL=-0.625728,0.2885966 eye=0 mint=0 events=100000:wind generation=1
+tick=15 us=500000 frame=15 tipL=-0.6112148,0.29726237 eye=0 mint=0 events=null generation=1
+tick=30 us=1000000 frame=30 tipL=-0.5570916,0.24247858 eye=0 mint=0 events=null generation=1
+tick=45 us=1500000 frame=45 tipL=-0.5809127,0.26105946 eye=0 mint=0 events=null generation=1
+tick=60 us=1500000 frame=45 tipL=-0.5809127,0.26105946 eye=0 mint=0 events=null generation=1
+tick=75 us=2000000 frame=0 tipL=-0.59737486,0.27118403 eye=1 mint=0 events=2000000:calm,2000000:blink generation=1
+tick=81 us=2200000 frame=6 tipL=-0.61533314,0.29175103 eye=0 mint=0 events=2200000:wind generation=1
+tick=90 us=2500000 frame=15 tipL=-0.64563435,0.34013334 eye=0 mint=0 events=null generation=1
+tick=105 us=3000000 frame=30 tipL=-0.6592956,0.32555994 eye=0 mint=0 events=null generation=1
+tick=120 us=3500000 frame=45 tipL=-0.655123,0.27172676 eye=0 mint=0 events=null generation=1
+tick=135 us=4000000 frame=0 tipL=-0.64840233,0.29707727 eye=0 mint=1 events=outfit generation=1
+tick=138 us=4100000 frame=3 tipL=-0.6434591,0.29783964 eye=0 mint=1 events=4100000:calm generation=1
+tick=141 us=4200000 frame=6 tipL=-0.6362538,0.29442534 eye=0 mint=1 events=4200000:wind generation=1
+tick=150 us=4500000 frame=15 tipL=-0.6018012,0.26896402 eye=0 mint=1 events=null generation=1
+tick=165 us=5000000 frame=30 tipL=-0.565222,0.246716 eye=1 mint=1 events=5000000:blink,touch generation=1
+tick=180 us=5500000 frame=45 tipL=-0.57515347,0.534672 eye=0 mint=1 events=null generation=1
+tick=195 us=6000000 frame=0 tipL=-0.591308,0.26988575 eye=0 mint=1 events=settle generation=1
+tick=198 us=6100000 frame=3 tipL=-0.5995306,0.2792409 eye=0 mint=1 events=6100000:calm generation=1
+tick=204 us=6300000 frame=9 tipL=-0.62060463,0.30582085 eye=0 mint=1 events=6300000:wind generation=1
+tick=210 us=6500000 frame=15 tipL=-0.6397675,0.33354342 eye=0 mint=1 events=null generation=1
+tick=0 us=0 frame=0 tipL=-0.62572753,0.28241122 eye=0 mint=0 events=null generation=1
+tick=1 us=33334 frame=1 tipL=-0.62572753,0.28450185 eye=0 mint=0 events=null generation=1
+tick=3 us=100000 frame=3 tipL=-0.625728,0.2885966 eye=0 mint=0 events=100000:wind generation=1
+tick=15 us=500000 frame=15 tipL=-0.6112148,0.29726237 eye=0 mint=0 events=null generation=1
+tick=30 us=1000000 frame=30 tipL=-0.5570916,0.24247858 eye=0 mint=0 events=null generation=1
+tick=45 us=1500000 frame=45 tipL=-0.5809127,0.26105946 eye=0 mint=0 events=null generation=1

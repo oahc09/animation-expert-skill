@@ -1,0 +1,63 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :cometPatches
+> Task :sceneRig
+> Task :preBuild
+> Task :preDebugBuild
+> Task :mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :javaPreCompileDebug
+> Task :checkDebugAarMetadata
+> Task :generateDebugResValues
+> Task :mapDebugSourceSetPaths
+> Task :generateDebugResources
+> Task :mergeDebugResources
+> Task :packageDebugResources
+> Task :createDebugCompatibleScreenManifests
+> Task :extractDeepLinksDebug
+> Task :parseDebugLocalResources
+> Task :processDebugMainManifest
+> Task :processDebugManifest
+> Task :mergeDebugShaders
+> Task :compileDebugShaders NO-SOURCE
+> Task :generateDebugAssets UP-TO-DATE
+> Task :mergeDebugAssets
+> Task :processDebugManifestForPackage
+> Task :compressDebugAssets
+> Task :desugarDebugFileDependencies
+> Task :processDebugJavaRes NO-SOURCE
+> Task :mergeDebugJavaResource
+> Task :checkDebugDuplicateClasses
+> Task :mergeExtDexDebug
+> Task :mergeLibDexDebug
+> Task :processDebugResources
+
+> Task :configureCMakeDebug[arm64-v8a]
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[CXX5304] Observed package id 'platform-tools' in inconsistent location 'D:\Android\Sdk\platform-tools.backup' (Expected 'D:\Android\Sdk\platform-tools')
+[CXX5304] Observed package id 'platform-tools' in inconsistent location 'D:\Android\Sdk\platform-tools.backup' (Expected 'D:\Android\Sdk\platform-tools')
+[CXX5304] Already observed package id 'platform-tools' in 'D:\Android\Sdk\platform-tools'. Skipping duplicate at 'D:\Android\Sdk\platform-tools.backup'
+[CXX5304] Already observed package id 'platform-tools' in 'D:\Android\Sdk\platform-tools'. Skipping duplicate at 'D:\Android\Sdk\platform-tools.backup'
+
+> Task :compileDebugJavaWithJavac
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+
+> Task :dexBuilderDebug
+> Task :mergeDebugGlobalSynthetics
+> Task :mergeProjectDexDebug
+> Task :buildCMakeDebug[arm64-v8a]
+> Task :configureCMakeDebug[x86_64]
+> Task :buildCMakeDebug[x86_64]
+> Task :mergeDebugJniLibFolders
+> Task :mergeDebugNativeLibs
+> Task :validateSigningDebug
+> Task :writeDebugAppMetadata
+> Task :writeDebugSigningConfigVersions
+> Task :stripDebugDebugSymbols
+> Task :packageDebug
+> Task :createDebugApkListingFileRedirect
+> Task :assembleDebug
+[Incubating] Problems report is available at: file:///$PROJECT/out/fresh/adapters/android/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 11s
+40 actionable tasks: 40 executed

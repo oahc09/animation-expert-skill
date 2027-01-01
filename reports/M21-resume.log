@@ -1,0 +1,17 @@
+--------- beginning of main
+created generation=1 scene=D bones2d=20 vertices=10000 bones3d=64
+tick=0 us=0 frame=0 tipL=-0.62572753,0.28241122 eye=0 mint=0 events=null generation=1
+tick=1 us=33334 frame=1 tipL=-0.62572753,0.28450185 eye=0 mint=0 events=null generation=1
+tick=3 us=100000 frame=3 tipL=-0.625728,0.2885966 eye=0 mint=0 events=100000:wind generation=1
+tick=15 us=500000 frame=15 tipL=-0.6112148,0.29726237 eye=0 mint=0 events=null generation=1
+tick=30 us=1000000 frame=30 tipL=-0.5570916,0.24247858 eye=0 mint=0 events=null generation=1
+tick=45 us=1500000 frame=45 tipL=-0.5809127,0.26105946 eye=0 mint=0 events=null generation=1
+tick=60 us=1500000 frame=45 tipL=-0.5809127,0.26105946 eye=0 mint=0 events=null generation=1
+tick=75 us=2000000 frame=0 tipL=-0.59737486,0.27118403 eye=1 mint=0 events=2000000:calm,2000000:blink generation=1
+draw generation=1 tick=75 us=2000000
+released generation=1
+created generation=2 scene=D bones2d=20 vertices=10000 bones3d=64
+draw generation=2 tick=75 us=2000000
+released generation=2
+created generation=3 scene=D bones2d=20 vertices=10000 bones3d=64
+draw generation=3 tick=75 us=2000000

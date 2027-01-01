@@ -1,0 +1,101 @@
+{
+  "device": "sdk_gphone64_x86_64-5e6f2505624f",
+  "soc": "ranchu",
+  "os": "google/sdk_gphone64_x86_64/emu64xa:17/CE2A.260420.051.A2/16418371:user/release-keys",
+  "build": "2a95545096dc2c9d5f6ea64b1cf8bb1a81343d42fcc84707fd411112e16c860b",
+  "physical": false,
+  "scope": "asset-recovery",
+  "results": [
+    {
+      "name": "A36",
+      "checks": {
+        "cleanControl": true,
+        "action": true,
+        "reason": true,
+        "generation": true,
+        "isolated": true,
+        "otherFrames": true,
+        "previous": true
+      },
+      "fault": {
+        "failure": "frames/48.png decode failed",
+        "action": "last-valid",
+        "generation": 1,
+        "frame": 13,
+        "tick": 36,
+        "rgb": "7a952e6c80df28a621e19132b87a905b4224eb1b683708f0b2a49d92c4717020"
+      },
+      "restored": "e4d708e0b06741848e8122791cde2a15cb5824cc9f23e88a4464a852521b8c9e",
+      "control": "e4d708e0b06741848e8122791cde2a15cb5824cc9f23e88a4464a852521b8c9e"
+    },
+    {
+      "name": "A36-rolling",
+      "checks": {
+        "cleanControl": true,
+        "action": true,
+        "reason": true,
+        "generation": true,
+        "isolated": true,
+        "otherFrames": true,
+        "previous": true
+      },
+      "fault": {
+        "failure": "frames/48.png decode failed",
+        "action": "last-valid",
+        "generation": 1,
+        "frame": 13,
+        "tick": 36,
+        "rgb": "7a952e6c80df28a621e19132b87a905b4224eb1b683708f0b2a49d92c4717020"
+      },
+      "restored": "e4d708e0b06741848e8122791cde2a15cb5824cc9f23e88a4464a852521b8c9e",
+      "control": "e4d708e0b06741848e8122791cde2a15cb5824cc9f23e88a4464a852521b8c9e"
+    },
+    {
+      "name": "A48",
+      "checks": {
+        "cleanControl": true,
+        "action": true,
+        "reason": true,
+        "generation": true,
+        "isolated": true,
+        "otherFrames": true,
+        "marker": true,
+        "newGeneration": true
+      },
+      "fault": {
+        "failure": "frames/0.png decode failed",
+        "action": "placeholder",
+        "generation": 2,
+        "frame": -1,
+        "tick": 48,
+        "rgb": "8243390b99bfab98a1fa28607aa8e1327803f159b6496e8934f598262b7d6aec"
+      },
+      "restored": "c5dc09c4b609bd2d4ce140cd46af18214ca69b5bfa686abdf4dba67a7a718108",
+      "control": "c5dc09c4b609bd2d4ce140cd46af18214ca69b5bfa686abdf4dba67a7a718108"
+    },
+    {
+      "name": "B0",
+      "checks": {
+        "cleanControl": true,
+        "action": true,
+        "reason": true,
+        "generation": true,
+        "isolated": true,
+        "otherFrames": true,
+        "marker": true
+      },
+      "fault": {
+        "failure": "lamb.json unsupported rig.version=99 expected 1",
+        "action": "placeholder",
+        "generation": 1,
+        "frame": -1,
+        "tick": 0,
+        "rgb": "335c4f3d5a6553dd75882a9b7022426978335fdef8afb2e0912a89a8afe6c213"
+      },
+      "restored": "585cd8bde74a3fe095977a5a4893515878e51548f50365f587eb2596a7830b35",
+      "control": "585cd8bde74a3fe095977a5a4893515878e51548f50365f587eb2596a7830b35"
+    }
+  ],
+  "issues": [],
+  "status": "BLOCKED"
+}

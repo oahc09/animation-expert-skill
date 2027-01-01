@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "patchSha256": "227e04249e9f02197ccafe604e5a3a60d4ecafa1f93290649e7ce7c4d9b87bfc",
+  "runs": [
+    {
+      "fps": 30,
+      "model": "linear",
+      "tracking": 0.2635904735978916,
+      "prediction": 0.03497052220762426,
+      "heldSamples": 8
+    },
+    {
+      "fps": 60,
+      "model": "linear",
+      "tracking": 0.2635733676400156,
+      "prediction": 0.02034494664809486,
+      "heldSamples": 16
+    }
+  ],
+  "refused": [
+    "plain",
+    "occluded"
+  ]
+}

@@ -1,0 +1,8 @@
+routing 30/30, unrelated rejected 10/10
+blind diagnosis: first=24/24 top3=24/24 missing=3/3
+holdout diagnosis: first=23/24 top3=24/24 missing=3/3
+forward diagnosis: first=23/24 top3=24/24 missing=3/3
+recheck diagnosis: first=22/24 top3=24/24 missing=3/3
+30 fps: tracking=0.2636px forecast=0.0350px
+60 fps: tracking=0.2636px forecast=0.0203px
+refused: ['plain', 'occluded']

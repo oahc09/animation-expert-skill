@@ -1,0 +1,36 @@
+UpdateCTestConfiguration  from :$PROJECT/out/cpu/DartConfiguration.tcl
+Test project $PROJECT/out/cpu
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 2
+    Start 2: graph
+
+2: Test command: $PROJECT\out\cpu\Release\graph_test.exe
+2: Working Directory: $PROJECT/out/cpu
+2: Test timeout computed to be: 10000000
+2: rejected: layer size
+2: held tap pose: immediate transitions exceeded: tap -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk -> idle -> walk
+2: rejected: unknown state idle -> missing
+2: interrupt x=1.5 -> 1.5 transitions=3
+2: rejected: missing joint pelvis
+2: root 0.3 -> 0.36 m, max locked slip=4.26389e-16 m
+2: rejected: path topology, winding or start mismatch: align and resample
+2: rejected: path topology, winding or start mismatch: align and resample
+2: XPBD 60 Hz max relative stretch=0.0030554
+2: XPBD 120 Hz max relative stretch=0.000765197
+2: XPBD 240 Hz max relative stretch=0.000191469
+2: rejected: invalid substep
+2: nonfinite constraint rejected, pose and next step intact
+2: 10 replays matched, fallback and secondary switch OK
+1/1 Test #2: graph ............................   Passed    0.02 sec
+
+The following tests passed:
+	graph
+
+100% tests passed out of 1
+
+Total Test time (real) =   0.04 sec

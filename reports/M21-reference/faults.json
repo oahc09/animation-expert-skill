@@ -1,0 +1,39 @@
+{
+  "A": {
+    "atUs": "833333",
+    "reason": "frame",
+    "expected": 23,
+    "observed": 22
+  },
+  "B": {
+    "atUs": "4000000",
+    "reason": "slots",
+    "expected": [
+      "boots",
+      "cream",
+      "mint",
+      "ears",
+      "smile",
+      "eyes"
+    ],
+    "observed": [
+      "boots",
+      "cream",
+      "coral",
+      "ears",
+      "smile",
+      "eyes"
+    ]
+  },
+  "C": {
+    "atUs": "2000000",
+    "reason": "root",
+    "joint": "long.",
+    "position": 0.001000000000000334,
+    "degrees": 0.0
+  },
+  "D": {
+    "atUs": "5000000",
+    "reason": "stale upload"
+  }
+}

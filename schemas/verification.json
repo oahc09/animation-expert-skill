@@ -1,0 +1,16 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object",
+  "required":["version","case","status","command","inputs","issues","samples"],
+  "properties":{
+    "version":{"const":"1.0.0"},
+    "case":{"type":"string"},
+    "status":{"enum":["PASS","FAIL","BLOCKED"]},
+    "command":{"type":"array","items":{"type":"string"}},
+    "samples":{"type":"integer","minimum":0},
+    "inputs":{"type":"object"},
+    "issues":{"type":"array","items":{"type":"object","required":["reason"]}}
+  },
+  "if":{"properties":{"status":{"const":"PASS"}}},
+  "then":{"properties":{"issues":{"maxItems":0},"samples":{"minimum":1}}}
+}

@@ -1,0 +1,14 @@
+{
+  "serial": "emulator-5580",
+  "model": "sdk_gphone64_x86_64",
+  "emulator": true,
+  "pid": "6489",
+  "switches": 2,
+  "resumes": 2,
+  "created": 3,
+  "released": 3,
+  "draws": 5,
+  "feedback": "feedback uniform+texture 100 samples  /  130 vertices  /  1.25e-07 m",
+  "destroyed": true,
+  "seconds": 3.3243110000621527
+}

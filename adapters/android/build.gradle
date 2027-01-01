@@ -1,0 +1,60 @@
+plugins {
+    id 'com.android.application' version '8.9.0'
+}
+android {
+    namespace 'org.animlab'
+    compileSdk 35
+    ndkVersion '29.0.14206865'
+    externalNativeBuild {
+        cmake {
+            path file('../../CMakeLists.txt')
+            version '3.31.1'
+            buildStagingDirectory file('../../out/ndk')
+        }
+    }
+    defaultConfig {
+        applicationId 'org.animlab'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        ndk { abiFilters 'arm64-v8a', 'x86_64' }
+    }
+    sourceSets.main.assets.srcDirs += ['../../fixtures/images','../../fixtures/scene',"$buildDir/rigAssets"]
+    androidResources { ignoreAssetsPattern 'generate.py' }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+def patches = tasks.register('cometPatches') {
+    def source = file('../../fixtures/input-A')
+    def target = file("$buildDir/cometPatches")
+    inputs.dir source
+    outputs.dir target
+    doLast {
+        target.mkdirs()
+        def layout = new groovy.json.JsonSlurper().parse(new File(source, 'layout.json'))
+        def atlas = javax.imageio.ImageIO.read(new File(source, 'comets.png'))
+        layout.boxes.eachWithIndex { box, i ->
+            def patch = atlas.getSubimage(box[4],box[5],box[2],box[3])
+            javax.imageio.ImageIO.write(patch,'png',new File(target,i+'.png'))
+        }
+    }
+}
+tasks.register('sceneRig', Sync) {
+    from '../../cases/lamb.json'
+    from '../../fixtures/input-C/studio.png'
+    from('../../fixtures/input-A') {
+        include 'sky.png','layout.json'
+        into 'frames'
+    }
+    from(patches) { into 'frames' }
+    from('../../licenses/native') { into 'licenses' }
+    from(android.ndkDirectory) {
+        include 'NOTICE', 'NOTICE.toolchain'
+        into 'licenses'
+    }
+    into "$buildDir/rigAssets"
+}
+preBuild.dependsOn sceneRig

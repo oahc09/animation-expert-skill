@@ -1,0 +1,45 @@
+{
+  "device": "sdk_gphone64_x86_64-5e6f2505624f",
+  "soc": "ranchu",
+  "os": "google/sdk_gphone64_x86_64/emu64xa:17/CE2A.260420.051.A2/16418371:user/release-keys",
+  "build": "e553bcabe3db7230b1be924b48912e9bfb849a47c769056d698f494471d663f7",
+  "physical": false,
+  "scope": "injected-limits",
+  "capacity": [
+    {
+      "slots": 3,
+      "route": 3,
+      "worstM": 1.2489448945403256e-07,
+      "remaining": 0
+    },
+    {
+      "slots": 0,
+      "route": 2,
+      "worstM": 1.2489448945403256e-07,
+      "remaining": 0
+    },
+    {
+      "slots": 4,
+      "route": 0,
+      "worstM": 1.2489448945403256e-07,
+      "remaining": 0
+    }
+  ],
+  "signalsNs": [
+    25000000,
+    15000000
+  ],
+  "samples": 41,
+  "changedByLevel": [
+    0,
+    9,
+    11
+  ],
+  "reducedParticleFrames": 10,
+  "events": [
+    "2000000:calm",
+    "2000000:blink",
+    "2200000:wind"
+  ],
+  "status": "BLOCKED"
+}

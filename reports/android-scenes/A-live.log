@@ -1,0 +1,23 @@
+--------- beginning of main
+created generation=1 scene=A
+draw generation=1 tick=0 scene=A
+A tick=23 frame=23 rolling=false payload=20117292 decodeSubmitNs=8961300
+A tick=24 frame=24 rolling=false payload=20451692 decodeSubmitNs=11580300
+A tick=25 frame=23 rolling=false payload=20751484 decodeSubmitNs=9115000
+A tick=26 frame=22 rolling=false payload=21014124 decodeSubmitNs=4647200
+A tick=27 frame=21 rolling=false payload=21243084 decodeSubmitNs=3768000
+A tick=28 frame=20 rolling=false payload=21438924 decodeSubmitNs=3599300
+A tick=29 frame=19 rolling=false payload=21614828 decodeSubmitNs=7220900
+A tick=30 frame=18 rolling=false payload=21825836 decodeSubmitNs=4109900
+A tick=31 frame=17 rolling=false payload=22093216 decodeSubmitNs=11947200
+A tick=32 frame=16 rolling=false payload=22410056 decodeSubmitNs=5578200
+A tick=33 frame=15 rolling=false payload=22766192 decodeSubmitNs=10984600
+A tick=34 frame=14 rolling=false payload=23146340 decodeSubmitNs=4454300
+A tick=35 frame=13 rolling=false payload=23541284 decodeSubmitNs=5999200
+A tick=36 frame=48 rolling=false payload=23752292 decodeSubmitNs=3712800
+A tick=37 frame=49 rolling=false payload=23928196 decodeSubmitNs=3376900
+A recreate tick=48
+released generation=1
+created generation=2 scene=A
+A tick=48 frame=0 rolling=false payload=14503552 decodeSubmitNs=1321300
+draw generation=2 tick=48 scene=A

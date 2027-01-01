@@ -1,0 +1,48 @@
+#include "rig.hpp"
+#include <json.hpp>
+#include <algorithm>
+#include <stdexcept>
+
+namespace anim {
+using Json=nlohmann::json;
+static std::size_t lookup(const std::vector<std::string>& ids,const std::string& id) {
+    auto it=std::find(ids.begin(),ids.end(),id);
+    if(it==ids.end()) throw std::invalid_argument("missing id "+id);
+    return it-ids.begin();
+}
+Rig2D Rig2D::parse(const std::string& text) {
+    auto doc=Json::parse(text);
+    if(!doc.contains("version")) throw std::invalid_argument("missing rig.version");
+    if(doc.at("version")!=1)
+        throw std::invalid_argument("unsupported rig.version="+doc.at("version").dump().substr(0,64)+" expected 1");
+    Rig2D result;
+    auto& rig=result.bones;
+    auto& bones=doc.at("bones");
+    if(!bones.is_array() || bones.empty()) throw std::invalid_argument("missing bones");
+    for(auto& bone:bones) rig.ids.push_back(bone.at("id"));
+    for(auto& bone:bones) {
+        rig.parent.push_back(bone.contains("parent")?int(lookup(rig.ids,bone.at("parent"))):-1);
+        rig.rest.push_back({{bone.value("x",0.),bone.value("y",0.),0},
+            glm::angleAxis(bone.value("angle",0.),V3(0,0,1)),
+            {bone.value("sx",1.),bone.value("sy",1.),1}});
+    }
+    rig.prepare();
+    std::vector<std::string> names;
+    for(auto& slot:doc.at("slots")) {
+        names.push_back(slot.at("id"));
+        result.layers.slots.push_back({names.back(),slot.at("attachment"),
+            lookup(rig.ids,slot.at("bone")),slot.value("visible",true)});
+    }
+    sortDependencies(names,Dependencies(names.size()));
+    names.clear();
+    auto constraints=doc.value("constraints",Json::array());
+    for(auto& c:constraints) names.push_back(c.at("id"));
+    Dependencies deps(names.size());
+    for(std::size_t i=0;i<names.size();++i)
+        for(auto& id:constraints[i].value("after",std::vector<std::string>{}))
+            deps[i].push_back(lookup(names,id));
+    for(auto i:sortDependencies(names,deps)) result.constraints.push_back(names[i]);
+    result.update(rig.rest);
+    return result;
+}
+}

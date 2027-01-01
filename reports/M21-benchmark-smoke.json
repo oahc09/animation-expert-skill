@@ -1,0 +1,104 @@
+{
+  "version": "1.0.0",
+  "case": "benchmark",
+  "status": "BLOCKED",
+  "inputs": {
+    "emulator.json": "aab0e72d3b170f50a2a176b8db7fdab74ad7ec6ee9031b3a55334b85ca85d8a7",
+    "emulator-raw/benchb09251656a0a45d7.csv": "cecd02ad9ef90a4d8cfd2ee4d1435a0c90946499b85f61c70c17257f7e186517",
+    "emulator-raw/bench7b008e308d3e424f.csv": "0a7832d9cfbf1fc73d8a194da8857e635b0b77b36552994d0f39235ad1cef6db"
+  },
+  "issues": [
+    {
+      "atUs": null,
+      "reason": "missing EGL presentation or completion timestamps",
+      "run": 0,
+      "file": "emulator.json"
+    },
+    {
+      "atUs": null,
+      "reason": "missing EGL presentation or completion timestamps",
+      "run": 1,
+      "file": "emulator.json"
+    },
+    {
+      "atUs": null,
+      "reason": "requires physical Android hardware",
+      "file": "emulator.json"
+    },
+    {
+      "atUs": null,
+      "reason": "requires two physical devices and 5 paired runs of 60s"
+    }
+  ],
+  "samples": 0,
+  "command": [
+    "animctl",
+    "benchmark",
+    "--target",
+    "android",
+    "--captures",
+    "out/bench-final",
+    "--out",
+    "out/bench-final-report"
+  ],
+  "devices": [],
+  "diagnostics": {
+    "emulator.json": {
+      "device": "sdk_gphone64_x86_64-5e6f2505624f",
+      "driver": "Android Emulator OpenGL ES Translator (Google SwiftShader) OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)",
+      "build": "f20f6e131842d6a75552bb241d5c3c3d34970c82290dd591ecb191aa07dfd118",
+      "assetHash": "b6033c88608be97e0caba6762d00786855e784f103e3a8239fa5c94d8da36981",
+      "physical": false,
+      "runs": [
+        {
+          "group": "baseline",
+          "samples": 484,
+          "missingTiming": 484,
+          "uploadBytes": 14803200,
+          "animationMs": {
+            "p50": 0.1164,
+            "p95": 0.3514,
+            "p99": 0.5639,
+            "p100": 1.2472
+          },
+          "uploadMs": {
+            "p50": 1.4488,
+            "p95": 1.7865,
+            "p99": 2.1151,
+            "p100": 2.7541
+          },
+          "pssBytes": {
+            "p50": 35823616,
+            "p95": 35823616,
+            "p99": 35823616,
+            "p100": 35823616
+          }
+        },
+        {
+          "group": "experiment",
+          "samples": 483,
+          "missingTiming": 483,
+          "uploadBytes": 7110144,
+          "animationMs": {
+            "p50": 0.1382,
+            "p95": 0.6535,
+            "p99": 2.5358,
+            "p100": 5.0816
+          },
+          "uploadMs": {
+            "p50": 0.034,
+            "p95": 2.2609,
+            "p99": 4.1203,
+            "p100": 5.4502
+          },
+          "pssBytes": {
+            "p50": 35747840,
+            "p95": 36202496,
+            "p99": 36202496,
+            "p100": 36202496
+          }
+        }
+      ]
+    }
+  }
+}

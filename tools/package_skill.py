@@ -1,0 +1,77 @@
+"""Build a source-only advisor bundle. Never copy the development tree wholesale."""
+import argparse
+import json
+from pathlib import Path
+import re
+import zipfile
+from tools.routing import ROOT,read
+from tools.decision import catalog
+
+
+def build(out):
+    entry=(ROOT/'SKILL.md').read_text('utf8')
+    name=re.search(r'^name: (.+)$',entry,re.M)[1]
+    if name!='animation-expert-skill':
+        raise ValueError('unexpected skill name')
+    dest=out/name
+    archive=out/(name+'.zip')
+    if dest.exists() or archive.exists():
+        raise FileExistsError('Choose a new output directory')
+    dest.mkdir(parents=True)
+    intro,sep,_=entry.partition('## 可执行入口')
+    if not sep:
+        raise ValueError('missing development entry boundary')
+    intro=intro.replace('python animctl route','python -m tools.advisor route')
+    intro=re.sub(r'^compatibility: .*$', 'compatibility: Python 3.10+ for routing, selection and diagnosis. Reconstruction and verification require the packages in requirements.txt.',intro,flags=re.M)
+    guide="""## 独立知识与分析包
+
+在本目录执行以下命令。路由、选型和诊断只用 Python 标准库。反推和验证需按 requirements.txt 准备依赖，验证输入目录各包含一份 trace.json 及对应原图。
+
+- python -m tools.advisor select fixtures/selection.json
+- python -m tools.advisor diagnose 3d "支撑脚滑动"
+- python -m tools.advisor reconstruct subject.json --out out/track
+- python -m tools.advisor verify --case B --reference reference/B --actual actual/B --out out/check
+
+读取[动作打磨](knowledge/polish/README.md)和[表情与步态](knowledge/studio/README.md)了解案例。卡片中的 animctl、原生源码、测试、视频、设备采集和签收步骤属于完整开发工程，需在原工程运行。本包只附项目知识、研究来源索引及上述分析工具。项目采用 [MIT 许可](LICENSE.txt)，第三方来源保留各自条款。
+"""
+    (dest/'SKILL.md').write_text(intro+guide,'utf8')
+    (dest/'LICENSE.txt').write_bytes((ROOT/'LICENSE').read_bytes())
+    files=['tools/advisor.py','tools/decision.py','tools/routing.py','tools/trackfit.py',
+           'tools/verification.py','schemas/verification.json','requirements.txt',
+           'routes/intents.yaml','routes/rules.yaml','fixtures/selection.json','sources/lock.json',
+           'cases/README.md','docs/animation-expert-skill_v1.0.0_Development_Plan_2026-12-28.md']
+    files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge').glob('*/README.md'))
+    for rel in files:
+        src=ROOT/rel
+        target=dest/rel
+        target.parent.mkdir(parents=True,exist_ok=True)
+        text=src.read_text('utf8')
+        if src.suffix=='.md':
+            def external(m):
+                link=m[2]
+                if '://' in link or (src.parent/link).resolve().is_relative_to(ROOT/'knowledge'):
+                    return m[0]
+                return m[1]+'（工程路径 '+link+'）'
+            text=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',external,text)
+            text=text.replace('diagnostics.jsonl','diagnostics.json')
+        target.write_text(text,'utf8')
+    topics=read('index/topics.json')
+    for topic in topics:
+        if not (dest/topic['card']).is_file():
+            raise ValueError(topic['card'])
+        for key in ('implementation','test'):
+            topic['project_'+key]=topic.pop(key)
+    (dest/'index').mkdir()
+    for rel,data in [('index/topics.json',topics),('knowledge/decision/diagnostics.json',catalog())]:
+        (dest/rel).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n','utf8')
+    with zipfile.ZipFile(archive,'x',zipfile.ZIP_DEFLATED) as package:
+        for path in sorted(dest.rglob('*')):
+            if path.is_file():
+                package.write(path,path.relative_to(out))
+    print(archive)
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--out',type=Path,default=ROOT/'out/skill-package')
+    build(parser.parse_args().out)

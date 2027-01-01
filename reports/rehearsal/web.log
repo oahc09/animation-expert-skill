@@ -1,0 +1,11 @@
+
+added 1 package in 1s
+
+> animation-lab-reference@1.0.0 build
+> tsc --strict --target es2020 --module es2020 --outDir dist timeline.ts
+
+
+> animation-lab-reference@1.0.0 test
+> node check.mjs
+
+TS clock vectors, int64 boundaries and scalar STEP/LINEAR/CUBICSPLINE passed

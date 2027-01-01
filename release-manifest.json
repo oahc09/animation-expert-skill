@@ -1,0 +1,462 @@
+{
+  "version": "1.0.0",
+  "commit": "",
+  "authors": [],
+  "entries": [
+    {
+      "id": "M00",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl doctor --check sources,toolchain,assets",
+        "python animctl evaluate --suite routing,diagnosis,reconstruction",
+        "python -m unittest discover -s tests -v"
+      ],
+      "expected": "六类意图各 5 例，至少 28/30 路由正确。10 个无关问题不触发。模拟文件漂移必须标为待复核。",
+      "actual": "本机路由 30/30，无关问题拒绝 10/10。24 项来源匹配，模拟文件漂移标记 REVIEW，离线标记 BLOCKED。",
+      "path": "reports/rehearsal/summary.json",
+      "sha256": "e2bdb4dca26ff20ac1705ccb55bfd4107255fbffe9de1ce594180c8d1a441ace"
+    },
+    {
+      "id": "M01",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite time",
+        "python animctl build --target web"
+      ],
+      "expected": "D=100ms，事件 20/80ms，从 10 到 250 依次命中 20、80、120、180、220，反向顺序相反。暂停无事件，D=0 拒绝。模拟 1 小时 60/90/120Hz，使用同一终点时间戳时结果一致。",
+      "actual": "60、90、120 Hz 各运行一小时，均命中 72000 次事件。双向时间向量及 TS 对照通过。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M02",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite frame"
+      ],
+      "expected": "帧长 40/80/30ms，查询 0/39/40/119/120/149/150ms，循环期望 0/0/1/1/2/2/0。单播 150ms 停 2。裁边和旋转后锚点偏差 ≤0.5px。",
+      "actual": "帧界、单播、负时间、往返和图集旋转断言通过。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M03",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite frame",
+        "python -m tools.android_recovery --serial SERIAL --out out/NAME/recovery"
+      ],
+      "expected": "四象限透明测试逐帧对照顺序解码，随机 seek 100 次展示态一致。手算 2×2 恢复先前样本逐像素相等。极小预算给出最低需求或拒绝，连续换资源不展示旧帧。",
+      "actual": "100 次随机访问与顺序结果匹配，局部解码 366 次。最小画布预算 42470400 字节。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M04",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite math"
+      ],
+      "expected": "线性和端点误差 ≤1e-6。控制点 (0.42,0),(0.58,1) 在 t=0.5 得 0.5。非退化圆弧匀速样本等时段弧长偏差 ≤1%。预备版记录反向位移和落地峰值。",
+      "actual": "曲线断言通过，圆弧最大相对误差 0.000167577。跳跃预备位移与落地速度另见 reports/M02-M04.md。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M05",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite rig"
+      ],
+      "expected": "父骨矩阵 T·R 对局部点先旋转 90° 再平移 (10,20)，子点 (3,0) 得 (10,23)。镜像、换装、隐藏、双骨变形共 4 组通过。循环依赖打印完整链。",
+      "actual": "原点变换 (10,23)，镜像 (10,17)。插槽、变形和循环依赖检查通过。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M06",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite pose"
+      ],
+      "expected": "缺逆绑定按规范单位矩阵处理。旋转 q 与 -q 在线性模式无跳转。2 秒样条通过第 5 节手算。随机跳转 1000 次和无缓存基线一致。越界或不支持的扩展有明确错误。",
+      "actual": "1000 次跳转与无缓存基线一致，样条最大误差 2.22045e-16。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M07",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite rig"
+      ],
+      "expected": "标准绑定姿态还原原顶点。非单位网格、骨索引置换、双骨等权、镜像分别验证。零和权重拒绝，禁止 NaN。截断超过预算自动回 CPU。",
+      "actual": "绑定空间与非法权重检查通过。截断误差 1，按预算回退 CPU。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M08",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite rig"
+      ],
+      "expected": "骨长 3、4，目标距离 5 时肘角 90°，可达末端误差 ≤1e-4 单位。距离 9 时伸展 7、残差 2。连续穿越奇点时采用上一有效平面并记录退化。",
+      "actual": "201 个目标，最大 FK 误差 1.44196e-13。不可达和退化输入断言通过。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M09",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite graph"
+      ],
+      "expected": "0 和 10 按 1:3 混合得 7.5，零权重回 rest。遮罩外骨骼不变，增量权重 0 为恒等。相反符号四元数不产生零向量。",
+      "actual": "1 比 3 混合得到 7.5，零权重、遮罩与四元数符号测试通过。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M10",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite graph"
+      ],
+      "expected": "待机→行走→奔跑途中插入点击，切换瞬间姿态保持连续。两个条件同帧命中按固定优先级。零时循环被拦截，零步刷新无重复触发。",
+      "actual": "中断瞬间 x 均为 1.5。即时循环触发回滚并输出路径，保留上一次有效姿态。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M11",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite graph"
+      ],
+      "expected": "直线每圈前进 1m，0.9→1.2 圈得 0.3m。腿长比 1.2 的无锁足轨道前进 0.36m。平地可达锁足段最大漂移 ≤1cm。缺必要髋骨时停止并列出缺项。",
+      "actual": "根位移 0.3 m 映射至 0.36 m，最大锁足漂移 4.26389e-16 m。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M12",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite graph"
+      ],
+      "expected": "矩形平移 10px 的中间形平移 5px。绝对目标 12、基形 10、权重 0.25 得 10.5。FFD 中心受单角位移的 1/4。拓扑不符报错并建议重采样。",
+      "actual": "路径中间位移 5 px，Morph 10.5，FFD 中心 (7,6)。拓扑不符被拒绝。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M13",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite graph"
+      ],
+      "expected": "临界阻尼手算通过。30/60/120Hz 输入在相同时刻解一致。固定根 5 节链、重力 9.81、步长 1/120s、刚性距离约束 16 轮，10 秒最大相对伸长 ≤2%。长暂停不爆炸。",
+      "actual": "120 Hz 最大相对伸长 0.000765197。约束溢出被拒绝，原姿态和下一步均保留。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M14",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite graph"
+      ],
+      "expected": "录制输入回放 10 次事件序列相同。传感器不可用时拖动可驱动等价风力，断流 500ms 启动回中。禁用次级层后基础动作不变。",
+      "actual": "10 次录制回放一致，拖动替代、断流、长暂停与次级开关断言通过。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M15",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite optimize",
+        "python -m tools.android_budget --serial SERIAL --out out/NAME/budget"
+      ],
+      "expected": "同输入 100 个时刻逐顶点比对。容量恰好和超 1 骨两组通过。切烘焙保留归一相位，事件不重发。无真机时只可标 CPU 通过。",
+      "actual": "CPU 烘焙和容量边界通过。修复版模拟器六组各 100 个时刻，最大误差 1.25e-7 m。待真机复测。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "M16",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl test --suite optimize"
+      ],
+      "expected": "可压缩线性 101 键降至 2 键。对高频反例不强压。1m 骨链最大末端误差 ≤1mm，旋转 ≤0.1°。LOD 切换事件计数与全速相同。",
+      "actual": "线性 101 键压至 2 键，高频保留 101 键。末端误差 0.463445 mm，旋转 0.0246637°，切换期间共 10 个事件。",
+      "path": "reports/rehearsal/ctest.log",
+      "sha256": "1a9315fea38cc56ce9001e013ae6cffb3c1924e8f600c10d4de7029d1a474833"
+    },
+    {
+      "id": "M17",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.android_stress --serial SERIAL --cycles 100 --recreates 20 --out out/NAME/stress.json",
+        "python -m tools.android_drag --serial SERIAL --out out/NAME/drag"
+      ],
+      "expected": "前后台 100 次、重建 20 次、切场景 100 次，无旧资源闪现或崩溃。销毁后在途任务归零，资源计数回基线。拒绝传感器权限仍可交互。",
+      "actual": "修复版模拟器切换及前后台各 100 次、Activity 重建 20 次，121 次 GL 创建和释放配对。无传感器授权时拖动最小位移占屏宽 18.83%。待真机复核。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "M18",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl evaluate --suite routing,diagnosis,reconstruction",
+        "python -m unittest discover -s tests -v"
+      ],
+      "expected": "合成 1080p、200px 平移、纹理充分、无遮挡样本，留出段轨迹 RMSE ≤1px。纯色和全遮挡拒绝确定结论。重采样 30/60fps 后仍按时间戳比较。",
+      "actual": "30/60 fps 留出段跟踪 RMSE 均为 0.2636 px，预测分别为 0.0350 和 0.0203 px。拒绝纯色、遮挡输入。",
+      "path": "reports/rehearsal/evaluate.log",
+      "sha256": "6b28fc085badfcaa30c130b1f7b992dcec1b1b9788d281aceb260092884db03a"
+    },
+    {
+      "id": "M19",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m unittest discover -s tests -v"
+      ],
+      "expected": "注入错一帧、错骨索引、漏处置、过期上传和遮罩泄漏全部检出。缺截图或设备时返回 BLOCKED，不能静默通过。",
+      "actual": "错帧、错骨、漏处置、过期上传和遮罩泄漏均检出。缺图和缺设备返回 BLOCKED。",
+      "path": "reports/rehearsal/unit.log",
+      "sha256": "3f1451020669bd27309fb866ef516b278d281c2a4dc4472fed64c2e2675c2f1e"
+    },
+    {
+      "id": "M20",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl evaluate --suite routing,diagnosis,reconstruction",
+        "python animctl select fixtures/selection.json"
+      ],
+      "expected": "三主线各 8 个独立故障，首选根因至少 20/24 正确，前 3 至少 23/24。缺证据样本全部给补证方法。不得虚构设备结果。",
+      "actual": "第四套独立题首次首选 22/24、前三 24/24、补证 3/3，本次回归一致。C 类卡待人工评审。",
+      "path": "reports/blind-fourth.json",
+      "sha256": "dba9b1bb33bc6156f4f77fbdd5774d912acee3d88dd6edc61de1780a6af14560"
+    },
+    {
+      "id": "M21",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.rehearsal",
+        "python animctl release-check --manifest release-manifest.json"
+      ],
+      "expected": "四个场景均可从入口执行，全部硬门槛通过。每个报告可追到输入、命令和构建。删除一项证据后发布检查必须失败。",
+      "actual": "修复后本机新目录 716 份输入，12 步均通过。模拟器记录另见 reports/device-suite。缺冻结提交、真机与独立签收。",
+      "path": "reports/rehearsal-final.zip",
+      "sha256": "ba29949681f3e86b4fadfda236ffb6bf8ee7d844f739f3bfaaf21efc2456980d"
+    },
+    {
+      "id": "A",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.android_pixels --serial SERIAL --out out/NAME/frames",
+        "python -m tools.android_trace --actual out/NAME/frames --reference out/NAME/reference",
+        "python animctl verify --case all --reference out/NAME/reference --actual out/NAME/frames --out out/NAME/verify"
+      ],
+      "expected": "真机 GPU 97 帧。事件与代次一致，位置 ≤1e-4 m，旋转 ≤0.01°，关键点 ≤1 px，每个关键区域 ≥99% 像素通道差 ≤3。",
+      "actual": "本机 CPU 97 帧通过。修复版同一 APK 模拟器记录 3 个事件，0 个变换，97 个关键点。缺真机证据。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "B",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.android_pixels --serial SERIAL --out out/NAME/frames",
+        "python -m tools.android_trace --actual out/NAME/frames --reference out/NAME/reference",
+        "python animctl verify --case all --reference out/NAME/reference --actual out/NAME/frames --out out/NAME/verify"
+      ],
+      "expected": "真机 GPU 211 帧。事件与代次一致，位置 ≤1e-4 m，旋转 ≤0.01°，关键点 ≤1 px，每个关键区域 ≥99% 像素通道差 ≤3。",
+      "actual": "本机 CPU 211 帧通过。修复版同一 APK 模拟器记录 7 个事件，4220 个变换，1055 个关键点。缺真机证据。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "C",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.android_pixels --serial SERIAL --out out/NAME/frames",
+        "python -m tools.android_trace --actual out/NAME/frames --reference out/NAME/reference",
+        "python animctl verify --case all --reference out/NAME/reference --actual out/NAME/frames --out out/NAME/verify"
+      ],
+      "expected": "真机 GPU 121 帧。事件与代次一致，位置 ≤1e-4 m，旋转 ≤0.01°，关键点 ≤1 px，每个关键区域 ≥99% 像素通道差 ≤3。",
+      "actual": "本机 CPU 121 帧通过。修复版同一 APK 模拟器记录 14 个事件，3872 个变换，0 个关键点。缺真机证据。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "D",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.android_pixels --serial SERIAL --out out/NAME/frames",
+        "python -m tools.android_trace --actual out/NAME/frames --reference out/NAME/reference",
+        "python animctl verify --case all --reference out/NAME/reference --actual out/NAME/frames --out out/NAME/verify"
+      ],
+      "expected": "真机 GPU 211 帧。事件与代次一致，位置 ≤1e-4 m，旋转 ≤0.01°，关键点 ≤1 px，每个关键区域 ≥99% 像素通道差 ≤3。",
+      "actual": "本机 CPU 211 帧通过。修复版同一 APK 模拟器记录 16 个事件，4431 个变换，1477 个关键点。缺真机证据。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "benchmark",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl capture --serial SERIAL --budget-bytes BYTES --out out/captures/NAME.json",
+        "python animctl benchmark --target android --runs 5 --seconds 60"
+      ],
+      "expected": "两台 60 Hz 真机同 APK，预热 15 秒，5 对交错各 60 秒。动画 CPU P95 ≤2 ms，整帧 P95 ≤16.67 ms，超周期 ≤5%，满足预登记预算。",
+      "actual": "仅有模拟器采集链路记录，缺 EGL 呈现时间与两台真机实测。",
+      "path": "reports/M21-benchmark-smoke.json",
+      "sha256": "335c05b69013e7c155151ea377e78e95002e034e8becf712c9b5e8df67243a62"
+    },
+    {
+      "id": "licenses",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python animctl doctor --check sources,toolchain,assets",
+        "python -m tools.notices --apk adapters/android/build/outputs/apk/debug/AnimationLab-debug.apk"
+      ],
+      "expected": "核对来源、许可、NOTICE、分发范围和资产权利，排除研究专用内容。",
+      "actual": "24 项来源和 552 项资产匹配。5 项原生依赖声明和 72 个 APK 资产通过自动核验。待独立复核素材与许可。",
+      "path": "reports/rehearsal/apk-notices.json",
+      "sha256": "fc33b3045c3742c989488c054d39627f4c0863007b1b3e06c12642393d22b845"
+    },
+    {
+      "id": "cards",
+      "status": "NOT_RUN",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "逐张评审 docs/acceptance/cards.json 列出的知识卡",
+        "python animctl release-check --manifest release-manifest.json"
+      ],
+      "expected": "逐项评审原理、适用条件、成本和验证设计，记录结论与依据。",
+      "actual": "已备齐 8 个方向的研究卡和空白表，尚无独立评审。",
+      "path": "docs/acceptance/cards.json",
+      "sha256": "e4c4017710514dd0487800c5327da33f1055d4ed678702fc5f7e37592751b285"
+    },
+    {
+      "id": "recovery",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m unittest discover -s tests -v",
+        "python animctl test --suite graph,rig",
+        "python -m tools.android_recovery --serial SERIAL --out out/NAME/recovery",
+        "python -m tools.android_budget --serial SERIAL --out out/NAME/budget"
+      ],
+      "expected": "损坏输入不得复用旧代次。异常回滚并记录原因。GPU 分批与 CPU 回退、降级恢复后逻辑事件无遗漏。",
+      "actual": "同版模拟器 4 组故障 29 项检查通过。GPU 容量降级、帧预算恢复 41 对采样通过。待真机复测。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "resources",
+      "status": "BLOCKED",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.resource_probe --serial SERIAL --budgets BUDGETS_JSON --out out/NAME/resources"
+      ],
+      "expected": "逐场景对照预算，分列堆、画布、纹理、上传与共享内存。释放后自有对象归零，驱动缓存独立说明。",
+      "actual": "同版模拟器 5 种配置 15 次释放，受检对象残留为零。缺预登记预算与真机峰值。",
+      "path": "reports/device-suite/emulator.zip",
+      "sha256": "cfb63c10903e36e16da899752ae268dd46b69cc8bf1fd1f3236bff5227b7f2bb"
+    },
+    {
+      "id": "ratings",
+      "status": "NOT_RUN",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "两人独立观看同一构建并填写 docs/acceptance/ratings.json",
+        "python animctl release-check --manifest release-manifest.json"
+      ],
+      "expected": "五项各评 1 至 5 分，各项均值 ≥3，分差 ≥2 回看对应帧并留痕。",
+      "actual": "尚无两位评审者的独立评分。",
+      "path": "docs/acceptance/ratings.json",
+      "sha256": "0f1eb059ff6f563db6643aa37859ea833ec226b862949e7a012e19e17ac86dd6"
+    },
+    {
+      "id": "clean-room",
+      "status": "NOT_RUN",
+      "commit": "",
+      "reviewer": "",
+      "tests": [
+        "python -m tools.rehearsal",
+        "按 docs/acceptance/README.md 复跑真机与人工验收",
+        "python animctl release-check --manifest release-manifest.json"
+      ],
+      "expected": "非实现者在新目录从同一冻结提交复跑，记录环境、命令、四场景与原始日志。",
+      "actual": "本机已做新目录演练，见 reports/rehearsal/summary.json。未由独立人员复跑。",
+      "path": "docs/acceptance/clean-room.json",
+      "sha256": "2ec20e96cfd026df75822694b0157be08a411a15bb95434732b9f465c836c6de"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "case": "B",
+  "scope": "motion",
+  "command": [
+    "animctl",
+    "verify",
+    "--case",
+    "all",
+    "--scope",
+    "motion",
+    "--out",
+    "out/verify-motion"
+  ],
+  "status": "PASS",
+  "samples": 211,
+  "issues": [],
+  "inputs": {
+    "actual": "24e79b5f0793685a7c47086a352538c4071d0081dc4a54282f5a678fd6b7b840",
+    "oracle": "b5f25853487de541e5e394b120140bc6711220d2ea0b22f7c9ff4b47b395b736",
+    "rig": "b82d71ae8bc9b0d55603761bcf5cefe50e8f05ef91971c0c5240139b4bfa0791",
+    "reference": "fd585924777fa336f2863ae9f3a9333f067eae653e0386900b20190dcbab4f18"
+  },
+  "maxima": {
+    "jointM": {
+      "value": 7.94566072274478e-15,
+      "atUs": "4966667",
+      "element": "tipL"
+    },
+    "jointDeg": {
+      "value": 1.7075472925031877e-06,
+      "atUs": "5733334",
+      "element": "earL"
+    },
+    "keypointPx": {
+      "value": 2.467947222850445e-12,
+      "atUs": "4966667",
+      "element": "tipL"
+    },
+    "wind": {
+      "value": 4.440892098500626e-16,
+      "atUs": "4366667",
+      "element": "wind"
+    },
+    "particle": {
+      "value": 4.440892098500626e-16,
+      "atUs": "4100000",
+      "element": "1"
+    }
+  },
+  "build": "799a4e7a2b0ed462c85413121d35b0964f5f30ad891fa2e500ca1d5281bf4e2a",
+  "disabled": "none"
+}

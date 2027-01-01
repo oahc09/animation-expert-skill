@@ -1,0 +1,87 @@
+{
+  "scope": "local-rehearsal",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.4",
+    "node": "v24.14.0",
+    "cmake": "cmake version 4.4.4",
+    "java": "openjdk version \"17\" 2021-09-14",
+    "adb": "Android Debug Bridge version 1.0.41"
+  },
+  "steps": [
+    {
+      "command": "python animctl doctor --check sources,toolchain,assets",
+      "exit": 0,
+      "log": "doctor.log",
+      "sha256": "1bfd32252157abd62ff1531f3867233c2e98cc614e4549308ac3f4c08ac9d5e0"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit": 0,
+      "log": "unit.log",
+      "sha256": "3f1451020669bd27309fb866ef516b278d281c2a4dc4472fed64c2e2675c2f1e"
+    },
+    {
+      "command": "python animctl evaluate --suite routing,diagnosis,reconstruction",
+      "exit": 0,
+      "log": "evaluate.log",
+      "sha256": "6b28fc085badfcaa30c130b1f7b992dcec1b1b9788d281aceb260092884db03a"
+    },
+    {
+      "command": "python animctl build --target web",
+      "exit": 0,
+      "log": "web.log",
+      "sha256": "b66b899480fc461dddc48ce41857332d1deb36cc3e00f9401a630d0a342f8328"
+    },
+    {
+      "command": "python animctl build --target cpu",
+      "exit": 0,
+      "log": "cpu.log",
+      "sha256": "5af540e86c5d3d2cb17e609358d740b919b573527fad5fe80f23ad1a4a401d67"
+    },
+    {
+      "command": "python animctl test --suite math,time,frame,rig,pose,graph,optimize",
+      "exit": 0,
+      "log": "tests.log",
+      "sha256": "cf71ee9e4e600eca39f616319d358a280a8296b16e584a4dcb078340fc86ae5f"
+    },
+    {
+      "command": "python animctl replay --case all --seed 42",
+      "exit": 0,
+      "log": "replay.log",
+      "sha256": "48e22c5472316fbe4e8be0e408aee5fdc298802180ed16b28c3ada2d1f5f4142"
+    },
+    {
+      "command": "python -m tools.case_checks",
+      "exit": 0,
+      "log": "cases.log",
+      "sha256": "c785187ec55bcc5e2bce6edf8884d0271df5da0ce480554328ec88bca816573b"
+    },
+    {
+      "command": "python animctl verify --case all --scope motion --out out/verify-motion",
+      "exit": 0,
+      "log": "motion.log",
+      "sha256": "6cd0cf38c2ebf4742741b7ce913f73f5003d1e2abefb96feb467fecb81b4f53d"
+    },
+    {
+      "command": "python animctl verify --case all --reference fixtures/golden --out out/verify",
+      "exit": 0,
+      "log": "images.log",
+      "sha256": "6cd0cf38c2ebf4742741b7ce913f73f5003d1e2abefb96feb467fecb81b4f53d"
+    },
+    {
+      "command": "python animctl build --target android",
+      "exit": 0,
+      "log": "android.log",
+      "sha256": "577b150b30bdaac5ac87174126d469b41e0068cba6cecf00f73fb7f5e3c9806a"
+    },
+    {
+      "command": "python -m tools.notices --apk adapters/android/build/outputs/apk/debug/AnimationLab-debug.apk",
+      "exit": 0,
+      "log": "notices.log",
+      "sha256": "500995c21fab3245c8880e6d261dfccd039f8a12f1968862d9662ed16a10ae22"
+    }
+  ],
+  "status": "PASS",
+  "apk": "b67ebe687fbdb123dcb780615f4530f91ad164df1564f6268fcacf118ccf329a"
+}

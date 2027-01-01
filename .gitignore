@@ -1,0 +1,10 @@
+/out/
+/reports/skill-check-*.html
+.venv/
+__pycache__/
+node_modules/
+.gradle/
+local.properties
+/adapters/android/build/
+/adapters/android/.cxx/
+/adapters/web/dist/

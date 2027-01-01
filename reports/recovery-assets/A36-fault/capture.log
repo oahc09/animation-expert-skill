@@ -1,0 +1,8 @@
+--------- beginning of main
+created generation=1 scene=A
+A tick=35 frame=13 rolling=false payload=14551744 decodeSubmitNs=14833000
+draw generation=1 tick=35 scene=A
+asset generation=1 tick=36 action=last-valid reason=frames/48.png decode failed
+A tick=37 frame=49 rolling=false payload=14727648 decodeSubmitNs=7332600
+asset restored generation=1 tick=37
+21a8b55bb014a4af done 37 1264x2800

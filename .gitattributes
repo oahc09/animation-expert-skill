@@ -1,0 +1,10 @@
+# These inputs participate in byte-level replay identities on all platforms.
+animctl text eol=lf
+adapters/android/gradlew text eol=lf
+cases/lamb.json text eol=lf
+tools/scene_art.py text eol=lf
+fixtures/golden/*/trace.json text eol=lf
+fixtures/golden/*/*.png binary
+# The release manifest binds the original bytes, including tool-generated line endings.
+reports/** -text
+docs/acceptance/*.json text eol=lf

@@ -1,0 +1,11 @@
+--------- beginning of main
+created generation=1 scene=A
+A tick=47 frame=59 rolling=false payload=14534584 decodeSubmitNs=11601900
+draw generation=1 tick=47 scene=A
+released generation=1
+created generation=2 scene=A
+asset generation=2 tick=48 action=placeholder reason=frames/0.png decode failed
+A tick=49 frame=1 rolling=false payload=14462000 decodeSubmitNs=4882300
+draw generation=2 tick=49 scene=A
+asset restored generation=2 tick=49
+322253920418fe42 done 49 1264x2800
