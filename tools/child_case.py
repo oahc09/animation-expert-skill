@@ -4,7 +4,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image,ImageDraw,ImageOps
 from tools.replay import executable
-from tools.scene_art import lamb,landscape
+from tools.scene_art import landscape
+from tools.child_composition import prepare_lamb_layers
 from tools.routing import ROOT
 
 def run(out):
@@ -12,8 +13,8 @@ def run(out):
     authored=json.loads(subprocess.check_output([str(executable()),'wardrobe','42','cases/lamb.json','none'],cwd=ROOT))
     frozen=next(a for a in authored if a['role']=='meadow' and a['action']=='breathe' and a['season']=='spring')
     bg=landscape('B',42);out=Path(out);out.mkdir(parents=True,exist_ok=True)
+    combine=prepare_lamb_layers(bg,frozen)
     def render(r,visible):
-        im=bg.copy()
         def child(im,k,at):
             active=r['active'];item=next(s for s in r['draw'] if s['slot']=='pendant')
             assert item['path']=='lamb/scarf/'+active and abs(item['opacity']-.16)<1e-12
@@ -28,7 +29,7 @@ def run(out):
                 radius=.10*k;d.ellipse((x-radius,y-radius,x+radius,y+radius),fill=(81,152,246,alpha),outline=ink,width=2)
                 d.ellipse((x-radius*.46,y-radius*1.03,x+radius*1.01,y+radius*.56),fill=(0,0,0,0))
             im.paste(Image.alpha_composite(im.convert('RGBA'),layer))
-        lamb(im,frozen,child);return im.convert('RGB')
+        return combine(child).convert('RGB')
     frames=[4,10,17,21,22,67,120,130];sheet=Image.new('RGB',(4*218,2*222),'#142333');d=ImageDraw.Draw(sheet);proof=[]
     for j,t in enumerate(frames):
         r=rows[t-1];im=render(r,True);control=render(r,False);diff=np.any(np.asarray(im)!=np.asarray(control),axis=2);Y,X=np.nonzero(diff)
