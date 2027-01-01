@@ -1,0 +1,207 @@
+{
+  "scope": "source foot controls remain observed on a different animation hierarchy branch; NOT blind inference of ground contacts; no real physical forces",
+  "controls": "left 3, right 67; predictions address 55/57 and 60/62; endpoints 59/64. World-space units from glTF; near-uniform non-reflected ancestors only.",
+  "method": "two-link geometry, direction-preserving swing, near-boundary smoothstep from predicted pose toward target; local orientation preserved for locked channels",
+  "rows": [
+    {
+      "clip": "Walking",
+      "firstFrame": 2,
+      "solved": 18,
+      "unreachable": 0,
+      "abstain": 0,
+      "methods": {
+        "raw": {
+          "medianControlError": 0.4316807311178329,
+          "maxControlError": 0.7914843095122335,
+          "medianReferenceAnkleError": 0.41541657365082557,
+          "meanHiddenAngleDeg": 21.238684248205427,
+          "boundaryPeakDegSec": 1195.0323666626243,
+          "lockedMaxAbs": 0.0
+        },
+        "hardIK": {
+          "medianControlError": 6.984821037366853e-06,
+          "maxControlError": 0.03961643052789965,
+          "medianReferenceAnkleError": 0.0033960990563242617,
+          "meanHiddenAngleDeg": 7.507038900949611,
+          "boundaryPeakDegSec": 896.8798568207916,
+          "lockedMaxAbs": 0.0
+        },
+        "boundaryEasedIK": {
+          "medianControlError": 1.132903720940958e-05,
+          "maxControlError": 0.5862856431156546,
+          "medianReferenceAnkleError": 0.009533194394040125,
+          "meanHiddenAngleDeg": 10.450192534389888,
+          "boundaryPeakDegSec": 963.869222900862,
+          "lockedMaxAbs": 0.0
+        }
+      },
+      "exportMaxDeg": 8.706816964856284e-06
+    },
+    {
+      "clip": "Walking",
+      "firstFrame": 8,
+      "solved": 16,
+      "unreachable": 2,
+      "abstain": 0,
+      "methods": {
+        "raw": {
+          "medianControlError": 0.4017140067346634,
+          "maxControlError": 0.5683248624095427,
+          "medianReferenceAnkleError": 0.3989825600140363,
+          "meanHiddenAngleDeg": 19.42415728884982,
+          "boundaryPeakDegSec": 1250.5881450219476,
+          "lockedMaxAbs": 0.0
+        },
+        "hardIK": {
+          "medianControlError": 3.2203515914103552e-06,
+          "maxControlError": 0.039616430430159874,
+          "medianReferenceAnkleError": 0.0016407953097749405,
+          "meanHiddenAngleDeg": 7.692833132997241,
+          "boundaryPeakDegSec": 751.8720958850033,
+          "lockedMaxAbs": 0.0
+        },
+        "boundaryEasedIK": {
+          "medianControlError": 0.0229503809511051,
+          "maxControlError": 0.4209847901930863,
+          "medianReferenceAnkleError": 0.015895061098910923,
+          "meanHiddenAngleDeg": 10.27452720172581,
+          "boundaryPeakDegSec": 1003.2214036471132,
+          "lockedMaxAbs": 0.0
+        }
+      }
+    },
+    {
+      "clip": "Walking",
+      "firstFrame": 14,
+      "solved": 18,
+      "unreachable": 0,
+      "abstain": 0,
+      "methods": {
+        "raw": {
+          "medianControlError": 0.36320475405351643,
+          "maxControlError": 0.49646635003651657,
+          "medianReferenceAnkleError": 0.3615552369367253,
+          "meanHiddenAngleDeg": 19.484595070505666,
+          "boundaryPeakDegSec": 1139.1158329193356,
+          "lockedMaxAbs": 0.0
+        },
+        "hardIK": {
+          "medianControlError": 5.979165712383026e-06,
+          "maxControlError": 8.875936806832812e-06,
+          "medianReferenceAnkleError": 0.0034185888330250744,
+          "meanHiddenAngleDeg": 7.511796613052294,
+          "boundaryPeakDegSec": 497.4233725715387,
+          "lockedMaxAbs": 0.0
+        },
+        "boundaryEasedIK": {
+          "medianControlError": 8.716594096517282e-06,
+          "maxControlError": 0.3661845750535535,
+          "medianReferenceAnkleError": 0.006934706700194742,
+          "meanHiddenAngleDeg": 9.265909362349715,
+          "boundaryPeakDegSec": 951.821432193808,
+          "lockedMaxAbs": 0.0
+        }
+      }
+    },
+    {
+      "clip": "WalkJump",
+      "firstFrame": 2,
+      "solved": 18,
+      "unreachable": 0,
+      "abstain": 0,
+      "methods": {
+        "raw": {
+          "medianControlError": 0.1836349918505014,
+          "maxControlError": 0.5144658946718318,
+          "medianReferenceAnkleError": 0.18894365474134428,
+          "meanHiddenAngleDeg": 12.262937571152898,
+          "boundaryPeakDegSec": 473.1391952436772,
+          "lockedMaxAbs": 0.0
+        },
+        "hardIK": {
+          "medianControlError": 2.6825367168934037e-06,
+          "maxControlError": 7.96312977021306e-06,
+          "medianReferenceAnkleError": 0.002900367337708956,
+          "meanHiddenAngleDeg": 5.8213322674907655,
+          "boundaryPeakDegSec": 380.45027177900704,
+          "lockedMaxAbs": 0.0
+        },
+        "boundaryEasedIK": {
+          "medianControlError": 7.883719521790723e-06,
+          "maxControlError": 0.20700925840191256,
+          "medianReferenceAnkleError": 0.0247224917077803,
+          "meanHiddenAngleDeg": 6.656778859811147,
+          "boundaryPeakDegSec": 373.7296710968614,
+          "lockedMaxAbs": 0.0
+        }
+      },
+      "exportMaxDeg": 8.365239156607494e-06
+    },
+    {
+      "clip": "WalkJump",
+      "firstFrame": 6,
+      "solved": 18,
+      "unreachable": 0,
+      "abstain": 0,
+      "methods": {
+        "raw": {
+          "medianControlError": 0.17767580913684425,
+          "maxControlError": 0.4272275889455566,
+          "medianReferenceAnkleError": 0.17522269323515544,
+          "meanHiddenAngleDeg": 11.802998872814417,
+          "boundaryPeakDegSec": 1064.8408752218195,
+          "lockedMaxAbs": 0.0
+        },
+        "hardIK": {
+          "medianControlError": 4.064409571480401e-06,
+          "maxControlError": 7.621316417061998e-06,
+          "medianReferenceAnkleError": 0.004027722797640243,
+          "meanHiddenAngleDeg": 4.7544291933545475,
+          "boundaryPeakDegSec": 521.5359101805423,
+          "lockedMaxAbs": 0.0
+        },
+        "boundaryEasedIK": {
+          "medianControlError": 5.710034339653971e-06,
+          "maxControlError": 0.20894461033541673,
+          "medianReferenceAnkleError": 0.006915595266886717,
+          "meanHiddenAngleDeg": 5.956864876828543,
+          "boundaryPeakDegSec": 737.7033097184126,
+          "lockedMaxAbs": 0.0
+        }
+      }
+    },
+    {
+      "clip": "WalkJump",
+      "firstFrame": 11,
+      "solved": 18,
+      "unreachable": 0,
+      "abstain": 0,
+      "methods": {
+        "raw": {
+          "medianControlError": 0.2608823572050935,
+          "maxControlError": 0.45387005036642153,
+          "medianReferenceAnkleError": 0.2612383975294864,
+          "meanHiddenAngleDeg": 14.067916449557167,
+          "boundaryPeakDegSec": 633.3686994409666,
+          "lockedMaxAbs": 0.0
+        },
+        "hardIK": {
+          "medianControlError": 3.531765115506245e-06,
+          "maxControlError": 8.531036447458274e-06,
+          "medianReferenceAnkleError": 0.0027814821908453556,
+          "meanHiddenAngleDeg": 8.016854380035884,
+          "boundaryPeakDegSec": 786.5036977006228,
+          "lockedMaxAbs": 0.0
+        },
+        "boundaryEasedIK": {
+          "medianControlError": 8.14762638430362e-06,
+          "maxControlError": 0.3362012355625476,
+          "medianReferenceAnkleError": 0.013950289258225487,
+          "meanHiddenAngleDeg": 7.988991886668744,
+          "boundaryPeakDegSec": 523.8523825339033,
+          "lockedMaxAbs": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -79,7 +79,7 @@
       "id": "T09",
       "scope": "unit",
       "hostResult": "原作者 CC0 角色 12 个动作训练 187 个窗口，用 2 个留出动画验证、和样条及动作库比较，两份编辑结果重新解析 glTF。",
-      "next": "已分开验真实角色的 7 组像素插帧；接地修正、跨角色泛化和独立评审仍待验",
+      "next": "已加独立脚控轨的 IK+边界混入及 7 组像素插帧；无脚控轨的地面推断、跨角色与独立签收仍未验",
       "record": "reports/v1.0.1/host/learned-infill/report.json",
       "rerun": "python -m tools.learned_motion_case --asset path/to/RobotExpressive.glb --out out/real-motion/results",
       "verdict": "PARTIAL"
@@ -469,7 +469,8 @@
     "reports/v1.0.1/host/learned-infill/motion-prior.npz": "4f5c61ca7e38756f33c4e77f86752f543a495b074c14ab0a07e8719e86ef1fdc",
     "reports/v1.0.1/host/learned-infill/report.json": "3ae4e2c6228ee6e93a3373d0abed875a72419d0164e2d2a533181b2fbb4d9939",
     "reports/v1.0.1/host/pixel-infill/report.json": "1e6b0d64102592f1119f53a3d9e568f3ed1c1ad87109c2185aec88880c7935ba",
-    "reports/v1.0.1/host/pixel-infill/reference-vs-interpolation.webp": "914b61ad49399a12dacd1e13d4f812486d81f73bd1a99de7352b63572519b861"
+    "reports/v1.0.1/host/pixel-infill/reference-vs-interpolation.webp": "914b61ad49399a12dacd1e13d4f812486d81f73bd1a99de7352b63572519b861",
+    "reports/v1.0.1/host/foot-controls/report.json": "018eea51f5fccbdfd758a1a3d9c82ca9a1f29713520581a14c463994c9d5b868"
   },
   "independent": {
     "devices": [],
