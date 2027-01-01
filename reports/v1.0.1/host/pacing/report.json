@@ -1,0 +1,18 @@
+{
+  "scope": "host policy with synthetic callback input; not physical Android or presentation",
+  "ratesHz": [
+    60,
+    90,
+    120,
+    144
+  ],
+  "samples": 1000,
+  "hidden": 60,
+  "hiddenDraws": 0,
+  "requestedDraws": 319,
+  "summary": "1000 synthetic vsyncs; optional draws 319, invisible callbacks 60, repeated draws 0; hot level 2, recovered 1. No physical presentation or power measurement.",
+  "compiledAndroidJavaUnits": 12,
+  "thermal": "injected levels, not measured hardware temperature",
+  "energyJoules": null,
+  "physicalPresentP95": null
+}

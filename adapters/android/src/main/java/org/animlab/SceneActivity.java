@@ -24,7 +24,11 @@ public final class SceneActivity extends Activity implements GLSurfaceView.Rende
     private FrameCapture capture;
     private final FrameBudget budget=new FrameBudget();
     private volatile long vsync;
-    private boolean budgetTest;
+    private boolean budgetTest,adaptivePolicy;
+    private final PacingPolicy pacing=new PacingPolicy();
+    private volatile int adaptiveLevel;
+    private long nextThermalQuery;
+    private int thermalStatus=-1;
     private ResourceProbe probe;
     private PixelCapture pixels;
     private boolean probing;
@@ -57,6 +61,7 @@ public final class SceneActivity extends Activity implements GLSurfaceView.Rende
         String disable=getIntent().getStringExtra("disable");
         mode="ik".equals(disable)?1:"root".equals(disable)?2:"compression".equals(disable)?3:0;
         mixed="D".equals(scene);
+        adaptivePolicy=getIntent().getBooleanExtra("adaptivePolicy",false);
         crystal=mixed && !getIntent().getBooleanExtra("hideCrystal",false);
         fixed=getIntent().getIntExtra("tick",-1);
         if(fixed<0 || fixed>=period) fixed=-1;
@@ -123,12 +128,14 @@ public final class SceneActivity extends Activity implements GLSurfaceView.Rende
     }
     @Override public void onResume() {
         super.onResume();
+        pacing.visible(true);
         previous=0;
         surface.onResume();
         if(fixed<0) Choreographer.getInstance().postFrameCallback(this);
     }
     @Override public void onPause() {
         if(capture!=null) capture.cancel();
+        pacing.visible(false);
         Choreographer.getInstance().removeFrameCallback(this);
         surface.queueEvent(()->{
             budget.resetInterval();
@@ -173,7 +180,20 @@ public final class SceneActivity extends Activity implements GLSurfaceView.Rende
             recreate();
             return;
         }
-        if(playing) surface.requestRender();
+        boolean present=playing;
+        if(adaptivePolicy && mixed && capture==null && fixed<0) {
+            long now=Math.max(ns,System.nanoTime());
+            if(android.os.Build.VERSION.SDK_INT>=29 && now>=nextThermalQuery) {
+                android.os.PowerManager pm=(android.os.PowerManager)getSystemService(POWER_SERVICE);
+                thermalStatus=pm==null?-1:pm.getCurrentThermalStatus();
+                nextThermalQuery=now+1_000_000_000L;
+            }
+            float hz=getWindowManager().getDefaultDisplay().getRefreshRate();
+            PacingPolicy.Decision d=pacing.frame(ns,now,hz>=1 && hz<=1000?hz:60,playing,thermalStatus,true);
+            if(adaptiveLevel!=d.level) Log.i("AnimScene","adaptive level="+d.level+" periodNs="+d.periodNs+" callbackMissedPeriods="+d.missedCallbackPeriods);
+            adaptiveLevel=d.level;present=playing && d.draw;
+        }
+        if(present) surface.requestRender();
         Choreographer.getInstance().postFrameCallback(this);
     }
     private void release(String cause) {
@@ -333,7 +353,7 @@ public final class SceneActivity extends Activity implements GLSurfaceView.Rende
         int level=0;
         // Keep benchmark load and ordinary fixed checkpoints at full quality.
         if(budgetTest) level=budget.sample(target<75?25000000L:15000000L,target);
-        else if(mixed && fixed<0 && capture==null) level=budget.frame(vsync,target);
+        else if(mixed && fixed<0 && capture==null) level=adaptivePolicy?adaptiveLevel:budget.frame(vsync,target);
         gpu.draw(packet,logical,width,height,capture!=null,reuse,level);
         if(capture!=null) capture.record(start,animation,constraintNs,gpu,target);
         if(uploaded!=generation) {
