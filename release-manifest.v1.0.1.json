@@ -523,11 +523,15 @@
     {
       "id": "T19",
       "scope": "unit",
-      "hostResult": "真实 FFT/谱通量、姿态融合、K 的事件及拒绝权限触摸回退，合成信号",
+      "hostResult": "真实 FFT/谱通量、姿态融合、K 的事件及拒绝权限触摸回退，合成信号 原版OpenSLR 60段单人真实讲话经产品SignalBus检测，吹气误触0/60；设备未知、8kHz、没有阳性样本。",
       "next": "真实语音/风噪/吹气多录制者、物理端延迟",
       "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-face-signals.mjs",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/speech-negative-controls-2027-01-01.md",
+        "reports/v1.0.1/host/signal-corpus/slr1.json"
+      ]
     },
     {
       "id": "T20",
@@ -706,10 +710,14 @@
     {
       "id": "K",
       "scope": "case",
-      "hostResult": "合成声学/IMU、触摸降级、原生姿态与主机成图",
+      "hostResult": "合成声学/IMU、触摸降级、原生姿态与主机成图 原版OpenSLR 60段单人真实讲话经产品SignalBus检测，吹气误触0/60；设备未知、8kHz、没有阳性样本。",
       "next": "真实录制者分组、麦克风噪声环境、真机端到端延迟",
       "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/speech-negative-controls-2027-01-01.md",
+        "reports/v1.0.1/host/signal-corpus/slr1.json"
+      ]
     },
     {
       "id": "L",
