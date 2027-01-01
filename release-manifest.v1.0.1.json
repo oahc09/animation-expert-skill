@@ -333,15 +333,18 @@
     {
       "id": "SK12",
       "scope": "unit",
-      "hostResult": "按属性分配层预算、遮罩、加法、缺键持有/释放和带速度打断；16 次零步上限 8套叠层和遮罩驱动原DragonBones Armature，120个骨局部位移与120个世界矩阵实比：通用层规则20/40帧不符，新格式规则40/40全符。",
-      "next": "DragonBones XY平移模式仅在已声明子集验证；仍需Spine混合链及Rive迁移的独立实际来源证据。",
+      "hostResult": "按属性分配层预算、遮罩、加法、缺键持有/释放和带速度打断；16 次零步上限 8套叠层和遮罩驱动原DragonBones Armature，120个骨局部位移与120个世界矩阵实比：通用层规则20/40帧不符，新格式规则40/40全符。 三段真实 Spine 源动作有 620 次混出旋转属性写入；单纯淡出错262次。实际官方 Rive/WASM 两份无声夹具与自己的宿主驱动在13个时刻状态/像素一致；触发后错误跳过零步会少1824像素更新。",
+      "next": "声明的 DragonBones、Spine 旋转写集合及 Rive 宿主协议子集；不等价于三个完整厂商运行时，也无物理端/独立签收。",
       "record": "reports/v1.0.1/host/tracks/per-property-trace.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-property-tracks.mjs",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "docs/source-layer-budget-and-tracking-2027-01-01.md",
         "reports/v1.0.1/host/source-layers/comparison.json",
-        "reports/v1.0.1/host/source-layers/oracle.json"
+        "reports/v1.0.1/host/source-layers/oracle.json",
+        "docs/source-mixing-and-zero-step-2027-01-01.md",
+        "reports/v1.0.1/host/mixing-sources/rive.json",
+        "reports/v1.0.1/host/mixing-sources/spine.json"
       ]
     },
     {
@@ -930,7 +933,10 @@
     "reports/v1.0.1/host/linked-meshes/states.webp": "46f9a28a4eec3de837dbf56292e4ae051b9eada06e4a7044e59d1babdbd652df",
     "docs/source-affine-constraints-2027-01-01.md": "5d4385956038dc4534352135eb67079db0ab8dfdf6ff833bb943b4d0f49f3800",
     "reports/v1.0.1/host/spine-inheritance/observations.json": "a2ba880229690ab10ccc16298f38d1dd2d418f941430a85139592e23dca6461b",
-    "reports/v1.0.1/host/spine-inheritance/constraints.json": "5150339df69d80069e5f5bb9daf05634b506a9e9dfbcf7ae8592e69c3c7fe7f9"
+    "reports/v1.0.1/host/spine-inheritance/constraints.json": "5150339df69d80069e5f5bb9daf05634b506a9e9dfbcf7ae8592e69c3c7fe7f9",
+    "docs/source-mixing-and-zero-step-2027-01-01.md": "fd3e80d2ab662739a30fe8ac312894e8beccd68291bc1554c63af12489eccf00",
+    "reports/v1.0.1/host/mixing-sources/rive.json": "5ffe7a32ae86732d9291c036df900714ad821f5a70ce96931086195216733822",
+    "reports/v1.0.1/host/mixing-sources/spine.json": "32c2d09579fb761a8c7b9784955f4d87f9bc74062167404db77a087494188f41"
   },
   "independent": {
     "devices": [],

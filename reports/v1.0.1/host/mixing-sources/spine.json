@@ -1,0 +1,284 @@
+{
+  "sourceGitBlob": "17fc3ae8a2c6762497cf28bd00b68011bfe7efe5",
+  "sourceFile": "examples/raptor/export/raptor-pro.json",
+  "scalarRotationChannels": {
+    "jump": 43,
+    "roar": 66,
+    "walk": 46
+  },
+  "totalOutgoingWrites": 620,
+  "allFadeImmediatelyDisagreements": 262,
+  "sequences": [
+    {
+      "order": [
+        "jump",
+        "roar",
+        "walk"
+      ],
+      "outgoingPropertyWrites": 109,
+      "distribution": {
+        "hold-first": 43,
+        "first": 25,
+        "subsequent": 41
+      },
+      "examples": {
+        "hold-first": {
+          "from": "jump",
+          "to": "roar",
+          "property": "rotate/back-arm1",
+          "mode": "hold-first",
+          "alpha": 1,
+          "releaseBy": null
+        },
+        "first": {
+          "from": "jump",
+          "to": "roar",
+          "property": "rotate/back-foot-target",
+          "mode": "first",
+          "alpha": 0.19999999999999996,
+          "releaseBy": null
+        },
+        "subsequent": {
+          "from": "roar",
+          "to": "walk",
+          "property": "rotate/back-arm1",
+          "mode": "subsequent",
+          "alpha": 0.8,
+          "releaseBy": null
+        }
+      }
+    },
+    {
+      "order": [
+        "jump",
+        "walk",
+        "roar"
+      ],
+      "outgoingPropertyWrites": 89,
+      "distribution": {
+        "hold-first": 43,
+        "hold-mix": 2,
+        "subsequent": 43,
+        "first": 1
+      },
+      "examples": {
+        "hold-first": {
+          "from": "jump",
+          "to": "walk",
+          "property": "rotate/back-arm1",
+          "mode": "hold-first",
+          "alpha": 1,
+          "releaseBy": null
+        },
+        "hold-mix": {
+          "from": "jump",
+          "to": "walk",
+          "property": "rotate/back-foot-target",
+          "mode": "hold-mix",
+          "alpha": 0.8,
+          "releaseBy": "roar"
+        },
+        "subsequent": {
+          "from": "walk",
+          "to": "roar",
+          "property": "rotate/back-arm1",
+          "mode": "subsequent",
+          "alpha": 0.8,
+          "releaseBy": null
+        },
+        "first": {
+          "from": "walk",
+          "to": "roar",
+          "property": "rotate/back-leg-target",
+          "mode": "first",
+          "alpha": 0.8,
+          "releaseBy": null
+        }
+      }
+    },
+    {
+      "order": [
+        "roar",
+        "jump",
+        "walk"
+      ],
+      "outgoingPropertyWrites": 109,
+      "distribution": {
+        "first": 25,
+        "hold-first": 43,
+        "subsequent": 41
+      },
+      "examples": {
+        "first": {
+          "from": "roar",
+          "to": "jump",
+          "property": "rotate/back-arm",
+          "mode": "first",
+          "alpha": 0.19999999999999996,
+          "releaseBy": null
+        },
+        "hold-first": {
+          "from": "roar",
+          "to": "jump",
+          "property": "rotate/back-arm1",
+          "mode": "hold-first",
+          "alpha": 1,
+          "releaseBy": null
+        },
+        "subsequent": {
+          "from": "jump",
+          "to": "walk",
+          "property": "rotate/back-arm1",
+          "mode": "subsequent",
+          "alpha": 0.8,
+          "releaseBy": null
+        }
+      }
+    },
+    {
+      "order": [
+        "roar",
+        "walk",
+        "jump"
+      ],
+      "outgoingPropertyWrites": 112,
+      "distribution": {
+        "first": 24,
+        "hold-first": 43,
+        "hold-mix": 2,
+        "subsequent": 43
+      },
+      "examples": {
+        "first": {
+          "from": "roar",
+          "to": "walk",
+          "property": "rotate/back-arm",
+          "mode": "first",
+          "alpha": 0.19999999999999996,
+          "releaseBy": null
+        },
+        "hold-first": {
+          "from": "roar",
+          "to": "walk",
+          "property": "rotate/back-arm1",
+          "mode": "hold-first",
+          "alpha": 1,
+          "releaseBy": null
+        },
+        "hold-mix": {
+          "from": "roar",
+          "to": "walk",
+          "property": "rotate/front-bracer",
+          "mode": "hold-mix",
+          "alpha": 0.8,
+          "releaseBy": "jump"
+        },
+        "subsequent": {
+          "from": "walk",
+          "to": "jump",
+          "property": "rotate/back-arm1",
+          "mode": "subsequent",
+          "alpha": 0.8,
+          "releaseBy": null
+        }
+      }
+    },
+    {
+      "order": [
+        "walk",
+        "jump",
+        "roar"
+      ],
+      "outgoingPropertyWrites": 89,
+      "distribution": {
+        "hold-first": 41,
+        "hold-mix": 2,
+        "first": 3,
+        "subsequent": 43
+      },
+      "examples": {
+        "hold-first": {
+          "from": "walk",
+          "to": "jump",
+          "property": "rotate/back-arm1",
+          "mode": "hold-first",
+          "alpha": 1,
+          "releaseBy": null
+        },
+        "hold-mix": {
+          "from": "walk",
+          "to": "jump",
+          "property": "rotate/back-foot-target",
+          "mode": "hold-mix",
+          "alpha": 0.8,
+          "releaseBy": "roar"
+        },
+        "first": {
+          "from": "walk",
+          "to": "jump",
+          "property": "rotate/back-leg-target",
+          "mode": "first",
+          "alpha": 0.19999999999999996,
+          "releaseBy": null
+        },
+        "subsequent": {
+          "from": "jump",
+          "to": "roar",
+          "property": "rotate/back-arm1",
+          "mode": "subsequent",
+          "alpha": 0.8,
+          "releaseBy": null
+        }
+      }
+    },
+    {
+      "order": [
+        "walk",
+        "roar",
+        "jump"
+      ],
+      "outgoingPropertyWrites": 112,
+      "distribution": {
+        "hold-first": 41,
+        "first": 26,
+        "hold-mix": 2,
+        "subsequent": 43
+      },
+      "examples": {
+        "hold-first": {
+          "from": "walk",
+          "to": "roar",
+          "property": "rotate/back-arm1",
+          "mode": "hold-first",
+          "alpha": 1,
+          "releaseBy": null
+        },
+        "first": {
+          "from": "walk",
+          "to": "roar",
+          "property": "rotate/back-foot-target",
+          "mode": "first",
+          "alpha": 0.19999999999999996,
+          "releaseBy": null
+        },
+        "hold-mix": {
+          "from": "walk",
+          "to": "roar",
+          "property": "rotate/front-bracer",
+          "mode": "hold-mix",
+          "alpha": 0.8,
+          "releaseBy": "jump"
+        },
+        "subsequent": {
+          "from": "roar",
+          "to": "jump",
+          "property": "rotate/back-arm1",
+          "mode": "subsequent",
+          "alpha": 0.8,
+          "releaseBy": null
+        }
+      }
+    }
+  ],
+  "scope": "Actual continuous rotation write-set ownership over three tagged source clips, controlled mixing times. Not a complete commercial runtime, an interpolated vendor image, or general attachment/event playback."
+}

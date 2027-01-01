@@ -1,0 +1,483 @@
+{
+  "runtimeVersion": "2.61.0",
+  "wasmSHA256": "30febe1adfa6484c48b9e8a17c3c34e1da22109c8e3cfa0bd2b8aa6e073ccd32",
+  "chrome": "159.0.8154.112",
+  "blob": {
+    "transition": "58fbd621ccbcb7ef45b33ae10293643929257805",
+    "triggers": "42ec9641b11be4b8e20822796c73d06da2f39c75"
+  },
+  "cases": {
+    "official": {
+      "transition": {
+        "art": "Artboard-Test",
+        "sm": "State-Machine-Test",
+        "audio": false,
+        "inputs": [],
+        "rows": [
+          {
+            "dt": 0.1,
+            "fire": 0,
+            "changed": [
+              "State-2"
+            ],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": null,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 2,
+            "fire": 0,
+            "changed": [
+              "State-3"
+            ],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 3038,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          }
+        ]
+      },
+      "triggers": {
+        "art": "main",
+        "sm": "State Machine 1",
+        "audio": false,
+        "inputs": [
+          "Trigger 1"
+        ],
+        "rows": [
+          {
+            "dt": 0.1,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "960ba7c6b7fbf004052391259b826e04713ac948bb06b80bfc312b3a2711cda8",
+            "diffPixels": null,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 53.765869140625
+          },
+          {
+            "dt": 0,
+            "fire": 1,
+            "changed": [
+              "Timeline 1"
+            ],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 1824,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0.1,
+            "fire": 1,
+            "changed": [
+              "Timeline 1"
+            ],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          }
+        ]
+      }
+    },
+    "adapter": {
+      "transition": {
+        "art": "Artboard-Test",
+        "sm": "State-Machine-Test",
+        "audio": false,
+        "inputs": [],
+        "rows": [
+          {
+            "dt": 0.1,
+            "fire": 0,
+            "changed": [
+              "State-2"
+            ],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": null,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 2,
+            "fire": 0,
+            "changed": [
+              "State-3"
+            ],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 3038,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          }
+        ]
+      },
+      "triggers": {
+        "art": "main",
+        "sm": "State Machine 1",
+        "audio": false,
+        "inputs": [
+          "Trigger 1"
+        ],
+        "rows": [
+          {
+            "dt": 0.1,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "960ba7c6b7fbf004052391259b826e04713ac948bb06b80bfc312b3a2711cda8",
+            "diffPixels": null,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 53.765869140625
+          },
+          {
+            "dt": 0,
+            "fire": 1,
+            "changed": [
+              "Timeline 1"
+            ],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 1824,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0.1,
+            "fire": 1,
+            "changed": [
+              "Timeline 1"
+            ],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          }
+        ]
+      }
+    },
+    "skip-all-zero": {
+      "transition": {
+        "art": "Artboard-Test",
+        "sm": "State-Machine-Test",
+        "audio": false,
+        "inputs": [],
+        "rows": [
+          {
+            "dt": 0.1,
+            "fire": 0,
+            "changed": [
+              "State-2"
+            ],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": null,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "b93de00bb2f5706426b469024e8476901338c4b135466b83b1264fb52e0862a8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3038,
+            "meanLuma": 0
+          },
+          {
+            "dt": 2,
+            "fire": 0,
+            "changed": [
+              "State-3"
+            ],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 3038,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "5cb39e6d2b594fb47b7ae53b699af61dc74cb6003f90507c631cfec312bde0d7",
+            "diffPixels": 0,
+            "nonTransparentPixels": 3033,
+            "meanLuma": 255
+          }
+        ]
+      },
+      "triggers": {
+        "art": "main",
+        "sm": "State Machine 1",
+        "audio": false,
+        "inputs": [
+          "Trigger 1"
+        ],
+        "rows": [
+          {
+            "dt": 0.1,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "960ba7c6b7fbf004052391259b826e04713ac948bb06b80bfc312b3a2711cda8",
+            "diffPixels": null,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 53.765869140625
+          },
+          {
+            "dt": 0,
+            "fire": 1,
+            "changed": [],
+            "events": 0,
+            "rgba": "960ba7c6b7fbf004052391259b826e04713ac948bb06b80bfc312b3a2711cda8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 53.765869140625
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "960ba7c6b7fbf004052391259b826e04713ac948bb06b80bfc312b3a2711cda8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 53.765869140625
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "960ba7c6b7fbf004052391259b826e04713ac948bb06b80bfc312b3a2711cda8",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 53.765869140625
+          },
+          {
+            "dt": 0.1,
+            "fire": 1,
+            "changed": [
+              "Timeline 1"
+            ],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 1824,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          },
+          {
+            "dt": 0,
+            "fire": 0,
+            "changed": [],
+            "events": 0,
+            "rgba": "1a7df4d2bc3063afa0692f21803abe68ef99311ff447efeef66bdb99914e58b1",
+            "diffPixels": 0,
+            "nonTransparentPixels": 16384,
+            "meanLuma": 51.3829345703125
+          }
+        ]
+      }
+    }
+  }
+}
