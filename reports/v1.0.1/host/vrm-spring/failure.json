@@ -1,0 +1,600 @@
+{
+  "diagnosis": "In a parent-first solver the eagerly refreshed child and previous child-world endpoint are not interchangeable. No source model, camera, tolerances or reference pixels changed. Corrected profile uses explicit pre-step child endpoints.",
+  "maximumWorldM": 0.09000980211436685,
+  "first": {
+    "time": 0.016666666666666666,
+    "dt": 0.016666666666666666,
+    "candidate": {
+      "maxM": 0.007975777351793896,
+      "maxQ": 0.023018253558796026
+    },
+    "withoutColliders": {
+      "maxM": 0.009137864296128116,
+      "maxQ": 0.10682737561720737
+    },
+    "stats": {
+      "joints": 57,
+      "colliders": 13,
+      "samples": 57,
+      "collisions": 3,
+      "collapsed": 0
+    },
+    "changedPixels": [
+      5083,
+      5679
+    ],
+    "sequence": "rest60",
+    "frame": 0
+  },
+  "joints": [
+    {
+      "id": 7,
+      "name": "J_Sec_L_TopsUpperLegBack",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 9,
+      "name": "J_Sec_L_TopsUpperLegFront",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 11,
+      "name": "J_Sec_L_TopsUpperLegSide",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 15,
+      "name": "J_Sec_R_TopsUpperLegBack",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 17,
+      "name": "J_Sec_R_TopsUpperLegFront",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 19,
+      "name": "J_Sec_R_TopsUpperLegSide",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 92,
+      "name": "J_Sec_L_TopsUpperArmInside",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 94,
+      "name": "J_Sec_L_TopsUpperArmOutside",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 126,
+      "name": "J_Sec_R_TopsUpperArmInside",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 128,
+      "name": "J_Sec_R_TopsUpperArmOutside",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 29,
+      "name": "J_Sec_Hair1_01",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 30,
+      "name": "J_Sec_Hair2_01",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.001587292267054615
+    },
+    {
+      "id": 32,
+      "name": "J_Sec_Hair1_02",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 33,
+      "name": "J_Sec_Hair2_02",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.001845944464343979
+    },
+    {
+      "id": 35,
+      "name": "J_Sec_Hair1_03",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 36,
+      "name": "J_Sec_Hair2_03",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.001609200685661705
+    },
+    {
+      "id": 38,
+      "name": "J_Sec_Hair1_04",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 39,
+      "name": "J_Sec_Hair2_04",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.000790327989974082
+    },
+    {
+      "id": 41,
+      "name": "J_Sec_Hair1_05",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 42,
+      "name": "J_Sec_Hair2_05",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0018868204262806416
+    },
+    {
+      "id": 43,
+      "name": "J_Sec_Hair3_05",
+      "worldPositionDeltaM": 0.0015381231250494345,
+      "firstTailDeltaM": 0.0042393955419271125
+    },
+    {
+      "id": 44,
+      "name": "J_Sec_Hair4_05",
+      "worldPositionDeltaM": 0.003421735009877467,
+      "firstTailDeltaM": 0.007435183646803158
+    },
+    {
+      "id": 45,
+      "name": "J_Sec_Hair5_05",
+      "worldPositionDeltaM": 0.005187505688276713,
+      "firstTailDeltaM": 0.010220916307246926
+    },
+    {
+      "id": 46,
+      "name": "J_Sec_Hair6_05",
+      "worldPositionDeltaM": 0.007975777351793896,
+      "firstTailDeltaM": 0.008219947121859137
+    },
+    {
+      "id": 48,
+      "name": "J_Sec_Hair1_06",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 49,
+      "name": "J_Sec_Hair2_06",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0014597621778243896
+    },
+    {
+      "id": 50,
+      "name": "J_Sec_Hair3_06",
+      "worldPositionDeltaM": 0.0012159384138958466,
+      "firstTailDeltaM": 0.0038241278233408556
+    },
+    {
+      "id": 51,
+      "name": "J_Sec_Hair4_06",
+      "worldPositionDeltaM": 0.0027519360589059153,
+      "firstTailDeltaM": 0.006877363111388089
+    },
+    {
+      "id": 52,
+      "name": "J_Sec_Hair5_06",
+      "worldPositionDeltaM": 0.004792356203307224,
+      "firstTailDeltaM": 0.0074218211304217805
+    },
+    {
+      "id": 54,
+      "name": "J_Sec_Hair1_07",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 55,
+      "name": "J_Sec_Hair2_07",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0014099466093495925
+    },
+    {
+      "id": 56,
+      "name": "J_Sec_Hair3_07",
+      "worldPositionDeltaM": 0.0011772951332647437,
+      "firstTailDeltaM": 0.0034475667243704855
+    },
+    {
+      "id": 57,
+      "name": "J_Sec_Hair4_07",
+      "worldPositionDeltaM": 0.0025102105386047018,
+      "firstTailDeltaM": 0.00609601363366076
+    },
+    {
+      "id": 58,
+      "name": "J_Sec_Hair5_07",
+      "worldPositionDeltaM": 0.0041634951033037325,
+      "firstTailDeltaM": 0.008192278661307516
+    },
+    {
+      "id": 60,
+      "name": "J_Sec_Hair1_08",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 61,
+      "name": "J_Sec_Hair2_08",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0013436220641748148
+    },
+    {
+      "id": 62,
+      "name": "J_Sec_Hair3_08",
+      "worldPositionDeltaM": 0.0010511616163736681,
+      "firstTailDeltaM": 0.002926367705288994
+    },
+    {
+      "id": 63,
+      "name": "J_Sec_Hair4_08",
+      "worldPositionDeltaM": 0.002031598335810328,
+      "firstTailDeltaM": 0.004962471175894483
+    },
+    {
+      "id": 64,
+      "name": "J_Sec_Hair5_08",
+      "worldPositionDeltaM": 0.0026532932131616825,
+      "firstTailDeltaM": 0.0068845476662759645
+    },
+    {
+      "id": 66,
+      "name": "J_Sec_Hair1_09",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 67,
+      "name": "J_Sec_Hair2_09",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0014167993896736326
+    },
+    {
+      "id": 68,
+      "name": "J_Sec_Hair3_09",
+      "worldPositionDeltaM": 0.0010284497747742572,
+      "firstTailDeltaM": 0.0029812978310746344
+    },
+    {
+      "id": 69,
+      "name": "J_Sec_Hair4_09",
+      "worldPositionDeltaM": 0.0018940235975307789,
+      "firstTailDeltaM": 0.004906406663787861
+    },
+    {
+      "id": 70,
+      "name": "J_Sec_Hair5_09",
+      "worldPositionDeltaM": 0.002200979100108989,
+      "firstTailDeltaM": 0.006347326693355465
+    },
+    {
+      "id": 72,
+      "name": "J_Sec_Hair1_10",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 73,
+      "name": "J_Sec_Hair2_10",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0019110123173119134
+    },
+    {
+      "id": 74,
+      "name": "J_Sec_Hair3_10",
+      "worldPositionDeltaM": 0.0011441607032544269,
+      "firstTailDeltaM": 0.003586176145313684
+    },
+    {
+      "id": 75,
+      "name": "J_Sec_Hair4_10",
+      "worldPositionDeltaM": 0.002319496794248827,
+      "firstTailDeltaM": 0.005159549979310296
+    },
+    {
+      "id": 76,
+      "name": "J_Sec_Hair5_10",
+      "worldPositionDeltaM": 0.002210051559993935,
+      "firstTailDeltaM": 0.006116194260999807
+    },
+    {
+      "id": 78,
+      "name": "J_Sec_Hair1_11",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 79,
+      "name": "J_Sec_Hair2_11",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0024455862326582638
+    },
+    {
+      "id": 80,
+      "name": "J_Sec_Hair3_11",
+      "worldPositionDeltaM": 0.000506912696187427,
+      "firstTailDeltaM": 0.005354752699571534
+    },
+    {
+      "id": 81,
+      "name": "J_Sec_Hair4_11",
+      "worldPositionDeltaM": 0.0013463036088369454,
+      "firstTailDeltaM": 0.007876678288106937
+    },
+    {
+      "id": 83,
+      "name": "J_Sec_Hair1_12",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0
+    },
+    {
+      "id": 84,
+      "name": "J_Sec_Hair2_12",
+      "worldPositionDeltaM": 0.0,
+      "firstTailDeltaM": 0.0021969676128495907
+    },
+    {
+      "id": 85,
+      "name": "J_Sec_Hair3_12",
+      "worldPositionDeltaM": 0.0011335843774589465,
+      "firstTailDeltaM": 0.005188233363753442
+    },
+    {
+      "id": 86,
+      "name": "J_Sec_Hair4_12",
+      "worldPositionDeltaM": 0.0028088711434923423,
+      "firstTailDeltaM": 0.008722200687369536
+    }
+  ],
+  "allSnapshots": [
+    {
+      "time": 0.016666666666666666,
+      "dt": 0.016666666666666666,
+      "candidate": {
+        "maxM": 0.007975777351793896,
+        "maxQ": 0.023018253558796026
+      },
+      "withoutColliders": {
+        "maxM": 0.009137864296128116,
+        "maxQ": 0.10682737561720737
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 57,
+        "collisions": 3,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        5083,
+        5679
+      ],
+      "sequence": "rest60",
+      "frame": 0
+    },
+    {
+      "time": 0.6166666666666669,
+      "dt": 0.016666666666666666,
+      "candidate": {
+        "maxM": 0.03681159490520674,
+        "maxQ": 0.12052872527552626
+      },
+      "withoutColliders": {
+        "maxM": 0.13559202452665525,
+        "maxQ": 0.2610800868085575
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 2109,
+        "collisions": 268,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        7422,
+        7355
+      ],
+      "sequence": "rest60",
+      "frame": 36
+    },
+    {
+      "time": 1.2000000000000006,
+      "dt": 0.016666666666666666,
+      "candidate": {
+        "maxM": 0.06386247479468506,
+        "maxQ": 0.11750429070759105
+      },
+      "withoutColliders": {
+        "maxM": 0.12249721022822814,
+        "maxQ": 0.24805979341287024
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 4104,
+        "collisions": 494,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        7296,
+        9863
+      ],
+      "sequence": "rest60",
+      "frame": 71
+    },
+    {
+      "time": 0.03333333333333333,
+      "dt": 0.03333333333333333,
+      "candidate": {
+        "maxM": 0.02542458182876368,
+        "maxQ": 0.05683479276349912
+      },
+      "withoutColliders": {
+        "maxM": 0.02542145759348289,
+        "maxQ": 0.09388640781918066
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 57,
+        "collisions": 5,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        8806,
+        9762
+      ],
+      "sequence": "mixed",
+      "frame": 0
+    },
+    {
+      "time": 0.45000000000000007,
+      "dt": 0,
+      "candidate": {
+        "maxM": 0.024391431543636544,
+        "maxQ": 0.22243706223255097
+      },
+      "withoutColliders": {
+        "maxM": 0.11732319108547161,
+        "maxQ": 0.2758155239285591
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 1311,
+        "collisions": 120,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        8393,
+        11261
+      ],
+      "sequence": "mixed",
+      "frame": 30
+    },
+    {
+      "time": 0.8750000000000002,
+      "dt": 0.016666666666666666,
+      "candidate": {
+        "maxM": 0.06444326369491699,
+        "maxQ": 0.11419612122766144
+      },
+      "withoutColliders": {
+        "maxM": 0.08753722675145037,
+        "maxQ": 0.24513882106305052
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 2565,
+        "collisions": 244,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        9080,
+        10911
+      ],
+      "sequence": "mixed",
+      "frame": 59
+    },
+    {
+      "time": 0.016666666666666666,
+      "dt": 0.016666666666666666,
+      "candidate": {
+        "maxM": 0.007975777351793896,
+        "maxQ": 0.023018253558796026
+      },
+      "withoutColliders": {
+        "maxM": 0.009137864296128116,
+        "maxQ": 0.10682737561720737
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 57,
+        "collisions": 3,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        5083,
+        5679
+      ],
+      "sequence": "repeat60",
+      "frame": 0
+    },
+    {
+      "time": 0.6166666666666669,
+      "dt": 0.016666666666666666,
+      "candidate": {
+        "maxM": 0.03681159490520674,
+        "maxQ": 0.12052872527552626
+      },
+      "withoutColliders": {
+        "maxM": 0.13559202452665525,
+        "maxQ": 0.2610800868085575
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 2109,
+        "collisions": 268,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        7422,
+        7355
+      ],
+      "sequence": "repeat60",
+      "frame": 36
+    },
+    {
+      "time": 1.2000000000000006,
+      "dt": 0.016666666666666666,
+      "candidate": {
+        "maxM": 0.06386247479468506,
+        "maxQ": 0.11750429070759105
+      },
+      "withoutColliders": {
+        "maxM": 0.12249721022822814,
+        "maxQ": 0.24805979341287024
+      },
+      "stats": {
+        "joints": 57,
+        "colliders": 13,
+        "samples": 4104,
+        "collisions": 494,
+        "collapsed": 0
+      },
+      "changedPixels": [
+        7296,
+        9863
+      ],
+      "sequence": "repeat60",
+      "frame": 71
+    }
+  ]
+}

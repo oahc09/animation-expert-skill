@@ -40,6 +40,7 @@ def build(out):
 - python -m tools.advisor fit-four-foot-rig --geometry fixtures/mesh-rig/four-foot.json --resolution 32 --out out/feet.json
 - python -m tools.advisor atlas-region fixtures/wardrobe/atlas/pages.json --bank outfit --name hood --out out/hood.png
 - python -m tools.advisor apply-correctives fixtures/binding/ribbon-table.json fixtures/binding/ribbon-pose.json --out out/pose.json
+- python -m tools.motion3_clip --motion silent.motion3.json --bindings authorized-ranges.json --seconds 0.5
 - python -m tools.advisor bind-accessory fixtures/binding/open-sleeve.json --out out/accessory.json
 - python -m tools.advisor fit-mesh-rig --geometry fixtures/mesh-rig/box.json --template fixtures/mesh-rig/tree.json --out out/rig.json
 - python -m tools.advisor vector-ops fixtures/vector-ops/difference.json --out out/shape.json
@@ -60,7 +61,7 @@ def build(out):
            'cases/README.md','docs/animation-expert-skill_v1.0.0_Development_Plan_2026-12-28.md']
     files+=['sources/runtime-v101-lock.json','sources/v101-fixtures.json','tools/runtime_sources.py',
             'tools/dragonbones_asset.py','fixtures/import/dragonbones-ear.json','fixtures/import/dragonbones-ear.dbbin',
-            'tools/rig_commands.py','tools/articulated_body.py','tools/articulated_body_case.py','requirements-articulated-host.txt','tools/db_inheritance.py','tools/source_frame_events.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
+            'tools/rig_commands.py','tools/articulated_body.py','tools/articulated_body_case.py','requirements-articulated-host.txt','tools/db_inheritance.py','tools/source_frame_events.py','tools/motion3_clip.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
             'tools/swept_faces.py','tools/rig_connectors.py','tools/db_display_lists.py','fixtures/wardrobe/dragonbones-display-lists.json','tools/planar_binding.py','tools/planar_deform.py','tools/deform_portfolio.py','tools/volume_case.py','tools/volumetric_binding.py','tools/silhouette.py','tools/rig_embedding.py','tools/vector_shapes.py','fixtures/vector-ops/difference.json','tools/mesh_rig.py','fixtures/mesh-rig/box.json','fixtures/mesh-rig/tree.json','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
     files += ['tools/db_atlas.py','fixtures/wardrobe/atlas/pages.json',*['fixtures/wardrobe/atlas/'+v+'.png' for v in ('day-a','day-b','shared','local')]]

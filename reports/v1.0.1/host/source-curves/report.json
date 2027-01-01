@@ -1,0 +1,479 @@
+{
+  "sourceBlob": "f28938b1d0a1c4c8ac8a4539893df9c7ad835ff1",
+  "sha256": "8a4fac459abf35dfb049188e4330d485a9fce54ae6111625f4ffae4d9b03abfb",
+  "sourceBytes": 21183,
+  "meta": {
+    "Duration": 10,
+    "Fps": 30.0,
+    "Loop": true,
+    "AreBeziersRestricted": true,
+    "CurveCount": 63,
+    "TotalSegmentCount": 296,
+    "TotalPointCount": 785,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "types": {
+    "Model": 1,
+    "Parameter": 42,
+    "PartOpacity": 20
+  },
+  "oracleSamples": 38711,
+  "maxScalarError": 5.329070518200751e-15,
+  "sourceModelLimits": "NOT_AVAILABLE_IN_MOTION_FILE",
+  "guard": {
+    "parameter": "ParamAngleX",
+    "fixtureLimits": [
+      -4,
+      4
+    ],
+    "weight": 0.5,
+    "rawMin": -4.000000000000001,
+    "rawMax": 14.000000000000002,
+    "different": 179,
+    "maxDifference": 2.0
+  },
+  "rows": [
+    {
+      "target": "Model",
+      "id": "Opacity",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 3.3306690738754696e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamAngleX",
+      "segments": 9,
+      "samples": 625,
+      "maxScalarError": 3.552713678800501e-15
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamAngleY",
+      "segments": 10,
+      "samples": 628,
+      "maxScalarError": 2.6645352591003757e-15
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamAngleZ",
+      "segments": 11,
+      "samples": 632,
+      "maxScalarError": 5.329070518200751e-15
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamTere",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamFaceForm",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeLOpen",
+      "segments": 17,
+      "samples": 645,
+      "maxScalarError": 3.3306690738754696e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeLSmile",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeROpen",
+      "segments": 17,
+      "samples": 645,
+      "maxScalarError": 3.3306690738754696e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeRSmile",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeForm",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeBallForm",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamTear",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeBallX",
+      "segments": 9,
+      "samples": 625,
+      "maxScalarError": 1.1102230246251565e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamEyeBallY",
+      "segments": 9,
+      "samples": 625,
+      "maxScalarError": 1.1102230246251565e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowLY",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowRY",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowLX",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowRX",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowLAngle",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowRAngle",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowLForm",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBrowRForm",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamMouthForm",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 4.440892098500626e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamMouthOpenY",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamScarf",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBodyAngleX",
+      "segments": 15,
+      "samples": 641,
+      "maxScalarError": 1.7763568394002505e-15
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBodyAngleY",
+      "segments": 10,
+      "samples": 627,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBodyAngleZ",
+      "segments": 15,
+      "samples": 641,
+      "maxScalarError": 1.7763568394002505e-15
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBodyUpper",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBreath",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamBustY",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamArmLA",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 4.440892098500626e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamArmRA",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 4.440892098500626e-16
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamArmLB",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamArmRB",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamHandChangeR",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamHandAngleR",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 4.163336342344337e-17
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamHandDhangeL",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamHandAngleL",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 4.163336342344337e-17
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamHairFront",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamHairSide",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "Parameter",
+      "id": "ParamHairBack",
+      "segments": 6,
+      "samples": 617,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Core",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Hoho001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Brow001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Tear",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01EyeBall001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Eye001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Nose001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Mouth001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Face001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Ear001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Neck001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01HairFront001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01HairSide001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01HairBack001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01ArmRB001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01ArmLB001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01ArmRA001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01ArmLA001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Body001",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    },
+    {
+      "target": "PartOpacity",
+      "id": "Part01Sketch",
+      "segments": 2,
+      "samples": 608,
+      "maxScalarError": 0.0
+    }
+  ]
+}
