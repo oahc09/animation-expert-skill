@@ -1,0 +1,19 @@
+{
+  "scope": "Source observations and authored behaviors are not claims of vendor runtime compatibility.",
+  "Spine42": {
+    "normal": "Full for the setup importer; transform constraint data not imported",
+    "onlyTranslation": "not imported",
+    "noScale": "not imported",
+    "noScaleOrReflection": "not imported"
+  },
+  "DragonBones55": {
+    "normal": "Full in the supported authoring subset",
+    "booleanInheritanceFlags": "not imported; implicit full only"
+  },
+  "native": {
+    "Full": "Parent matrix multiplies both basis and point.",
+    "ParentPosition": "Apply parent to the bone anchor, not the child axes.",
+    "OrthoWithMirror": "Normalize parent X and reconstruct perpendicular parent Y using determinant sign.",
+    "OrthoNoMirror": "Normalize parent X and reconstruct positive-handed orthogonal Y."
+  }
+}
