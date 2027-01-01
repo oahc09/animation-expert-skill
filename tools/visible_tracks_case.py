@@ -76,8 +76,11 @@ def run(asset,out,clip='Wave',truth='raster',profile='local',renderer='painter')
             points.append(xy);parts.append(label);fs.append(fi);bs.append(uv)
             if parts.count(label)>=8:break
     if not all(parts.count(tag)>=3 for tag in ['head','torso','hands']):raise ValueError('first-frame anchor coverage invalid: '+str(parts))
-    if profile not in ('local','feature','confirmed','bank'):raise ValueError('unknown RGB observation profile')
+    if profile not in ('local','feature','confirmed','bank','identity'):raise ValueError('unknown RGB observation profile')
     if profile=='local':backend=VisibleTracks
+    elif profile=='identity':
+        from tools.track_identity import SceneIdentityTracks
+        backend=SceneIdentityTracks
     elif profile=='bank':
         from tools.temporal_patch_bank import PatchBank
         backend=PatchBank
@@ -153,4 +156,4 @@ def run(asset,out,clip='Wave',truth='raster',profile='local',renderer='painter')
         score['heldoutLayers'][part]=dict(visible=sum(r['visible'] for r in entries),knownVisible=len(val),pixelRMSE=float(np.sqrt(np.mean(np.square(val)))) if val else None,wrongVisibility=sum(r['emitted'] and not r['visible'] for r in entries),rigidVsArapKnownPointMedian={k:float(np.median([x[k] for x in me])) for k in ['rigid','residual']} if me else None)
     (out/'report.json').write_text(json.dumps(score,indent=2)+'\n');return score
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');p.add_argument('--profile',choices=['local','feature','confirmed','bank'],default='local');p.add_argument('--renderer',choices=['painter','depth'],default='painter');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth,a.profile,a.renderer))
+    p=argparse.ArgumentParser();p.add_argument('--asset',required=True);p.add_argument('--out',required=True);p.add_argument('--clip',default='Wave');p.add_argument('--truth',choices=['raster','ray'],default='ray');p.add_argument('--profile',choices=['local','feature','confirmed','bank','identity'],default='local');p.add_argument('--renderer',choices=['painter','depth'],default='painter');a=p.parse_args();print(run(a.asset,a.out,a.clip,a.truth,a.profile,a.renderer))

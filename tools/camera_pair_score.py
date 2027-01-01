@@ -8,7 +8,7 @@ from PIL import Image
 from tools.confirmed_tracks import ConfirmedTracks
 from tools.visible_tracks import VisibleTracks,gray,patch
 def checksum(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def observe(first,second,out):
+def observe(first,second,out,include_identity=False):
     im=[np.array(Image.open(p).convert('RGB')) for p in (first,second)]
     if im[0].shape!=im[1].shape:raise ValueError('matched RGB viewports required')
     g=gray(im[0]);mask=np.zeros_like(g);mask[9:-9,9:-9]=255
@@ -16,7 +16,11 @@ def observe(first,second,out):
     xy=[v[0].tolist() for v in corners if patch(g,v[0],6) is not None and patch(g,v[0],6).std()>=7]
     if not xy:raise ValueError('not enough trackable points')
     methods={'zero-motion-control':[{'xy':p} for p in xy]}
-    for k,cls in [('online',VisibleTracks),('confirmed',ConfirmedTracks)]:methods[k]=cls(im[0],xy).update(im[1])
+    observers=[('online',VisibleTracks),('confirmed',ConfirmedTracks)]
+    if include_identity:
+        from tools.track_identity import SceneIdentityTracks
+        observers.append(('identity',SceneIdentityTracks))
+    for k,cls in observers:methods[k]=cls(im[0],xy).update(im[1])
     data=dict(sourceRGBSHA256=[checksum(first),checksum(second)],shape=list(g.shape),start=xy,predicted={k:[r['xy'] for r in rows] for k,rows in methods.items()})
     with out.open('x') as f:json.dump(data,f,sort_keys=True);f.write('\n')
 def evaluate(pred,flow,out):
@@ -40,7 +44,7 @@ def evaluate(pred,flow,out):
     return report
 if __name__=='__main__':
     cv2.setNumThreads(1)
-    p=argparse.ArgumentParser();sx=p.add_subparsers(dest='command',required=True);o=sx.add_parser('observe');o.add_argument('first',type=Path);o.add_argument('second',type=Path);o.add_argument('--out',type=Path,required=True)
+    p=argparse.ArgumentParser();sx=p.add_subparsers(dest='command',required=True);o=sx.add_parser('observe');o.add_argument('first',type=Path);o.add_argument('second',type=Path);o.add_argument('--out',type=Path,required=True);o.add_argument('--identity',action='store_true')
     s=sx.add_parser('score');s.add_argument('predictions',type=Path);s.add_argument('flow',type=Path);s.add_argument('--out',type=Path,required=True);a=p.parse_args()
-    if a.command=='observe':observe(a.first,a.second,a.out)
+    if a.command=='observe':observe(a.first,a.second,a.out,a.identity)
     else:print(json.dumps(evaluate(a.predictions,a.flow,a.out)))

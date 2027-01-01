@@ -1,0 +1,240 @@
+{
+  "Dance": {
+    "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "seedXY": [
+      [
+        154.0,
+        91.0
+      ],
+      [
+        154.0,
+        98.0
+      ],
+      [
+        144.0,
+        101.0
+      ],
+      [
+        168.0,
+        99.0
+      ],
+      [
+        241.0,
+        132.0
+      ],
+      [
+        141.0,
+        109.0
+      ],
+      [
+        207.0,
+        91.0
+      ],
+      [
+        144.0,
+        90.0
+      ],
+      [
+        204.0,
+        164.0
+      ],
+      [
+        167.0,
+        154.0
+      ],
+      [
+        211.0,
+        195.0
+      ],
+      [
+        208.0,
+        157.0
+      ],
+      [
+        211.0,
+        207.0
+      ],
+      [
+        163.0,
+        208.0
+      ],
+      [
+        204.0,
+        200.0
+      ],
+      [
+        211.0,
+        201.0
+      ],
+      [
+        208.0,
+        226.0
+      ],
+      [
+        201.0,
+        239.0
+      ],
+      [
+        128.0,
+        192.0
+      ],
+      [
+        206.0,
+        238.0
+      ],
+      [
+        230.0,
+        195.0
+      ],
+      [
+        131.0,
+        241.0
+      ],
+      [
+        204.0,
+        248.0
+      ],
+      [
+        229.0,
+        200.0
+      ]
+    ],
+    "local": {
+      "visibleGroundTruth": 484,
+      "knownVisible": 176,
+      "visibilityFalsePositive": 25,
+      "p95VisibleErrorPx": 4.913081265227795,
+      "holdoutEmitted": 0,
+      "confirmedReacquisitions": 0,
+      "unknownEntireOccluder": 120
+    },
+    "identity": {
+      "visibleGroundTruth": 484,
+      "knownVisible": 176,
+      "visibilityFalsePositive": 25,
+      "p95VisibleErrorPx": 4.913081265227795,
+      "holdoutEmitted": 0,
+      "confirmedReacquisitions": 0,
+      "unknownEntireOccluder": 120
+    }
+  },
+  "Wave": {
+    "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "seedXY": [
+      [
+        156.0,
+        90.0
+      ],
+      [
+        156.0,
+        96.0
+      ],
+      [
+        150.0,
+        120.0
+      ],
+      [
+        169.0,
+        97.0
+      ],
+      [
+        136.0,
+        132.0
+      ],
+      [
+        143.0,
+        107.0
+      ],
+      [
+        145.0,
+        100.0
+      ],
+      [
+        146.0,
+        113.0
+      ],
+      [
+        158.0,
+        204.0
+      ],
+      [
+        168.0,
+        154.0
+      ],
+      [
+        210.0,
+        157.0
+      ],
+      [
+        205.0,
+        166.0
+      ],
+      [
+        211.0,
+        205.0
+      ],
+      [
+        204.0,
+        200.0
+      ],
+      [
+        211.0,
+        195.0
+      ],
+      [
+        200.0,
+        159.0
+      ],
+      [
+        122.0,
+        193.0
+      ],
+      [
+        133.0,
+        232.0
+      ],
+      [
+        135.0,
+        239.0
+      ],
+      [
+        127.0,
+        228.0
+      ],
+      [
+        203.0,
+        242.0
+      ],
+      [
+        230.0,
+        196.0
+      ],
+      [
+        116.0,
+        240.0
+      ],
+      [
+        122.0,
+        249.0
+      ]
+    ],
+    "local": {
+      "visibleGroundTruth": 512,
+      "knownVisible": 354,
+      "visibilityFalsePositive": 24,
+      "p95VisibleErrorPx": 4.040146647959508,
+      "holdoutEmitted": 174,
+      "confirmedReacquisitions": 11,
+      "unknownEntireOccluder": 120
+    },
+    "identity": {
+      "visibleGroundTruth": 512,
+      "knownVisible": 338,
+      "visibilityFalsePositive": 11,
+      "p95VisibleErrorPx": 4.453335479685706,
+      "holdoutEmitted": 145,
+      "confirmedReacquisitions": 10,
+      "unknownEntireOccluder": 120
+    }
+  }
+}
