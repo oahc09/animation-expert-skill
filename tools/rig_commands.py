@@ -2,9 +2,13 @@
 from pathlib import Path
 
 BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette','fit-mesh-rig')
-COMMANDS=('sample-slots','character-contact','vector-ops','import-check','inspect-slot',*BINDING)
+COMMANDS=('fit-four-foot-rig','bind-accessory','sample-slots','character-contact','vector-ops','import-check','inspect-slot',*BINDING)
 
 def register(commands):
+    quad=commands.add_parser('fit-four-foot-rig',help='Y-up +Z-forward standing quadruped: closed lower-leg contours and editable 14-joint proposal; absent support returns REVIEW')
+    quad.add_argument('--geometry',type=Path,required=True);quad.add_argument('--resolution',type=int,default=48);quad.add_argument('--pins',type=Path);quad.add_argument('--out',type=Path,required=True)
+    cloth=commands.add_parser('bind-accessory',help='transfer from named donor surface groups; abstain on missing, distant or ambiguous surfaces')
+    cloth.add_argument('input',type=Path);cloth.add_argument('--out',type=Path,required=True)
     sl=commands.add_parser('sample-slots',help='sample authored DragonBones 5.5 logical display lists; no texture decoding')
     sl.add_argument('input',type=Path);sl.add_argument('--animation',required=True);sl.add_argument('--frame',type=float,required=True)
     sl.add_argument('--skin',action='append',default=[]);sl.add_argument('--exclude',action='append',default=[])
@@ -48,6 +52,16 @@ def register(commands):
 def run(args,cli):
     import json
     try:
+        if args.command=='fit-four-foot-rig':
+            from tools.quad_template import predict
+            r,landmarks=predict(json.loads(args.geometry.read_bytes()),args.resolution,pins=json.loads(args.pins.read_bytes()) if args.pins else None)
+            r['supportLandmarks']=landmarks;args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(r,indent=2)+'\n')
+            return 0 if r['decision']=='CANDIDATE' else 3
+        if args.command=='bind-accessory':
+            from tools.garment_transfer import transfer
+            d=json.loads(args.input.read_bytes());rows=transfer(d['points'],d['vertices'],d['triangles'],d['weights'],d['donorGroups'],d['allowedDonors'],d['maxGap'])
+            args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(rows,indent=2)+'\n')
+            return 0 if all(row['status']=='BOUND' for row in rows) else 3
         if args.command=='sample-slots':
             from tools.db_display_lists import compile_slots
             try:

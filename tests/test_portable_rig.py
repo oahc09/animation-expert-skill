@@ -39,6 +39,8 @@ class PortableRigTests(unittest.TestCase):
                     else:continue
                     for name in names:self.assertTrue((p/'tools'/((name.replace('.','/'))+'.py')).is_file(),f'{mod.name} imports missing {name}')
             for cmd,args in [
+                    ('fit-four-foot-rig',['--geometry','fixtures/mesh-rig/four-foot.json','--resolution','32','--out','feet.json']),
+                    ('bind-accessory',['fixtures/binding/open-sleeve.json','--out','garment.json']),
                     ('compare-deform',['--out','isolated-deform']),
                     ('sample-slots',['fixtures/wardrobe/dragonbones-display-lists.json','--animation','turn','--frame','4.5','--skin','winter','--out','slots.json']),
                     ('import-check',['--report','import.json']),
@@ -51,6 +53,8 @@ class PortableRigTests(unittest.TestCase):
                 import os
                 env=dict(os.environ);env.pop('PYTHONPATH',None)
                 subprocess.run([sys.executable,'-m','tools.advisor',cmd,*args],cwd=p,env=env,check=True)
+            self.assertEqual(set(json.loads((p/'feet.json').read_bytes())['supportLandmarks']['landmarks']),{'hindMinus','hindPlus','foreMinus','forePlus'})
+            self.assertEqual(json.loads((p/'garment.json').read_bytes())[0]['weights'],[.5,.5])
             self.assertEqual(json.loads((p/'dbdt.json').read_bytes())[0]['ir']['clips']['ear-nod']['frames'],12)
             self.assertEqual(json.loads((p/'slot.json').read_bytes())['conclusion'],'SK03/06')
             self.assertTrue(all(r['status']=='PASS' for r in json.loads((p/'import.json').read_bytes())))

@@ -37,6 +37,8 @@ def build(out):
 - python -m tools.advisor inspect-mask --case lamb
 - python -m tools.advisor propose-rig --case lamb
 - python -m tools.advisor solve-volume --out out/volume
+- python -m tools.advisor fit-four-foot-rig --geometry fixtures/mesh-rig/four-foot.json --resolution 32 --out out/feet.json
+- python -m tools.advisor bind-accessory fixtures/binding/open-sleeve.json --out out/accessory.json
 - python -m tools.advisor fit-mesh-rig --geometry fixtures/mesh-rig/box.json --template fixtures/mesh-rig/tree.json --out out/rig.json
 - python -m tools.advisor vector-ops fixtures/vector-ops/difference.json --out out/shape.json
 - python -m tools.advisor sample-slots fixtures/wardrobe/dragonbones-display-lists.json --animation turn --frame 4.5 --skin winter --out out/slots.json
@@ -59,6 +61,7 @@ def build(out):
             'tools/rig_commands.py','tools/articulated_body.py','tools/articulated_body_case.py','requirements-articulated-host.txt','tools/db_inheritance.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
             'tools/swept_faces.py','tools/rig_connectors.py','tools/db_display_lists.py','fixtures/wardrobe/dragonbones-display-lists.json','tools/planar_binding.py','tools/planar_deform.py','tools/deform_portfolio.py','tools/volume_case.py','tools/volumetric_binding.py','tools/silhouette.py','tools/rig_embedding.py','tools/vector_shapes.py','fixtures/vector-ops/difference.json','tools/mesh_rig.py','fixtures/mesh-rig/box.json','fixtures/mesh-rig/tree.json','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
+    files += ['tools/quad_template.py','tools/quad_landmarks.py','tools/garment_transfer.py','fixtures/binding/open-sleeve.json','fixtures/mesh-rig/four-foot.json']
     files += ['tools/capability_advisor.py','sources/v101-study-index.json']
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge/v101').glob('*.json'))
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge').glob('*/README.md'))

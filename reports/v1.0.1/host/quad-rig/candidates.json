@@ -1,0 +1,2114 @@
+{
+  "suggestions": {
+    "(32, False)": {
+      "method": "template-tree dynamic programming; nonlearned; explicit Y-up, canonical X symmetry orientation (does not mirror geometry)",
+      "resolution": 32,
+      "trunkAlignment": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "units": "input scene units",
+      "worldBounds": [
+        [
+          -12.592718124389648,
+          -0.12174476683139801,
+          -88.09500122070312
+        ],
+        [
+          12.592718124389648,
+          78.90718841552734,
+          66.62486267089844
+        ]
+      ],
+      "surfaceVoxels": 809,
+      "sealedInteriorVoxels": 300,
+      "components": 1,
+      "voxelStep": 4.834995746612549,
+      "nodes": [
+        {
+          "id": "pelvis",
+          "parent": null,
+          "world": [
+            1.912269115447998,
+            43.39321695268154,
+            -25.24005651473999
+          ],
+          "localRestTranslation": [
+            1.912269115447998,
+            43.39321695268154,
+            -25.24005651473999
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "alignedPrior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "chest",
+          "parent": "pelvis",
+          "world": [
+            1.912269115447998,
+            48.22821269929409,
+            13.4399094581604
+          ],
+          "localRestTranslation": [
+            0.0,
+            4.834995746612549,
+            38.67996597290039
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "alignedPrior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusUpper",
+          "parent": "pelvis",
+          "world": [
+            -2.922726631164551,
+            43.39321695268154,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            0.0,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusUpper",
+          "parent": "pelvis",
+          "world": [
+            1.912269115447998,
+            43.39321695268154,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            0.0,
+            0.0,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusBend",
+          "parent": "hindMinusUpper",
+          "world": [
+            -7.7577223777771,
+            24.053233966231346,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusBend",
+          "parent": "hindPlusUpper",
+          "world": [
+            6.747264862060547,
+            24.053233966231346,
+            -34.91004800796509
+          ],
+          "localRestTranslation": [
+            4.834995746612549,
+            -19.339982986450195,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusUpper",
+          "parent": "chest",
+          "world": [
+            -2.922726631164551,
+            43.39321695268154,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            -4.834995746612549,
+            4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusUpper",
+          "parent": "chest",
+          "world": [
+            1.912269115447998,
+            43.39321695268154,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -4.834995746612549,
+            4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusTip",
+          "parent": "hindMinusBend",
+          "world": [
+            -7.7577223777771,
+            4.713250979781151,
+            -34.91004800796509
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.1578947368421053,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusTip",
+          "parent": "hindPlusBend",
+          "world": [
+            6.747264862060547,
+            4.713250979781151,
+            -34.91004800796509
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusBend",
+          "parent": "foreMinusUpper",
+          "world": [
+            -7.7577223777771,
+            24.053233966231346,
+            13.4399094581604
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            -19.339982986450195,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusBend",
+          "parent": "forePlusUpper",
+          "world": [
+            6.747264862060547,
+            24.053233966231346,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            4.834995746612549,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusTip",
+          "parent": "foreMinusBend",
+          "world": [
+            -7.7577223777771,
+            4.713250979781151,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusTip",
+          "parent": "forePlusBend",
+          "world": [
+            6.747264862060547,
+            4.713250979781151,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        }
+      ],
+      "problem": [],
+      "decision": "CANDIDATE"
+    },
+    "(32, True)": {
+      "method": "template-tree dynamic programming; nonlearned; explicit Y-up, canonical X symmetry orientation (does not mirror geometry)",
+      "resolution": 32,
+      "trunkAlignment": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "units": "input scene units",
+      "worldBounds": [
+        [
+          -12.592718124389648,
+          -0.12174476683139801,
+          -88.09500122070312
+        ],
+        [
+          12.592718124389648,
+          78.90718841552734,
+          66.62486267089844
+        ]
+      ],
+      "surfaceVoxels": 809,
+      "sealedInteriorVoxels": 300,
+      "components": 1,
+      "voxelStep": 4.834995746612549,
+      "nodes": [
+        {
+          "id": "pelvis",
+          "parent": null,
+          "world": [
+            1.912269115447998,
+            43.39321695268154,
+            -25.24005651473999
+          ],
+          "localRestTranslation": [
+            1.912269115447998,
+            43.39321695268154,
+            -25.24005651473999
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "alignedPrior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "chest",
+          "parent": "pelvis",
+          "world": [
+            1.912269115447998,
+            48.22821269929409,
+            13.4399094581604
+          ],
+          "localRestTranslation": [
+            0.0,
+            4.834995746612549,
+            38.67996597290039
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "alignedPrior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusUpper",
+          "parent": "pelvis",
+          "world": [
+            -2.922726631164551,
+            43.39321695268154,
+            -25.24005651473999
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            0.0,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.890400889171973,
+            41.76358981981874,
+            -27.960736193481708
+          ],
+          "alignedPrior": [
+            -6.890400889171973,
+            41.76358981981874,
+            -27.960736193481708
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusUpper",
+          "parent": "pelvis",
+          "world": [
+            6.747264862060547,
+            38.55822120606899,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            4.834995746612549,
+            -4.834995746612549,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            6.890410301481456,
+            41.76358981981874,
+            -27.960737392113145
+          ],
+          "alignedPrior": [
+            6.890410301481456,
+            41.76358981981874,
+            -27.960737392113145
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusBend",
+          "parent": "hindMinusUpper",
+          "world": [
+            -7.7577223777771,
+            24.053233966231346,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            -19.339982986450195,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.890400889171973,
+            22.40150119014084,
+            -29.507934832397723
+          ],
+          "alignedPrior": [
+            -6.890400889171973,
+            22.40150119014084,
+            -29.507934832397723
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusBend",
+          "parent": "hindPlusUpper",
+          "world": [
+            6.747264862060547,
+            24.053233966231346,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            0.0,
+            -14.504987239837646,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.890410301481456,
+            22.40150119014084,
+            -29.50793603102916
+          ],
+          "alignedPrior": [
+            6.890410301481456,
+            22.40150119014084,
+            -29.50793603102916
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusUpper",
+          "parent": "chest",
+          "world": [
+            -2.922726631164551,
+            43.39321695268154,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            -4.834995746612549,
+            4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.786414969228141,
+            41.76358981981874,
+            20.191534183217527
+          ],
+          "alignedPrior": [
+            -6.786414969228141,
+            41.76358981981874,
+            20.191534183217527
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusUpper",
+          "parent": "chest",
+          "world": [
+            1.912269115447998,
+            43.39321695268154,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -4.834995746612549,
+            4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            6.786407258660496,
+            41.76358981981874,
+            20.191533538340266
+          ],
+          "alignedPrior": [
+            6.786407258660496,
+            41.76358981981874,
+            20.191533538340266
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusTip",
+          "parent": "hindMinusBend",
+          "world": [
+            -7.7577223777771,
+            4.713250979781151,
+            -34.91004800796509
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            -6.890400889171973,
+            4.224846558198333,
+            -33.37593142968777
+          ],
+          "alignedPrior": [
+            -6.890400889171973,
+            4.224846558198333,
+            -33.37593142968777
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.1578947368421053,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusTip",
+          "parent": "hindPlusBend",
+          "world": [
+            6.747264862060547,
+            4.713250979781151,
+            -34.91004800796509
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            -4.834995746612549
+          ],
+          "locked": false,
+          "prior": [
+            6.890410301481456,
+            4.224846558198333,
+            -33.375932628319205
+          ],
+          "alignedPrior": [
+            6.890410301481456,
+            4.224846558198333,
+            -33.375932628319205
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.1578947368421053,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusBend",
+          "parent": "foreMinusUpper",
+          "world": [
+            -2.922726631164551,
+            24.053233966231346,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.786414969228141,
+            22.40150119014084,
+            16.478257449819097
+          ],
+          "alignedPrior": [
+            -6.786414969228141,
+            22.40150119014084,
+            16.478257449819097
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusBend",
+          "parent": "forePlusUpper",
+          "world": [
+            6.747264862060547,
+            24.053233966231346,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            4.834995746612549,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.786407258660496,
+            22.40150119014084,
+            16.478256804941836
+          ],
+          "alignedPrior": [
+            6.786407258660496,
+            22.40150119014084,
+            16.478256804941836
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusTip",
+          "parent": "foreMinusBend",
+          "world": [
+            -7.7577223777771,
+            4.713250979781151,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            -4.834995746612549,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.786414969228141,
+            4.224846558198333,
+            18.644335544301512
+          ],
+          "alignedPrior": [
+            -6.786414969228141,
+            4.224846558198333,
+            18.644335544301512
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusTip",
+          "parent": "forePlusBend",
+          "world": [
+            6.747264862060547,
+            4.713250979781151,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.786407258660496,
+            4.224846558198333,
+            18.64433489942425
+          ],
+          "alignedPrior": [
+            6.786407258660496,
+            4.224846558198333,
+            18.64433489942425
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        }
+      ],
+      "problem": [],
+      "decision": "CANDIDATE"
+    },
+    "(48, False)": {
+      "method": "template-tree dynamic programming; nonlearned; explicit Y-up, canonical X symmetry orientation (does not mirror geometry)",
+      "resolution": 48,
+      "trunkAlignment": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "units": "input scene units",
+      "worldBounds": [
+        [
+          -12.592718124389648,
+          -0.12174476683139801,
+          -88.09500122070312
+        ],
+        [
+          12.592718124389648,
+          78.90718841552734,
+          66.62486267089844
+        ]
+      ],
+      "surfaceVoxels": 1814,
+      "sealedInteriorVoxels": 1171,
+      "components": 1,
+      "voxelStep": 3.223330497741699,
+      "nodes": [
+        {
+          "id": "pelvis",
+          "parent": null,
+          "world": [
+            0.30060386657714844,
+            48.22821269929409,
+            -26.85172176361084
+          ],
+          "localRestTranslation": [
+            0.30060386657714844,
+            48.22821269929409,
+            -26.85172176361084
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "alignedPrior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "chest",
+          "parent": "pelvis",
+          "world": [
+            0.30060386657714844,
+            45.00488220155239,
+            15.05157470703125
+          ],
+          "localRestTranslation": [
+            0.0,
+            -3.223330497741699,
+            41.90329647064209
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "alignedPrior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusUpper",
+          "parent": "pelvis",
+          "world": [
+            -6.14605712890625,
+            41.78155170381069,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            -6.446660995483398,
+            -6.446660995483398,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusUpper",
+          "parent": "pelvis",
+          "world": [
+            6.747264862060547,
+            41.78155170381069,
+            -33.29838275909424
+          ],
+          "localRestTranslation": [
+            6.446660995483398,
+            -6.446660995483398,
+            -6.446660995483398
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            41.76358981981874,
+            -33.169449539184576
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusBend",
+          "parent": "hindMinusUpper",
+          "world": [
+            -6.14605712890625,
+            22.441568717360497,
+            -33.29838275909424
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusBend",
+          "parent": "hindPlusUpper",
+          "world": [
+            6.747264862060547,
+            22.441568717360497,
+            -33.29838275909424
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            22.40150119014084,
+            -34.716648178100584
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusUpper",
+          "parent": "chest",
+          "world": [
+            -2.922726631164551,
+            41.78155170381069,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            -3.223330497741699,
+            -3.223330497741699,
+            3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusUpper",
+          "parent": "chest",
+          "world": [
+            3.5239343643188477,
+            41.78155170381069,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            3.223330497741699,
+            -3.223330497741699,
+            3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            41.76358981981874,
+            18.661704864501957
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusTip",
+          "parent": "hindMinusBend",
+          "world": [
+            -6.14605712890625,
+            3.101585730910301,
+            -36.52171325683594
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusTip",
+          "parent": "hindPlusBend",
+          "world": [
+            6.747264862060547,
+            3.101585730910301,
+            -36.52171325683594
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            4.224846558198333,
+            -38.58464477539062
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusBend",
+          "parent": "foreMinusUpper",
+          "world": [
+            -6.14605712890625,
+            22.441568717360497,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            -3.223330497741699,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusBend",
+          "parent": "forePlusUpper",
+          "world": [
+            6.747264862060547,
+            22.441568717360497,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            3.223330497741699,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            22.40150119014084,
+            14.948428131103526
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusTip",
+          "parent": "foreMinusBend",
+          "world": [
+            -6.14605712890625,
+            3.101585730910301,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.548213424682618,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "alignedPrior": [
+            -6.548213424682618,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusTip",
+          "parent": "forePlusBend",
+          "world": [
+            6.747264862060547,
+            3.101585730910301,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.5482134246826185,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "alignedPrior": [
+            6.5482134246826185,
+            4.224846558198333,
+            17.11450622558594
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        }
+      ],
+      "problem": [],
+      "decision": "CANDIDATE"
+    },
+    "(48, True)": {
+      "method": "template-tree dynamic programming; nonlearned; explicit Y-up, canonical X symmetry orientation (does not mirror geometry)",
+      "resolution": 48,
+      "trunkAlignment": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "units": "input scene units",
+      "worldBounds": [
+        [
+          -12.592718124389648,
+          -0.12174476683139801,
+          -88.09500122070312
+        ],
+        [
+          12.592718124389648,
+          78.90718841552734,
+          66.62486267089844
+        ]
+      ],
+      "surfaceVoxels": 1814,
+      "sealedInteriorVoxels": 1171,
+      "components": 1,
+      "voxelStep": 3.223330497741699,
+      "nodes": [
+        {
+          "id": "pelvis",
+          "parent": null,
+          "world": [
+            0.30060386657714844,
+            48.22821269929409,
+            -26.85172176361084
+          ],
+          "localRestTranslation": [
+            0.30060386657714844,
+            48.22821269929409,
+            -26.85172176361084
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "alignedPrior": [
+            0.0,
+            44.1344578152895,
+            -26.207055664062494
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "chest",
+          "parent": "pelvis",
+          "world": [
+            0.30060386657714844,
+            45.00488220155239,
+            15.05157470703125
+          ],
+          "localRestTranslation": [
+            0.0,
+            -3.223330497741699,
+            41.90329647064209
+          ],
+          "locked": false,
+          "prior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "alignedPrior": [
+            0.0,
+            46.505325810760255,
+            15.567307586669926
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusUpper",
+          "parent": "pelvis",
+          "world": [
+            -6.14605712890625,
+            41.78155170381069,
+            -26.85172176361084
+          ],
+          "localRestTranslation": [
+            -6.446660995483398,
+            -6.446660995483398,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.890400889171973,
+            41.76358981981874,
+            -27.960736193481708
+          ],
+          "alignedPrior": [
+            -6.890400889171973,
+            41.76358981981874,
+            -27.960736193481708
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusUpper",
+          "parent": "pelvis",
+          "world": [
+            6.747264862060547,
+            41.78155170381069,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            6.446660995483398,
+            -6.446660995483398,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            6.890410301481456,
+            41.76358981981874,
+            -27.960737392113145
+          ],
+          "alignedPrior": [
+            6.890410301481456,
+            41.76358981981874,
+            -27.960737392113145
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusBend",
+          "parent": "hindMinusUpper",
+          "world": [
+            -6.14605712890625,
+            25.664899215102196,
+            -30.07505226135254
+          ],
+          "localRestTranslation": [
+            0.0,
+            -16.116652488708496,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            -6.890400889171973,
+            22.40150119014084,
+            -29.507934832397723
+          ],
+          "alignedPrior": [
+            -6.890400889171973,
+            22.40150119014084,
+            -29.507934832397723
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusBend",
+          "parent": "hindPlusUpper",
+          "world": [
+            6.747264862060547,
+            22.441568717360497,
+            -33.29838275909424
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            6.890410301481456,
+            22.40150119014084,
+            -29.50793603102916
+          ],
+          "alignedPrior": [
+            6.890410301481456,
+            22.40150119014084,
+            -29.50793603102916
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusUpper",
+          "parent": "chest",
+          "world": [
+            -2.922726631164551,
+            41.78155170381069,
+            21.49823570251465
+          ],
+          "localRestTranslation": [
+            -3.223330497741699,
+            -3.223330497741699,
+            6.446660995483398
+          ],
+          "locked": false,
+          "prior": [
+            -6.786414969228141,
+            41.76358981981874,
+            20.191534183217527
+          ],
+          "alignedPrior": [
+            -6.786414969228141,
+            41.76358981981874,
+            20.191534183217527
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusUpper",
+          "parent": "chest",
+          "world": [
+            3.5239343643188477,
+            41.78155170381069,
+            21.49823570251465
+          ],
+          "localRestTranslation": [
+            3.223330497741699,
+            -3.223330497741699,
+            6.446660995483398
+          ],
+          "locked": false,
+          "prior": [
+            6.786407258660496,
+            41.76358981981874,
+            20.191533538340266
+          ],
+          "alignedPrior": [
+            6.786407258660496,
+            41.76358981981874,
+            20.191533538340266
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "hindMinusTip",
+          "parent": "hindMinusBend",
+          "world": [
+            -6.14605712890625,
+            3.101585730910301,
+            -33.29838275909424
+          ],
+          "localRestTranslation": [
+            0.0,
+            -22.563313484191895,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            -6.890400889171973,
+            4.224846558198333,
+            -33.37593142968777
+          ],
+          "alignedPrior": [
+            -6.890400889171973,
+            4.224846558198333,
+            -33.37593142968777
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.1578947368421053,
+          "warnings": []
+        },
+        {
+          "id": "hindPlusTip",
+          "parent": "hindPlusBend",
+          "world": [
+            6.747264862060547,
+            3.101585730910301,
+            -33.29838275909424
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.890410301481456,
+            4.224846558198333,
+            -33.375932628319205
+          ],
+          "alignedPrior": [
+            6.890410301481456,
+            4.224846558198333,
+            -33.375932628319205
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusBend",
+          "parent": "foreMinusUpper",
+          "world": [
+            -6.14605712890625,
+            22.441568717360497,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            -3.223330497741699,
+            -19.339982986450195,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            -6.786414969228141,
+            22.40150119014084,
+            16.478257449819097
+          ],
+          "alignedPrior": [
+            -6.786414969228141,
+            22.40150119014084,
+            16.478257449819097
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusBend",
+          "parent": "forePlusUpper",
+          "world": [
+            6.747264862060547,
+            22.441568717360497,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            3.223330497741699,
+            -19.339982986450195,
+            -3.223330497741699
+          ],
+          "locked": false,
+          "prior": [
+            6.786407258660496,
+            22.40150119014084,
+            16.478256804941836
+          ],
+          "alignedPrior": [
+            6.786407258660496,
+            22.40150119014084,
+            16.478256804941836
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "foreMinusTip",
+          "parent": "foreMinusBend",
+          "world": [
+            -6.14605712890625,
+            3.101585730910301,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            -6.786414969228141,
+            4.224846558198333,
+            18.644335544301512
+          ],
+          "alignedPrior": [
+            -6.786414969228141,
+            4.224846558198333,
+            18.644335544301512
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        },
+        {
+          "id": "forePlusTip",
+          "parent": "forePlusBend",
+          "world": [
+            6.747264862060547,
+            3.101585730910301,
+            18.27490520477295
+          ],
+          "localRestTranslation": [
+            0.0,
+            -19.339982986450195,
+            0.0
+          ],
+          "locked": false,
+          "prior": [
+            6.786407258660496,
+            4.224846558198333,
+            18.64433489942425
+          ],
+          "alignedPrior": [
+            6.786407258660496,
+            4.224846558198333,
+            18.64433489942425
+          ],
+          "candidateCount": 10,
+          "boneOutsideFraction": 0.0,
+          "warnings": []
+        }
+      ],
+      "problem": [],
+      "decision": "CANDIDATE"
+    }
+  },
+  "assisted": {
+    "method": "template-tree dynamic programming; nonlearned; explicit Y-up, canonical X symmetry orientation (does not mirror geometry)",
+    "resolution": 48,
+    "trunkAlignment": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "units": "input scene units",
+    "worldBounds": [
+      [
+        -12.592718124389648,
+        -0.12174476683139801,
+        -88.09500122070312
+      ],
+      [
+        12.592718124389648,
+        78.90718841552734,
+        66.62486267089844
+      ]
+    ],
+    "surfaceVoxels": 1814,
+    "sealedInteriorVoxels": 1171,
+    "components": 1,
+    "voxelStep": 3.223330497741699,
+    "nodes": [
+      {
+        "id": "pelvis",
+        "parent": null,
+        "world": [
+          -2.6861512146536537e-12,
+          42.93806838989258,
+          -26.748559951782227
+        ],
+        "localRestTranslation": [
+          -2.6861512146536537e-12,
+          42.93806838989258,
+          -26.748559951782227
+        ],
+        "locked": true,
+        "prior": [
+          0.0,
+          44.1344578152895,
+          -26.207055664062494
+        ],
+        "alignedPrior": [
+          0.0,
+          44.1344578152895,
+          -26.207055664062494
+        ],
+        "candidateCount": 1,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "chest",
+        "parent": "pelvis",
+        "world": [
+          0.30060386657714844,
+          45.00488220155239,
+          15.05157470703125
+        ],
+        "localRestTranslation": [
+          0.30060386657983457,
+          2.066813811659813,
+          41.80013465881348
+        ],
+        "locked": false,
+        "prior": [
+          0.0,
+          46.505325810760255,
+          15.567307586669926
+        ],
+        "alignedPrior": [
+          0.0,
+          46.505325810760255,
+          15.567307586669926
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "hindMinusUpper",
+        "parent": "pelvis",
+        "world": [
+          -6.14605712890625,
+          41.78155170381069,
+          -26.85172176361084
+        ],
+        "localRestTranslation": [
+          -6.146057128903564,
+          -1.1565166860818863,
+          -0.10316181182861328
+        ],
+        "locked": false,
+        "prior": [
+          -6.890400889171973,
+          41.76358981981874,
+          -27.960736193481708
+        ],
+        "alignedPrior": [
+          -6.890400889171973,
+          41.76358981981874,
+          -27.960736193481708
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "hindPlusUpper",
+        "parent": "pelvis",
+        "world": [
+          6.747264862060547,
+          41.78155170381069,
+          -30.07505226135254
+        ],
+        "localRestTranslation": [
+          6.747264862063233,
+          -1.1565166860818863,
+          -3.3264923095703125
+        ],
+        "locked": false,
+        "prior": [
+          6.890410301481456,
+          41.76358981981874,
+          -27.960737392113145
+        ],
+        "alignedPrior": [
+          6.890410301481456,
+          41.76358981981874,
+          -27.960737392113145
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "hindMinusBend",
+        "parent": "hindMinusUpper",
+        "world": [
+          -6.14605712890625,
+          25.664899215102196,
+          -30.07505226135254
+        ],
+        "localRestTranslation": [
+          0.0,
+          -16.116652488708496,
+          -3.223330497741699
+        ],
+        "locked": false,
+        "prior": [
+          -6.890400889171973,
+          22.40150119014084,
+          -29.507934832397723
+        ],
+        "alignedPrior": [
+          -6.890400889171973,
+          22.40150119014084,
+          -29.507934832397723
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "hindPlusBend",
+        "parent": "hindPlusUpper",
+        "world": [
+          6.747264862060547,
+          22.441568717360497,
+          -33.29838275909424
+        ],
+        "localRestTranslation": [
+          0.0,
+          -19.339982986450195,
+          -3.223330497741699
+        ],
+        "locked": false,
+        "prior": [
+          6.890410301481456,
+          22.40150119014084,
+          -29.50793603102916
+        ],
+        "alignedPrior": [
+          6.890410301481456,
+          22.40150119014084,
+          -29.50793603102916
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "foreMinusUpper",
+        "parent": "chest",
+        "world": [
+          -2.922726631164551,
+          41.78155170381069,
+          21.49823570251465
+        ],
+        "localRestTranslation": [
+          -3.223330497741699,
+          -3.223330497741699,
+          6.446660995483398
+        ],
+        "locked": false,
+        "prior": [
+          -6.786414969228141,
+          41.76358981981874,
+          20.191534183217527
+        ],
+        "alignedPrior": [
+          -6.786414969228141,
+          41.76358981981874,
+          20.191534183217527
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "forePlusUpper",
+        "parent": "chest",
+        "world": [
+          3.5239343643188477,
+          41.78155170381069,
+          21.49823570251465
+        ],
+        "localRestTranslation": [
+          3.223330497741699,
+          -3.223330497741699,
+          6.446660995483398
+        ],
+        "locked": false,
+        "prior": [
+          6.786407258660496,
+          41.76358981981874,
+          20.191533538340266
+        ],
+        "alignedPrior": [
+          6.786407258660496,
+          41.76358981981874,
+          20.191533538340266
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "hindMinusTip",
+        "parent": "hindMinusBend",
+        "world": [
+          -6.14605712890625,
+          3.101585730910301,
+          -33.29838275909424
+        ],
+        "localRestTranslation": [
+          0.0,
+          -22.563313484191895,
+          -3.223330497741699
+        ],
+        "locked": false,
+        "prior": [
+          -6.890400889171973,
+          4.224846558198333,
+          -33.37593142968777
+        ],
+        "alignedPrior": [
+          -6.890400889171973,
+          4.224846558198333,
+          -33.37593142968777
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.1578947368421053,
+        "warnings": []
+      },
+      {
+        "id": "hindPlusTip",
+        "parent": "hindPlusBend",
+        "world": [
+          6.747264862060547,
+          3.101585730910301,
+          -33.29838275909424
+        ],
+        "localRestTranslation": [
+          0.0,
+          -19.339982986450195,
+          0.0
+        ],
+        "locked": false,
+        "prior": [
+          6.890410301481456,
+          4.224846558198333,
+          -33.375932628319205
+        ],
+        "alignedPrior": [
+          6.890410301481456,
+          4.224846558198333,
+          -33.375932628319205
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "foreMinusBend",
+        "parent": "foreMinusUpper",
+        "world": [
+          -6.14605712890625,
+          22.441568717360497,
+          18.27490520477295
+        ],
+        "localRestTranslation": [
+          -3.223330497741699,
+          -19.339982986450195,
+          -3.223330497741699
+        ],
+        "locked": false,
+        "prior": [
+          -6.786414969228141,
+          22.40150119014084,
+          16.478257449819097
+        ],
+        "alignedPrior": [
+          -6.786414969228141,
+          22.40150119014084,
+          16.478257449819097
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "forePlusBend",
+        "parent": "forePlusUpper",
+        "world": [
+          6.747264862060547,
+          22.441568717360497,
+          18.27490520477295
+        ],
+        "localRestTranslation": [
+          3.223330497741699,
+          -19.339982986450195,
+          -3.223330497741699
+        ],
+        "locked": false,
+        "prior": [
+          6.786407258660496,
+          22.40150119014084,
+          16.478256804941836
+        ],
+        "alignedPrior": [
+          6.786407258660496,
+          22.40150119014084,
+          16.478256804941836
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "foreMinusTip",
+        "parent": "foreMinusBend",
+        "world": [
+          -6.14605712890625,
+          3.101585730910301,
+          18.27490520477295
+        ],
+        "localRestTranslation": [
+          0.0,
+          -19.339982986450195,
+          0.0
+        ],
+        "locked": false,
+        "prior": [
+          -6.786414969228141,
+          4.224846558198333,
+          18.644335544301512
+        ],
+        "alignedPrior": [
+          -6.786414969228141,
+          4.224846558198333,
+          18.644335544301512
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "forePlusTip",
+        "parent": "forePlusBend",
+        "world": [
+          6.747264862060547,
+          3.101585730910301,
+          18.27490520477295
+        ],
+        "localRestTranslation": [
+          0.0,
+          -19.339982986450195,
+          0.0
+        ],
+        "locked": false,
+        "prior": [
+          6.786407258660496,
+          4.224846558198333,
+          18.64433489942425
+        ],
+        "alignedPrior": [
+          6.786407258660496,
+          4.224846558198333,
+          18.64433489942425
+        ],
+        "candidateCount": 10,
+        "boneOutsideFraction": 0.0,
+        "warnings": []
+      }
+    ],
+    "problem": [],
+    "decision": "CANDIDATE"
+  }
+}

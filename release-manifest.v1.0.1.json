@@ -6,8 +6,8 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。",
-      "next": "32 级边 F1 不足 0.90，且两级候选均有先验偏离告警。需独立多角色、服饰/缺失解剖验证；连续体对照仅证明拒绝。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。",
+      "next": "四足胸部地标与空间边仍不准；更多体型或真实衣物遮挡和独立审查未完成。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL",
@@ -19,17 +19,21 @@
         "reports/v1.0.1/host/rig-connectors/overlay.webp",
         "reports/v1.0.1/host/rig-connectors/package-check.json",
         "reports/v1.0.1/host/rig-connectors/report.json",
-        "docs/rig-connectors-and-portable-check-2027-01-01.md"
+        "docs/rig-connectors-and-portable-check-2027-01-01.md",
+        "docs/geometry-and-garment-2027-01-01.md",
+        "reports/v1.0.1/host/quad-rig/report.json",
+        "reports/v1.0.1/host/quad-rig/candidates.json",
+        "reports/v1.0.1/host/quad-rig/rig.webp"
       ]
     },
     {
       "id": "T02",
       "scope": "unit",
-      "hostResult": "平面两组骨柄：直线、网格、扩散和有界双调和；真实双手 1108 顶点、12 骨、三个非学习方法、双分辨率、20 帧、2/4/8 影响和原艺术家权重对照；同一 1,108 顶点双手实跑带单纯形约束的 3D 体素双调和，24级精度变差、40级两手位置 P95 略有改善且8影响打包损失较低。",
-      "next": "非水密多层服装、语义防泄漏、独立多款角色与评审未验证。体素双调和不是任意四面体有限元。",
+      "hostResult": "平面两组骨柄：直线、网格、扩散和有界双调和；真实双手 1108 顶点、12 骨、三个非学习方法、双分辨率、20 帧、2/4/8 影响和原艺术家权重对照；同一 1,108 顶点双手实跑带单纯形约束的 3D 体素双调和，24级精度变差、40级两手位置 P95 略有改善且8影响打包损失较低。 不同真实四足角色上独立制作有反例的开口双层肩部片，为153顶点实测18个原始动作姿态。跨层误绑153→0，保留4个量化影响时 P95 为身高的0.0234%。",
+      "next": "需独立检查和真实第三方服装；衣片是为检验开口、近邻误绑特制，语义标签需明确提供；体素 BBW 不是通用四面体有限元。",
       "record": "reports/v1.0.1/host/volume/report.json",
       "rerun": "python animctl solve-volume --out out/volume",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "reports/v1.0.1/host/real-skin/report.json",
         "reports/v1.0.1/host/real-skin/weights.bin",
@@ -37,7 +41,11 @@
         "docs/occupied-volume-bbw-2027-01-01.md",
         "reports/v1.0.1/host/real-bbw/report.json",
         "reports/v1.0.1/host/real-bbw/weights.bin",
-        "reports/v1.0.1/host/real-bbw/weights.webp"
+        "reports/v1.0.1/host/real-bbw/weights.webp",
+        "docs/geometry-and-garment-2027-01-01.md",
+        "reports/v1.0.1/host/fox-garment/binding.json",
+        "reports/v1.0.1/host/fox-garment/report.json",
+        "reports/v1.0.1/host/fox-garment/swatches.webp"
       ]
     },
     {
@@ -561,14 +569,18 @@
     {
       "id": "G",
       "scope": "case",
-      "hostResult": "六种二维形变同约束对照与安全回退；另有实际体素蒙皮",
-      "next": "未见角色、三维重拓扑真值及修正编辑；已实测二维凹笼和直线形变跨帧穿插。",
+      "hostResult": "六种二维形变同约束对照与安全回退；另有实际体素蒙皮 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。",
+      "next": "已实测第二三维角色；空间边精度和人工改动仍需改善，盲评与独立重拓扑真值未完成。",
       "record": "reports/v1.0.1/host/deform/report.json",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "docs/skin3d-and-swept-deform-2027-01-01.md",
         "reports/v1.0.1/host/swept-faces/report.json",
-        "reports/v1.0.1/host/swept-faces/timeline.webp"
+        "reports/v1.0.1/host/swept-faces/timeline.webp",
+        "docs/geometry-and-garment-2027-01-01.md",
+        "reports/v1.0.1/host/quad-rig/report.json",
+        "reports/v1.0.1/host/quad-rig/candidates.json",
+        "reports/v1.0.1/host/quad-rig/rig.webp"
       ]
     },
     {
@@ -796,7 +808,14 @@
     "reports/v1.0.1/host/fox-edit/Walk-model-edit.json": "0a65a4dcb460b5fbc4f9c0ffe4cd0da8e2f958f3de243e6478d545371708500b",
     "reports/v1.0.1/host/fox-edit/Walk-prior.npz": "ec938c7c7398ba60314b6bf9bf8db422dc273b0ce47c3e51e14f9d6cf263acbd",
     "reports/v1.0.1/host/fox-edit/poses.webp": "42e8a725faf7634d450bf9247a0623fae8d4d6a9d05815b0597d6819bc1be991",
-    "reports/v1.0.1/host/fox-edit/report.json": "fb10d3bd41f67e5252d80f0ce8cf5ef157665fbbfc05a955ea6523ef9b2a393d"
+    "reports/v1.0.1/host/fox-edit/report.json": "fb10d3bd41f67e5252d80f0ce8cf5ef157665fbbfc05a955ea6523ef9b2a393d",
+    "docs/geometry-and-garment-2027-01-01.md": "1f9ec6ac255df1aecd2409fcb97901b7e7ece169a7af4553112aaef57e420f4d",
+    "reports/v1.0.1/host/quad-rig/report.json": "fbcb305c076ff76d34af46c970262961878e4a719e2833985af4d1c58579517d",
+    "reports/v1.0.1/host/quad-rig/candidates.json": "e8c627d738a5c20ad7a97bd04fdda1ac6d4eae7439e09f14cf88eb843ec0c3eb",
+    "reports/v1.0.1/host/quad-rig/rig.webp": "a46ed55674ac46b5d591288a621c78c1b2188a734eba7e1665935ac9bc1d04e3",
+    "reports/v1.0.1/host/fox-garment/binding.json": "ccd474f09b0e2525008e1dea05eb0e41367a27d961fb76e10e7dd07b82418b2d",
+    "reports/v1.0.1/host/fox-garment/report.json": "9d596bab795df8f9e005e458e6beff9f5797a764009175740e044e7b087b20f8",
+    "reports/v1.0.1/host/fox-garment/swatches.webp": "c327d3e67df4f257f0c0cb6f2beb11f5748b122e3f0c8943aa4a426928f796e4"
   },
   "independent": {
     "devices": [],

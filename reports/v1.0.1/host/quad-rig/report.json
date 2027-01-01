@@ -1,0 +1,206 @@
+{
+  "source": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7",
+  "landmarks": {
+    "decision": "CANDIDATE",
+    "landmarks": {
+      "hindMinus": [
+        -6.890400889171973,
+        4.224846558198333,
+        -33.37593142968777
+      ],
+      "hindPlus": [
+        6.890410301481456,
+        4.224846558198333,
+        -33.375932628319205
+      ],
+      "foreMinus": [
+        -6.786414969228141,
+        4.224846558198333,
+        18.644335544301512
+      ],
+      "forePlus": [
+        6.786407258660496,
+        4.224846558198333,
+        18.64433489942425
+      ]
+    },
+    "bands": [
+      0.025,
+      0.048,
+      0.072,
+      0.095
+    ],
+    "reason": "four persistent geometric supports, anatomical ankle height not inferred"
+  },
+  "results": [
+    {
+      "res": 32,
+      "fourFootGeometry": false,
+      "decision": "CANDIDATE",
+      "score": {
+        "PCK05": 0.8571428571428571,
+        "acceptedJoints": 12,
+        "directedSpatialEdgeF1": 0.6153846153846154,
+        "acceptedEdges": 8,
+        "needsCorrection": [
+          "chest",
+          "hindPlusBend"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.014114452413259052,
+          "chest": 0.08642175146180973,
+          "hindMinusUpper": 0.04065222802376962,
+          "hindPlusUpper": 0.044171436154926566,
+          "hindMinusBend": 0.03984025556503741,
+          "hindPlusBend": 0.05613927629736829,
+          "foreMinusUpper": 0.03971531025639044,
+          "forePlusUpper": 0.04331095422227604,
+          "hindMinusTip": 0.024582273430901164,
+          "hindPlusTip": 0.02414705436200148,
+          "foreMinusBend": 0.02470583662119303,
+          "forePlusBend": 0.012841234144587635,
+          "foreMinusTip": 0.012415092633249141,
+          "forePlusTip": 0.011610197513041126
+        }
+      }
+    },
+    {
+      "res": 32,
+      "fourFootGeometry": true,
+      "decision": "CANDIDATE",
+      "score": {
+        "PCK05": 0.8571428571428571,
+        "acceptedJoints": 12,
+        "directedSpatialEdgeF1": 0.6153846153846154,
+        "acceptedEdges": 8,
+        "needsCorrection": [
+          "chest",
+          "hindPlusUpper"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.014114452413259052,
+          "chest": 0.08642175146180973,
+          "hindMinusUpper": 0.04840015177987859,
+          "hindPlusUpper": 0.0610364393516113,
+          "hindMinusBend": 0.03984025556503741,
+          "hindPlusBend": 0.039580257129173055,
+          "foreMinusUpper": 0.03971531025639044,
+          "forePlusUpper": 0.04331095422227604,
+          "hindMinusTip": 0.024582273430901164,
+          "hindPlusTip": 0.02414705436200148,
+          "foreMinusBend": 0.02635441639811532,
+          "forePlusBend": 0.012841234144587635,
+          "foreMinusTip": 0.012415092633249141,
+          "forePlusTip": 0.011610197513041126
+        }
+      }
+    },
+    {
+      "res": 48,
+      "fourFootGeometry": false,
+      "decision": "CANDIDATE",
+      "score": {
+        "PCK05": 0.7857142857142857,
+        "acceptedJoints": 11,
+        "directedSpatialEdgeF1": 0.46153846153846156,
+        "acceptedEdges": 6,
+        "needsCorrection": [
+          "chest",
+          "hindMinusBend",
+          "hindPlusBend"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.030188865804201957,
+          "chest": 0.10194958338077179,
+          "hindMinusUpper": 0.0429236194084714,
+          "hindPlusUpper": 0.046957110505668996,
+          "hindMinusBend": 0.056880208978981786,
+          "hindPlusBend": 0.056666521553912545,
+          "foreMinusUpper": 0.0474865136427873,
+          "forePlusUpper": 0.045923777190313916,
+          "hindMinusTip": 0.02441029654358238,
+          "hindPlusTip": 0.023952519634421944,
+          "foreMinusBend": 0.021849216770346798,
+          "forePlusBend": 0.021365690057210927,
+          "foreMinusTip": 0.021149205886146494,
+          "forePlusTip": 0.020647334110838085
+        }
+      }
+    },
+    {
+      "res": 48,
+      "fourFootGeometry": true,
+      "decision": "CANDIDATE",
+      "score": {
+        "PCK05": 0.7857142857142857,
+        "acceptedJoints": 11,
+        "directedSpatialEdgeF1": 0.5384615384615384,
+        "acceptedEdges": 7,
+        "needsCorrection": [
+          "chest",
+          "foreMinusUpper",
+          "hindPlusBend"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.030188865804201957,
+          "chest": 0.10194958338077179,
+          "hindMinusUpper": 0.04619361853859904,
+          "hindPlusUpper": 0.042686244604535226,
+          "hindMinusBend": 0.03163778007713072,
+          "hindPlusBend": 0.056666521553912545,
+          "foreMinusUpper": 0.051426104377250745,
+          "forePlusUpper": 0.04998670762134091,
+          "hindMinusTip": 0.013141125730931453,
+          "hindPlusTip": 0.012299104916057532,
+          "foreMinusBend": 0.021849216770346798,
+          "forePlusBend": 0.021365690057210927,
+          "foreMinusTip": 0.021149205886146494,
+          "forePlusTip": 0.020647334110838085
+        }
+      }
+    }
+  ],
+  "assistedOnePelvis": {
+    "PCK05": 0.7857142857142857,
+    "acceptedJoints": 11,
+    "directedSpatialEdgeF1": 0.5384615384615384,
+    "acceptedEdges": 7,
+    "needsCorrection": [
+      "chest",
+      "foreMinusUpper",
+      "hindPlusBend"
+    ],
+    "errorOverDiagonal": {
+      "pelvis": 0.0,
+      "chest": 0.10194958338077179,
+      "hindMinusUpper": 0.04619361853859904,
+      "hindPlusUpper": 0.042686244604535226,
+      "hindMinusBend": 0.03163778007713072,
+      "hindPlusBend": 0.056666521553912545,
+      "foreMinusUpper": 0.051426104377250745,
+      "forePlusUpper": 0.04998670762134091,
+      "hindMinusTip": 0.013141125730931453,
+      "hindPlusTip": 0.012299104916057532,
+      "foreMinusBend": 0.021849216770346798,
+      "forePlusBend": 0.021365690057210927,
+      "foreMinusTip": 0.021149205886146494,
+      "forePlusTip": 0.020647334110838085
+    }
+  },
+  "missingFoot": {
+    "trianglesRemoved": 29,
+    "result": {
+      "decision": "REVIEW",
+      "reason": "four closed contours absent at a low slice",
+      "landmarks": {},
+      "bands": [
+        0.025,
+        0.048,
+        0.072,
+        0.095
+      ]
+    },
+    "publishedRigNodes": 0
+  },
+  "scope": "Y-up Fox, 14 named joints / 13 reduced authored edges. Heights estimated without weight or joint inputs. One held-out rig, not a whole-anatomy generator. See CC BY 4.0 original credit in quadruped-edit document."
+}

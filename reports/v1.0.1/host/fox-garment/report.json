@@ -1,0 +1,117 @@
+{
+  "source": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7",
+  "vertices": 153,
+  "openFaces": 51,
+  "evaluatedPoses": [
+    "Survey:0",
+    "Survey:20",
+    "Survey:40",
+    "Survey:61",
+    "Survey:81",
+    "Survey:102",
+    "Walk:0",
+    "Walk:4",
+    "Walk:8",
+    "Walk:12",
+    "Walk:16",
+    "Walk:21",
+    "Run:0",
+    "Run:6",
+    "Run:13",
+    "Run:20",
+    "Run:27",
+    "Run:34"
+  ],
+  "synthetic": "Both open cloth layers and the independent lining bone are deliberately drafted controls; Fox actor geometry, skin donor and animation are original. Ground truth is construction barycentric skin, not a hidden artist-authored garment.",
+  "rows": {
+    "nearestAcrossLayers": {
+      "donorIsLining": 153,
+      "donorIsOriginalShoulder": 0,
+      "poseP95OverHeight": 0.2367075870260276,
+      "maxPoseErrorOverHeight": 0.33990624673566694,
+      "meanWeightL1": 2.0,
+      "pack": {
+        "2": {
+          "p95PoseErrorOverHeight": 0.2367075870260276,
+          "maxLostWeight": 0.0,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        },
+        "4": {
+          "p95PoseErrorOverHeight": 0.2367075870260276,
+          "maxLostWeight": 0.0,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        },
+        "8": {
+          "p95PoseErrorOverHeight": 0.2367075870260276,
+          "maxLostWeight": 0.0,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        }
+      }
+    },
+    "bodyOnly": {
+      "donorIsLining": 0,
+      "donorIsOriginalShoulder": 153,
+      "poseP95OverHeight": 1.0300392032896208e-16,
+      "maxPoseErrorOverHeight": 2.5584902519717143e-16,
+      "meanWeightL1": 3.3733568770588206e-16,
+      "pack": {
+        "2": {
+          "p95PoseErrorOverHeight": 0.008060186230284608,
+          "maxLostWeight": 0.2630307932559106,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        },
+        "4": {
+          "p95PoseErrorOverHeight": 0.00023390470795846497,
+          "maxLostWeight": 2.220446049250313e-16,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        },
+        "8": {
+          "p95PoseErrorOverHeight": 0.00023390470795846497,
+          "maxLostWeight": 1.1102230246251565e-16,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        }
+      }
+    },
+    "shoulderOnly": {
+      "donorIsLining": 0,
+      "donorIsOriginalShoulder": 153,
+      "poseP95OverHeight": 1.0300392032896208e-16,
+      "maxPoseErrorOverHeight": 2.5584902519717143e-16,
+      "meanWeightL1": 3.3733568770588206e-16,
+      "pack": {
+        "2": {
+          "p95PoseErrorOverHeight": 0.008060186230284608,
+          "maxLostWeight": 0.2630307932559106,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        },
+        "4": {
+          "p95PoseErrorOverHeight": 0.00023390470795846497,
+          "maxLostWeight": 2.220446049250313e-16,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        },
+        "8": {
+          "p95PoseErrorOverHeight": 0.00023390470795846497,
+          "maxLostWeight": 1.1102230246251565e-16,
+          "byteSumMin": 255,
+          "byteSumMax": 255
+        }
+      }
+    }
+  },
+  "rejections": [
+    {
+      "status": "NO_DONOR"
+    },
+    {
+      "status": "OUTSIDE_REACH"
+    }
+  ]
+}
