@@ -57,6 +57,8 @@ def main():
     studio=commands.add_parser('studio',help='render sheep expressions and 3D gait studies')
     studio.add_argument('--case',choices=['B','C','all'],default='all')
     studio.add_argument('--out',type=Path,default=Path('out/studio'))
+    responsive=commands.add_parser('responsive-lamb',help='render authored Case K feature-only signal and native rig replay')
+    responsive.add_argument('--out',type=Path,required=True)
     from tools import rig_commands
     rig_commands.register(commands)
     args = cli.parse_args()
@@ -66,10 +68,14 @@ def main():
             if local.exists() and Path(sys.prefix).resolve()!=(ROOT/'out/venv').resolve():
                 return subprocess.call([str(local),*sys.argv])
         return rig_commands.run(args,cli)
-    if args.command in ('studio','polish','verify','benchmark','capture','reconstruct','replay','doctor') or (args.command=='evaluate' and 'reconstruction' in args.suite):
+    if args.command in ('responsive-lamb','studio','polish','verify','benchmark','capture','reconstruct','replay','doctor') or (args.command=='evaluate' and 'reconstruction' in args.suite):
         local=ROOT/'out/venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
         if local.exists() and Path(sys.prefix).resolve()!=(ROOT/'out/venv').resolve():
             return subprocess.call([str(local),*sys.argv])
+    if args.command == 'responsive-lamb':
+        from tools.responsive_lamb import run
+        run(args.out)
+        return 0
     if args.command == 'studio':
         from tools.studio import run
         return run(args)

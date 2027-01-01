@@ -59,6 +59,22 @@ Json wardrobe(const std::string& source,unsigned seed) {
     }
     return rows;
 }
+Json responsive(const std::string& source, const Json& controls) {
+    Rig2D rig=Rig2D::parse(source);Json frames=Json::array();double last=-1;
+    for(const auto& row:controls) {
+        double t=row.at("t"),ear=row.at("ear"),kick=row.at("kick"),pulse=row.at("pulse");
+        if(!std::isfinite(t)||t<=last||ear<0||ear>1||kick<0||kick>1||pulse<0||pulse>1)
+            throw std::invalid_argument("invalid derived pose control or timestamp");
+        last=t;auto p=rig.bones.rest;
+        p[0].t.y+=.19*kick+.045*pulse;p[0].r=zrot(.08*kick);
+        p[1].t.y+=.022*std::sin(t*3.5);p[1].r=zrot(-.11*ear);
+        p[2].r=zrot(.12-1.02*ear-.22*kick);p[3].r=zrot(-.12-.63*ear+.22*kick);
+        rig.update(p);Json frame=row;
+        frame["wind"]=ear;frame["eye"]=0;frame["particles"]=Json::array();
+        for(const auto& slot:rig.layers.draw())frame["slots"].push_back(slot.attachment);
+        addBones(frame,rig.bones,rig.world);frames.push_back(std::move(frame));
+    }return frames;
+}
 Json replay(char id,unsigned seed,const std::string& lamb,const std::string& disabled) {
     Lamb sheep(lamb,seed,id=='D');
     Runner runner;
@@ -139,5 +155,6 @@ int main(int argc,char** argv) try {
     if(!input) throw std::invalid_argument("missing lamb rig");
     std::string text{std::istreambuf_iterator<char>(input),{}};
     if(std::string(argv[1])=="wardrobe") std::cout<<wardrobe(text,std::stoul(argv[2])).dump();
+    else if(std::string(argv[1])=="responsive")std::cout<<responsive(text,Json::parse(std::cin)).dump();
     else std::cout<<replay(argv[1][0],std::stoul(argv[2]),text,argv[4]).dump();
 } catch(const std::exception& e) {std::cerr<<e.what()<<"\n"; return 1;}

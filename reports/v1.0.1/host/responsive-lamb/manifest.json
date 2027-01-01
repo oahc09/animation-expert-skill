@@ -1,0 +1,151 @@
+{
+  "case": "K",
+  "path": "TS AudioFeatures/SignalBus/FaceMixer → C++ Rig2D → CPU raster",
+  "frameCount": 185,
+  "rawCapture": false,
+  "physical": false,
+  "actuation": [
+    [
+      61,
+      "beat"
+    ],
+    [
+      79,
+      "blow"
+    ],
+    [
+      125,
+      "touch"
+    ]
+  ],
+  "captures": [
+    {
+      "i": 0,
+      "t": 0,
+      "file": "000.png",
+      "title": "Neutral",
+      "eyeOpenL": 0.72,
+      "eyeOpenR": 0.72,
+      "mouth": 0,
+      "ear": 0,
+      "leftTip": [
+        -0.6257275427443453,
+        0.2824112300821592,
+        0.0
+      ],
+      "sha256Pixels": "55a619ae2f78352bc12e216ee7177e63700a5d2b470fbeb35c3bfe729fa371d1"
+    },
+    {
+      "i": 28,
+      "t": 0.448,
+      "file": "028.png",
+      "title": "Left wink",
+      "eyeOpenL": 0.006471088097673023,
+      "eyeOpenR": 0.72,
+      "mouth": 0,
+      "ear": 0,
+      "leftTip": [
+        -0.6257275427443453,
+        0.30441114406833625,
+        0.0
+      ],
+      "sha256Pixels": "c1fd7d8f5b5165a6c489dadcfcdd87313e8e8bc45a07ba71230710bde500adaa"
+    },
+    {
+      "i": 54,
+      "t": 0.864,
+      "file": "054.png",
+      "title": "Speak + gaze",
+      "eyeOpenL": 0.7186576930249152,
+      "eyeOpenR": 0.72,
+      "mouth": 0.7485589114657816,
+      "ear": 0,
+      "leftTip": [
+        -0.6257275427443453,
+        0.28499231030711236,
+        0.0
+      ],
+      "sha256Pixels": "638cb85faee3f4cebba37c4b2711d83a362d96c30d9f84d3a4b14d03090ce4b6"
+    },
+    {
+      "i": 61,
+      "t": 0.976,
+      "file": "061.png",
+      "title": "Onset bounce",
+      "eyeOpenL": 0.7197907126411106,
+      "eyeOpenR": 0.72,
+      "mouth": 0.4272678460004436,
+      "ear": 0,
+      "leftTip": [
+        -0.6257275427443453,
+        0.3214497469820068,
+        0.0
+      ],
+      "sha256Pixels": "4eadabaf0d679b92a3ff4779eba1a01b1e25a058d2fc1dc62ad9586937ab3418"
+    },
+    {
+      "i": 79,
+      "t": 1.264,
+      "file": "079.png",
+      "title": "Blow: ears",
+      "eyeOpenL": 0.8999355799844498,
+      "eyeOpenR": 0.8999378295214526,
+      "mouth": 0.41771281853194364,
+      "ear": 1,
+      "leftTip": [
+        -0.5641623025807643,
+        0.6587926394727912,
+        0.0
+      ],
+      "sha256Pixels": "90aa870ab88aa6b57dcb3da3feaabb270e43a6c4b679fae7fb172f53affde0fd"
+    },
+    {
+      "i": 125,
+      "t": 2,
+      "file": "125.png",
+      "title": "Touch fallback",
+      "eyeOpenL": 0.7201208773799164,
+      "eyeOpenR": 0.7201208773896519,
+      "mouth": 0.00028060822597763917,
+      "ear": 0.10025884372280376,
+      "leftTip": [
+        -0.6835298967611276,
+        0.5445656630736089,
+        0.0
+      ],
+      "sha256Pixels": "35d79e66dfaa03742bf0f43f523070fc39b4fa71f607fd5fa24a67f0c9d1aaa6"
+    },
+    {
+      "i": 138,
+      "t": 2.208,
+      "file": "138.png",
+      "title": "Right wink",
+      "eyeOpenL": 0.7200038862986196,
+      "eyeOpenR": 0.01907072240122897,
+      "mouth": 9.021765386985432e-06,
+      "ear": 0.05233970594843241,
+      "leftTip": [
+        -0.6547901652289615,
+        0.41500195720527844,
+        0.0
+      ],
+      "sha256Pixels": "97f9e3cafb23777cf882db10e5b290cc729a767c92c0d4801e06476e6222d16c"
+    },
+    {
+      "i": 184,
+      "t": 2.944,
+      "file": "184.png",
+      "title": "Return to rest",
+      "eyeOpenL": 0.7200000000209811,
+      "eyeOpenR": 0.7199931880779435,
+      "mouth": 4.87061478973612e-11,
+      "ear": 0.00524751839918139,
+      "leftTip": [
+        -0.6276644256243733,
+        0.2722166305659565,
+        0.0
+      ],
+      "sha256Pixels": "9d5bbcb22c9639d656562ac2dc58d383bbb99e4b62fbddbd6e4c65862c7132ca"
+    }
+  ]
+}
