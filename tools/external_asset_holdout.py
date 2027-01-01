@@ -47,23 +47,26 @@ def freeze_rig(surface, out):
     write(out, outdata)
 
 
-def score_rig(predict_file, label_file, asset, out):
+def score_rig(predict_file, label_file, asset, out, canonical_yaw=False):
     import numpy as np
     pred = read(predict_file)
-    bones = {x:(y,np.asarray(z)) for x,y,z in read(label_file)}
+    bones = {x:(y,(np.asarray([-z[2],z[1],z[0]]) if canonical_yaw else np.asarray(z))) for x,y,z in read(label_file)}
     # Freeze the anatomical reduced convention by authored role names,
     # not by assigning whichever source joint lies nearest the prediction.
     if asset=='AGChow':
         m=dict(body='spine',chest='spine003',neck='spine004',head='Head')
         names=('thigh','shin','foot','upper_arm','forearm')
+    elif asset=='OrangeJuice':
+        m=dict(body='spine',chest='spine003',neck='spine004',head='spine005')
+        names=('thigh','shin','foot','upper_arm','forearm')
     elif asset=='Mannequiny':
         m=dict(body='pelvis',chest='spine_02',neck='neck_01',head='head')
         names=('thigh','calf','foot','upperarm','lowerarm')
     else:
-        raise ValueError('only the two declared author mappings are supported')
+        raise ValueError('only declared author mappings are supported')
     for key,side in [('plus','L'),('minus','R')]:
         for role,name in zip(('Hip','Knee','Ankle','Arm','Elbow'),names):
-            m[key+role]=name+(side if asset=='AGChow' else side.lower())
+            m[key+role]=name+(side.lower() if asset=='Mannequiny' else side)
     rev={v:k for k,v in m.items()};edges=set()
     for k,v in m.items():
         pa=bones[v][0]
@@ -103,7 +106,7 @@ def split_queries(labels, out, clip):
                     sourceSHA256=sha(labels),queries=queries))
 
 
-def freeze_video(video, queries_file, out):
+def freeze_video(video, queries_file, out, continuous=False):
     import cv2
     from tools.visible_tracks import VisibleTracks
     from tools.track_identity import SceneIdentityTracks
@@ -113,6 +116,9 @@ def freeze_video(video, queries_file, out):
     if not cap.isOpened():
         raise ValueError('cannot decode source video')
     modes = [('legacy', VisibleTracks), ('identity', SceneIdentityTracks)]
+    if continuous:
+        from tools.track_continuity import ContinuousTracks
+        modes.append(('continuous', ContinuousTracks))
     observers = {}
     data = {v:{q['id']:dict(rows=[],reject=None) for q in queries['queries']} for v,_ in modes}
     t = -1
@@ -201,16 +207,16 @@ def main():
     p=argparse.ArgumentParser()
     s=p.add_subparsers(dest='stage',required=True)
     a=s.add_parser('rig');a.add_argument('surface',type=Path)
-    a=s.add_parser('score-rig');a.add_argument('predictions',type=Path);a.add_argument('labels',type=Path);a.add_argument('--asset',choices=['AGChow','Mannequiny'],required=True)
+    a=s.add_parser('score-rig');a.add_argument('predictions',type=Path);a.add_argument('labels',type=Path);a.add_argument('--asset',choices=['AGChow','Mannequiny','OrangeJuice'],required=True);a.add_argument('--canonical-yaw',action='store_true')
     a=s.add_parser('queries');a.add_argument('labels',type=Path);a.add_argument('--clip',required=True)
-    a=s.add_parser('video');a.add_argument('video',type=Path);a.add_argument('queries',type=Path)
+    a=s.add_parser('video');a.add_argument('video',type=Path);a.add_argument('queries',type=Path);a.add_argument('--continuous',action='store_true')
     a=s.add_parser('score-video');a.add_argument('predictions',type=Path);a.add_argument('labels',type=Path)
     for a in s.choices.values():a.add_argument('--out',type=Path,required=True)
     a=p.parse_args()
     if a.stage=='rig':freeze_rig(a.surface,a.out)
-    if a.stage=='score-rig':score_rig(a.predictions,a.labels,a.asset,a.out)
+    if a.stage=='score-rig':score_rig(a.predictions,a.labels,a.asset,a.out,a.canonical_yaw)
     if a.stage=='queries':split_queries(a.labels,a.out,a.clip)
-    if a.stage=='video':freeze_video(a.video,a.queries,a.out)
+    if a.stage=='video':freeze_video(a.video,a.queries,a.out,a.continuous)
     if a.stage=='score-video':score_video(a.predictions,a.labels,a.out)
 
 

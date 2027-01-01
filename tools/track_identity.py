@@ -30,7 +30,7 @@ class SceneIdentityTracks(VisibleTracks):
                 self.live[i]=False;rows[i]={'xy':None,'source':'unknown','confidence':0.,'reason':'post-gap identity ambiguous; a new explicit anchor is required'}
         return rows
 
-def run(manifest,out):
+def run(manifest,out,observer_type=SceneIdentityTracks):
     import json
     from pathlib import Path
     from PIL import Image
@@ -44,7 +44,7 @@ def run(manifest,out):
         if observer is None:
             a=np.asarray(seeds,dtype=float)
             if a.ndim!=2 or a.shape[1]!=2 or not np.isfinite(a).all():raise ValueError('finite x,y coordinates required')
-            observer=SceneIdentityTracks(rgb,seeds);shape=rgb.shape;points=[{'xy':list(map(float,v)),'source':'explicit-seed','confidence':1.} for v in seeds]
+            observer=observer_type(rgb,seeds);shape=rgb.shape;points=[{'xy':list(map(float,v)),'source':'explicit-seed','confidence':1.} for v in seeds]
         else:
             if rgb.shape!=shape:raise ValueError('frames must share the original viewport')
             points=observer.update(rgb)

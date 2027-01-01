@@ -51,4 +51,11 @@ python -m tools.external_asset_holdout score-video frozen-track.json point_track
 
 严格先查询提取和预测阶段、冻结输出/源码哈希，再由独立保管人执行评分；不可把完整标签目录交给预测者。本报告两组初始散列来自现场原始预测记录（归档原件保留）；复跑工具 JSON 排版可能不同，比较结构与实际坐标。环境：Python3.12.16、NumPy2.6.0/OpenCV5.1.0.95/Pillow13/SciPy1.17/Three0.186；不是上次 3.14 清洁 CI 跑的签收版本。这个附加诊断不改变 CI 或发布门禁。
 
+## 第三作者的清晰人形：Orange Juice Games
+[原作者 CC0 声明](https://orange-juice-games.itch.io/male-base-mesh)，[镜像原始 GLB](https://github.com/BoQsc/Godot-3D-Male-Base-Mesh/blob/e7807327a8ebcc637831995a231dae701b6d4f56/Original/male_base_mesh.glb)，固定 blob d479680210d4192d880580786d899a80cdd4ff56（93936B，1804三角/56作者骨）。原文件 Y-up/横向沿Z，源介绍说T pose，但实际骨绑定是双臂斜下的A pose；未读取标签前根据三角 soup 横向宽度明确右手坐标旋转 (-Z,Y,X)，保留原始非规范姿势不改文件。原预测 99201e42584280e05c261077568b5df958326241cee1023d419c9109b4466b73，规范后预测 9f149f9aab5dd824fca45f0bba7c376e160edb975a57c1cb6753a19cf526ff5a。两套冻结后才按原作者骨名称及层级解开标签。
+
+原A/T/历史 measured对未规范轴均拒绝；规范后A/T拒绝，历史 measured 13/14关节（PCK=.928571）、13/13有向拓扑正确，但仅9/13空间边（F1=.692308, chest 锚点误差0.07336 × AABB对角线，使四条相邻边失分）。固定 cartoon 仅2/14、0/13，不可作为默认。这是清晰可见人形的真实独立样本，标签已暴露，不用胸部实测调整之后再报独立验证。评分器的 `--asset OrangeJuice --canonical-yaw` 表示同一个已冻结的坐标旋转，只作用于标签的评分坐标，不把标签提供给预测器。仍需不同新作者检验真实关节和空间边。
+
+T08 新增连续外观的候选，真实混合收益和退步见[新记录](../continuous-appearance-audit-2027-01-01.md)；非默认，正式仍 PARTIAL。
+
 仍需新的独立开发样本改进跨族几何与持续视觉跟踪、并由不同来源再盲验；T11/T17/T19/T22 仍需[两台物理设备预检](v101-device-preflight-2027-01-01.md)、真人录音及真正独立评审。已有门禁保持，不提前合入。

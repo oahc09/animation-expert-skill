@@ -1,0 +1,812 @@
+{
+  "status": "PARTIAL_NOT_SIGNED",
+  "scope": "Independent source families and frozen source-asset predictions only; same implementer, no independent human sign-off. Raw source assets and future labels not distributed. Exposed DROID re-run is developmental.",
+  "rig": {
+    "AGChow": {
+      "predictions": {
+        "A": {
+          "decision": "REVIEW",
+          "reason": "cannot verify limb-to-trunk junctions",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "T": {
+          "decision": "REVIEW",
+          "reason": "multiple incompatible arm tracks",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "measured": {
+          "decision": "REVIEW",
+          "reason": "two independent visible ankles and knees are needed",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "cartoon": {
+          "decision": "CANDIDATE",
+          "reason": null,
+          "predicted": 14,
+          "acceptedPivots": 9,
+          "expectedPivots": 14,
+          "pck05": 0.6428571428571429,
+          "f1": 0.46153846153846156,
+          "correctSpatialEdges": 6,
+          "expectedEdges": 13,
+          "error": {
+            "body": 0.055524229126718866,
+            "chest": 0.010466540836400817,
+            "plusHip": 0.03519375304448884,
+            "minusHip": 0.03492916660318976,
+            "neck": 0.08509986229484325,
+            "plusArm": 0.03368326764950241,
+            "minusArm": 0.03330617413967573,
+            "plusKnee": 0.036265134624361275,
+            "minusKnee": 0.03588720777850105,
+            "head": 0.13946113406931085,
+            "plusElbow": 0.07551146139520168,
+            "minusElbow": 0.07514826099908518,
+            "plusAnkle": 0.0448907590188299,
+            "minusAnkle": 0.044577892303222594
+          }
+        }
+      },
+      "authoredEdges": [
+        [
+          "chest",
+          "body"
+        ],
+        [
+          "head",
+          "neck"
+        ],
+        [
+          "minusAnkle",
+          "minusKnee"
+        ],
+        [
+          "minusArm",
+          "chest"
+        ],
+        [
+          "minusElbow",
+          "minusArm"
+        ],
+        [
+          "minusHip",
+          "body"
+        ],
+        [
+          "minusKnee",
+          "minusHip"
+        ],
+        [
+          "neck",
+          "chest"
+        ],
+        [
+          "plusAnkle",
+          "plusKnee"
+        ],
+        [
+          "plusArm",
+          "chest"
+        ],
+        [
+          "plusElbow",
+          "plusArm"
+        ],
+        [
+          "plusHip",
+          "body"
+        ],
+        [
+          "plusKnee",
+          "plusHip"
+        ]
+      ],
+      "predictionSHA256": "517d0475cbca62c70920b4f8cf009e59e8dec010d278d09ead13823cdae9d097",
+      "scoreSHA256": "236c97dd2b1beda48033ce221fef08bec24c06c6b210f5f29ced7dbbf5756c7c"
+    },
+    "Mannequiny": {
+      "predictions": {
+        "A": {
+          "decision": "REVIEW",
+          "reason": "cannot verify limb-to-trunk junctions",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "T": {
+          "decision": "REVIEW",
+          "reason": "not enough separate leg history before merge",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "measured": {
+          "decision": "REVIEW",
+          "reason": "two independent visible ankles and knees are needed",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "cartoon": {
+          "decision": "REVIEW",
+          "reason": null,
+          "predicted": 14,
+          "acceptedPivots": 1,
+          "expectedPivots": 14,
+          "pck05": 0.07142857142857142,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {
+            "body": 0.06736970725515852,
+            "chest": 0.12405239233582104,
+            "plusHip": 0.07240452995455904,
+            "minusHip": 0.11192029800224268,
+            "neck": 0.11329033185785906,
+            "plusArm": 0.16477290476287254,
+            "minusArm": 0.22996709570543097,
+            "plusKnee": 0.08457750334666611,
+            "minusKnee": 0.26562307638279964,
+            "head": 0.06259810902300647,
+            "plusElbow": 0.29749073205459786,
+            "minusElbow": 0.2891753480142643,
+            "plusAnkle": 0.03142282899120808,
+            "minusAnkle": 0.18347195432136393
+          }
+        }
+      },
+      "authoredEdges": [
+        [
+          "chest",
+          "body"
+        ],
+        [
+          "head",
+          "neck"
+        ],
+        [
+          "minusAnkle",
+          "minusKnee"
+        ],
+        [
+          "minusArm",
+          "chest"
+        ],
+        [
+          "minusElbow",
+          "minusArm"
+        ],
+        [
+          "minusHip",
+          "body"
+        ],
+        [
+          "minusKnee",
+          "minusHip"
+        ],
+        [
+          "neck",
+          "chest"
+        ],
+        [
+          "plusAnkle",
+          "plusKnee"
+        ],
+        [
+          "plusArm",
+          "chest"
+        ],
+        [
+          "plusElbow",
+          "plusArm"
+        ],
+        [
+          "plusHip",
+          "body"
+        ],
+        [
+          "plusKnee",
+          "plusHip"
+        ]
+      ],
+      "predictionSHA256": "f2d8458122cef3e6b2d1eb228cb4b72ef34a33e73451bf5686522b736257e9b7",
+      "scoreSHA256": "2598dbcef6036b567041bfc6112055ae12f6a7db01bb2ed7722b120c0775aa02"
+    },
+    "OrangeJuice": {
+      "predictions": {
+        "A": {
+          "decision": "REVIEW",
+          "reason": "cannot verify limb-to-trunk junctions",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "T": {
+          "decision": "REVIEW",
+          "reason": "requires visibly extended bilateral arms",
+          "predicted": 0,
+          "acceptedPivots": 0,
+          "expectedPivots": 14,
+          "pck05": 0.0,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {}
+        },
+        "measured": {
+          "decision": "CANDIDATE",
+          "reason": null,
+          "predicted": 14,
+          "acceptedPivots": 13,
+          "expectedPivots": 14,
+          "pck05": 0.9285714285714286,
+          "f1": 0.6923076923076923,
+          "correctSpatialEdges": 9,
+          "expectedEdges": 13,
+          "error": {
+            "body": 0.04273223656020434,
+            "chest": 0.07336231282904628,
+            "minusHip": 0.01872625002652467,
+            "plusHip": 0.015543332391896673,
+            "neck": 0.03055220624610075,
+            "minusKnee": 0.025789007662869307,
+            "minusArm": 0.024851501550812265,
+            "plusKnee": 0.029658789229081616,
+            "plusArm": 0.024073246174389926,
+            "head": 0.01973459239408845,
+            "minusAnkle": 0.02070553236633913,
+            "minusElbow": 0.009019947272493068,
+            "plusAnkle": 0.020187379803355106,
+            "plusElbow": 0.010857340180083344
+          }
+        },
+        "cartoon": {
+          "decision": "CANDIDATE",
+          "reason": null,
+          "predicted": 14,
+          "acceptedPivots": 2,
+          "expectedPivots": 14,
+          "pck05": 0.14285714285714285,
+          "f1": 0.0,
+          "correctSpatialEdges": 0,
+          "expectedEdges": 13,
+          "error": {
+            "body": 0.10294904526325516,
+            "chest": 0.1973366414350794,
+            "plusHip": 0.1287877230043233,
+            "minusHip": 0.1318809816833741,
+            "neck": 0.15499173785073847,
+            "plusArm": 0.21506559734588618,
+            "minusArm": 0.2317703680513608,
+            "plusKnee": 0.08239313717964747,
+            "minusKnee": 0.0814311212913657,
+            "head": 0.0720507670326523,
+            "plusElbow": 0.21539312553145107,
+            "minusElbow": 0.2496780656188894,
+            "plusAnkle": 0.01928323857878943,
+            "minusAnkle": 0.01656322461395061
+          }
+        }
+      },
+      "authoredEdges": [
+        [
+          "chest",
+          "body"
+        ],
+        [
+          "head",
+          "neck"
+        ],
+        [
+          "minusAnkle",
+          "minusKnee"
+        ],
+        [
+          "minusArm",
+          "chest"
+        ],
+        [
+          "minusElbow",
+          "minusArm"
+        ],
+        [
+          "minusHip",
+          "body"
+        ],
+        [
+          "minusKnee",
+          "minusHip"
+        ],
+        [
+          "neck",
+          "chest"
+        ],
+        [
+          "plusAnkle",
+          "plusKnee"
+        ],
+        [
+          "plusArm",
+          "chest"
+        ],
+        [
+          "plusElbow",
+          "plusArm"
+        ],
+        [
+          "plusHip",
+          "body"
+        ],
+        [
+          "plusKnee",
+          "plusHip"
+        ]
+      ],
+      "predictionSHA256": "9f149f9aab5dd824fca45f0bba7c376e160edb975a57c1cb6753a19cf526ff5a",
+      "scoreSHA256": "60612f990398d236a4c8a164e228c3777d41dd3a325a51893ad0e19e5d4a3f2d"
+    }
+  },
+  "video": {
+    "1_19824535": {
+      "source": "DROID",
+      "initialHoldout": {
+        "clip": "1_19824535",
+        "predictionSHA256": "63f091866eb71ad71805a190bb89644e4fd1eaf894949279f8aba96957bb2a69",
+        "labelSHA256": "bbde7d4909e82ea4ced54a3b6d340c4d2dc941c80a07e9fe8280b082e3592ace",
+        "frames": 415,
+        "numPoints": 4,
+        "nativeSize": [
+          1280,
+          720
+        ],
+        "metrics": {
+          "legacy": {
+            "total": 1618,
+            "visible": 1194,
+            "occluded": 424,
+            "knownVisible": 54,
+            "incorrectlyKnownOccluded": 12,
+            "missingVisible": 1140,
+            "visibleCoverage": 0.04522613065326633,
+            "occludedFalseKnown": 0.02830188679245283,
+            "visibilityAccuracy": 0.2880098887515451,
+            "nativeErrorMean": 9.043793817279587,
+            "nativeErrorP95": 11.467918447155908,
+            "avgJaccard": 0.03320818432343727,
+            "deltaAvg": 0.033668341708542715,
+            "returnAfterOcclusionCount": 12,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "3": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "identity": {
+            "total": 1618,
+            "visible": 1194,
+            "occluded": 424,
+            "knownVisible": 2,
+            "incorrectlyKnownOccluded": 0,
+            "missingVisible": 1192,
+            "visibleCoverage": 0.0016750418760469012,
+            "occludedFalseKnown": 0.0,
+            "visibilityAccuracy": 0.26328800988875156,
+            "nativeErrorMean": 19.20793405497006,
+            "nativeErrorP95": 23.38623657659896,
+            "avgJaccard": 0.0008373807671551621,
+            "deltaAvg": 0.0008375209380234505,
+            "returnAfterOcclusionCount": 12,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "3": "insufficient distinguishable first-frame texture"
+            }
+          }
+        }
+      },
+      "exposedDevelopmentRerun": {
+        "clip": "1_19824535",
+        "predictionSHA256": "532b0b7b386083ddaf5115672f06a6764ba266b49171e28f7c0b010113494526",
+        "labelSHA256": "bbde7d4909e82ea4ced54a3b6d340c4d2dc941c80a07e9fe8280b082e3592ace",
+        "frames": 415,
+        "numPoints": 4,
+        "nativeSize": [
+          1280,
+          720
+        ],
+        "metrics": {
+          "legacy": {
+            "total": 1618,
+            "visible": 1194,
+            "occluded": 424,
+            "knownVisible": 54,
+            "incorrectlyKnownOccluded": 12,
+            "missingVisible": 1140,
+            "visibleCoverage": 0.04522613065326633,
+            "occludedFalseKnown": 0.02830188679245283,
+            "visibilityAccuracy": 0.2880098887515451,
+            "nativeErrorMean": 9.043793817279587,
+            "nativeErrorP95": 11.467918447155908,
+            "avgJaccard": 0.03320818432343727,
+            "deltaAvg": 0.033668341708542715,
+            "returnAfterOcclusionCount": 12,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "3": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "identity": {
+            "total": 1618,
+            "visible": 1194,
+            "occluded": 424,
+            "knownVisible": 2,
+            "incorrectlyKnownOccluded": 0,
+            "missingVisible": 1192,
+            "visibleCoverage": 0.0016750418760469012,
+            "occludedFalseKnown": 0.0,
+            "visibilityAccuracy": 0.26328800988875156,
+            "nativeErrorMean": 19.20793405497006,
+            "nativeErrorP95": 23.38623657659896,
+            "avgJaccard": 0.0008373807671551621,
+            "deltaAvg": 0.0008375209380234505,
+            "returnAfterOcclusionCount": 12,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "3": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "continuous": {
+            "total": 1618,
+            "visible": 1194,
+            "occluded": 424,
+            "knownVisible": 1,
+            "incorrectlyKnownOccluded": 0,
+            "missingVisible": 1193,
+            "visibleCoverage": 0.0008375209380234506,
+            "occludedFalseKnown": 0.0,
+            "visibilityAccuracy": 0.2626699629171817,
+            "nativeErrorMean": 14.565375697604615,
+            "nativeErrorP95": 14.565375697604615,
+            "avgJaccard": 0.0005025125628140704,
+            "deltaAvg": 0.0005025125628140704,
+            "returnAfterOcclusionCount": 12,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "3": "insufficient distinguishable first-frame texture"
+            }
+          }
+        }
+      }
+    },
+    "2_19824535": {
+      "source": "DROID",
+      "initialHoldout": {
+        "clip": "2_19824535",
+        "predictionSHA256": "05b3e3dba092d3da040d8f51ebd2655230194bd9895eed7f6716c3ecb1df21a4",
+        "labelSHA256": "dea7d096d41b29610851cb78d00c1570b2271dbb1fe55fff31878a246ee9400a",
+        "frames": 360,
+        "numPoints": 4,
+        "nativeSize": [
+          1280,
+          720
+        ],
+        "metrics": {
+          "legacy": {
+            "total": 1394,
+            "visible": 1002,
+            "occluded": 392,
+            "knownVisible": 97,
+            "incorrectlyKnownOccluded": 3,
+            "missingVisible": 905,
+            "visibleCoverage": 0.0968063872255489,
+            "occludedFalseKnown": 0.007653061224489796,
+            "visibilityAccuracy": 0.3486370157819225,
+            "nativeErrorMean": 19.971241899769826,
+            "nativeErrorP95": 183.27761950394128,
+            "avgJaccard": 0.08550643926209536,
+            "deltaAvg": 0.08662674650698601,
+            "returnAfterOcclusionCount": 2,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "0": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "identity": {
+            "total": 1394,
+            "visible": 1002,
+            "occluded": 392,
+            "knownVisible": 88,
+            "incorrectlyKnownOccluded": 0,
+            "missingVisible": 914,
+            "visibleCoverage": 0.08782435129740519,
+            "occludedFalseKnown": 0.0,
+            "visibilityAccuracy": 0.34433285509325684,
+            "nativeErrorMean": 1.2399747782221704,
+            "nativeErrorP95": 2.9537710940005155,
+            "avgJaccard": 0.08652932230776542,
+            "deltaAvg": 0.08662674650698601,
+            "returnAfterOcclusionCount": 2,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "0": "insufficient distinguishable first-frame texture"
+            }
+          }
+        }
+      },
+      "exposedDevelopmentRerun": {
+        "clip": "2_19824535",
+        "predictionSHA256": "0d8bfa8a3217183c7e612ea4e35f55ebad69f02dc6bf94b93c79344a04d730e0",
+        "labelSHA256": "dea7d096d41b29610851cb78d00c1570b2271dbb1fe55fff31878a246ee9400a",
+        "frames": 360,
+        "numPoints": 4,
+        "nativeSize": [
+          1280,
+          720
+        ],
+        "metrics": {
+          "legacy": {
+            "total": 1394,
+            "visible": 1002,
+            "occluded": 392,
+            "knownVisible": 97,
+            "incorrectlyKnownOccluded": 3,
+            "missingVisible": 905,
+            "visibleCoverage": 0.0968063872255489,
+            "occludedFalseKnown": 0.007653061224489796,
+            "visibilityAccuracy": 0.3486370157819225,
+            "nativeErrorMean": 19.971241899769826,
+            "nativeErrorP95": 183.27761950394128,
+            "avgJaccard": 0.08550643926209536,
+            "deltaAvg": 0.08662674650698601,
+            "returnAfterOcclusionCount": 2,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "0": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "identity": {
+            "total": 1394,
+            "visible": 1002,
+            "occluded": 392,
+            "knownVisible": 88,
+            "incorrectlyKnownOccluded": 0,
+            "missingVisible": 914,
+            "visibleCoverage": 0.08782435129740519,
+            "occludedFalseKnown": 0.0,
+            "visibilityAccuracy": 0.34433285509325684,
+            "nativeErrorMean": 1.2399747782221704,
+            "nativeErrorP95": 2.9537710940005155,
+            "avgJaccard": 0.08652932230776542,
+            "deltaAvg": 0.08662674650698601,
+            "returnAfterOcclusionCount": 2,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "0": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "continuous": {
+            "total": 1394,
+            "visible": 1002,
+            "occluded": 392,
+            "knownVisible": 301,
+            "incorrectlyKnownOccluded": 0,
+            "missingVisible": 701,
+            "visibleCoverage": 0.3003992015968064,
+            "occludedFalseKnown": 0.0,
+            "visibilityAccuracy": 0.4971305595408895,
+            "nativeErrorMean": 3.3937938471870273,
+            "nativeErrorP95": 6.065293938096236,
+            "avgJaccard": 0.2729979327060166,
+            "deltaAvg": 0.27684630738522953,
+            "returnAfterOcclusionCount": 2,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "0": "insufficient distinguishable first-frame texture"
+            }
+          }
+        }
+      }
+    },
+    "bimanual_yam_allenai_02012026-tablebuss-02-2": {
+      "source": "MolmoAct2 BimanualYAM",
+      "differentRecordingSourceHoldout": {
+        "clip": "bimanual_yam_allenai_02012026-tablebuss-02-2",
+        "predictionSHA256": "27c39d68e3a200af8d214ae3e546bfba266411cf885c4c4c684a23e0e3ac7ccd",
+        "labelSHA256": "0ac8d25a8f114358afcf5c66e569678606b7b164294fd6b930b80a1933216fce",
+        "frames": 300,
+        "numPoints": 9,
+        "nativeSize": [
+          640,
+          360
+        ],
+        "metrics": {
+          "legacy": {
+            "total": 2629,
+            "visible": 1749,
+            "occluded": 880,
+            "knownVisible": 1205,
+            "incorrectlyKnownOccluded": 97,
+            "missingVisible": 544,
+            "visibleCoverage": 0.6889651229273871,
+            "occludedFalseKnown": 0.11022727272727273,
+            "visibilityAccuracy": 0.7561810574362876,
+            "nativeErrorMean": 13.140322335619286,
+            "nativeErrorP95": 51.99290436142316,
+            "avgJaccard": 0.44328604155013673,
+            "deltaAvg": 0.5328759291023442,
+            "returnAfterOcclusionCount": 7,
+            "returnKnown": 2,
+            "returnWithin4native": 2,
+            "queryRejects": {}
+          },
+          "identity": {
+            "total": 2629,
+            "visible": 1749,
+            "occluded": 880,
+            "knownVisible": 885,
+            "incorrectlyKnownOccluded": 32,
+            "missingVisible": 864,
+            "visibleCoverage": 0.5060034305317325,
+            "occludedFalseKnown": 0.03636363636363636,
+            "visibilityAccuracy": 0.6591860022822366,
+            "nativeErrorMean": 1.3482923239785354,
+            "nativeErrorP95": 6.586045018840568,
+            "avgJaccard": 0.46111222462220425,
+            "deltaAvg": 0.48073184676958264,
+            "returnAfterOcclusionCount": 7,
+            "returnKnown": 2,
+            "returnWithin4native": 2,
+            "queryRejects": {}
+          },
+          "continuous": {
+            "total": 2629,
+            "visible": 1749,
+            "occluded": 880,
+            "knownVisible": 884,
+            "incorrectlyKnownOccluded": 34,
+            "missingVisible": 865,
+            "visibleCoverage": 0.505431675242996,
+            "occludedFalseKnown": 0.038636363636363635,
+            "visibilityAccuracy": 0.6580448839863066,
+            "nativeErrorMean": 1.3273197555483798,
+            "nativeErrorP95": 6.230170126230832,
+            "avgJaccard": 0.46065034024617557,
+            "deltaAvg": 0.4806174957118353,
+            "returnAfterOcclusionCount": 7,
+            "returnKnown": 2,
+            "returnWithin4native": 2,
+            "queryRejects": {}
+          }
+        }
+      }
+    },
+    "bimanual_yam_allenai_05012026-plate-cleaning-12": {
+      "source": "MolmoAct2 BimanualYAM",
+      "differentRecordingSourceHoldout": {
+        "clip": "bimanual_yam_allenai_05012026-plate-cleaning-12",
+        "predictionSHA256": "847477f79d05719c734c15e47414478fc39ed06697331f7c73a285f54737bd6e",
+        "labelSHA256": "7e92f7fcbeb866cb7a486e3d521c64ff7721a2af3280836a657439e11ab76752",
+        "frames": 299,
+        "numPoints": 13,
+        "nativeSize": [
+          640,
+          360
+        ],
+        "metrics": {
+          "legacy": {
+            "total": 3859,
+            "visible": 2318,
+            "occluded": 1541,
+            "knownVisible": 812,
+            "incorrectlyKnownOccluded": 20,
+            "missingVisible": 1506,
+            "visibleCoverage": 0.35030198446937016,
+            "occludedFalseKnown": 0.012978585334198572,
+            "visibilityAccuracy": 0.6045607670380928,
+            "nativeErrorMean": 6.671050321618608,
+            "nativeErrorP95": 45.10049644632487,
+            "avgJaccard": 0.3042528973972242,
+            "deltaAvg": 0.3168248490077653,
+            "returnAfterOcclusionCount": 8,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "11": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "identity": {
+            "total": 3859,
+            "visible": 2318,
+            "occluded": 1541,
+            "knownVisible": 756,
+            "incorrectlyKnownOccluded": 2,
+            "missingVisible": 1562,
+            "visibleCoverage": 0.3261432269197584,
+            "occludedFalseKnown": 0.0012978585334198572,
+            "visibilityAccuracy": 0.5947136563876652,
+            "nativeErrorMean": 0.5796890387498512,
+            "nativeErrorP95": 2.56843350527513,
+            "avgJaccard": 0.3138771321608841,
+            "deltaAvg": 0.3168248490077653,
+            "returnAfterOcclusionCount": 8,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "11": "insufficient distinguishable first-frame texture"
+            }
+          },
+          "continuous": {
+            "total": 3859,
+            "visible": 2318,
+            "occluded": 1541,
+            "knownVisible": 1023,
+            "incorrectlyKnownOccluded": 1,
+            "missingVisible": 1295,
+            "visibleCoverage": 0.4413287316652286,
+            "occludedFalseKnown": 0.0006489292667099286,
+            "visibilityAccuracy": 0.6641616999222597,
+            "nativeErrorMean": 2.823372019978162,
+            "nativeErrorP95": 10.551310113531322,
+            "avgJaccard": 0.34966905372463186,
+            "deltaAvg": 0.370060396893874,
+            "returnAfterOcclusionCount": 8,
+            "returnKnown": 0,
+            "returnWithin4native": 0,
+            "queryRejects": {
+              "11": "insufficient distinguishable first-frame texture"
+            }
+          }
+        }
+      }
+    }
+  }
+}

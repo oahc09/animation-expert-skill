@@ -6,8 +6,8 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。 CesiumMan/RiggedFigure（同类骨架）从固定比例7/14与10/14，改进至开发集各14/14和13/13边；两者缺肢共4/4拒绝；未用作该次调参的pixiv有衣物样本拒绝，没计通过。 同一带衣物 pixiv 角色上另行开发明确 T 姿势几何模式：冻结预测后按 VRMC_vrm 对照，14/14 关节、13/13 空间边，最差 2.94%；两种缺肢与两个错误姿势均拒绝。仅单角色、非独立盲测。 已授权同一来源家族11网格：按面积加权的几何描述选取非自身供体，逐资产留出154/154点、99/99真实空间边；整类留出140/154点、82/99边。22份glTF以真实Three解析，88次独立控制器位移无串动。回溯交叉验证，非跨作者盲测。；已接通实际安装包的目标世界锁点。只用异类供体分歧提示46处却只命中14个错点中的4个，精确人工模拟纠正后仍86/99边，故未发布该自动提示。",
-      "next": "不以同类资产满分代替跨类或盲测：整类留出空间边F1为82/99，低于0.90；原8个上的固定鹿/跨类供体为58/72与57/72，通用可编辑范围仍需复核。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。 CesiumMan/RiggedFigure（同类骨架）从固定比例7/14与10/14，改进至开发集各14/14和13/13边；两者缺肢共4/4拒绝；未用作该次调参的pixiv有衣物样本拒绝，没计通过。 同一带衣物 pixiv 角色上另行开发明确 T 姿势几何模式：冻结预测后按 VRMC_vrm 对照，14/14 关节、13/13 空间边，最差 2.94%；两种缺肢与两个错误姿势均拒绝。仅单角色、非独立盲测。 已授权同一来源家族11网格：按面积加权的几何描述选取非自身供体，逐资产留出154/154点、99/99真实空间边；整类留出140/154点、82/99边。22份glTF以真实Three解析，88次独立控制器位移无串动。回溯交叉验证，非跨作者盲测。；已接通实际安装包的目标世界锁点。只用异类供体分歧提示46处却只命中14个错点中的4个，精确人工模拟纠正后仍86/99边，故未发布该自动提示。；冻结后对三个不同作者的真实源：AGChow 旧比例9/14、6/13；Mannequiny 原不对称姿态拒绝，旧比例1/14、0/13；OrangeJuice 规范Y-up侧向后历史 measured 13/14、9/13空间边，全13条拓扑正确，chest 仍偏离。",
+      "next": "不以同类资产满分代替跨类或盲测：整类留出空间边F1为82/99，低于0.90；原8个上的固定鹿/跨类供体为58/72与57/72，通用可编辑范围仍需复核。 新来源不足以达到空间边F1 .90，新增拒识/清晰可见误差与角色姿态分别记录。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL",
@@ -44,7 +44,9 @@
         "reports/v1.0.1/host/shape-donor/folds.json",
         "fixtures/rig/quaternius-shape-donors.json",
         "docs/rig-review-boundaries-2027-01-01.md",
-        "reports/v1.0.1/host/rig-review/folds.json"
+        "reports/v1.0.1/host/rig-review/folds.json",
+        "docs/acceptance/v101-external-family-holdout-2027-01-01.md",
+        "reports/v1.0.1/host/external-source/summary.json"
       ]
     },
     {
@@ -128,8 +130,8 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。 24具名点摄像机补偿、ARAP、精确保留手动锁、两个可编辑glTF由Three真正重放。120个隐藏槽全未猜；单独艺术轨道补5个点键，绝不计入观察。 拟合/选择/评分三段严格分开，200px 平移在最后 16 帧 RMSE 0.264px；真实 Wave 24锚点中9条连续可评，RGB自吻合 0.557px 时原作者实际表面仍可相差 4.711px；退化区间不补作观测。；相同种子和连续射线的逐像素参考把3857个抽样点的错面997降为0，旧错部件175个；Dance在遮挡后无可证位置，Wave不可见误报5→24。这是夹具校正，不是跟踪性能收益。；可选全视口同纹理身份拒识：首帧锚点不变，Wave 不可见误报24→11、可见候选354→338、P95 4.04→4.45；实拍152个同点全保持。",
-      "next": "默认不变：Dance头/躯干仍无可信重现，P95 5.07→7.34px；Walking误报6→11。完整跨域与盲评仍缺。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。 24具名点摄像机补偿、ARAP、精确保留手动锁、两个可编辑glTF由Three真正重放。120个隐藏槽全未猜；单独艺术轨道补5个点键，绝不计入观察。 拟合/选择/评分三段严格分开，200px 平移在最后 16 帧 RMSE 0.264px；真实 Wave 24锚点中9条连续可评，RGB自吻合 0.557px 时原作者实际表面仍可相差 4.711px；退化区间不补作观测。；相同种子和连续射线的逐像素参考把3857个抽样点的错面997降为0，旧错部件175个；Dance在遮挡后无可证位置，Wave不可见误报5→24。这是夹具校正，不是跟踪性能收益。；可选全视口同纹理身份拒识：首帧锚点不变，Wave 不可见误报24→11、可见候选354→338、P95 4.04→4.45；实拍152个同点全保持。；真实DROID两个源段，冻结第一查询后的原算法低覆盖且14次重现0。显式可选连续外观：合成40帧转动平移5→40，最大误差0.506px；曝光DROID开发复验第二段88→301有效可见、第一段2→1。另冻结两个MolmoAct2 YAM源段，tablebuss 885→884、遮挡误报32→34，plate-cleaning 756→1023、遮挡误报2→1但P95 2.57→10.55px；重现仍2/15。",
+      "next": "默认不变：Dance头/躯干仍无可信重现，P95 5.07→7.34px；Walking误报6→11。完整跨域与盲评仍缺。 连续模式仅可选，不替换默认；未达跨源鲁棒跟踪或独立签收，保留退步。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
       "verdict": "PARTIAL",
@@ -168,7 +170,10 @@
         "reports/v1.0.1/host/front-surface/comparison.webp",
         "docs/reacquisition-identity-2027-01-01.md",
         "reports/v1.0.1/host/identity-guard/compare.json",
-        "reports/v1.0.1/host/identity-guard/real.json"
+        "reports/v1.0.1/host/identity-guard/real.json",
+        "docs/acceptance/v101-external-family-holdout-2027-01-01.md",
+        "docs/continuous-appearance-audit-2027-01-01.md",
+        "reports/v1.0.1/host/external-source/summary.json"
       ]
     },
     {
@@ -461,7 +466,7 @@
       "id": "T11",
       "scope": "unit",
       "hostResult": "两套真实浏览器入口、72 组横竖屏锚点与中断、实际鼠标拖动；修复尺寸切换复用旧内容就绪状态，截图交接差异均为零 原应用仅 finish；新增 API34+ 真实系统预测返回 callback 入口 previewBack，API35 全App Java 实际编译及四个回调签名核验，纯 Java 状态机的取消、反向、重入和提交路径已跑；未收到真实系统手势。",
-      "next": "物理 Android 的系统预测返回/窗口及实际呈现时间，而非 Chrome 宿主；独立验证",
+      "next": "物理 Android 的系统预测返回/窗口及实际呈现时间，而非 Chrome 宿主；独立验证 新增两机预检，GLSurfaceView 不用 Activity FrameTimeline 代替真实 present。",
       "record": "reports/v1.0.1/host/window-handoff/report.json",
       "rerun": "python -m tools.window_browser --chrome /path/to/chrome-headless-shell --out out/window-browser",
       "verdict": "PARTIAL",
@@ -470,7 +475,8 @@
         "reports/v1.0.1/host/shared-gesture/report.json",
         "reports/v1.0.1/host/shared-gesture/handoff.webp",
         "reports/v1.0.1/host/native-back/compile.json",
-        "docs/android-back-to-device-2027-01-01.md"
+        "docs/android-back-to-device-2027-01-01.md",
+        "docs/acceptance/v101-device-preflight-2027-01-01.md"
       ]
     },
     {
@@ -539,14 +545,15 @@
       "id": "T17",
       "scope": "unit",
       "hostResult": "Android SceneActivity 接共享可选策略，API35 Java 编译、1000 个主机回调；隐身停发/热控迟滞/动态刷新；离线核对成对原始功率/呈现与冻结动作清单，按真实刷新周期分组；只用合成算例验证积分、误差界与拒绝条件，没有端侧测量。",
-      "next": "两台物理机帧间隔、呈现与能耗，独立持续运行",
+      "next": "两台物理机帧间隔、呈现与能耗，独立持续运行 无授权实机与校准功率仪不开长测；短跑验证实际 EGL 图层时间后再执行原门槛。",
       "record": "reports/v1.0.1/host/pacing/report.json",
       "rerun": "python -m tools.host_pacing --out out/capability/T17",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "docs/physical-evidence-entry-2027-01-01.md",
         "fixtures/device/paired-energy-protocol.template.json",
-        "reports/v1.0.1/host/energy-import/synthetic-unit-oracle.json"
+        "reports/v1.0.1/host/energy-import/synthetic-unit-oracle.json",
+        "docs/acceptance/v101-device-preflight-2027-01-01.md"
       ]
     },
     {
@@ -1101,7 +1108,11 @@
     "reports/v1.0.1/host/rig-review/folds.json": "5ae9fb7dd054d6612b77cdc18b08bd70c57f4c3028a02efa2a122ef6a67aca11",
     "docs/reacquisition-identity-2027-01-01.md": "b9a6f349d762a2784d85c5329febfc08f8772482ade49c3d1869d1e833b82cd1",
     "reports/v1.0.1/host/identity-guard/compare.json": "b37da5da9f4410cb9196402f7f36da1671dd437d187cb22fbd12322b00bb06cf",
-    "reports/v1.0.1/host/identity-guard/real.json": "bb5b99c4e13630bc3022f4d46132832c3493e67975dda4332e5c3d91722f55d3"
+    "reports/v1.0.1/host/identity-guard/real.json": "bb5b99c4e13630bc3022f4d46132832c3493e67975dda4332e5c3d91722f55d3",
+    "docs/acceptance/v101-external-family-holdout-2027-01-01.md": "7d5eb5839799edd363622bc79a8dabc5f1fd49bbb2ba325fe9327c518edcdad4",
+    "reports/v1.0.1/host/external-source/summary.json": "f2045940884f3da00bb3359fc3a453d45b847d3285ab63152636684510568c14",
+    "docs/continuous-appearance-audit-2027-01-01.md": "d7f92c238648848d194f53886b3f230437b834af4b235bbe8d2a78e1060607ff",
+    "docs/acceptance/v101-device-preflight-2027-01-01.md": "4b646cf3c827d3edd3fb29ca454d0b0a6a0defa3d65198575673c2f640d17649"
   },
   "independent": {
     "devices": [],
