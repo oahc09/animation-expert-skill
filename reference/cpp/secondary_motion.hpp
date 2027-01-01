@@ -4,11 +4,15 @@
 namespace anim {
 // Three owned models: do not translate source-runtime stiffness to compliance.
 enum class SecondaryModel { TargetSpring, VerletLengths, XPBD };
+struct ChainCircle { V2 center; double radius; };
 struct ChainEnvironment {
     V2 acceleration{0,-9.81}, root{0,0};
     V2 normal{1,0}; double offset=-.12; // unilateral dot(normal,p) >= offset
+    std::vector<ChainCircle> obstacles;
+    double bendLimit=3.141592653589793, bendCompliance=0;
+    std::array<std::optional<V2>,6> pins{}; // explicit kinematic anchors; root must agree with root driver
 };
-struct ChainMetrics { double kinetic=0, stretch=0, penetration=0; };
+struct ChainMetrics { double kinetic=0, stretch=0, penetration=0, bendExcess=0; };
 class SecondaryMotion {
 public:
     using Points=EarChain::Points;

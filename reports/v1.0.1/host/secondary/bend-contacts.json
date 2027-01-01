@@ -1,0 +1,4 @@
+{
+  "host": "2D XPBD; fixed 120 Hz, 15 seconds, display 30/60/120 identical",
+  "contacts": [41,36], "maxStretch": 0.004240898546, "maxPenetration": 2.775557562e-17, "maxBendExcessRad": 0.007247882393, "unconstrainedExcessRad": 0.8579475844, "peakKinetic": 2.428383274, "withdrawnAtTick": 175, "settledFromTick": 579, "recoverySeconds": 3.366666667
+}
