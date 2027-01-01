@@ -530,11 +530,16 @@
     {
       "id": "T17",
       "scope": "unit",
-      "hostResult": "Android SceneActivity 接共享可选策略，API35 Java 编译、1000 个主机回调；隐身停发/热控迟滞/动态刷新",
+      "hostResult": "Android SceneActivity 接共享可选策略，API35 Java 编译、1000 个主机回调；隐身停发/热控迟滞/动态刷新；离线核对成对原始功率/呈现与冻结动作清单，按真实刷新周期分组；只用合成算例验证积分、误差界与拒绝条件，没有端侧测量。",
       "next": "两台物理机帧间隔、呈现与能耗，独立持续运行",
       "record": "reports/v1.0.1/host/pacing/report.json",
       "rerun": "python -m tools.host_pacing --out out/capability/T17",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/physical-evidence-entry-2027-01-01.md",
+        "fixtures/device/paired-energy-protocol.template.json",
+        "reports/v1.0.1/host/energy-import/synthetic-unit-oracle.json"
+      ]
     },
     {
       "id": "T18",
@@ -748,10 +753,15 @@
     {
       "id": "J",
       "scope": "case",
-      "hostResult": "Android API 编译及同一 Java 调度器主机轨迹",
+      "hostResult": "Android API 编译及同一 Java 调度器主机轨迹；离线核对成对原始功率/呈现与冻结动作清单，按真实刷新周期分组；只用合成算例验证积分、误差界与拒绝条件，没有端侧测量。",
       "next": "真实双机帧时间、持续能源和热状态",
       "record": "reports/v1.0.1/host/pacing/report.json",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/physical-evidence-entry-2027-01-01.md",
+        "fixtures/device/paired-energy-protocol.template.json",
+        "reports/v1.0.1/host/energy-import/synthetic-unit-oracle.json"
+      ]
     },
     {
       "id": "K",
@@ -1066,7 +1076,10 @@
     "reports/v1.0.1/host/shape-donor/folds.json": "058257ba8dbe85117aab50bcb9783a0dba4976ed9e8b196d489e4b64b9082f9c",
     "fixtures/rig/quaternius-shape-donors.json": "28d171efea0b7791043e4e2adeae06122551bc2e01db1ea6f68b769dab946e38",
     "reports/v1.0.1/host/native-back/compile.json": "b6eabc21d59f184e88e5f8fe97576f350be288ae051d36833b7ca9a86966940f",
-    "docs/android-back-to-device-2027-01-01.md": "ce5f8851a4704200b4860b68255b97768dad514309ba58840069bb23379acb8b"
+    "docs/android-back-to-device-2027-01-01.md": "ce5f8851a4704200b4860b68255b97768dad514309ba58840069bb23379acb8b",
+    "docs/physical-evidence-entry-2027-01-01.md": "0f7495f8acf4bae7191bb8bbd1e7b1223eeb97b5fce779757042cc14f4232e90",
+    "fixtures/device/paired-energy-protocol.template.json": "c0a4b1c3655046a342866381d378bfeb4f8c7c9ff0bdce847892524e06f0cfc6",
+    "reports/v1.0.1/host/energy-import/synthetic-unit-oracle.json": "09932464f2c3339108596aac3f2ffc233a5ba0363f1c11206bf00e75f2ab6c01"
   },
   "independent": {
     "devices": [],

@@ -1,0 +1,73 @@
+{
+  "schema": "animation-energy-pair/1",
+  "synthetic": null,
+  "maxPowerGapMs": null,
+  "inputAlignmentToleranceMs": null,
+  "absoluteMeterUncertaintyMw": null,
+  "commands": {
+    "path": "commands.csv",
+    "sha256": ""
+  },
+  "phases": [
+    {
+      "name": "interactive",
+      "fromMs": 0,
+      "toMs": 600000
+    },
+    {
+      "name": "idle",
+      "fromMs": 600000,
+      "toMs": 1800000
+    }
+  ],
+  "baseline": {
+    "condition": {
+      "deviceStudyId": "",
+      "build": "",
+      "fixture": "",
+      "viewport": "",
+      "brightness": "",
+      "network": "",
+      "instrument": "",
+      "calibration": "",
+      "clockAlignment": "",
+      "inputScript": "",
+      "supply": ""
+    },
+    "startNs": null,
+    "presentationSource": "",
+    "power": {
+      "path": "baseline-power.csv",
+      "sha256": ""
+    },
+    "events": {
+      "path": "baseline-events.csv",
+      "sha256": ""
+    }
+  },
+  "adaptive": {
+    "condition": {
+      "deviceStudyId": "",
+      "build": "",
+      "fixture": "",
+      "viewport": "",
+      "brightness": "",
+      "network": "",
+      "instrument": "",
+      "calibration": "",
+      "clockAlignment": "",
+      "inputScript": "",
+      "supply": ""
+    },
+    "startNs": null,
+    "presentationSource": "",
+    "power": {
+      "path": "adaptive-power.csv",
+      "sha256": ""
+    },
+    "events": {
+      "path": "adaptive-events.csv",
+      "sha256": ""
+    }
+  }
+}

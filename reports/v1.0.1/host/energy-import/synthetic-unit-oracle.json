@@ -1,0 +1,64 @@
+{
+  "schema": "animation-energy-pair/1",
+  "synthetic": true,
+  "status": "ANALYSIS_ONLY_NOT_SIGNED",
+  "protocolSHA256": "ef034998409d525ea4bb2681275c288662c88ced64b9d6bed457fa92ad59ebae",
+  "baseline": {
+    "interactive": {
+      "joules": 600.0,
+      "seconds": 600.0,
+      "sampleIntervals": 600,
+      "meanWatts": 1.0
+    },
+    "idle": {
+      "joules": 1200.0,
+      "seconds": 1200.0,
+      "sampleIntervals": 1200,
+      "meanWatts": 1.0
+    }
+  },
+  "adaptive": {
+    "interactive": {
+      "joules": 479.99999999999994,
+      "seconds": 600.0,
+      "sampleIntervals": 600,
+      "meanWatts": 0.7999999999999999
+    },
+    "idle": {
+      "joules": 959.9999999999999,
+      "seconds": 1200.0,
+      "sampleIntervals": 1200,
+      "meanWatts": 0.7999999999999999
+    }
+  },
+  "completedActions": 20,
+  "interactiveJoulesPerAction": [
+    30.0,
+    23.999999999999996
+  ],
+  "totalJoules": [
+    1800.0,
+    1439.9999999999998
+  ],
+  "idleSavingJoules": 240.0000000000001,
+  "combinedWorstCaseInstrumentBoundJoules": 12.0,
+  "savingExceedsMeterBound": true,
+  "latencyByAdaptivePeriodNs": {
+    "8333333": {
+      "events": 10,
+      "fixedP95Ms": 5.0,
+      "adaptiveP95Ms": 7.0,
+      "deltaMs": 2.0,
+      "withinOnePeriod": true
+    },
+    "16666667": {
+      "events": 10,
+      "fixedP95Ms": 5.0,
+      "adaptiveP95Ms": 7.0,
+      "deltaMs": 2.0,
+      "withinOnePeriod": true
+    }
+  },
+  "limits": "Linear power interpolation; worst-case absolute meter bias only. Thermal drift, placement, clock calibration, presentation provenance and raw-device authenticity require independent inspection.",
+  "evidence": "Generated arithmetic and rejection oracle only; no observed device, display or energy."
+}
