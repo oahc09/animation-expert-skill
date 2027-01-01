@@ -79,11 +79,16 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝",
-      "next": "真实素材、多刚体、网格形变与遮挡重显",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位",
+      "next": "自然自遮挡出现 4 次身份误认；真实摄影、多角度及独立片段复核未过，不将未知轨迹算通过。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/visible-tracks/report.json",
+        "reports/v1.0.1/host/visible-tracks/overlay.webp",
+        "reports/v1.0.1/host/visible-tracks/tracks.json"
+      ]
     },
     {
       "id": "T09",
@@ -507,7 +512,10 @@
     "reports/v1.0.1/host/mesh-rig/rig-candidates.json": "4d3b88d32306d2f0176cb0c675a5f8e965394b0bc38a407146849a327db3bef5",
     "reports/v1.0.1/host/mesh-rig/overlay.webp": "9193644c6e8d09c922db12897768183cc266aab9bf9085f9f188ba9a7fd1ee6f",
     "reports/v1.0.1/host/child-clocks/report.json": "39b771d856deea71e6c3aea31b1ab7c6d5228cd89c9f6716ce94d597962452ea",
-    "reports/v1.0.1/host/child-clocks/pendants.webp": "5a5c51672f62a4e4fbf236e234b36a85980f1d95e5adf6ea459a68eab125cc25"
+    "reports/v1.0.1/host/child-clocks/pendants.webp": "5a5c51672f62a4e4fbf236e234b36a85980f1d95e5adf6ea459a68eab125cc25",
+    "reports/v1.0.1/host/visible-tracks/tracks.json": "d8919098cf82f2a734983e53e7a5e1fdbb94c20ade562b913ed21a5bf479aa58",
+    "reports/v1.0.1/host/visible-tracks/report.json": "68defc491989658212a860924a3d9d490eb0db0187422c3914f933666d657bd5",
+    "reports/v1.0.1/host/visible-tracks/overlay.webp": "cfdb467b32b54da9ddfaf1a7085ce1471f96bb6e25a72d407a578489510a4f8d"
   },
   "independent": {
     "devices": [],
