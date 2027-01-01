@@ -1,0 +1,215 @@
+{
+  "source": "07615912ecb360437bc2eb7506cce46f49347094",
+  "browser": "159.0.8154.112",
+  "pages": 4,
+  "queryCount": 96,
+  "authoredRegions": 8,
+  "differentPixels": 0,
+  "states": [
+    {
+      "state": 0,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 1,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 2,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 3,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 4,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 5,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 6,
+      "drawn": 2,
+      "differentPixels": 0
+    },
+    {
+      "state": 7,
+      "drawn": 2,
+      "differentPixels": 0
+    },
+    {
+      "state": 8,
+      "drawn": 2,
+      "differentPixels": 0
+    },
+    {
+      "state": 9,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 10,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 11,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 12,
+      "drawn": 2,
+      "differentPixels": 0
+    },
+    {
+      "state": 13,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 14,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 15,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 16,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 17,
+      "drawn": 2,
+      "differentPixels": 0
+    },
+    {
+      "state": 18,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 19,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 20,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 21,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 22,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 23,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 24,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 25,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 26,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 27,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 28,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 29,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 30,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 31,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 32,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 33,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 34,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 35,
+      "drawn": 3,
+      "differentPixels": 0
+    },
+    {
+      "state": 36,
+      "drawn": 3,
+      "differentPixels": 0
+    }
+  ],
+  "negativePixels": {
+    "trim": 612,
+    "rotation": 1142,
+    "wrongPage": 1649
+  },
+  "lateMissingTransaction": {
+    "error": "declared atlas page not loaded",
+    "preserved": true,
+    "recovered": true
+  },
+  "missingPage": "declared atlas page not loaded",
+  "duplicates": [
+    [
+      "wool"
+    ],
+    [],
+    [],
+    []
+  ],
+  "scope": "Original parser/factory and previously source-verified draw order; actual Chromium Canvas2D against independent untrimmed authored art. Not DragonBones GPU or physical devices."
+}

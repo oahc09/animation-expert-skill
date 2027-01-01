@@ -1,0 +1,868 @@
+{
+  "fixture": "original analytic two-hinge 2D ribbon; no trained model or third-party artist score",
+  "vertices": 63,
+  "faces": 80,
+  "sparseVertices": 16,
+  "signedI16Fields": 288,
+  "train": [
+    {
+      "angles": [
+        -60,
+        -70
+      ],
+      "maxPixelError": 6.9261552059837634e-06
+    },
+    {
+      "angles": [
+        -60,
+        0
+      ],
+      "maxPixelError": 5.698440964985927e-06
+    },
+    {
+      "angles": [
+        -60,
+        70
+      ],
+      "maxPixelError": 6.926155203906827e-06
+    },
+    {
+      "angles": [
+        0,
+        -70
+      ],
+      "maxPixelError": 6.926155213555479e-06
+    },
+    {
+      "angles": [
+        0,
+        0
+      ],
+      "maxPixelError": 0.0
+    },
+    {
+      "angles": [
+        0,
+        70
+      ],
+      "maxPixelError": 6.926155213555479e-06
+    },
+    {
+      "angles": [
+        60,
+        -70
+      ],
+      "maxPixelError": 6.926155203906827e-06
+    },
+    {
+      "angles": [
+        60,
+        0
+      ],
+      "maxPixelError": 5.698440964985927e-06
+    },
+    {
+      "angles": [
+        60,
+        70
+      ],
+      "maxPixelError": 6.9261552059837634e-06
+    }
+  ],
+  "holdout": [
+    {
+      "angles": [
+        -45,
+        -50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.09638265477248098,
+        "p95TargetStrain": 0.09037917903301244,
+        "maxRestCondition": 1.627271477321395,
+        "minSingular": 0.7158024512665794,
+        "vertexRMS": 0.1402860788798851,
+        "maxThinSectionLoss": 0.08975934355273996,
+        "minAreaRatio": 0.6973978443829802,
+        "inverted": 0,
+        "materialDifferingPixels": 10,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03604827306809444,
+        "p95TargetStrain": 0.034155126500188523,
+        "maxRestCondition": 1.5592414599058633,
+        "minSingular": 0.7474354386285696,
+        "vertexRMS": 0.05030281389110532,
+        "maxThinSectionLoss": 0.03378943532174539,
+        "minAreaRatio": 0.7916707143888218,
+        "inverted": 0,
+        "materialDifferingPixels": 23,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.006415503986113902,
+        "p95TargetStrain": 0.004437421941804431,
+        "maxRestCondition": 1.5715091412577185,
+        "minSingular": 0.7416825676236094,
+        "vertexRMS": 0.008034758927349795,
+        "maxThinSectionLoss": 0.004134654587649278,
+        "minAreaRatio": 0.769078265053559,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        -45,
+        -30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.07718740174701422,
+        "p95TargetStrain": 0.07334883681009394,
+        "maxRestCondition": 1.507585833620317,
+        "minSingular": 0.7585784586120043,
+        "vertexRMS": 0.09693207207796016,
+        "maxThinSectionLoss": 0.07295563484289336,
+        "minAreaRatio": 0.74158787847868,
+        "inverted": 0,
+        "materialDifferingPixels": 3,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.04294411742558135,
+        "p95TargetStrain": 0.041710042202721766,
+        "maxRestCondition": 1.507975321993798,
+        "minSingular": 0.7820792809976609,
+        "vertexRMS": 0.058087359778599246,
+        "maxThinSectionLoss": 0.04145407445346372,
+        "minAreaRatio": 0.8174552925100388,
+        "inverted": 0,
+        "materialDifferingPixels": 12,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.004039384492291909,
+        "p95TargetStrain": 0.003087789770259141,
+        "maxRestCondition": 1.5006291083786938,
+        "minSingular": 0.7781782412118223,
+        "vertexRMS": 0.006157468172842529,
+        "maxThinSectionLoss": 0.002532646234836733,
+        "minAreaRatio": 0.8008670601814034,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        -45,
+        30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.07718740174701422,
+        "p95TargetStrain": 0.07334883681009394,
+        "maxRestCondition": 1.507585833620317,
+        "minSingular": 0.7585784586120043,
+        "vertexRMS": 0.09693207207796033,
+        "maxThinSectionLoss": 0.07295563484289336,
+        "minAreaRatio": 0.74158787847868,
+        "inverted": 0,
+        "materialDifferingPixels": 3,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.042779456886787415,
+        "p95TargetStrain": 0.041717704090401986,
+        "maxRestCondition": 1.507975321993798,
+        "minSingular": 0.7820792809976609,
+        "vertexRMS": 0.058087359778598954,
+        "maxThinSectionLoss": 0.04145407445346416,
+        "minAreaRatio": 0.8174552925100388,
+        "inverted": 0,
+        "materialDifferingPixels": 16,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.003985274248783699,
+        "p95TargetStrain": 0.0030853289225552852,
+        "maxRestCondition": 1.5006291083786938,
+        "minSingular": 0.7781782412118223,
+        "vertexRMS": 0.006157468172842534,
+        "maxThinSectionLoss": 0.0025326462348351786,
+        "minAreaRatio": 0.8008670601814034,
+        "inverted": 0,
+        "materialDifferingPixels": 3,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        -45,
+        50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.09559265912697257,
+        "p95TargetStrain": 0.09035919302593093,
+        "maxRestCondition": 1.5771281512523554,
+        "minSingular": 0.7265827439025009,
+        "vertexRMS": 0.14028607887988603,
+        "maxThinSectionLoss": 0.08975934355273996,
+        "minAreaRatio": 0.7002555435054869,
+        "inverted": 0,
+        "materialDifferingPixels": 8,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03574779224700775,
+        "p95TargetStrain": 0.034151484252489095,
+        "maxRestCondition": 1.5749626544882593,
+        "minSingular": 0.7547579937420215,
+        "vertexRMS": 0.05030281389110397,
+        "maxThinSectionLoss": 0.033789435321745165,
+        "minAreaRatio": 0.794554923235095,
+        "inverted": 0,
+        "materialDifferingPixels": 21,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.006314894069029076,
+        "p95TargetStrain": 0.004465572966232678,
+        "maxRestCondition": 1.5641661355712746,
+        "minSingular": 0.7498635625459646,
+        "vertexRMS": 0.00803475892734847,
+        "maxThinSectionLoss": 0.004134654587649722,
+        "minAreaRatio": 0.7719561128817976,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        -25,
+        -50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.09638265477248154,
+        "p95TargetStrain": 0.0903791790330122,
+        "maxRestCondition": 1.6272714773213983,
+        "minSingular": 0.71580245126658,
+        "vertexRMS": 0.11230858818582352,
+        "maxThinSectionLoss": 0.08975934355274051,
+        "minAreaRatio": 0.6973978443829768,
+        "inverted": 0,
+        "materialDifferingPixels": 12,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03604827306809444,
+        "p95TargetStrain": 0.034155126500187906,
+        "maxRestCondition": 1.5592414599058637,
+        "minSingular": 0.7474354386285692,
+        "vertexRMS": 0.05587181464224205,
+        "maxThinSectionLoss": 0.03378943532174561,
+        "minAreaRatio": 0.7916707143888185,
+        "inverted": 0,
+        "materialDifferingPixels": 11,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.006415503986114013,
+        "p95TargetStrain": 0.004437421941803531,
+        "maxRestCondition": 1.5715091412577196,
+        "minSingular": 0.7416825676236106,
+        "vertexRMS": 0.00748739017650851,
+        "maxThinSectionLoss": 0.00413465458764839,
+        "minAreaRatio": 0.7690782650535543,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        -25,
+        -30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.034150996305931325,
+        "p95TargetStrain": 0.03277014342606717,
+        "maxRestCondition": 1.3400939574889257,
+        "minSingular": 0.8280816595633053,
+        "vertexRMS": 0.04825828063789883,
+        "maxThinSectionLoss": 0.032688161027411566,
+        "minAreaRatio": 0.8524768035073589,
+        "inverted": 0,
+        "materialDifferingPixels": 6,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.04294411742558202,
+        "p95TargetStrain": 0.04171004220272242,
+        "maxRestCondition": 1.318313948413027,
+        "minSingular": 0.8494378341493998,
+        "vertexRMS": 0.06297164403207535,
+        "maxThinSectionLoss": 0.04145407445346416,
+        "minAreaRatio": 0.921690461906338,
+        "inverted": 0,
+        "materialDifferingPixels": 2,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.004039384492292464,
+        "p95TargetStrain": 0.0028569400521542662,
+        "maxRestCondition": 1.3272076944836317,
+        "minSingular": 0.8390098086241481,
+        "vertexRMS": 0.005423843188575582,
+        "maxThinSectionLoss": 0.0025326462348358447,
+        "minAreaRatio": 0.885297285782704,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        -25,
+        30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.03401228905874876,
+        "p95TargetStrain": 0.03276844526209748,
+        "maxRestCondition": 1.3137001186460506,
+        "minSingular": 0.8348943574635119,
+        "vertexRMS": 0.048258280637899234,
+        "maxThinSectionLoss": 0.032688161027411566,
+        "minAreaRatio": 0.8535486002770822,
+        "inverted": 0,
+        "materialDifferingPixels": 5,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.04277945688678764,
+        "p95TargetStrain": 0.041717704090402694,
+        "maxRestCondition": 1.3420195580165042,
+        "minSingular": 0.8555235444255611,
+        "vertexRMS": 0.06297164403207499,
+        "maxThinSectionLoss": 0.04145407445346372,
+        "minAreaRatio": 0.9227182505398345,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.003985274248786919,
+        "p95TargetStrain": 0.0028561178380797523,
+        "maxRestCondition": 1.3239791619462709,
+        "minSingular": 0.8455524295205299,
+        "vertexRMS": 0.005423843188575559,
+        "maxThinSectionLoss": 0.0025326462348356227,
+        "minAreaRatio": 0.8863481742092378,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        -25,
+        50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.09559265912697268,
+        "p95TargetStrain": 0.09035919302593182,
+        "maxRestCondition": 1.5771281512523618,
+        "minSingular": 0.7265827439024991,
+        "vertexRMS": 0.11230858818582377,
+        "maxThinSectionLoss": 0.0897593435527404,
+        "minAreaRatio": 0.7002555435054884,
+        "inverted": 0,
+        "materialDifferingPixels": 19,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03574779224700819,
+        "p95TargetStrain": 0.03415148425249007,
+        "maxRestCondition": 1.5749626544882602,
+        "minSingular": 0.7547579937420197,
+        "vertexRMS": 0.05587181464224176,
+        "maxThinSectionLoss": 0.033789435321745165,
+        "minAreaRatio": 0.794554923235095,
+        "inverted": 0,
+        "materialDifferingPixels": 16,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.006314894069032961,
+        "p95TargetStrain": 0.004465572966231923,
+        "maxRestCondition": 1.564166135571276,
+        "minSingular": 0.7498635625459613,
+        "vertexRMS": 0.007487390176510161,
+        "maxThinSectionLoss": 0.004134654587648834,
+        "minAreaRatio": 0.7719561128818005,
+        "inverted": 0,
+        "materialDifferingPixels": 4,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        25,
+        -50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.09638265477248209,
+        "p95TargetStrain": 0.0903791790330133,
+        "maxRestCondition": 1.6272714773213999,
+        "minSingular": 0.7158024512665796,
+        "vertexRMS": 0.11230858818582377,
+        "maxThinSectionLoss": 0.0897593435527404,
+        "minAreaRatio": 0.6973978443829807,
+        "inverted": 0,
+        "materialDifferingPixels": 19,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03604827306809355,
+        "p95TargetStrain": 0.03415512650018722,
+        "maxRestCondition": 1.5592414599058666,
+        "minSingular": 0.7474354386285704,
+        "vertexRMS": 0.05587181464224176,
+        "maxThinSectionLoss": 0.033789435321745165,
+        "minAreaRatio": 0.7916707143888215,
+        "inverted": 0,
+        "materialDifferingPixels": 16,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.0064155039861175656,
+        "p95TargetStrain": 0.004437421941802943,
+        "maxRestCondition": 1.5715091412577225,
+        "minSingular": 0.7416825676236105,
+        "vertexRMS": 0.007487390176510161,
+        "maxThinSectionLoss": 0.004134654587648834,
+        "minAreaRatio": 0.7690782650535603,
+        "inverted": 0,
+        "materialDifferingPixels": 4,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        25,
+        -30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.0341509963059331,
+        "p95TargetStrain": 0.032770143426068925,
+        "maxRestCondition": 1.3400939574889275,
+        "minSingular": 0.8280816595633033,
+        "vertexRMS": 0.048258280637899234,
+        "maxThinSectionLoss": 0.032688161027411566,
+        "minAreaRatio": 0.8524768035073574,
+        "inverted": 0,
+        "materialDifferingPixels": 5,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.04294411742558024,
+        "p95TargetStrain": 0.04171004220272084,
+        "maxRestCondition": 1.3183139484130288,
+        "minSingular": 0.849437834149398,
+        "vertexRMS": 0.06297164403207499,
+        "maxThinSectionLoss": 0.04145407445346372,
+        "minAreaRatio": 0.9216904619063355,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.004039384492292464,
+        "p95TargetStrain": 0.0028569400521559814,
+        "maxRestCondition": 1.3272076944836322,
+        "minSingular": 0.8390098086241471,
+        "vertexRMS": 0.005423843188575559,
+        "maxThinSectionLoss": 0.0025326462348356227,
+        "minAreaRatio": 0.8852972857827041,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        25,
+        30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.03401228905874676,
+        "p95TargetStrain": 0.032768445262095866,
+        "maxRestCondition": 1.3137001186460515,
+        "minSingular": 0.8348943574635114,
+        "vertexRMS": 0.048258280637898825,
+        "maxThinSectionLoss": 0.032688161027411566,
+        "minAreaRatio": 0.8535486002770826,
+        "inverted": 0,
+        "materialDifferingPixels": 6,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.04277945688679008,
+        "p95TargetStrain": 0.041717704090404095,
+        "maxRestCondition": 1.3420195580165035,
+        "minSingular": 0.855523544425559,
+        "vertexRMS": 0.06297164403207535,
+        "maxThinSectionLoss": 0.04145407445346416,
+        "minAreaRatio": 0.9227182505398354,
+        "inverted": 0,
+        "materialDifferingPixels": 2,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.003985274248788362,
+        "p95TargetStrain": 0.002856117838081018,
+        "maxRestCondition": 1.3239791619462715,
+        "minSingular": 0.8455524295205279,
+        "vertexRMS": 0.005423843188575582,
+        "maxThinSectionLoss": 0.0025326462348358447,
+        "minAreaRatio": 0.8863481742092374,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        25,
+        50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.0955926591269739,
+        "p95TargetStrain": 0.09035919302593029,
+        "maxRestCondition": 1.5771281512523565,
+        "minSingular": 0.7265827439024993,
+        "vertexRMS": 0.11230858818582354,
+        "maxThinSectionLoss": 0.08975934355274051,
+        "minAreaRatio": 0.7002555435054865,
+        "inverted": 0,
+        "materialDifferingPixels": 12,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03574779224700708,
+        "p95TargetStrain": 0.034151484252491385,
+        "maxRestCondition": 1.5749626544882591,
+        "minSingular": 0.7547579937420209,
+        "vertexRMS": 0.05587181464224206,
+        "maxThinSectionLoss": 0.03378943532174561,
+        "minAreaRatio": 0.7945549232350946,
+        "inverted": 0,
+        "materialDifferingPixels": 11,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.0063148940690337385,
+        "p95TargetStrain": 0.004465572966231312,
+        "maxRestCondition": 1.5641661355712748,
+        "minSingular": 0.7498635625459639,
+        "vertexRMS": 0.00748739017650851,
+        "maxThinSectionLoss": 0.00413465458764839,
+        "minAreaRatio": 0.771956112881796,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        45,
+        -50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.09638265477248453,
+        "p95TargetStrain": 0.09037917903301304,
+        "maxRestCondition": 1.6272714773213917,
+        "minSingular": 0.7158024512665784,
+        "vertexRMS": 0.14028607887988603,
+        "maxThinSectionLoss": 0.08975934355273996,
+        "minAreaRatio": 0.6973978443829799,
+        "inverted": 0,
+        "materialDifferingPixels": 9,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03604827306809022,
+        "p95TargetStrain": 0.0341551265001858,
+        "maxRestCondition": 1.5592414599058564,
+        "minSingular": 0.7474354386285672,
+        "vertexRMS": 0.05030281389110398,
+        "maxThinSectionLoss": 0.033789435321745165,
+        "minAreaRatio": 0.7916707143888221,
+        "inverted": 0,
+        "materialDifferingPixels": 19,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.006415503986112681,
+        "p95TargetStrain": 0.004437421941805419,
+        "maxRestCondition": 1.5715091412577138,
+        "minSingular": 0.7416825676236096,
+        "vertexRMS": 0.00803475892734847,
+        "maxThinSectionLoss": 0.004134654587649722,
+        "minAreaRatio": 0.7690782650535573,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        45,
+        -30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.07773779558879745,
+        "p95TargetStrain": 0.07336052134796557,
+        "maxRestCondition": 1.5514878197913264,
+        "minSingular": 0.7483917639312542,
+        "vertexRMS": 0.09693207207796033,
+        "maxThinSectionLoss": 0.07295563484289336,
+        "minAreaRatio": 0.7392447327281716,
+        "inverted": 0,
+        "materialDifferingPixels": 4,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.04294411742558002,
+        "p95TargetStrain": 0.04171004220272053,
+        "maxRestCondition": 1.4978138087283988,
+        "minSingular": 0.774648988727924,
+        "vertexRMS": 0.058087359778598954,
+        "maxThinSectionLoss": 0.04145407445346416,
+        "minAreaRatio": 0.8150854066755588,
+        "inverted": 0,
+        "materialDifferingPixels": 14,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.004039384492292131,
+        "p95TargetStrain": 0.0031636894133590713,
+        "maxRestCondition": 1.507145939334934,
+        "minSingular": 0.7701155839865921,
+        "vertexRMS": 0.006157468172842535,
+        "maxThinSectionLoss": 0.0025326462348351786,
+        "minAreaRatio": 0.7985030291261863,
+        "inverted": 0,
+        "materialDifferingPixels": 3,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        45,
+        30
+      ],
+      "raw": {
+        "maxTargetStrain": 0.07773779558879745,
+        "p95TargetStrain": 0.07336052134796557,
+        "maxRestCondition": 1.5514878197913264,
+        "minSingular": 0.7483917639312542,
+        "vertexRMS": 0.09693207207796016,
+        "maxThinSectionLoss": 0.07295563484289336,
+        "minAreaRatio": 0.7392447327281716,
+        "inverted": 0,
+        "materialDifferingPixels": 4,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.042779456886786305,
+        "p95TargetStrain": 0.04171770409040365,
+        "maxRestCondition": 1.4978138087283988,
+        "minSingular": 0.774648988727924,
+        "vertexRMS": 0.058087359778599246,
+        "maxThinSectionLoss": 0.04145407445346372,
+        "minAreaRatio": 0.8150854066755588,
+        "inverted": 0,
+        "materialDifferingPixels": 10,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.003985274248787363,
+        "p95TargetStrain": 0.00316122856565516,
+        "maxRestCondition": 1.507145939334934,
+        "minSingular": 0.7701155839865921,
+        "vertexRMS": 0.006157468172842529,
+        "maxThinSectionLoss": 0.002532646234836733,
+        "minAreaRatio": 0.7985030291261863,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        45,
+        50
+      ],
+      "raw": {
+        "maxTargetStrain": 0.09559265912697157,
+        "p95TargetStrain": 0.09035919302593086,
+        "maxRestCondition": 1.577128151252359,
+        "minSingular": 0.7265827439025014,
+        "vertexRMS": 0.1402860788798851,
+        "maxThinSectionLoss": 0.08975934355273996,
+        "minAreaRatio": 0.700255543505488,
+        "inverted": 0,
+        "materialDifferingPixels": 11,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.03574779224700886,
+        "p95TargetStrain": 0.03415148425249202,
+        "maxRestCondition": 1.5749626544882658,
+        "minSingular": 0.7547579937420223,
+        "vertexRMS": 0.05030281389110532,
+        "maxThinSectionLoss": 0.03378943532174539,
+        "minAreaRatio": 0.7945549232350958,
+        "inverted": 0,
+        "materialDifferingPixels": 21,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.006314894069031296,
+        "p95TargetStrain": 0.004465572966232623,
+        "maxRestCondition": 1.56416613557128,
+        "minSingular": 0.7498635625459645,
+        "vertexRMS": 0.008034758927349795,
+        "maxThinSectionLoss": 0.004134654587649278,
+        "minAreaRatio": 0.7719561128817988,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        0,
+        33
+      ],
+      "raw": {
+        "maxTargetStrain": 0.041222476176954626,
+        "p95TargetStrain": 0.03961571241170152,
+        "maxRestCondition": 1.3505751586246377,
+        "minSingular": 0.8198051528586486,
+        "vertexRMS": 0.047873130628859006,
+        "maxThinSectionLoss": 0.03949915532894832,
+        "minAreaRatio": 0.8328383560985226,
+        "inverted": 0,
+        "materialDifferingPixels": 11,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.04353330885830076,
+        "p95TargetStrain": 0.04234960458377509,
+        "maxRestCondition": 1.377168186617587,
+        "minSingular": 0.8426381432562069,
+        "vertexRMS": 0.05141819092971903,
+        "maxThinSectionLoss": 0.042056783222247374,
+        "minAreaRatio": 0.9069849189974611,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.004559178360057148,
+        "p95TargetStrain": 0.003272626819982843,
+        "maxRestCondition": 1.35952917340319,
+        "minSingular": 0.8326130866502757,
+        "vertexRMS": 0.005341484855034184,
+        "maxThinSectionLoss": 0.0029127019815415878,
+        "minAreaRatio": 0.8713394497869971,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    },
+    {
+      "angles": [
+        31,
+        0
+      ],
+      "raw": {
+        "maxTargetStrain": 0.03649221876431474,
+        "p95TargetStrain": 0.03498203993199843,
+        "maxRestCondition": 1.3533686788333457,
+        "minSingular": 0.822899166509328,
+        "vertexRMS": 0.042282133677767154,
+        "maxThinSectionLoss": 0.03488844979607986,
+        "minAreaRatio": 0.8456062275682559,
+        "inverted": 0,
+        "materialDifferingPixels": 3,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "linearDegrees": {
+        "maxTargetStrain": 0.032578721952894796,
+        "p95TargetStrain": 0.03156127683854949,
+        "maxRestCondition": 1.3289009213435194,
+        "minSingular": 0.8442014162859096,
+        "vertexRMS": 0.03830078625052546,
+        "maxThinSectionLoss": 0.03138724365302803,
+        "minAreaRatio": 0.9056280352375687,
+        "inverted": 0,
+        "materialDifferingPixels": 5,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "sparse": {
+        "maxTargetStrain": 0.003096174823288944,
+        "p95TargetStrain": 0.002019559644777174,
+        "maxRestCondition": 1.337862680248128,
+        "minSingular": 0.8352650592910916,
+        "vertexRMS": 0.0034662468780464846,
+        "maxThinSectionLoss": 0.0017528835202824666,
+        "minAreaRatio": 0.8787654952283551,
+        "inverted": 0,
+        "materialDifferingPixels": 0,
+        "wrongMaterialOnCommonInterior": 0
+      },
+      "safeguardStep": 1.0,
+      "pinnedMaxError": 0.0
+    }
+  ],
+  "outside": "OUTSIDE_AUTHORED_RANGE",
+  "scope": "integrity checks on rest surface and post-skin linear corrective step; no general nonlinear joint trajectory/3D/self-collision proof"
+}

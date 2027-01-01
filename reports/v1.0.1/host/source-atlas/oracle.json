@@ -1,0 +1,811 @@
+{
+  "source": "07615912ecb360437bc2eb7506cce46f49347094",
+  "pages": [
+    {
+      "name": "day-a",
+      "imagePath": "day-a.png",
+      "width": 128,
+      "height": 128,
+      "scale": 0.5,
+      "textures": {
+        "wool": {
+          "name": "wool",
+          "region": [
+            1,
+            1,
+            41,
+            48
+          ],
+          "rotated": false,
+          "frame": [
+            -16,
+            -10,
+            72,
+            64
+          ]
+        },
+        "open": {
+          "name": "open",
+          "region": [
+            43,
+            1,
+            6,
+            18
+          ],
+          "rotated": true,
+          "frame": [
+            -27,
+            -22,
+            72,
+            64
+          ]
+        },
+        "short": {
+          "name": "short",
+          "region": [
+            50,
+            1,
+            43,
+            12
+          ],
+          "rotated": false,
+          "frame": [
+            -15,
+            -31,
+            72,
+            64
+          ]
+        },
+        "bell": {
+          "name": "bell",
+          "region": [
+            94,
+            1,
+            9,
+            8
+          ],
+          "rotated": true,
+          "frame": [
+            -43,
+            -35,
+            72,
+            64
+          ]
+        }
+      }
+    },
+    {
+      "name": "day-b",
+      "imagePath": "day-b.png",
+      "width": 128,
+      "height": 128,
+      "scale": 1.5,
+      "textures": {
+        "closed": {
+          "name": "closed",
+          "region": [
+            1,
+            1,
+            2,
+            21
+          ],
+          "rotated": true,
+          "frame": [
+            -26,
+            -24,
+            72,
+            64
+          ]
+        },
+        "knit": {
+          "name": "knit",
+          "region": [
+            4,
+            1,
+            39,
+            8
+          ],
+          "rotated": false,
+          "frame": [
+            -16,
+            -30,
+            72,
+            64
+          ]
+        },
+        "hood": {
+          "name": "hood",
+          "region": [
+            44,
+            1,
+            29,
+            42
+          ],
+          "rotated": true,
+          "frame": [
+            -15,
+            -9,
+            72,
+            64
+          ]
+        },
+        "long": {
+          "name": "long",
+          "region": [
+            74,
+            1,
+            36,
+            22
+          ],
+          "rotated": false,
+          "frame": [
+            -17,
+            -31,
+            72,
+            64
+          ]
+        },
+        "wool": {
+          "name": "wool",
+          "region": [
+            111,
+            1,
+            9,
+            5
+          ],
+          "rotated": true,
+          "frame": [
+            0,
+            0,
+            5,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "name": "shared",
+      "imagePath": "shared.png",
+      "width": 128,
+      "height": 128,
+      "scale": 1,
+      "textures": {
+        "spare": {
+          "name": "spare",
+          "region": [
+            1,
+            1,
+            9,
+            5
+          ],
+          "rotated": false,
+          "frame": [
+            0,
+            0,
+            9,
+            5
+          ]
+        },
+        "sharedBadge": {
+          "name": "sharedBadge",
+          "region": [
+            11,
+            1,
+            5,
+            9
+          ],
+          "rotated": true,
+          "frame": [
+            0,
+            0,
+            9,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "name": "local",
+      "imagePath": "local.png",
+      "width": 128,
+      "height": 128,
+      "scale": 1,
+      "textures": {
+        "privateBadge": {
+          "name": "privateBadge",
+          "region": [
+            1,
+            1,
+            5,
+            9
+          ],
+          "rotated": true,
+          "frame": [
+            0,
+            0,
+            9,
+            5
+          ]
+        }
+      }
+    }
+  ],
+  "queries": [
+    [
+      "outfit",
+      "wool",
+      false,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "wool",
+      true,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "open",
+      false,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "open",
+      true,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "closed",
+      false,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "closed",
+      true,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "short",
+      false,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "short",
+      true,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "long",
+      false,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "long",
+      true,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "knit",
+      false,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "knit",
+      true,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "hood",
+      false,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "hood",
+      true,
+      "day-b.png"
+    ],
+    [
+      "outfit",
+      "bell",
+      false,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "bell",
+      true,
+      "day-a.png"
+    ],
+    [
+      "outfit",
+      "spare",
+      false,
+      null
+    ],
+    [
+      "outfit",
+      "spare",
+      true,
+      "shared.png"
+    ],
+    [
+      "outfit",
+      "sharedBadge",
+      false,
+      null
+    ],
+    [
+      "outfit",
+      "sharedBadge",
+      true,
+      "shared.png"
+    ],
+    [
+      "outfit",
+      "privateBadge",
+      false,
+      null
+    ],
+    [
+      "outfit",
+      "privateBadge",
+      true,
+      null
+    ],
+    [
+      "outfit",
+      "missing",
+      false,
+      null
+    ],
+    [
+      "outfit",
+      "missing",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "wool",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "wool",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "open",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "open",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "closed",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "closed",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "short",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "short",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "long",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "long",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "knit",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "knit",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "hood",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "hood",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "bell",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "bell",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "spare",
+      false,
+      "shared.png"
+    ],
+    [
+      "shared",
+      "spare",
+      true,
+      "shared.png"
+    ],
+    [
+      "shared",
+      "sharedBadge",
+      false,
+      "shared.png"
+    ],
+    [
+      "shared",
+      "sharedBadge",
+      true,
+      "shared.png"
+    ],
+    [
+      "shared",
+      "privateBadge",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "privateBadge",
+      true,
+      null
+    ],
+    [
+      "shared",
+      "missing",
+      false,
+      null
+    ],
+    [
+      "shared",
+      "missing",
+      true,
+      null
+    ],
+    [
+      "local",
+      "wool",
+      false,
+      null
+    ],
+    [
+      "local",
+      "wool",
+      true,
+      null
+    ],
+    [
+      "local",
+      "open",
+      false,
+      null
+    ],
+    [
+      "local",
+      "open",
+      true,
+      null
+    ],
+    [
+      "local",
+      "closed",
+      false,
+      null
+    ],
+    [
+      "local",
+      "closed",
+      true,
+      null
+    ],
+    [
+      "local",
+      "short",
+      false,
+      null
+    ],
+    [
+      "local",
+      "short",
+      true,
+      null
+    ],
+    [
+      "local",
+      "long",
+      false,
+      null
+    ],
+    [
+      "local",
+      "long",
+      true,
+      null
+    ],
+    [
+      "local",
+      "knit",
+      false,
+      null
+    ],
+    [
+      "local",
+      "knit",
+      true,
+      null
+    ],
+    [
+      "local",
+      "hood",
+      false,
+      null
+    ],
+    [
+      "local",
+      "hood",
+      true,
+      null
+    ],
+    [
+      "local",
+      "bell",
+      false,
+      null
+    ],
+    [
+      "local",
+      "bell",
+      true,
+      null
+    ],
+    [
+      "local",
+      "spare",
+      false,
+      null
+    ],
+    [
+      "local",
+      "spare",
+      true,
+      "shared.png"
+    ],
+    [
+      "local",
+      "sharedBadge",
+      false,
+      null
+    ],
+    [
+      "local",
+      "sharedBadge",
+      true,
+      "shared.png"
+    ],
+    [
+      "local",
+      "privateBadge",
+      false,
+      "local.png"
+    ],
+    [
+      "local",
+      "privateBadge",
+      true,
+      "local.png"
+    ],
+    [
+      "local",
+      "missing",
+      false,
+      null
+    ],
+    [
+      "local",
+      "missing",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "wool",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "wool",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "open",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "open",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "closed",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "closed",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "short",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "short",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "long",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "long",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "knit",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "knit",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "hood",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "hood",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "bell",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "bell",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "spare",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "spare",
+      true,
+      "shared.png"
+    ],
+    [
+      "not-registered",
+      "sharedBadge",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "sharedBadge",
+      true,
+      "shared.png"
+    ],
+    [
+      "not-registered",
+      "privateBadge",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "privateBadge",
+      true,
+      null
+    ],
+    [
+      "not-registered",
+      "missing",
+      false,
+      null
+    ],
+    [
+      "not-registered",
+      "missing",
+      true,
+      null
+    ]
+  ]
+}

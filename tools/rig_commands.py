@@ -2,9 +2,14 @@
 from pathlib import Path
 
 BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette','fit-mesh-rig')
-COMMANDS=('fit-four-foot-rig','bind-accessory','sample-slots','character-contact','vector-ops','import-check','inspect-slot',*BINDING)
+COMMANDS=('atlas-region','apply-correctives','fit-four-foot-rig','bind-accessory','sample-slots','character-contact','vector-ops','import-check','inspect-slot',*BINDING)
 
 def register(commands):
+    region=commands.add_parser('atlas-region',help='rebuild an authored, untrimmed DragonBones image from a named atlas bank')
+    region.add_argument('manifest',type=Path);region.add_argument('--bank',required=True);region.add_argument('--name',required=True)
+    region.add_argument('--auto-search',action='store_true');region.add_argument('--out',type=Path,required=True)
+    correct=commands.add_parser('apply-correctives',help='apply a two-angle signed sparse corrective table to post-skin vertices')
+    correct.add_argument('table',type=Path);correct.add_argument('pose',type=Path);correct.add_argument('--out',type=Path,required=True)
     quad=commands.add_parser('fit-four-foot-rig',help='Y-up +Z-forward standing quadruped: closed lower-leg contours and editable 14-joint proposal; absent support returns REVIEW')
     quad.add_argument('--geometry',type=Path,required=True);quad.add_argument('--resolution',type=int,default=48);quad.add_argument('--pins',type=Path);quad.add_argument('--out',type=Path,required=True)
     cloth=commands.add_parser('bind-accessory',help='transfer from named donor surface groups; abstain on missing, distant or ambiguous surfaces')
@@ -52,6 +57,14 @@ def register(commands):
 def run(args,cli):
     import json
     try:
+        if args.command=='atlas-region':
+            from tools.db_atlas import extract
+            img=extract(args.manifest,args.bank,args.name,args.auto_search);args.out.parent.mkdir(parents=True,exist_ok=True);img.save(args.out,format='PNG');return 0
+        if args.command=='apply-correctives':
+            from tools.pose_correctives import apply
+            v=json.loads(args.pose.read_bytes());pts,status=apply(json.loads(args.table.read_bytes()),v['angles'],v['points'],v['localRadians'])
+            args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(dict(status=status,points=pts.tolist()))+'\n')
+            return 3 if status=='OUTSIDE_AUTHORED_RANGE' else 0
         if args.command=='fit-four-foot-rig':
             from tools.quad_template import predict
             r,landmarks=predict(json.loads(args.geometry.read_bytes()),args.resolution,pins=json.loads(args.pins.read_bytes()) if args.pins else None)

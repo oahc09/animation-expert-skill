@@ -51,15 +51,21 @@
     {
       "id": "T03",
       "scope": "unit",
-      "hostResult": "ARAP 标量求解、逐面方向、稠密修正导出；同层直线形变连续穿插门禁、语义分层、112 组 GEOS 独立对照，凹笼有符号权重与缩步锚点残差。",
-      "next": "更完整的多骨留出姿态修正、薄片应变和语义漏色视觉验收仍需实测；不做通用 3D/曲线连续碰撞的声明。",
+      "hostResult": "ARAP 标量求解、逐面方向、稠密修正导出；同层直线形变连续穿插门禁、语义分层、112 组 GEOS 独立对照，凹笼有符号权重与缩步锚点残差。 双骨角的9姿态稀疏16位制作，18个留出姿态的平均顶点RMS从0.093405降至0.006512px；共同内部零错色、9锚点不动、18个可行姿态无翻面，极端姿态明确返回未改输入。",
+      "next": "需与独立美术审阅；此保厚修正限显式建模的薄片，不承诺通用3D连续碰撞。",
       "record": "reports/v1.0.1/host/deform/report.json",
       "rerun": "python -m tools.deform_portfolio --out out/deform",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "docs/skin3d-and-swept-deform-2027-01-01.md",
         "reports/v1.0.1/host/swept-faces/report.json",
-        "reports/v1.0.1/host/swept-faces/timeline.webp"
+        "reports/v1.0.1/host/swept-faces/timeline.webp",
+        "docs/ribbon-correctives-and-source-atlas-2027-01-01.md",
+        "reports/v1.0.1/host/multi-pose/difference.webp",
+        "reports/v1.0.1/host/multi-pose/report.json",
+        "reports/v1.0.1/host/multi-pose/ribbon.webp",
+        "reports/v1.0.1/host/multi-pose/strain-and-error.webp",
+        "reports/v1.0.1/host/multi-pose/table.json"
       ]
     },
     {
@@ -190,18 +196,22 @@
     {
       "id": "SK04",
       "scope": "unit",
-      "hostResult": "C++ 已解析单附件：按旧资产身份、叠层、默认回退、排除、手动锁、原子失败；官方 DragonBones 四槽多显示列表、离散切换和隐藏、逐帧换装排除/清空，148 个模型状态与 106 个原生可绘对象，37 幅浏览器像素对照。",
-      "next": "已覆盖龙骨多显示列表和四季围巾24图；跨来源资源依赖、UV/复杂换装与独立签收仍未完成。",
+      "hostResult": "C++ 已解析单附件：按旧资产身份、叠层、默认回退、排除、手动锁、原子失败；官方 DragonBones 四槽多显示列表、离散切换和隐藏、逐帧换装排除/清空，148 个模型状态与 106 个原生可绘对象，37 幅浏览器像素对照。 固定上游4页/96次检索逐项一致；37幅旋转裁边的浏览器成图与独立原始图素零差；第二槽缺图页面不闪，恢复才换；显式预乘解码有负对照。",
+      "next": "待独立美术核对；图集像素比对限已声明DragonBones原创衣装，两种源策略不等于任意Spine文件兼容。",
       "record": "reports/v1.0.1/host/wardrobe-manifest.json",
       "rerun": "python -m tools.wardrobe --out out/capability/SK04",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "reports/v1.0.1/host/source-display-lists/comparison.json",
         "reports/v1.0.1/host/source-display-lists/oracle.json",
         "reports/v1.0.1/host/source-display-lists/pixels.json",
         "reports/v1.0.1/host/source-display-lists/slots.webp",
         "reports/v1.0.1/host/source-display-lists/legacy-input.json",
-        "docs/source-display-lists-2027-01-01.md"
+        "docs/source-display-lists-2027-01-01.md",
+        "docs/ribbon-correctives-and-source-atlas-2027-01-01.md",
+        "reports/v1.0.1/host/source-atlas/oracle.json",
+        "reports/v1.0.1/host/source-atlas/report.json",
+        "reports/v1.0.1/host/source-atlas/wardrobe.webp"
       ]
     },
     {
@@ -344,8 +354,8 @@
     {
       "id": "SK16",
       "scope": "unit",
-      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵；两种格式 436 个实时采样对照固定官方运行时，覆盖 6 种缓动、乱序 seek、末帧和停驻。 两页图集真实异步加载/替换/销毁100轮，500个PNG位图关闭、600个GL句柄回收。",
-      "next": "已测双页图集消费者；来源侧区域列表/不同打包格式、未实现的动画属性及其兼容性仍不扩大。",
+      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离；固定官方 DragonBones 核心四种继承开关差分，272 个三至五层骨架、1104 个真实上游世界矩阵；两种格式 436 个实时采样对照固定官方运行时，覆盖 6 种缓动、乱序 seek、末帧和停驻。 两页图集真实异步加载/替换/销毁100轮，500个PNG位图关闭、600个GL句柄回收。 固定上游4页/96次检索逐项一致；37幅旋转裁边的浏览器成图与独立原始图素零差；第二槽缺图页面不闪，恢复才换；显式预乘解码有负对照。",
+      "next": "图集已实测；继续审计关联/循环、未知属性精确覆盖及声明子集，完整厂商格式与物理端未证。",
       "record": "reports/v1.0.1/host/runtime-source-audit.json",
       "rerun": "python -m unittest discover -s tests -p test_dragonbones_asset.py",
       "verdict": "PARTIAL",
@@ -360,7 +370,11 @@
         "fixtures/import/dragonbones-ear-easing.json",
         "docs/atlas-packets-2027-01-01.md",
         "reports/v1.0.1/host/atlas-packets/report.json",
-        "reports/v1.0.1/host/atlas-packets/comparison.webp"
+        "reports/v1.0.1/host/atlas-packets/comparison.webp",
+        "docs/ribbon-correctives-and-source-atlas-2027-01-01.md",
+        "reports/v1.0.1/host/source-atlas/oracle.json",
+        "reports/v1.0.1/host/source-atlas/report.json",
+        "reports/v1.0.1/host/source-atlas/wardrobe.webp"
       ]
     },
     {
@@ -815,7 +829,16 @@
     "reports/v1.0.1/host/quad-rig/rig.webp": "a46ed55674ac46b5d591288a621c78c1b2188a734eba7e1665935ac9bc1d04e3",
     "reports/v1.0.1/host/fox-garment/binding.json": "ccd474f09b0e2525008e1dea05eb0e41367a27d961fb76e10e7dd07b82418b2d",
     "reports/v1.0.1/host/fox-garment/report.json": "9d596bab795df8f9e005e458e6beff9f5797a764009175740e044e7b087b20f8",
-    "reports/v1.0.1/host/fox-garment/swatches.webp": "c327d3e67df4f257f0c0cb6f2beb11f5748b122e3f0c8943aa4a426928f796e4"
+    "reports/v1.0.1/host/fox-garment/swatches.webp": "c327d3e67df4f257f0c0cb6f2beb11f5748b122e3f0c8943aa4a426928f796e4",
+    "docs/ribbon-correctives-and-source-atlas-2027-01-01.md": "acd91a53bc6361f5f19a7f4eb2a51c9d6f397a998a84bc3cea113b0666a646ea",
+    "reports/v1.0.1/host/multi-pose/difference.webp": "05031d6b8f89ede6f36be4b6dfc563e27c3c735a27214c510a79cd7816208f2c",
+    "reports/v1.0.1/host/multi-pose/report.json": "838439d6d7943ac46c0267b5f906af23472544a1c8a4ba28d2f7f2bb1e673a03",
+    "reports/v1.0.1/host/multi-pose/ribbon.webp": "eb8cdb202d6a7e99d8c803a82d50ae6d3c9f6f33079bdb3cde41fe76018fe317",
+    "reports/v1.0.1/host/multi-pose/strain-and-error.webp": "ba4a19704c80ec69ad875b5c6211e6e905387182a40034fede5e01570b6d3f52",
+    "reports/v1.0.1/host/multi-pose/table.json": "343ecce40f63cd2e5ef4a47ab4b76d9a01834dcb9044eee0c0f25ea35de2dcb8",
+    "reports/v1.0.1/host/source-atlas/oracle.json": "943c5e534cbf75242d57331c1034183bc6e8f3142751616f67e9ba08658b9930",
+    "reports/v1.0.1/host/source-atlas/report.json": "256186a05e7b3a873ea7de37956ca8aa46d6f1fd0483f191347b99529bd8bc33",
+    "reports/v1.0.1/host/source-atlas/wardrobe.webp": "dc9e546e2334933ba6d8559cb870bee01b748c9eda052f16098d6aff8f5ead5e"
   },
   "independent": {
     "devices": [],

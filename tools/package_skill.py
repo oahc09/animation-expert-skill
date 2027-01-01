@@ -38,6 +38,8 @@ def build(out):
 - python -m tools.advisor propose-rig --case lamb
 - python -m tools.advisor solve-volume --out out/volume
 - python -m tools.advisor fit-four-foot-rig --geometry fixtures/mesh-rig/four-foot.json --resolution 32 --out out/feet.json
+- python -m tools.advisor atlas-region fixtures/wardrobe/atlas/pages.json --bank outfit --name hood --out out/hood.png
+- python -m tools.advisor apply-correctives fixtures/binding/ribbon-table.json fixtures/binding/ribbon-pose.json --out out/pose.json
 - python -m tools.advisor bind-accessory fixtures/binding/open-sleeve.json --out out/accessory.json
 - python -m tools.advisor fit-mesh-rig --geometry fixtures/mesh-rig/box.json --template fixtures/mesh-rig/tree.json --out out/rig.json
 - python -m tools.advisor vector-ops fixtures/vector-ops/difference.json --out out/shape.json
@@ -61,7 +63,8 @@ def build(out):
             'tools/rig_commands.py','tools/articulated_body.py','tools/articulated_body_case.py','requirements-articulated-host.txt','tools/db_inheritance.py','tools/rig_import.py','tools/slot_diagnosis.py','tools/layered_binding.py',
             'tools/swept_faces.py','tools/rig_connectors.py','tools/db_display_lists.py','fixtures/wardrobe/dragonbones-display-lists.json','tools/planar_binding.py','tools/planar_deform.py','tools/deform_portfolio.py','tools/volume_case.py','tools/volumetric_binding.py','tools/silhouette.py','tools/rig_embedding.py','tools/vector_shapes.py','fixtures/vector-ops/difference.json','tools/mesh_rig.py','fixtures/mesh-rig/box.json','fixtures/mesh-rig/tree.json','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
-    files += ['tools/quad_template.py','tools/quad_landmarks.py','tools/garment_transfer.py','fixtures/binding/open-sleeve.json','fixtures/mesh-rig/four-foot.json']
+    files += ['tools/db_atlas.py','fixtures/wardrobe/atlas/pages.json',*['fixtures/wardrobe/atlas/'+v+'.png' for v in ('day-a','day-b','shared','local')]]
+    files += ['tools/pose_correctives.py','fixtures/binding/ribbon-table.json','fixtures/binding/ribbon-pose.json','tools/quad_template.py','tools/quad_landmarks.py','tools/garment_transfer.py','fixtures/binding/open-sleeve.json','fixtures/mesh-rig/four-foot.json']
     files += ['tools/capability_advisor.py','sources/v101-study-index.json']
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge/v101').glob('*.json'))
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge').glob('*/README.md'))
@@ -69,7 +72,7 @@ def build(out):
         src=ROOT/rel
         target=dest/rel
         target.parent.mkdir(parents=True,exist_ok=True)
-        if src.suffix=='.dbbin':
+        if src.suffix in ('.dbbin','.png'):
             target.write_bytes(src.read_bytes());continue
         text=src.read_text('utf8')
         if src.suffix=='.md':
