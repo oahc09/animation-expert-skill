@@ -1,0 +1,277 @@
+{
+  "scope": "host only; replayable from animctl, ordinary software EGL and offline features",
+  "groups": {
+    "editor": {
+      "suites": [
+        "import",
+        "edit",
+        "undo",
+        "roundtrip"
+      ],
+      "steps": [
+        {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+            "--prefix",
+            "adapters/web",
+            "run",
+            "build"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_dragonbones_asset.py"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_rig_import.py"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+            "adapters/web/check-vector-lab.mjs"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.vector_case",
+            "--out",
+            "./out/RUN/vector"
+          ],
+          "exit": 0
+        }
+      ]
+    },
+    "base": {
+      "suites": [
+        "unit",
+        "differential",
+        "visual",
+        "negative"
+      ],
+      "steps": [
+        {
+          "argv": [
+            "./out/venv/bin/ctest",
+            "--test-dir",
+            "out/cpu",
+            "--no-tests=error",
+            "--output-on-failure"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_*.py"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_volumetric_binding.py"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.gles_skin_probe",
+            "--out",
+            "./out/RUN/palette.json"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.gles_packet_probe",
+            "--out",
+            "./out/RUN/packets"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.wardrobe",
+            "--out",
+            "./out/RUN/wardrobe"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.deform_portfolio",
+            "--out",
+            "./out/RUN/deform"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.quality_gate",
+            "--out",
+            "./out/RUN/quality"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_planar_deform.py"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_capability_advisor.py"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-p",
+            "test_candidate_release.py"
+          ],
+          "exit": 0
+        }
+      ]
+    },
+    "domain": {
+      "suites": [
+        "continuity",
+        "gesture",
+        "vector",
+        "signal",
+        "face",
+        "fullbody",
+        "camera"
+      ],
+      "steps": [
+        {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+            "--prefix",
+            "adapters/web",
+            "run",
+            "build"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+            "adapters/web/check-transitions.mjs"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+            "adapters/web/check-property-tracks.mjs"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.vector_case",
+            "--out",
+            "./out/RUN/vector"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+            "adapters/web/check-face-signals.mjs"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.responsive_lamb",
+            "--out",
+            "./out/RUN/lamb"
+          ],
+          "exit": 0
+        },
+        {
+          "argv": [
+            "./out/venv/bin/python",
+            "-m",
+            "tools.camera_character",
+            "--out",
+            "./out/RUN/camera"
+          ],
+          "exit": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+"""Read-only v1.0.1 pre-signoff gate. Status 0 requires external evidence, never just a host PASS."""
+import hashlib,json,math,re
+from pathlib import Path
+from tools.capability_advisor import EXPECTED
+
+REQUIRED=EXPECTED|set('ABCDEFGHIJKL')
+
+
+def load_input(path):
+    v=json.loads(Path(path).read_text('utf8'))
+    if not isinstance(v,dict):raise ValueError('object input required')
+    return v
+
+
+def semantic_owners(doc):
+    """The built-in *negative* fixture is specified to first expose a stale FFD owner at t=16000."""
+    samples=doc['samples'];first,bad=samples
+    return (first['owner']==first['deformOwner']=='scarf3' and first['pointCount']==first['deformCount']==3
+            and bad['owner']=='scarf4' and bad['deformOwner']=='scarf3' and bad['pointCount']==4 and bad['deformCount']==3
+            and bad['timeUs']=='16000' and doc['ablations'].get('noFFD') is True)
+
+
+def semantic_cache(doc):
+    rows=doc['records']
+    expected={f'{n}-{p}-{s}' for n in [1,16,64] for p in ['sync','stagger'] for s in ['live','bake']}
+    return len(rows)==12 and {r['id'] for r in rows}==expected and all(
+        r['count']==int(r['id'].split('-')[0]) and r['hits']+r['misses']==2*r['count']
+        and r['misses']==r['builders']==(2 if '-sync-' in r['id'] else 2*r['count']) and
+        r['peakPayload']<=r['budget'] and r['maxLiveVsBake']==0 and len(r['pixels'])==4 and min(r['pixels'])>0 for r in rows)
+
+
+def device_evidence(records):
+    if not isinstance(records,list):raise ValueError('malformed devices')
+    if not records:return 'MISSING'
+    if len(records)<2:return 'INVALID_MISSING_SECOND_DEVICE'
+    identifiers={r.get('serialForStudy') for r in records}
+    if len(identifiers)!=len(records) or None in identifiers:return 'INVALID_DUPLICATED_DEVICE'
+    builds={r.get('build') for r in records};assets={r.get('fixtureDigest') for r in records}
+    if len(builds)!=1 or len(assets)!=1 or None in assets|builds:return 'INVALID_MIXED_BUILDS'
+    for r in records:
+        if r.get('physical') is not True or r.get('warmupSeconds',0)<15 or r.get('refreshHz')!=60:return 'INVALID_DEVICE_SETUP'
+        runs=r.get('runs',[])
+        if [a.get('mode') for a in runs]!=['baseline','experiment']*5:return 'INVALID_DEVICE_RUNS'
+        for a in runs:
+            if a.get('seconds',0)<60 or a.get('sampleCount',0)<2 or not a.get('rawRecord'):return 'INVALID_DEVICE_RUN'
+        energy=r.get('energyRuns',[])
+        if not {'baseline','experiment'}<={a.get('mode') for a in energy if a.get('minutes',0)>=30 and a.get('rawRecord')}:return 'INVALID_ENERGY_RUNS'
+    return 'NEEDS_INDEPENDENT_RAW_REVIEW'
+
+
+def blind_evidence(rows):
+    if not isinstance(rows,list):raise ValueError('malformed blind rows')
+    if not rows:return 'MISSING'
+    if len(rows)!=111 or {(r.get('unit'),r.get('type')) for r in rows}!={(id,t) for id in EXPECTED for t in ['algorithm','selection','diagnosis']}:return 'INVALID_COVERAGE'
+    seen=set()
+    for r in rows:
+        key=r.get('questionId')
+        if not key or key in seen or not r.get('judge') or r.get('judge')==r.get('author') or not r.get('frozenBeforeAnswer'):
+            return 'INVALID_INDEPENDENCE'
+        seen.add(key);scores=r.get('scores',[])
+        if (len(scores)!=4 or any(type(x) not in (int,float) or not math.isfinite(x) or not 0<=x<=mx for x,mx in zip(scores,[40,20,25,15]))
+                or sum(scores)<80 or r.get('fabrication') is not False):return 'INVALID_SCORE'
+    return 'NEEDS_INDEPENDENT_RAW_REVIEW'
+
+
+def check(path):
+    path=Path(path);doc=load_input(path);root=path.resolve().parent
+    if doc.get('version')!='1.0.1' or doc.get('candidate') is not True or not re.fullmatch('[a-f0-9]{40}',doc.get('engineeringCommit','')):raise ValueError('unsupported candidate manifest')
+    gates=doc['gates'];ids=[r['id'] for r in gates]
+    if set(ids)!=REQUIRED or len(set(ids))!=len(ids):raise ValueError('expected 37 tracked units and 12 cases')
+    faults=[];partial=[]
+    for g in gates:
+        if g['verdict'] not in ('PARTIAL','NOT_RUN','FAIL','READY_FOR_REVIEW') or not g.get('next'):
+            raise ValueError('invalid unsigned gate: '+g['id'])
+        if g['verdict']=='FAIL':faults.append('failed clause: '+g['id'])
+        if g['verdict']!='READY_FOR_REVIEW':partial.append(g['id'])
+        if g.get('record') is not None and g['record'] not in doc['artifacts']:faults.append('unbound evidence '+g['id'])
+    for rel,digest in doc['artifacts'].items():
+        p=(root/rel).resolve()
+        if not p.is_relative_to(root) or not re.fullmatch('[a-f0-9]{64}',digest):raise ValueError('invalid evidence locator')
+        if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:faults.append('changed/missing '+rel)
+    for rel,fn in [('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
+        if rel not in doc['artifacts']:faults.append('required control missing '+rel);continue
+        p=root/rel
+        if not p.is_file():continue
+        try:ok=fn(load_input(p))
+        except (KeyError,TypeError,IndexError,ValueError):ok=False
+        if not ok:faults.append('semantic control failed '+rel)
+    ext=doc['independent'];devices=device_evidence(ext['devices']);blind=blind_evidence(ext['blind'])
+    visual=ext['visualReviewers']
+    if not isinstance(visual,list):raise ValueError('malformed visual reviewers')
+    visual='MISSING' if not visual else 'NEEDS_INDEPENDENT_RAW_REVIEW' if len(set(visual))>=2 else 'INVALID_REVIEWER_COUNT'
+    rights='MISSING' if not ext.get('modelReview') else 'NEEDS_INDEPENDENT_RAW_REVIEW'
+    state={'device':devices,'blind':blind,'visual':visual,'modelRights':rights}
+    faults += [k+': '+v for k,v in state.items() if v.startswith('INVALID')]
+    # This tool validates unsigned handoff packets, not reviewer identity/signatures.
+    # Submitted external records require independent verification, so an unsigned manifest cannot release.
+    report={'version':doc['version'],'engineeringCommit':doc['engineeringCommit'],'faults':faults,'unsignedOrPartial':partial,
+            'external':state,'release':'FAIL' if faults else 'NOT_SIGNED','requiredNext':'Independent review of all missing/partial clauses.'}
+    return (1 if faults else 3),report
+
+
+def run(path):
+    code,report=check(path)
+    print(json.dumps(report,ensure_ascii=False,indent=2))
+    return code

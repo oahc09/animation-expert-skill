@@ -15,7 +15,11 @@ def main():
     commands = cli.add_subparsers(dest='command',required=True)
     commands.add_parser('release-check').add_argument('--manifest',type=Path,required=True)
     commands.add_parser('route').add_argument('query')
-    commands.add_parser('evaluate').add_argument('--suite',required=True)
+    evaluation=commands.add_parser('evaluate')
+    evaluation.add_argument('--suite',required=True)
+    evaluation.add_argument('--units',type=int,default=37);evaluation.add_argument('--questions',type=int,default=111)
+    evaluation.add_argument('--manifest',type=Path,default=Path('release-manifest.v1.0.1.json'))
+    lab=commands.add_parser('lab-check');lab.add_argument('--suite',required=True);lab.add_argument('--out',type=Path,default=Path('out/v101-lab'))
     diag=commands.add_parser('diagnose')
     diag.add_argument('domain',choices=['frame','2d','3d'])
     diag.add_argument('query')
@@ -30,7 +34,9 @@ def main():
     replay.add_argument('--out',type=Path)
     replay.add_argument('--disable',choices=['ik','root','compression','crystal','none'],default='none')
     verify=commands.add_parser('verify')
-    verify.add_argument('--case',choices=['A','B','C','D','all'],required=True)
+    which=verify.add_mutually_exclusive_group(required=True)
+    which.add_argument('--case',choices=['A','B','C','D','all'])
+    which.add_argument('--suite',help='comma-separated v1.0.1 host suites, not a physical signoff')
     verify.add_argument('--scope',choices=['full','motion'],default='full')
     verify.add_argument('--reference',type=Path)
     verify.add_argument('--actual',type=Path,default=Path('out/replay'))
@@ -44,6 +50,9 @@ def main():
     capture.add_argument('--seconds',type=int,default=60)
     capture.add_argument('--warmup',type=int,default=15)
     bench.add_argument('--target',choices=['android'],required=True)
+    bench.add_argument('--profile',choices=['baseline','adaptive'],default='baseline')
+    bench.add_argument('--minutes',type=int,default=30)
+    bench.add_argument('--manifest',type=Path,default=Path('release-manifest.v1.0.1.json'))
     bench.add_argument('--runs',type=int,default=5)
     bench.add_argument('--seconds',type=int,default=60)
     bench.add_argument('--captures',type=Path,default=Path('out/captures'))
@@ -71,7 +80,7 @@ def main():
             if local.exists() and Path(sys.prefix).resolve()!=(ROOT/'out/venv').resolve():
                 return subprocess.call([str(local),*sys.argv])
         return rig_commands.run(args,cli)
-    if args.command in ('responsive-lamb','studio','polish','verify','benchmark','capture','reconstruct','replay','doctor') or (args.command=='evaluate' and 'reconstruction' in args.suite):
+    if args.command in ('responsive-lamb','studio','polish','verify','lab-check','benchmark','capture','reconstruct','replay','doctor') or (args.command=='evaluate' and 'reconstruction' in args.suite):
         local=ROOT/'out/venv'/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
         if local.exists() and Path(sys.prefix).resolve()!=(ROOT/'out/venv').resolve():
             return subprocess.call([str(local),*sys.argv])
@@ -86,15 +95,32 @@ def main():
         from tools.polish import run
         return run(args)
     if args.command == 'release-check':
+        if json.loads(args.manifest.read_bytes()).get('version')=='1.0.1':
+            from tools.candidate_release import run
+            return run(args.manifest)
         from tools.release import audit
         return audit(args.manifest)
+    if args.command=='lab-check' or args.command=='verify' and args.suite:
+        from tools.host_suites import execute
+        names=args.suite.split(',')
+        valid=({'import','edit','undo','roundtrip'} if args.command=='lab-check' else
+               {'unit','differential','visual','negative','continuity','gesture','vector','signal','face','fullbody','camera'})
+        if not set(names)<=valid:cli.error('unknown suite in this command')
+        return execute(names,args.out or Path('out/v101-verification'))
     if args.command == 'route':
         print(route(args.query))
     elif args.command == 'evaluate':
         suites=args.suite.split(',')
-        if not set(suites)<={'routing','diagnosis','reconstruction'}:
+        if suites==['blind']:
+            if (args.units,args.questions)!=(37,111):cli.error('v1.0.1 blind scope is 37 units x 3 independent questions')
+            from tools.candidate_release import blind_evidence,load_input
+            state=blind_evidence(load_input(args.manifest)['independent']['blind'])
+            print('111 external questions:',state);return 1 if state.startswith('INVALID') else 3
+        if not set(suites)<={'routing','diagnosis','reconstruction','skill'}:
             cli.error('unknown evaluation suite')
         status=[]
+        if 'skill' in suites:
+            status.append(subprocess.run([sys.executable,'-m','unittest','discover','-s','tests','-p','test_capability_advisor.py']).returncode)
         if 'routing' in suites:
             status.append(evaluate())
         if 'diagnosis' in suites:
@@ -117,11 +143,11 @@ def main():
         return reconstruct(args.manifest,args.out)
     elif args.command == 'replay':
         from tools.replay import render
-        if args.trace and args.case=='all':
-            cli.error('--trace requires one case')
+        if args.trace and args.case=='all' and args.trace.suffix:cli.error('--case all --trace requires a directory')
         base=args.out or Path('out/replay' if args.disable=='none' else 'out/without-'+args.disable)
         for case in ('ABCD' if args.case=='all' else args.case):
-            render(case,args.seed,base/case,args.trace,args.disable)
+            trace=args.trace/(case+'.json') if args.trace and args.case=='all' else args.trace
+            render(case,args.seed,base/case,trace,args.disable)
     elif args.command == 'verify':
         from tools.verification import verify
         cases='ABCD' if args.case=='all' else args.case
@@ -140,6 +166,11 @@ def main():
         from tools.capture import collect
         return collect(args)
     elif args.command == 'benchmark':
+        if args.profile=='adaptive':
+            if args.minutes<30:cli.error('adaptive evidence requires at least 30 minutes')
+            from tools.candidate_release import device_evidence,load_input
+            state=device_evidence(load_input(args.manifest)['independent']['devices'])
+            print('physical energy/thermal evidence:',state);return 1 if state.startswith('INVALID') else 3
         from tools.benchmark import measure
         return measure(args.captures,args.out,args.runs,args.seconds)
     elif args.command == 'doctor':

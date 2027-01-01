@@ -1,0 +1,469 @@
+{
+  "version": "1.0.1",
+  "candidate": true,
+  "engineeringCommit": "20c876f035075fc48682e4a44b333da33e6b3e9a",
+  "gates": [
+    {
+      "id": "T01",
+      "scope": "unit",
+      "hostResult": "自制分层小羊、独立剪影的细化图，五种拓扑扰动",
+      "next": "3D 与留出角色的 PCK/边 F1",
+      "record": null,
+      "rerun": "python -m unittest discover -s tests -p test_silhouette.py",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T02",
+      "scope": "unit",
+      "hostResult": "平面两组骨柄：直线、网格、扩散和有界双调和",
+      "next": "已补 5 骨联合 BBW 与 3D 小样；复杂真实角色、自动封口归因仍待验",
+      "record": "reports/v1.0.1/host/volume/report.json",
+      "rerun": "python animctl solve-volume --out out/volume",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T03",
+      "scope": "unit",
+      "hostResult": "ARAP 标量求解、逐面方向、稠密修正导出",
+      "next": "已另测平面 MLS/MVC、拉普拉斯、全网格离散重叠与防翻面；连续碰撞和通用笼仍有限",
+      "record": "reports/v1.0.1/host/deform/report.json",
+      "rerun": "python -m tools.deform_portfolio --out out/deform",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T04",
+      "scope": "unit",
+      "hostResult": "丢最大分量四元数真实 7 字节值＋2 字节时间；旋转预算与 1m 末端稠密回放，超限保留原轨",
+      "next": "按段动态位宽、帧动画差分随机访问及解码/seek 耗时",
+      "record": "reports/v1.0.1/host/fullscreen/report.json",
+      "rerun": "python -m tools.fullscreen_stream --out out/capability/T04",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T05",
+      "scope": "unit",
+      "hostResult": "解析目标弹簧/Verlet/XPBD，120Hz 对齐三档显示、平面碰撞与瞬移",
+      "next": "弯曲角约束、恢复时间与多碰撞体",
+      "record": "reports/v1.0.1/host/secondary/chain-trace.csv",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^secondary$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T06",
+      "scope": "unit",
+      "hostResult": "自制步态样本，接触约束精确搜索对分组 AABB，根通道带速度衔接与线性混合",
+      "next": "更宽动作库、四元数空间衔接并接入全骨架",
+      "record": "reports/v1.0.1/host/locomotion/report.json",
+      "rerun": "python -m tools.locomotion_case --out out/capability/T06",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T07",
+      "scope": "unit",
+      "hostResult": "双足/四足耦合相位、脚扰动、坡面和移动平台支撑、急停落地重启",
+      "next": "完整角色注视、附属反应与约束优先级",
+      "record": "reports/v1.0.1/host/locomotion/report.json",
+      "rerun": "python -m tools.locomotion_case --out out/capability/T07",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T08",
+      "scope": "unit",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝",
+      "next": "真实素材、多刚体、网格形变与遮挡重显",
+      "record": "reports/v1.0.1/host/reference-edit/report.json",
+      "rerun": "python -m tools.reference_edit --out out/capability/T08",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T09",
+      "scope": "unit",
+      "hostResult": "锁定首尾 19 键、两种非学习基线、编辑轨与真实 PNG 双导出",
+      "next": "真实授权动作模型、训练权利和后处理",
+      "record": "reports/v1.0.1/host/reference-edit/report.json",
+      "rerun": "python -m tools.reference_edit --out out/capability/T09",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK01",
+      "scope": "unit",
+      "hostResult": "C++ 版本化世界平移约束、后代重算、两类环路径、100 实例隔离和 61 次全量对照",
+      "next": "混合 IK／路径／物理约束多阶段集成",
+      "record": "reports/v1.0.1/host/cross-chain-order.json",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^graph$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK02",
+      "scope": "unit",
+      "hostResult": "明确的原生仿射 4 模式；剪切、双负缩放、反射与近奇异保留；本地基向量图",
+      "next": "源运行时的非标准继承、跨格式差分",
+      "record": "reports/v1.0.1/host/affine/axes.csv",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK03",
+      "scope": "unit",
+      "hostResult": "C++ 实例：附着身份、FFD owner/拓扑、隐藏、逆向随机采样",
+      "next": "跨来源逐槽真值与可视化",
+      "record": "reports/v1.0.1/host/wardrobe-manifest.json",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK04",
+      "scope": "unit",
+      "hostResult": "C++ 已解析单附件：按旧资产身份、叠层、默认回退、排除、手动锁、原子失败",
+      "next": "已另跑四季×双角色×三动作 24 张主机截图；独立视觉签收未做",
+      "record": "reports/v1.0.1/host/wardrobe-manifest.json",
+      "rerun": "python -m tools.wardrobe --out out/capability/SK04",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK05",
+      "scope": "unit",
+      "hostResult": "真实 EGL/GLES3 变换反馈，2/4/8 档各 64 顶点，软件执行；完整影响 CPU 误差降级",
+      "next": "Android GPU 实测、两类顶点表示与端到端接入",
+      "record": "reports/v1.0.1/host/skin-feedback.json",
+      "rerun": "python -m tools.gles_skin_probe --out out/capability/SK05",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK06",
+      "scope": "unit",
+      "hostResult": "C++ 稀疏段、非均匀二维参数格、绝对绑定／逐影响局部增量／世界修正数值对照",
+      "next": "真实输入时间轨、与极端姿态逐面检测串联",
+      "record": "reports/v1.0.1/host/wardrobe-manifest.json",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK07",
+      "scope": "unit",
+      "hostResult": "共同父仿射下的局部单骨朝向、两圆双解、16 步封顶的 FABRIK；闭合／不可达／残差",
+      "next": "逐关节非均匀拉伸与两个来源差分",
+      "record": null,
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK08",
+      "scope": "unit",
+      "hostResult": "局部/世界×绝对/相对；回写局部、剪切保留与静止 1000 帧；±170° 跨界",
+      "next": "真实源约束导入、与其它阶段的冲突诊断",
+      "record": "reports/v1.0.1/host/affine/axes.csv",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^affine$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK09",
+      "scope": "unit",
+      "hostResult": "C++ 多段弧长链、闭环跨零切线、长度/伸缩、重建回滚、退化切线",
+      "next": "来源 profile 对照与可互动围巾/尾巴",
+      "record": null,
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK10",
+      "scope": "unit",
+      "hostResult": "原生三种分立模型、整步预算/检查点、无步刷新、镜像重力与历史平移",
+      "next": "源运行时兼容对照与真实角色接入",
+      "record": "reports/v1.0.1/host/secondary/chain-trace.csv",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^secondary$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK11",
+      "scope": "unit",
+      "hostResult": "严格 TS，单调游标/跳播二分、真实 Bezier 横轴求逆、离散附件、双向事件和静默定位",
+      "next": "与源格式导入及参数范围贯通",
+      "record": "reports/v1.0.1/host/tracks/per-property-trace.json",
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-property-tracks.mjs",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK12",
+      "scope": "unit",
+      "hostResult": "按属性分配层预算、遮罩、加法、缺键持有/释放和带速度打断；16 次零步上限",
+      "next": "三套来源混合语义对照及真实角色",
+      "record": "reports/v1.0.1/host/tracks/per-property-trace.json",
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-property-tracks.mjs",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK13",
+      "scope": "unit",
+      "hostResult": "原生 3 级共享动作/共享时间/独立时间；100 次拆装，子路径/透明度/深度与预算",
+      "next": "实际小羊独立子配饰的渲染与时间证据",
+      "record": null,
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^child_armature$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK14",
+      "scope": "unit",
+      "hostResult": "四层键、在途退役代次、负载字节预算与真实 FK 检查，独立事件游标",
+      "next": "多 pass/多实例呈现闭环与实例负载实测",
+      "record": "reports/v1.0.1/host/instances/report.json",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^pose_cache$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK15",
+      "scope": "unit",
+      "hostResult": "C++ 凹遮罩、UV/双色插值、镜像绕序，隐藏结束槽与 A/B/A 相邻合批；双向共288采样点",
+      "next": "实际 GLES 已回读；TS、旋转/裁边图集、嵌套透明与多 pass 仍缺",
+      "record": "reports/v1.0.1/host/draw-packets/report.json",
+      "rerun": "python -m tools.gles_packet_probe --out out/capability/SK15",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "SK16",
+      "scope": "unit",
+      "hostResult": "Spine/DB setup；原创 DB JSON/DBDT 骨平移动画等价，真实独立安装入口；100 次解析隔离",
+      "next": "拆分图集、更多曲线/运行时对比与资源销毁",
+      "record": "reports/v1.0.1/host/runtime-source-audit.json",
+      "rerun": "python -m unittest discover -s tests -p test_dragonbones_asset.py",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T11",
+      "scope": "unit",
+      "hostResult": "主机 36 种正向/取消、尺寸变化和迟到内容交接",
+      "next": "系统手势与中断呈现时间",
+      "record": null,
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-transitions.mjs",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T12",
+      "scope": "unit",
+      "hostResult": "严格 TS 图、三种排程、时钟变速及冲突/环拒绝",
+      "next": "绝对时间采样与逆向图",
+      "record": null,
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^time$'",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T13",
+      "scope": "unit",
+      "hostResult": "五次轨迹 C2 保持和五阻尼解析解对独立 RK4",
+      "next": "临界区、打断前后速度",
+      "record": null,
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-transitions.mjs",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T14",
+      "scope": "unit",
+      "hostResult": "带双孔闭合曲线、弧长跨零修剪、渐变和亮度遮罩，独立 Inkscape 光栅回读",
+      "next": "布尔运算、跨轮廓匹配、第三方特性对照",
+      "record": "reports/v1.0.1/host/vector/report.json",
+      "rerun": "python -m tools.vector_case --out out/capability/T14",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T15",
+      "scope": "unit",
+      "hostResult": "Web 矢量编辑器与同一严格 TS 命令、撤销/重做及导出重导入保留扩展",
+      "next": "其余工作区、本机浏览器 UI 操作证据及完整 Rig 交易",
+      "record": "reports/v1.0.1/host/vector/report.json",
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-vector-lab.mjs",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T16",
+      "scope": "unit",
+      "hostResult": "训练/留出隔离、有界鲁棒拟合，留出变坏时保留旧参数",
+      "next": "全部 12 类质量指标、故障定位、感知与艺术性",
+      "record": "reports/v1.0.1/host/quality/quality.json",
+      "rerun": "python -m tools.quality_gate --out out/capability/T16",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T17",
+      "scope": "unit",
+      "hostResult": "Android SceneActivity 接共享可选策略，API35 Java 编译、1000 个主机回调；隐身停发/热控迟滞/动态刷新",
+      "next": "两台物理机帧间隔、呈现与能耗，独立持续运行",
+      "record": "reports/v1.0.1/host/pacing/report.json",
+      "rerun": "python -m tools.host_pacing --out out/capability/T17",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T18",
+      "scope": "unit",
+      "hostResult": "校准、身份隔离、20 组左右眼与三种镜像路径；K 接通表情与口型回退",
+      "next": "不同角色网格的嘴唇/眼球约束、独立评分",
+      "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-face-signals.mjs",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T19",
+      "scope": "unit",
+      "hostResult": "真实 FFT/谱通量、姿态融合、K 的事件及拒绝权限触摸回退，合成信号",
+      "next": "真实语音/风噪/吹气多录制者、物理端延迟",
+      "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-face-signals.mjs",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T20",
+      "scope": "unit",
+      "hostResult": "两种体型，足部双骨约束、骨盆高度、伸手不可达残差与受限主动躯干俯仰恢复",
+      "next": "完整全身求解、3D 多刚体摔倒与姿态重映射",
+      "record": "reports/v1.0.1/host/character-camera/report.json",
+      "rerun": "python -m tools.camera_character --out out/capability/T20",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T21",
+      "scope": "unit",
+      "hostResult": "闭轨弧长、真实双角色透视投影、有限线段避障、硬切清历史",
+      "next": "镜头运行时集成、变焦/焦距/震动和更复杂遮挡",
+      "record": "reports/v1.0.1/host/character-camera/report.json",
+      "rerun": "python -m tools.camera_character --out out/capability/T21",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "T22",
+      "scope": "unit",
+      "hostResult": "换装故障可输入逐帧字段与对照实验；矛盾证据不能定责",
+      "next": "37 单元的 111 道独立盲题",
+      "record": null,
+      "rerun": "python -m unittest discover -s tests -p test_capability_advisor.py",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "A",
+      "scope": "case",
+      "hostResult": "双向完整帧解码、透明擦除与随机定位",
+      "next": "真机帧时、实际内存与独立视觉检查",
+      "record": "reports/v1.0.1/host/fullscreen/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "B",
+      "scope": "case",
+      "hostResult": "两种角色×四套围巾×三动作的原生姿态和主机成图",
+      "next": "真实端侧与独立评审；四季是换装而非环境",
+      "record": "reports/v1.0.1/host/wardrobe-manifest.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "C",
+      "scope": "case",
+      "hostResult": "双足、四足，移动支撑与定步急停；精确检索对照",
+      "next": "生产动作库、全身体重及旋转接续",
+      "record": "reports/v1.0.1/host/locomotion/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "D",
+      "scope": "case",
+      "hostResult": "实例数、相位和烘焙组合，四种软件渲染输出",
+      "next": "完整人物与真实受影面、移动 GPU 和显存",
+      "record": "reports/v1.0.1/host/instances/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "E",
+      "scope": "case",
+      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出",
+      "next": "真实授权片段、合规模型实际编辑和独立打分",
+      "record": "reports/v1.0.1/host/reference-edit/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "F",
+      "scope": "case",
+      "hostResult": "真实主机 EGL 重建、场景切换及错误加载后的像素与释放",
+      "next": "实体 Android Activity、进后台/进程恢复和显存",
+      "record": "reports/v1.0.1/host/fullscreen/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "G",
+      "scope": "case",
+      "hostResult": "六种二维形变同约束对照与安全回退；另有实际体素蒙皮",
+      "next": "未见角色、复杂笼、三维重拓扑真值及修正编辑",
+      "record": "reports/v1.0.1/host/deform/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "H",
+      "scope": "case",
+      "hostResult": "原生矢量编辑事务、往返、独立栅格器对比及真实孔洞",
+      "next": "浏览器实操、更多带文字与滤镜的互操作资产",
+      "record": "reports/v1.0.1/host/vector/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "I",
+      "scope": "case",
+      "hostResult": "带阴性对照的 12 指标、缓存旁路和留出回滚",
+      "next": "冻结独立故障集与跨角色盲测",
+      "record": "reports/v1.0.1/host/quality/quality.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "J",
+      "scope": "case",
+      "hostResult": "Android API 编译及同一 Java 调度器主机轨迹",
+      "next": "真实双机帧时间、持续能源和热状态",
+      "record": "reports/v1.0.1/host/pacing/report.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "K",
+      "scope": "case",
+      "hostResult": "合成声学/IMU、触摸降级、原生姿态与主机成图",
+      "next": "真实录制者分组、麦克风噪声环境、真机端到端延迟",
+      "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
+      "verdict": "PARTIAL"
+    },
+    {
+      "id": "L",
+      "scope": "case",
+      "hostResult": "双角色支撑、可达性、安全框、摄像机碰撞和硬切清历史",
+      "next": "完整多刚体双向恢复、源姿态与物理移动端呈现",
+      "record": "reports/v1.0.1/host/character-camera/report.json",
+      "verdict": "PARTIAL"
+    }
+  ],
+  "artifacts": {
+    "reports/v1.0.1/host/volume/report.json": "0476c5a7191950d3d982431a02de51cd0f7ff2759549758210599f9d529a46cb",
+    "reports/v1.0.1/host/deform/report.json": "fa2aa74dcaf6905eed26d645a927fd44933fdf46fa014f8f3bc7bdf5665b1a0d",
+    "reports/v1.0.1/host/fullscreen/report.json": "6f15d5c27ed25efefac723bbcee317375361a59ad33f2faf4f398c35e30dce43",
+    "reports/v1.0.1/host/secondary/chain-trace.csv": "9dc8e8e5339837fd87e26cc500f9e4040062b0b11d35f85065578aa58a2c8652",
+    "reports/v1.0.1/host/locomotion/report.json": "435b110eef86ffb7aac6e8e8e27e0b3e2d1bb937274ea6922099caf95ba48f9f",
+    "reports/v1.0.1/host/reference-edit/report.json": "16fe486ee0acfbf50186849393e467b85b46a38938b0c37273ae67a2e60cf5c6",
+    "reports/v1.0.1/host/cross-chain-order.json": "30c48130c2aa7a882850f91a98cb3bb1fd2f9f5a11b9f79de50235ae286049f7",
+    "reports/v1.0.1/host/affine/axes.csv": "02af6cbbd5f6895622b0424e1d3bdeabba0f52e14a73190d38aea728321ee773",
+    "reports/v1.0.1/host/wardrobe-manifest.json": "7f49a5e03eecde34542bd5a34b222d0ae8355d0e07910763df8fe2f1b1fd9760",
+    "reports/v1.0.1/host/skin-feedback.json": "caf1191412167ce567413197c9e083ffa35c29292fa4184cf01f3b04d83d7703",
+    "reports/v1.0.1/host/tracks/per-property-trace.json": "dbd34657b3a48f5bc205eb0076ad4bcd07062f37a824c946f8686186200cad76",
+    "reports/v1.0.1/host/instances/report.json": "6c6a25d673010fb44e84c8031e92c759d88e25d0ff22c520bfc9ffe3cd063f82",
+    "reports/v1.0.1/host/draw-packets/report.json": "88a04fb5ee247a041af79e39679dcb4fdbe07fec45013413ee8d8a4f216b1bfd",
+    "reports/v1.0.1/host/runtime-source-audit.json": "c0b44baeb6ffa848324e29d749b5c875fbe8e9946198f8491c882df20b2c744d",
+    "reports/v1.0.1/host/vector/report.json": "1a3d6be0e826c88e9546d4dae11d990b37176cde64c6f3afd4cc1bbd4d197c74",
+    "reports/v1.0.1/host/quality/quality.json": "887a54e228d1ab55ea93ed4d5ebcbc3301f6dca7e2b5db6f3010f82e1d62510f",
+    "reports/v1.0.1/host/pacing/report.json": "25c470bfab8f4c082772515f9b75f0fd502e57f8c91a7cadccd661d0d3a8015b",
+    "reports/v1.0.1/host/responsive-lamb/manifest.json": "400897b1ae21f5a3c4dacfb6be2034e2e6e372dace5f8b3ce4ad16b079f63eaf",
+    "reports/v1.0.1/host/character-camera/report.json": "b1352c0f0956120273bbb0bb5f639e4b029644b1be9b0135475e329e5a414205",
+    "fixtures/diagnosis/scarf-owner.json": "4a1f6eeba81d087a7124a4b1a47a8c51f7a970502db6aedec7f8d483554b5377",
+    "sources/v101-study-index.json": "5ddd3d1b1f3bb1bfe280a6c42a355b2ef76eba7286fc310e89601a39524b4684",
+    "sources/runtime-v101-lock.json": "982078433b850dfdb1c7efe43dd028a02f9554377ed1a45f50d744edd8f68d5b",
+    "reports/v1.0.1/host/wardrobe-contact.webp": "fd4ac50e5de4af5c2158c9467381812a635f14358de22ae06d6ddfe34d0d981c",
+    "reports/v1.0.1/host/volume/slice.png": "be7567133f03646dc3fec363240f06e52bef405d6b907e36262b905a87791326",
+    "reports/v1.0.1/host/deform/methods.png": "0446d4309be0218aeff61fc3395e5b65c7339ee966a17bbd6725c1ba6848f385"
+  },
+  "independent": {
+    "devices": [],
+    "blind": [],
+    "visualReviewers": [],
+    "modelReview": null
+  }
+}
