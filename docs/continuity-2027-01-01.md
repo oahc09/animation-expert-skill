@@ -1,0 +1,9 @@
+# T13 · continuation in seconds, 2027-01-01
+
+[Retarget derivatives in physical time](../reports/v1.0.1/host/continuity/derivatives.png) · [numerical results and actual rig cuts](../reports/v1.0.1/host/continuity/report.json).
+
+A value, speed, acceleration and jerk are **not interchangeable**. Joining two independently eased curves at equal positions only guarantees position continuity. The host now solves polynomial endpoint constraints with physical-time units preserved. A cubic Hermite curve matches two endpoint values and velocities (C1); a quintic minimum-jerk curve also matches accelerations (C2); a seventh-degree minimum-snap curve can also match jerk (C3). These minima concern fixed-duration scalar curves with *all specified endpoint derivatives*; no claim of globally optimal physical character motion. Three durations check both endpoint jets and analytic/integrated energies. The unequal-velocity negative sample names the bad seam, while discontinuous keyed changes are explicitly exempt.
+
+The same spring used by window transitions is tested against an independent 80-decimal 2×2 matrix exponential, with nonzero and zero starting speeds, 5 times and damping ratios 0.2, 1±0.000001, 1 and 2. Fifty comparisons gave maximum absolute position/velocity error <2e-15 in the reference units. The original renderer’s actual four full-rig transitions are also checked: their measured **angular acceleration can jump**, although the incoming angular velocity is preserved (finite-difference tolerance); they are not C2 in orientation.
+
+Reproduce: `npm --prefix adapters/web run build && node adapters/web/check-continuity.mjs out/continuity`; `python -m tools.plot_continuity out/continuity`. Rebuild the mathematical oracle if desired: `python -m tools.spring_oracle --out out/oracle.json` (mpmath 1.3.0). Package tests use the committed reference, not a freshly recalculated self-expectation.

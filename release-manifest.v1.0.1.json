@@ -249,11 +249,11 @@
     {
       "id": "T13",
       "scope": "unit",
-      "hostResult": "五次轨迹 C2 保持和五阻尼解析解对独立 RK4",
-      "next": "临界区、打断前后速度",
-      "record": null,
-      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-transitions.mjs",
-      "verdict": "PARTIAL"
+      "hostResult": "50 组 80 位独立弹簧真值、9 个曲线能量对比、C0–C3 故障分级和 T06 真实四次全骨架中断",
+      "next": "独立复算；局部旋转 C1 不冒充物理角色 C2 或设备验收",
+      "record": "reports/v1.0.1/host/continuity/report.json",
+      "rerun": "npm --prefix adapters/web run build && node adapters/web/check-continuity.mjs out/continuity",
+      "verdict": "READY_FOR_REVIEW"
     },
     {
       "id": "T14",
@@ -480,7 +480,11 @@
     "reports/v1.0.1/host/full-transition/report.json": "f5479fb746f903ee225558410f480d257dbb25e31d61cf402dd6e426f7776bf5",
     "reports/v1.0.1/host/gaze-gait/response.csv": "22bb32c03cca8e272adde81353e441a554b7bd268121d1e200175d15a97570d5",
     "reports/v1.0.1/host/gaze-gait/report.json": "2c7db500f9cfdfc2a330085da228fc17548a59f8fc21236aa30d71be86269710",
-    "reports/v1.0.1/host/gaze-gait/poses.webp": "53f91b719b82e335bb6f063cbe9a0a2f001bd0da1b65897c193f5d171d369ce4"
+    "reports/v1.0.1/host/gaze-gait/poses.webp": "53f91b719b82e335bb6f063cbe9a0a2f001bd0da1b65897c193f5d171d369ce4",
+    "reports/v1.0.1/host/continuity/derivatives.csv": "085a063a133ce6d98e05cb0cfcebf38b884c88065b94de86e5bcc32e1b974c44",
+    "reports/v1.0.1/host/continuity/derivatives.png": "2f82f708b337f1565fbff087c6fee063677fc64071d4eb94f6e599058605a96c",
+    "reports/v1.0.1/host/continuity/report.json": "03c369e73506287f5035a90d056c497733d3f1386df0a6b185bd94b90da96895",
+    "reports/v1.0.1/host/continuity/spring-oracle.json": "cbd38015ff4a1bb37d94722a5dc36cb9a01b1b432c3042bffcac38f5e90f692c"
   },
   "independent": {
     "devices": [],
