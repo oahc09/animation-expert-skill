@@ -1,0 +1,6 @@
+{
+  "scope": "single host CPU, 1m chain, 96 keys, dense off-grid oracle; times not a device or universal bound",
+  "adaptiveBytes": 684, "fixed16Bytes": 880, "precisions": [6,6,12,12,12,12],
+  "tipMaxMm": 0.652583773, "angleMaxDeg": 0.0390685146,
+  "decodeRuns": 500, "decodeP50us": 2.634, "decodeP95us": 2.674, "decodeWorstUs": 17.206
+}

@@ -1,0 +1,4 @@
+{
+  "scope": "host CPU; VFR 60 source RGBA frames; two checkpoint budgets; duplicate marks and negative time",
+  "logicalOperations": 320, "checkedEventOccurrences": 1798, "randomSeekRuns": 200, "seekP95us": 16.114, "maxSeekUs": 53.45, "decodeFailureRetryEvents": 9
+}

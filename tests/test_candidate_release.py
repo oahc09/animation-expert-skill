@@ -24,6 +24,11 @@ class CandidateReleaseTests(unittest.TestCase):
         self.assertEqual(device_evidence([{'serialForStudy':'one'}]),'INVALID_MISSING_SECOND_DEVICE')
         self.assertEqual(device_evidence([{'serialForStudy':'same'}]*2),'INVALID_DUPLICATED_DEVICE')
         self.assertEqual(blind_evidence([{'unit':'T02','type':'algorithm'}]*111),'INVALID_COVERAGE')
+    def test_ready_for_review_is_not_a_release_and_checks_real_budget(self):
+        rc,r=self.run_check();self.assertEqual(rc,3);self.assertIn('T04',r['readyForReview']);self.assertNotIn('T04',r['engineeringPartial'])
+        self.assertIn('T04',r['unsignedOrPartial'])
+        rel='reports/v1.0.1/host/compression/Walking-budget.json';p=self.root/rel;x=json.loads(p.read_bytes());x['maxWorldSceneUnits']=.002;p.write_text(json.dumps(x))
+        self.doc['artifacts'][rel]=hashlib.sha256(p.read_bytes()).hexdigest();self.assertEqual(self.run_check()[0],1)
     def test_missing_clause_and_changed_file(self):
         rel=next(iter(self.doc['artifacts']));(self.root/rel).write_text('changed');self.assertEqual(self.run_check()[0],1)
         self.doc['gates'].pop()

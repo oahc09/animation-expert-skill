@@ -79,7 +79,11 @@ def check(path):
         p=(root/rel).resolve()
         if not p.is_relative_to(root) or not re.fullmatch('[a-f0-9]{64}',digest):raise ValueError('invalid evidence locator')
         if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=digest:faults.append('changed/missing '+rel)
-    for rel,fn in [('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
+    compression='reports/v1.0.1/host/compression/'
+    def clip_budget(v):return 0<=v['tipMaxMm']<=1 and 0<=v['angleMaxDeg']<=.1 and 0<v['adaptiveBytes']<v['fixed16Bytes'] and len(set(v['precisions']))>=2 and v['decodeRuns']>=500
+    def frame_seek(v):return v['logicalOperations']>=320 and v['checkedEventOccurrences']>=1798 and v['decodeFailureRetryEvents']==9 and v['randomSeekRuns']>=200
+    def real_rig(v):return v['nodes']==74 and v['nodeTransformsCompared']>=20000 and 0<=v['maxWorldSceneUnits']<=.001 and 0<=v['maxLocalAngleDeg']<=.1 and 0<v['adaptivePayloadBytes']<v['fixedPayloadBytes']
+    for rel,fn in [(compression+'clip-budget.json',clip_budget),(compression+'frame-seek.json',frame_seek),(compression+'Walking-budget.json',real_rig),(compression+'WalkJump-budget.json',real_rig),('fixtures/diagnosis/scarf-owner.json',semantic_owners),('reports/v1.0.1/host/instances/report.json',semantic_cache)]:
         if rel not in doc['artifacts']:faults.append('required control missing '+rel);continue
         p=root/rel
         if not p.is_file():continue
@@ -95,7 +99,7 @@ def check(path):
     faults += [k+': '+v for k,v in state.items() if v.startswith('INVALID')]
     # This tool validates unsigned handoff packets, not reviewer identity/signatures.
     # Submitted external records require independent verification, so an unsigned manifest cannot release.
-    report={'version':doc['version'],'engineeringCommit':doc['engineeringCommit'],'faults':faults,'unsignedOrPartial':partial,
+    report={'version':doc['version'],'engineeringCommit':doc['engineeringCommit'],'faults':faults,'unsignedOrPartial':ids,'engineeringPartial':partial,'readyForReview':[i for i in ids if i not in partial],
             'external':state,'release':'FAIL' if faults else 'NOT_SIGNED','requiredNext':'Independent review of all missing/partial clauses.'}
     return (1 if faults else 3),report
 

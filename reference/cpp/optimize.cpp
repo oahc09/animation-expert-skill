@@ -160,6 +160,7 @@ Optimized ClipOptimizer::compress(const Rig& rig,const Clip& original) const {
     Optimized out{original};
     ++out.clip.version;
     out.packed.resize(original.tracks.size());
+    out.segmented.resize(original.tracks.size());
     auto fits=[&](){return compare(rig,out.clip,truth,position,rotation).fits(position,rotation);};
     for(std::size_t k=0;k<out.clip.tracks.size();++k) {
         auto& tr=out.clip.tracks[k];
@@ -175,7 +176,15 @@ Optimized ClipOptimizer::compress(const Rig& rig,const Clip& original) const {
             }
         }
         auto bytes=tr.times.size()*sizeof(Time)+(tr.values.size()+tr.in.size()+tr.out.size())*sizeof(V4);
-        if(tr.interpolation==Interpolation::Linear && tr.times.size()>1) {
+        if(adaptiveRotation && tr.property==Property::Rotation && tr.interpolation==Interpolation::Linear && tr.times.size()>1) {
+            auto prev=tr;
+            auto sr=SegmentedRotations::encode(prev,[&](const Track& candidate){tr=candidate;return fits();});
+            tr=prev;
+            if(sr && sr->data.size()<bytes) {
+                tr=sr->decode(tr.node);bytes=sr->data.size();out.segmented[k]=std::move(sr);
+            }
+        }
+        if(!out.segmented[k] && tr.interpolation==Interpolation::Linear && tr.times.size()>1) {
             auto q=pack(tr,smallestThree);
             if(q.bytes()<bytes) {
                 auto prev=tr;

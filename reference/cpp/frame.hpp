@@ -3,6 +3,7 @@
 #include <atomic>
 #include <map>
 #include <stdexcept>
+#include <utility>
 
 namespace anim {
 enum class Playback { Loop, Once, PingPong };
@@ -77,6 +78,26 @@ public:
 private:
     void composite(Pixels&,const Patch&) const;
     void clear(Pixels&,const Patch&) const;
+};
+struct FramePresentation { std::size_t frame; Pixels pixels; Hits events; };
+class EventfulFrames {
+    FrameSampler sampler;
+    Timeline timeline;
+    CanvasCompositor canvas;
+    EventCursor cursor;
+    static Time duration(const std::vector<Time>& durations) {
+        Time total=0;for(auto t:durations){if(t<=0 || t>INT64_MAX-total)throw std::invalid_argument("invalid frame duration");total+=t;}return total;
+    }
+public:
+    EventfulFrames(const std::vector<Time>& durations,std::vector<Time> marks,int width,int height,std::size_t budget)
+        : sampler(durations),timeline(duration(durations),std::move(marks)),canvas(width,height,budget){}
+    // Rebuilding hidden intermediate delta frames must not duplicate or suppress logical-time events.
+    // Decoder belongs to the same immutable asset; use a fresh player for a replacement asset.
+    template<class Decode> FramePresentation present(Time t,bool silentSeek,Decode decode) {
+        auto idx=sampler.sample(t);auto pixels=canvas.seek(idx,decode);
+        Hits hits;if(silentSeek)cursor.seek(t);else hits=cursor.advance(timeline,t);
+        return {idx,std::move(pixels),std::move(hits)};
+    }
 };
 class UploadGeneration {
     std::atomic<std::uint64_t> current{0};

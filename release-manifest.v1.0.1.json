@@ -33,11 +33,11 @@
     {
       "id": "T04",
       "scope": "unit",
-      "hostResult": "丢最大分量四元数真实 7 字节值＋2 字节时间；旋转预算与 1m 末端稠密回放，超限保留原轨",
-      "next": "按段动态位宽、帧动画差分随机访问及解码/seek 耗时",
-      "record": "reports/v1.0.1/host/fullscreen/report.json",
-      "rerun": "python -m tools.fullscreen_stream --out out/capability/T04",
-      "verdict": "PARTIAL"
+      "hostResult": "自适应实位载荷、零预算原轨、真实 74 节点两条 TRS 与 1 米标准，RGBA 差分随机跳转比对有序事件和失败重试",
+      "next": "待独立复核该专项；宿主测时不能用于物理设备的整包签收。",
+      "record": "reports/v1.0.1/host/compression/clip-budget.json",
+      "rerun": "ctest --test-dir out/cpu --output-on-failure -R \"segment_budget|frame_event_seek|optimize\"",
+      "verdict": "READY_FOR_REVIEW"
     },
     {
       "id": "T05",
@@ -470,7 +470,11 @@
     "reports/v1.0.1/host/learned-infill/report.json": "3ae4e2c6228ee6e93a3373d0abed875a72419d0164e2d2a533181b2fbb4d9939",
     "reports/v1.0.1/host/pixel-infill/report.json": "1e6b0d64102592f1119f53a3d9e568f3ed1c1ad87109c2185aec88880c7935ba",
     "reports/v1.0.1/host/pixel-infill/reference-vs-interpolation.webp": "914b61ad49399a12dacd1e13d4f812486d81f73bd1a99de7352b63572519b861",
-    "reports/v1.0.1/host/foot-controls/report.json": "018eea51f5fccbdfd758a1a3d9c82ca9a1f29713520581a14c463994c9d5b868"
+    "reports/v1.0.1/host/foot-controls/report.json": "018eea51f5fccbdfd758a1a3d9c82ca9a1f29713520581a14c463994c9d5b868",
+    "reports/v1.0.1/host/compression/WalkJump-budget.json": "c7fe6b56503ca43db4f8c645a99319424a0f08e7b6242cc9ee551bb873d4355c",
+    "reports/v1.0.1/host/compression/Walking-budget.json": "215c32c8947ebe1a0cb17202901cf02d260bb268775f274a5205645fdb27d0e4",
+    "reports/v1.0.1/host/compression/frame-seek.json": "b77600ab418a2c71f89e84a8b0ddb6abc5388993c0592523eb2a39342c9b2f5a",
+    "reports/v1.0.1/host/compression/clip-budget.json": "7c2a219bfdfe6f5d7e73e1e86903769446cd27460294e49b7e9335b9a5126044"
   },
   "independent": {
     "devices": [],

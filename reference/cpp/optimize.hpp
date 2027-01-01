@@ -1,5 +1,6 @@
 #pragma once
 #include "gltf.hpp"
+#include "segmented_rotation.hpp"
 #include <array>
 #include <utility>
 
@@ -50,10 +51,12 @@ struct Optimized {
     std::vector<std::optional<Quantized>> packed;
     Error error;
     std::size_t bytes=0;
+    std::vector<std::optional<SegmentedRotations>> segmented;
 };
 struct ClipOptimizer {
     double position=.001,rotation=.1;
     bool smallestThree=false; // Existing v1.0.0 authored/golden playback retains its codec.
+    bool adaptiveRotation=false; // Opt-in: independently adjust each 16-key block against the full-rig budget.
     Optimized compress(const Rig& rig,const Clip& original) const;
 };
 }
