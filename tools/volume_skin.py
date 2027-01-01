@@ -6,7 +6,7 @@ from scipy.spatial import cKDTree
 from tools.mesh_rig import occupancy
 from tools.volumetric_binding import voxel_graph, validate_handles, graph_weights, inverse_weights, segment_distances, normalize
 
-def fit_volume(points,triangles,segments,res=40):
+def fit_volume(points,triangles,segments,res=40,*,bounded=False):
     p=np.asarray(points,float);faces=np.asarray(triangles)
     if p.ndim!=2 or p.shape[1]!=3 or faces.ndim!=2 or faces.shape[1]!=3 or not np.issubdtype(faces.dtype,np.integer) or not len(faces) or faces.min()<0 or faces.max()>=len(p):raise ValueError('indexed triangle mesh required')
     lo,hi,orig,step,shell,occupied=occupancy(p[faces],res)
@@ -33,4 +33,9 @@ def fit_volume(points,triangles,segments,res=40):
     w=inverse_weights(dist)
     sample=lambda F:normalize(np.einsum('ij,ijk->ik',w,F[idx]))
     diag=dict(resolution=res,components=int(sparse.csgraph.connected_components(G,directed=False,return_labels=False)),surface=int(shell.sum()),sealed=int((occupied&~shell).sum()),voxels=len(world),seeds=[len(s) for s in groups],maxVertexToVoxelWorldDistance=float(dist[:,0].max()),footprint=step)
-    return dict(segment=inverse_weights(surf_d),volume=sample(field),heat=sample(heat)),diag
+    result=dict(segment=inverse_weights(surf_d),volume=sample(field),heat=sample(heat))
+    if bounded:
+        from tools.bounded_voxel import solve
+        bbw,diag['boundedBiharmonic']=solve(G,groups,heat)
+        result['voxelBbw']=sample(bbw)
+    return result,diag

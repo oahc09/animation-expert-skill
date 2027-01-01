@@ -25,15 +25,19 @@
     {
       "id": "T02",
       "scope": "unit",
-      "hostResult": "平面两组骨柄：直线、网格、扩散和有界双调和；真实双手 1108 顶点、12 骨、三个非学习方法、双分辨率、20 帧、2/4/8 影响和原艺术家权重对照",
-      "next": "多层非水密服装、复杂肢体泄漏，以及独立资产复核仍待验；真实手部采用扩散及图距离，不是大规模体积 BBW。",
+      "hostResult": "平面两组骨柄：直线、网格、扩散和有界双调和；真实双手 1108 顶点、12 骨、三个非学习方法、双分辨率、20 帧、2/4/8 影响和原艺术家权重对照；同一 1,108 顶点双手实跑带单纯形约束的 3D 体素双调和，24级精度变差、40级两手位置 P95 略有改善且8影响打包损失较低。",
+      "next": "非水密多层服装、语义防泄漏、独立多款角色与评审未验证。体素双调和不是任意四面体有限元。",
       "record": "reports/v1.0.1/host/volume/report.json",
       "rerun": "python animctl solve-volume --out out/volume",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "reports/v1.0.1/host/real-skin/report.json",
         "reports/v1.0.1/host/real-skin/weights.bin",
-        "reports/v1.0.1/host/real-skin/correction.json"
+        "reports/v1.0.1/host/real-skin/correction.json",
+        "docs/occupied-volume-bbw-2027-01-01.md",
+        "reports/v1.0.1/host/real-bbw/report.json",
+        "reports/v1.0.1/host/real-bbw/weights.bin",
+        "reports/v1.0.1/host/real-bbw/weights.webp"
       ]
     },
     {
@@ -210,11 +214,17 @@
     {
       "id": "SK07",
       "scope": "unit",
-      "hostResult": "共同父仿射下的局部单骨朝向、两圆双解、16 步封顶的 FABRIK；闭合／不可达／残差",
-      "next": "逐关节非均匀拉伸与两个来源差分",
+      "hostResult": "原生单骨、双骨和 16 步长链；新增上臂单独带符号非均匀伸缩、真实 DragonBones 32 组等尺度对照、240 个独立 FK 目标、24 组 SciPy 数值求解、双根连续性/完全折叠及退化拒绝。",
+      "next": "等待独立复核；不将通用解析两骨称作 Spine 专有运行时、多段逐关节拉伸或物理设备验收。",
       "record": null,
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
-      "verdict": "PARTIAL"
+      "verdict": "READY_FOR_REVIEW",
+      "additionalEvidence": [
+        "docs/anisotropic-hinge-2027-01-01.md",
+        "reports/v1.0.1/host/scaled-hinge/branch-choice.webp",
+        "reports/v1.0.1/host/scaled-hinge/report.json",
+        "reports/v1.0.1/host/scaled-hinge/samples.json"
+      ]
     },
     {
       "id": "SK08",
@@ -698,7 +708,15 @@
     "docs/dragonbones-ffd-and-winding-2027-01-01.md": "b8ed6919db1efe412ee84ec1f9bc8ef69cdc6bfbf137ad97c465957001d2be5e",
     "reports/v1.0.1/host/source-ffd/faces.webp": "ac48d7e764645baae574f0e7f133eb24c5e380baa2c82688ec23644c2d87a63a",
     "reports/v1.0.1/host/source-ffd/report.json": "2ee5e583ab494b37786821b14eae7b600613727a34288976725e497bdb5c69be",
-    "reports/v1.0.1/host/source-ffd/samples.json": "4220e5fdcbf742eb2fed4226c3f37db85f8969640af781b57e077ad47e80d0b7"
+    "reports/v1.0.1/host/source-ffd/samples.json": "4220e5fdcbf742eb2fed4226c3f37db85f8969640af781b57e077ad47e80d0b7",
+    "docs/anisotropic-hinge-2027-01-01.md": "558aa7736f68ffa2b7212f292b3917a610bdb0d933c258f775cf0be2039dfd31",
+    "reports/v1.0.1/host/scaled-hinge/branch-choice.webp": "791305f115e889567a65b8058b103b22377b39c7971b570e3f6ccfab326df614",
+    "reports/v1.0.1/host/scaled-hinge/report.json": "7d2f43c9154752974410262c3a3a55cb868e00213f16f9dba0ddfe29bc138e40",
+    "reports/v1.0.1/host/scaled-hinge/samples.json": "06592e783c2a7176f5136907b6b9df74e279fe8b5f8a6e561fd99a50df5ca491",
+    "docs/occupied-volume-bbw-2027-01-01.md": "d23570e5c12a8b654a9aaef954ede6acc6b5366b4504d25273790e9e6112789b",
+    "reports/v1.0.1/host/real-bbw/report.json": "8334576e2df95f7fa8d7619e0f14fc2ecc575dbab439e5780ed63154f39d0df0",
+    "reports/v1.0.1/host/real-bbw/weights.bin": "3840186c7b0e665938f9fc4742bcc1cbe754b2db3eb160e1bb5d3218c6a52297",
+    "reports/v1.0.1/host/real-bbw/weights.webp": "d43c439c8c9c1925060ad5a6aafc493d6afa190eb007fa293d3b440326541c32"
   },
   "independent": {
     "devices": [],

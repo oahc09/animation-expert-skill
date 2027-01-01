@@ -1,4 +1,5 @@
 #include "rig_checks.hpp"
+#include "scaled_hinge_checks.hpp"
 #include "deform.hpp"
 #include <glm/gtc/matrix_transform.hpp>
 #include <limits>
@@ -234,5 +235,5 @@ void chainIK() {
 }
 int main(int argc,char** argv) try {
     CHECK(argc==2);
-    arm(argv[1]);skin();solver();slotRuntime();versionedUpdate();deformSpaces();chainIK();
+    arm(argv[1]);skin();solver();slotRuntime();versionedUpdate();deformSpaces();chainIK();scaledHingeChecks();
 } catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 1;}
