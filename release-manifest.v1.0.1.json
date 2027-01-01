@@ -6,11 +6,16 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数",
-      "next": "复杂剪影、服摆近端歧义、独立标注和 3D/学习候选待验；六组为自制而非独立盲测",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点",
+      "next": "3D 头颈偏差、复杂服饰和不透明缺失解剖，以及独立标注盲测；此 3D 样本非独立，尚未达到 0.90。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/mesh-rig/report.json",
+        "reports/v1.0.1/host/mesh-rig/overlay.webp",
+        "docs/mesh-rig-2027-01-01.md"
+      ]
     },
     {
       "id": "T02",

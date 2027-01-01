@@ -1,0 +1,179 @@
+{
+  "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "meshTriangles": 3237,
+  "joints": 14,
+  "input": "triangle positions + a declared template with anatomical proportions; no joint/weight inputs in unassisted solver; same-rig authored prior, NOT blind or ML",
+  "unassisted": [
+    {
+      "resolution": 32,
+      "decision": "REVIEW",
+      "prior": {
+        "namedPCK05": 0.07142857142857142,
+        "namedCorrect": 1,
+        "directedSpatialEdgeF1": 0.0,
+        "jointErrors": {
+          "body": 0.054045216158676426,
+          "chest": 0.07280921412004987,
+          "neck": 0.07072729439728767,
+          "head": 0.10199416854366217,
+          "leftArm": 0.09007956452387082,
+          "leftElbow": 0.10847032179811092,
+          "rightArm": 0.0643234733276367,
+          "rightElbow": 0.055040452012569914,
+          "leftHip": 0.07295916253991475,
+          "leftKnee": 0.050769454546329036,
+          "leftAnkle": 0.06656153464073125,
+          "rightHip": 0.06506376444527769,
+          "rightKnee": 0.03302324048247473,
+          "rightAnkle": 0.05349041964755819
+        },
+        "manualCorrectionCount": 13
+      },
+      "alignedPrior": {
+        "namedPCK05": 0.7142857142857143,
+        "namedCorrect": 10,
+        "directedSpatialEdgeF1": 0.6923076923076923,
+        "jointErrors": {
+          "body": 0.021298481368288692,
+          "chest": 0.027992873778083818,
+          "neck": 0.044963495726404276,
+          "head": 0.08333459025198882,
+          "leftArm": 0.06364776480260476,
+          "leftElbow": 0.08018546236535262,
+          "rightArm": 0.045306829929263596,
+          "rightElbow": 0.06253333756557067,
+          "leftHip": 0.02567418507979346,
+          "leftKnee": 0.03737655604961955,
+          "leftAnkle": 0.0341875507284473,
+          "rightHip": 0.013553600316160212,
+          "rightKnee": 0.024774203836831366,
+          "rightAnkle": 0.02244871860718926
+        },
+        "manualCorrectionCount": 4
+      },
+      "mesh": {
+        "namedPCK05": 0.8571428571428571,
+        "namedCorrect": 12,
+        "directedSpatialEdgeF1": 0.8461538461538461,
+        "jointErrors": {
+          "body": 0.04579671931968119,
+          "chest": 0.024756131341438833,
+          "neck": 0.05671364468669889,
+          "head": 0.09195404633244669,
+          "leftArm": 0.027425926302188017,
+          "leftElbow": 0.04807216125150988,
+          "rightArm": 0.0311990894272709,
+          "rightElbow": 0.023884641570937996,
+          "leftHip": 0.024930963137010317,
+          "leftKnee": 0.03194873209668712,
+          "leftAnkle": 0.01387941892804094,
+          "rightHip": 0.011576923536818495,
+          "rightKnee": 0.027052153423340792,
+          "rightAnkle": 0.026696899958968415
+        },
+        "manualCorrectionCount": 2
+      },
+      "shell": 3155,
+      "filled": 1968,
+      "components": 1
+    },
+    {
+      "resolution": 48,
+      "decision": "CANDIDATE",
+      "prior": {
+        "namedPCK05": 0.07142857142857142,
+        "namedCorrect": 1,
+        "directedSpatialEdgeF1": 0.0,
+        "jointErrors": {
+          "body": 0.054045216158676426,
+          "chest": 0.07280921412004987,
+          "neck": 0.07072729439728767,
+          "head": 0.10199416854366217,
+          "leftArm": 0.09007956452387082,
+          "leftElbow": 0.10847032179811092,
+          "rightArm": 0.0643234733276367,
+          "rightElbow": 0.055040452012569914,
+          "leftHip": 0.07295916253991475,
+          "leftKnee": 0.050769454546329036,
+          "leftAnkle": 0.06656153464073125,
+          "rightHip": 0.06506376444527769,
+          "rightKnee": 0.03302324048247473,
+          "rightAnkle": 0.05349041964755819
+        },
+        "manualCorrectionCount": 13
+      },
+      "alignedPrior": {
+        "namedPCK05": 0.7142857142857143,
+        "namedCorrect": 10,
+        "directedSpatialEdgeF1": 0.6923076923076923,
+        "jointErrors": {
+          "body": 0.024292407622615506,
+          "chest": 0.026002613518072412,
+          "neck": 0.045793212647212755,
+          "head": 0.08343836186301368,
+          "leftArm": 0.06304504523751224,
+          "leftElbow": 0.07868649868945203,
+          "rightArm": 0.047464723052122744,
+          "rightElbow": 0.06690113919557177,
+          "leftHip": 0.022965931187892953,
+          "leftKnee": 0.04094707583665781,
+          "leftAnkle": 0.034655566753839934,
+          "rightHip": 0.011740276595037638,
+          "rightKnee": 0.03152558231113888,
+          "rightAnkle": 0.025740562697906737
+        },
+        "manualCorrectionCount": 4
+      },
+      "mesh": {
+        "namedPCK05": 0.8571428571428571,
+        "namedCorrect": 12,
+        "directedSpatialEdgeF1": 0.8461538461538461,
+        "jointErrors": {
+          "body": 0.042104369655833966,
+          "chest": 0.0199609174657032,
+          "neck": 0.055887370798143196,
+          "head": 0.07818369395340748,
+          "leftArm": 0.030636281797973168,
+          "leftElbow": 0.01717157347874735,
+          "rightArm": 0.02093968901364419,
+          "rightElbow": 0.02834010280776848,
+          "leftHip": 0.01614529630148392,
+          "leftKnee": 0.013604106016089593,
+          "leftAnkle": 0.011559588639306048,
+          "rightHip": 0.005710821252240107,
+          "rightKnee": 0.013188313878302072,
+          "rightAnkle": 0.010900214185027087
+        },
+        "manualCorrectionCount": 2
+      },
+      "shell": 7469,
+      "filled": 7818,
+      "components": 1
+    }
+  ],
+  "assisted": {
+    "namedPCK05": 0.8571428571428571,
+    "namedCorrect": 12,
+    "directedSpatialEdgeF1": 0.8461538461538461,
+    "jointErrors": {
+      "body": 0.042104369655833966,
+      "chest": 0.0199609174657032,
+      "neck": 0.055887370798143196,
+      "head": 0.07818369395340748,
+      "leftArm": 0.030636281797973168,
+      "leftElbow": 0.01717157347874735,
+      "rightArm": 0.02093968901364419,
+      "rightElbow": 0.02834010280776848,
+      "leftHip": 0.01614529630148392,
+      "leftKnee": 0.0,
+      "leftAnkle": 0.040219947762285796,
+      "rightHip": 0.005710821252240107,
+      "rightKnee": 0.013188313878302072,
+      "rightAnkle": 0.010900214185027087
+    },
+    "manualCorrectionCount": 2
+  },
+  "pinned": [
+    "leftKnee"
+  ]
+}

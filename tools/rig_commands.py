@@ -1,7 +1,7 @@
 """Shared CLI contract for the repository and the isolated installable advisor."""
 from pathlib import Path
 
-BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette')
+BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette','fit-mesh-rig')
 COMMANDS=('import-check','inspect-slot',*BINDING)
 
 def register(commands):
@@ -23,6 +23,12 @@ def register(commands):
     for name in ('solve-volume','compare-deform'):
         sub=commands.add_parser(name,help='run authored volume/planar cases; write report and comparison')
         sub.add_argument('--out',type=Path,required=True)
+    mesh=commands.add_parser('fit-mesh-rig',help='fit a named tree inside an unlabelled triangle soup; writes an editable candidate or REVIEW')
+    mesh.add_argument('--geometry',type=Path,required=True,help='JSON list of triangles, with 3 XYZ positions per triangle')
+    mesh.add_argument('--template',type=Path,required=True,help='JSON named tree with normalized XYZ priors')
+    mesh.add_argument('--pins',type=Path,help='optional JSON stable joint name to exact input-space XYZ')
+    mesh.add_argument('--upright-trunk',action='store_true',help='explicitly declared upright biped canonical axes; never mirror a missing limb')
+    mesh.add_argument('--resolution',type=int,default=48);mesh.add_argument('--out',type=Path,required=True)
     fit=commands.add_parser('fit-silhouette',help='match a named rest template to an explicit alpha/grayscale silhouette')
     fit.add_argument('--mask',type=Path,required=True);fit.add_argument('--template',type=Path,required=True)
     fit.add_argument('--out',type=Path,required=True)
@@ -33,6 +39,12 @@ def register(commands):
 
 def run(args,cli):
     try:
+        if args.command=='fit-mesh-rig':
+            import json
+            from tools.mesh_rig import fit
+            result=fit(json.loads(args.geometry.read_text()),json.loads(args.template.read_text()),args.resolution,json.loads(args.pins.read_text()) if args.pins else None,args.upright_trunk)
+            args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(result,indent=2)+'\n')
+            return 0 if result['decision']=='CANDIDATE' else 3
         if args.command=='fit-silhouette':
             from tools.rig_embedding import run_cli
             return run_cli(args)
