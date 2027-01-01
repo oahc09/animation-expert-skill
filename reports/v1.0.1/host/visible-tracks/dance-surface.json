@@ -1,0 +1,476 @@
+{
+  "truth": "ray",
+  "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "clip": "Dance",
+  "frames": 32,
+  "frozenScoringOnly": [
+    18,
+    33
+  ],
+  "countsByLayer": {
+    "hands": 8,
+    "head": 8,
+    "torso": 8
+  },
+  "cameraMedianErrorPx": 0.0005214730639383348,
+  "cameraMaxErrorPx": 0.0016594941558010893,
+  "cameraMissing": 0,
+  "visibleGroundTruth": 484,
+  "knownVisible": 188,
+  "coverage": 0.3884297520661157,
+  "unknownEntireOccluder": 120,
+  "occluderPointCount": 120,
+  "visibilityFalsePositive": 23,
+  "confirmedReacquisitions": 2,
+  "medianVisibleErrorPx": 1.7387865889969962,
+  "p95VisibleErrorPx": 40.25990778496754,
+  "medianCameraCompensatedHoldPx": 6.544953230747355,
+  "scope": "Source rig and triangle IDs for independent scoring and initial anchor stratification only, not predictions. Rigid/morph and skinned mesh + synthetic camera/occluder. Null = unsupported, no hidden joints inferred.",
+  "holdoutCoverageDenominator": 384,
+  "holdoutEmitted": 30,
+  "heldoutLayers": {
+    "head": {
+      "visible": 112,
+      "knownVisible": 30,
+      "pixelRMSE": 34.598230332290605,
+      "wrongVisibility": 0,
+      "rigidVsArapKnownPointMedian": null
+    },
+    "torso": {
+      "visible": 96,
+      "knownVisible": 0,
+      "pixelRMSE": null,
+      "wrongVisibility": 0,
+      "rigidVsArapKnownPointMedian": null
+    },
+    "hands": {
+      "visible": 61,
+      "knownVisible": 0,
+      "pixelRMSE": null,
+      "wrongVisibility": 0,
+      "rigidVsArapKnownPointMedian": null
+    }
+  },
+  "strictFaceMissWitnesses": [
+    {
+      "frame": 4,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 2.0303804856486445,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1033,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.2869221944259424
+    },
+    {
+      "frame": 5,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 3.730647507395032,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1033,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.3618935220043413
+    },
+    {
+      "frame": 6,
+      "seed": 2,
+      "referenceTriangle": 1490,
+      "referenceNode": 13,
+      "barycentric": [
+        0.06939762930573541,
+        0.22496805083970436,
+        0.7056343198545602
+      ],
+      "imageErrorPx": 1.9289566497166597,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1521,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.4574328507873715
+    },
+    {
+      "frame": 6,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 5.7433804221565214,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1029,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.4489675086437375
+    },
+    {
+      "frame": 7,
+      "seed": 2,
+      "referenceTriangle": 1490,
+      "referenceNode": 13,
+      "barycentric": [
+        0.06939762930573541,
+        0.22496805083970436,
+        0.7056343198545602
+      ],
+      "imageErrorPx": 2.370255731203234,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1521,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.4679338798160353
+    },
+    {
+      "frame": 7,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 7.669567472112163,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1029,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.4664859317735215
+    },
+    {
+      "frame": 7,
+      "seed": 13,
+      "referenceTriangle": 845,
+      "referenceNode": 7,
+      "barycentric": [
+        0.3881600082154324,
+        0.47982360046515465,
+        0.13201639131941295
+      ],
+      "imageErrorPx": 0.8421149596335867,
+      "rasterNodes": [
+        7
+      ],
+      "nearestRayTriangle": 284,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.1883389073298518
+    },
+    {
+      "frame": 8,
+      "seed": 2,
+      "referenceTriangle": 1490,
+      "referenceNode": 13,
+      "barycentric": [
+        0.06939762930573541,
+        0.22496805083970436,
+        0.7056343198545602
+      ],
+      "imageErrorPx": 2.6831802096537296,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1521,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.4759320853568152
+    },
+    {
+      "frame": 8,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 8.846012400077413,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1029,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.479848801907587
+    },
+    {
+      "frame": 8,
+      "seed": 11,
+      "referenceTriangle": 250,
+      "referenceNode": 7,
+      "barycentric": [
+        0.8521508045713894,
+        0.045156206526606554,
+        0.10269298890200408
+      ],
+      "imageErrorPx": 2.6413675213005203,
+      "rasterNodes": [
+        7,
+        13
+      ],
+      "nearestRayTriangle": 913,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.8167999912032438
+    },
+    {
+      "frame": 8,
+      "seed": 13,
+      "referenceTriangle": 845,
+      "referenceNode": 7,
+      "barycentric": [
+        0.3881600082154324,
+        0.47982360046515465,
+        0.13201639131941295
+      ],
+      "imageErrorPx": 0.9196880035225913,
+      "rasterNodes": [
+        7,
+        61
+      ],
+      "nearestRayTriangle": 284,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.1902927476361181
+    },
+    {
+      "frame": 9,
+      "seed": 2,
+      "referenceTriangle": 1490,
+      "referenceNode": 13,
+      "barycentric": [
+        0.06939762930573541,
+        0.22496805083970436,
+        0.7056343198545602
+      ],
+      "imageErrorPx": 2.8436294624596345,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1521,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.4784164094872285
+    },
+    {
+      "frame": 9,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 9.33635163648216,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1029,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.4839944441083204
+    },
+    {
+      "frame": 9,
+      "seed": 13,
+      "referenceTriangle": 845,
+      "referenceNode": 7,
+      "barycentric": [
+        0.3881600082154324,
+        0.47982360046515465,
+        0.13201639131941295
+      ],
+      "imageErrorPx": 0.9084269981379526,
+      "rasterNodes": [
+        7,
+        61
+      ],
+      "nearestRayTriangle": 284,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.1908986895795553
+    },
+    {
+      "frame": 10,
+      "seed": 2,
+      "referenceTriangle": 1490,
+      "referenceNode": 13,
+      "barycentric": [
+        0.06939762930573541,
+        0.22496805083970436,
+        0.7056343198545602
+      ],
+      "imageErrorPx": 2.7070552334428384,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1521,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.4731495270791781
+    },
+    {
+      "frame": 10,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 8.55939923075832,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1029,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.4752017316235106
+    },
+    {
+      "frame": 10,
+      "seed": 13,
+      "referenceTriangle": 845,
+      "referenceNode": 7,
+      "barycentric": [
+        0.3881600082154324,
+        0.47982360046515465,
+        0.13201639131941295
+      ],
+      "imageErrorPx": 1.020053107696336,
+      "rasterNodes": [
+        7,
+        61
+      ],
+      "nearestRayTriangle": 284,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.18961342972205342
+    },
+    {
+      "frame": 11,
+      "seed": 2,
+      "referenceTriangle": 1490,
+      "referenceNode": 13,
+      "barycentric": [
+        0.06939762930573541,
+        0.22496805083970436,
+        0.7056343198545602
+      ],
+      "imageErrorPx": 2.8480138509185173,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1521,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.4784164107297719
+    },
+    {
+      "frame": 11,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 9.372493774057753,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1029,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.4839944454337952
+    },
+    {
+      "frame": 11,
+      "seed": 13,
+      "referenceTriangle": 845,
+      "referenceNode": 7,
+      "barycentric": [
+        0.3881600082154324,
+        0.47982360046515465,
+        0.13201639131941295
+      ],
+      "imageErrorPx": 0.912126503573148,
+      "rasterNodes": [
+        7,
+        61
+      ],
+      "nearestRayTriangle": 284,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.19089868973730734
+    },
+    {
+      "frame": 12,
+      "seed": 2,
+      "referenceTriangle": 1490,
+      "referenceNode": 13,
+      "barycentric": [
+        0.06939762930573541,
+        0.22496805083970436,
+        0.7056343198545602
+      ],
+      "imageErrorPx": 2.344321956232613,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1521,
+      "nearestRayNode": 13,
+      "frontDepthGap": 0.4761215377829815
+    },
+    {
+      "frame": 12,
+      "seed": 9,
+      "referenceTriangle": 133,
+      "referenceNode": 7,
+      "barycentric": [
+        0.02675060333481015,
+        0.9098104509404007,
+        0.06343894572478914
+      ],
+      "imageErrorPx": 8.778647029952397,
+      "rasterNodes": [
+        13
+      ],
+      "nearestRayTriangle": 1029,
+      "nearestRayNode": 13,
+      "frontDepthGap": 1.4849089784406897
+    },
+    {
+      "frame": 12,
+      "seed": 13,
+      "referenceTriangle": 845,
+      "referenceNode": 7,
+      "barycentric": [
+        0.3881600082154324,
+        0.47982360046515465,
+        0.13201639131941295
+      ],
+      "imageErrorPx": 0.9540899039620252,
+      "rasterNodes": [
+        7,
+        61
+      ],
+      "nearestRayTriangle": 284,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.19123192938487177
+    }
+  ]
+}

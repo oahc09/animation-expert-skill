@@ -79,15 +79,20 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位",
-      "next": "自然自遮挡出现 4 次身份误认；真实摄影、多角度及独立片段复核未过，不将未知轨迹算通过。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。",
+      "next": "保留原 Wave 光栅评分 4 次误认。独立连续深度评分 Wave 5 次、留出的 Dance 23 次错判，Dance P95 达 40.26 px；灰度同值异色遮挡已修，真正身份仍有歧义。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "reports/v1.0.1/host/visible-tracks/report.json",
         "reports/v1.0.1/host/visible-tracks/overlay.webp",
-        "reports/v1.0.1/host/visible-tracks/tracks.json"
+        "reports/v1.0.1/host/visible-tracks/tracks.json",
+        "reports/v1.0.1/host/visible-tracks/wave-raster-rechecked.json",
+        "reports/v1.0.1/host/visible-tracks/wave-surface.json",
+        "reports/v1.0.1/host/visible-tracks/dance-surface.json",
+        "reports/v1.0.1/host/visible-tracks/wave-surface.webp",
+        "reports/v1.0.1/host/visible-tracks/dance-surface.webp"
       ]
     },
     {
@@ -626,7 +631,12 @@
     "reports/v1.0.1/host/camera-runtime/takes.webp": "6708987be19083c3ce3d0aa3d214c36722ddf0371de0791fad63dd2ee84a8a99",
     "reports/v1.0.1/host/camera-runtime/report.json": "2ebb1a165b73a5e198da1db4292c1ca1a88fbcb5c56b67f74bb57cb386730944",
     "fixtures/camera/cast.json": "fef2c92433ec5adad868b88967563d2bde1c7f89733452b15ed236ff70ee34be",
-    "docs/mesh-rig-2027-01-01.md": "9937a5317cebf9e7ee9f5f18b35fbc77fb507dd40bb7bb6fdcd723d1d25a95d1"
+    "docs/mesh-rig-2027-01-01.md": "9937a5317cebf9e7ee9f5f18b35fbc77fb507dd40bb7bb6fdcd723d1d25a95d1",
+    "reports/v1.0.1/host/visible-tracks/wave-raster-rechecked.json": "a9da6ca101508472bcafd4683256658524b81f2415522b05942f0dc91dca93fb",
+    "reports/v1.0.1/host/visible-tracks/wave-surface.json": "2d4b0944abb581ffbb73df113112ee0f417df5795582a0e3d0b5c3c9257184bb",
+    "reports/v1.0.1/host/visible-tracks/dance-surface.json": "f190bd66950f5dc14311c91a8f217de2f78c1fefd7e994b4e89dae98c7b3b992",
+    "reports/v1.0.1/host/visible-tracks/wave-surface.webp": "4a05d48540a19db0b5533bfd0a0d9d6bb6dedeed3dc12fb93dd1fb95fd0d38d0",
+    "reports/v1.0.1/host/visible-tracks/dance-surface.webp": "5c8f9484a51dd157a1d75c8a32dba9467491ed5f4b44d762c1cca3bd1a15edf3"
   },
   "independent": {
     "devices": [],

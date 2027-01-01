@@ -7,3 +7,17 @@
 [画面对照](../reports/v1.0.1/host/visible-tracks/overlay.webp)（橙圈：已知真实表面；青点：图像观测） · [逐帧可编辑轨迹](../reports/v1.0.1/host/visible-tracks/tracks.json) · [分层误差](../reports/v1.0.1/host/visible-tracks/report.json)。对不含艺术参考数据的标准 200 px 平移，[另附连续留出与退化用例](../reports/v1.0.1/host/reference-edit/report.json)：留出 RMSE 0.264 px，不同于此具身角色回放。完整未见身份、弱纹理和不可恢复的遮挡不以高置信度交付，不使用 CoTracker 受限模型。
 
 `OPENBLAS_NUM_THREADS=1 python -m tools.visible_tracks_case --asset path/to/RobotExpressive.glb --out out/visible-tracks`。
+
+## 复审：看起来位置接近，不等于原来的表面还可见
+
+灰度 LK 在目标被**完全等亮的异色纹理**盖住时，给出置信度 1.0 的错误跟踪。保留首帧 RGB 色度、在局部纹理比对和重定位两处核验色度后，同一负例连续返回未知；遮挡物撤掉后恢复，整体曝光变暗 20% 仍能跟踪。灰度逐像素相等的条件由测试直接检查。它不能解决外观也相同的物体之间的身份问题。
+
+原 Wave 3×3 三角形 ID 评分完整保留。四个误认全来自第 15 号锚点：其目标为躯干 249 号三角形，但连续射线最先遇到同一躯干的 882 号面，深度差约 0.1368 原始单位，屏幕位置仅差 0.11–0.19 px。这不是四种不同故障，也不应按“同一躯干”修改为通过。由此新增第二套真值：首帧在像素亚位置通过连续投影三角形求最近交点绑定；随后以精确的重心深度与所有可能前表面比较，拒绝全遮挡区。后续 RGB 跟踪仍不可读取网格/深度/真值。两种口径的锚点不同，不是修复前后精度提升比较。
+
+| 原作者动作 / 评分 | 真实可见中有预测 | 误判可见 | 已预测可见点中位 / P95 误差 | 全挡板未知 |
+|---|---:|---:|---:|---:|
+| Wave / 原光栅与新色度控制 | 367/557 | 4 | 0.33 / 2.12 px | 120/120 |
+| Wave / 连续三维表面 | 354/512 | 5 | 0.30 / 3.84 px | 120/120 |
+| Dance / 连续三维表面，未用于修复 | 188/484 | 23 | 1.74 / 40.26 px | 120/120 |
+
+[Wave 完整旧口径复验](../reports/v1.0.1/host/visible-tracks/wave-raster-rechecked.json) · [Wave 新表面真值](../reports/v1.0.1/host/visible-tracks/wave-surface.json) · [Dance 逐项错误](../reports/v1.0.1/host/visible-tracks/dance-surface.json) · [Dance 八帧对照](../reports/v1.0.1/host/visible-tracks/dance-surface.webp)。快速挥舞和重新显露时，单个二维点无法保证远端重定位正确；当前不能宣布通用反推完成。用上面复现命令加 `--truth raster` 复跑旧口径，加 `--truth ray --clip Dance` 复跑新留出样本。图像是真实源网格的软件参考画面，不是实拍或真机。

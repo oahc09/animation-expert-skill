@@ -1,0 +1,136 @@
+{
+  "assetSHA256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "clip": "Wave",
+  "frames": 32,
+  "frozenScoringOnly": [
+    18,
+    33
+  ],
+  "countsByLayer": {
+    "hands": 8,
+    "head": 8,
+    "torso": 8
+  },
+  "cameraMedianErrorPx": 0.0007523993735491152,
+  "cameraMaxErrorPx": 0.0016594941558010893,
+  "cameraMissing": 0,
+  "visibleGroundTruth": 557,
+  "knownVisible": 367,
+  "coverage": 0.6588868940754039,
+  "unknownEntireOccluder": 120,
+  "occluderPointCount": 120,
+  "visibilityFalsePositive": 4,
+  "confirmedReacquisitions": 11,
+  "medianVisibleErrorPx": 0.33029180732449326,
+  "p95VisibleErrorPx": 2.117795538994592,
+  "medianCameraCompensatedHoldPx": 2.436161384845863,
+  "scope": "Source rig and triangle IDs for independent scoring and initial anchor stratification only, not predictions. Rigid/morph and skinned mesh + synthetic camera/occluder. Null = unsupported, no hidden joints inferred.",
+  "holdoutCoverageDenominator": 384,
+  "holdoutEmitted": 154,
+  "heldoutLayers": {
+    "head": {
+      "visible": 112,
+      "knownVisible": 48,
+      "pixelRMSE": 1.804259996677648,
+      "wrongVisibility": 0,
+      "rigidVsArapKnownPointMedian": {
+        "rigid": 1.8728822221672452,
+        "residual": 1.747546869029378
+      }
+    },
+    "torso": {
+      "visible": 103,
+      "knownVisible": 68,
+      "pixelRMSE": 0.4845804819332935,
+      "wrongVisibility": 0,
+      "rigidVsArapKnownPointMedian": {
+        "rigid": 0.294215327353888,
+        "residual": 0.24127553845859978
+      }
+    },
+    "hands": {
+      "visible": 107,
+      "knownVisible": 38,
+      "pixelRMSE": 0.8207102859895599,
+      "wrongVisibility": 0,
+      "rigidVsArapKnownPointMedian": {
+        "rigid": 0.39624515089180745,
+        "residual": 0.2911825701121502
+      }
+    }
+  },
+  "strictFaceMissWitnesses": [
+    {
+      "frame": 3,
+      "seed": 15,
+      "referenceTriangle": 249,
+      "referenceNode": 7,
+      "barycentric": [
+        0.21170109221776348,
+        0.737292613651165,
+        0.051006294131071495
+      ],
+      "imageErrorPx": 0.11223009727394324,
+      "rasterNodes": [
+        7
+      ],
+      "nearestRayTriangle": 882,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.13678627061139526
+    },
+    {
+      "frame": 4,
+      "seed": 15,
+      "referenceTriangle": 249,
+      "referenceNode": 7,
+      "barycentric": [
+        0.21170109221776348,
+        0.737292613651165,
+        0.051006294131071495
+      ],
+      "imageErrorPx": 0.15532125735277996,
+      "rasterNodes": [
+        7
+      ],
+      "nearestRayTriangle": 882,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.13678627061139592
+    },
+    {
+      "frame": 6,
+      "seed": 15,
+      "referenceTriangle": 249,
+      "referenceNode": 7,
+      "barycentric": [
+        0.21170109221776348,
+        0.737292613651165,
+        0.051006294131071495
+      ],
+      "imageErrorPx": 0.12729058331208734,
+      "rasterNodes": [
+        7
+      ],
+      "nearestRayTriangle": 882,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.13678627061139603
+    },
+    {
+      "frame": 9,
+      "seed": 15,
+      "referenceTriangle": 249,
+      "referenceNode": 7,
+      "barycentric": [
+        0.21170109221776348,
+        0.737292613651165,
+        0.051006294131071495
+      ],
+      "imageErrorPx": 0.19363662317570604,
+      "rasterNodes": [
+        7
+      ],
+      "nearestRayTriangle": 882,
+      "nearestRayNode": 7,
+      "frontDepthGap": 0.13678627061139514
+    }
+  ]
+}

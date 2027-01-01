@@ -12,17 +12,30 @@ def zscore(a,b):
     a=a.astype(float);b=b.astype(float);a-=a.mean();b-=b.mean()
     return float((a*b).sum()/max(1e-8,np.linalg.norm(a)*np.linalg.norm(b)))
 
+def chroma_consistent(anchor, frame, xy):
+    """Reject an isoluminant replacement even if optical flow and grayscale NCC both agree.
+    Per-pixel RGB proportions ignore common exposure gain. Very dark pixels are not
+    reliable colour measurements; fall back to the existing intensity tests there.
+    """
+    now=patch(frame,xy,6)
+    if now is None:return False
+    a=anchor.astype('float32');b=now.astype('float32')
+    sa=a.sum(axis=2);sb=b.sum(axis=2);keep=(sa>45)&(sb>45)
+    if keep.sum()<12:return True
+    err=np.linalg.norm(a[keep]/sa[keep,None]-b[keep]/sb[keep,None],axis=1)
+    return np.median(err)<.19
+
 class VisibleTracks:
     def __init__(self,frame,seeds):
         self.g=gray(frame);self.seed=np.array(seeds,'float32');self.pos=self.seed.copy();self.live=np.ones(len(seeds),bool)
-        self.tpl=[patch(self.g,p,6) for p in seeds];self.vel=np.zeros_like(self.pos)
+        self.tpl=[patch(self.g,p,6) for p in seeds];self.chroma=[patch(frame,p,6) for p in seeds]
         if any(t is None or t.std()<4 for t in self.tpl):raise ValueError('insufficient distinguishable first-frame texture')
     def update(self,frame):
         g=gray(frame);p=self.pos.reshape(-1,1,2);kw=dict(winSize=(19,19),maxLevel=2,criteria=(cv2.TERM_CRITERIA_COUNT|cv2.TERM_CRITERIA_EPS,24,.01))
         q,ok,err=cv2.calcOpticalFlowPyrLK(self.g,g,p,None,**kw);b,okb,_=cv2.calcOpticalFlowPyrLK(g,self.g,q,None,**kw)
         fb=np.linalg.norm(b-p,axis=2)[:,0];out=[]
         for i,v in enumerate(q[:,0]):
-            score=zscore(self.tpl[i],patch(g,v,6));good=self.live[i] and ok[i,0] and okb[i,0] and fb[i]<1.15 and err[i,0]<28 and score>.52
+            score=zscore(self.tpl[i],patch(g,v,6));good=self.live[i] and ok[i,0] and okb[i,0] and fb[i]<1.15 and err[i,0]<28 and score>.52 and chroma_consistent(self.chroma[i],frame,v)
             method='observed'
             if not good:
                 method='unknown';cx,cy=np.rint(self.pos[i]).astype(int);rad=42
@@ -31,7 +44,8 @@ class VisibleTracks:
                     scores=cv2.matchTemplate(roi,self.tpl[i],cv2.TM_CCOEFF_NORMED);_,strong,_,(u,w)=cv2.minMaxLoc(scores)
                     dup=scores.copy();dup[max(0,w-6):w+7,max(0,u-6):u+7]=-1
                     if strong>.87 and strong-dup.max()>.085:
-                        v=np.array([x0+u+6,y0+w+6],dtype='float32');good=True;score=strong;method='reacquired'
+                        candidate=np.array([x0+u+6,y0+w+6],dtype='float32')
+                        if chroma_consistent(self.chroma[i],frame,candidate):v=candidate;good=True;score=strong;method='reacquired'
             if good:self.pos[i]=v
             self.live[i]=bool(good);out.append(dict(xy=self.pos[i].astype(float).tolist() if good else None,confidence=float(max(0,min(1,score))) if good else 0.,source=method))
         self.g=g;return out
