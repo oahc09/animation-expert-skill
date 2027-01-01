@@ -6,8 +6,8 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。",
-      "next": "仍缺跨作者独立盲测、牛的拒识和控制骨/变形骨语义；全部提议边F1仅0.727，不将可比边命中率冒充F1。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。",
+      "next": "仍缺跨作者独立盲测、牛的拒识、泛化。类型化导出在已见6角色空间边F1 0.889，尚低于0.90。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL",
@@ -29,7 +29,10 @@
         "reports/v1.0.1/host/quad-sections/overlay.webp",
         "docs/author-family-rig-calibration-2027-01-01.md",
         "reports/v1.0.1/host/family-rig/eight-animals.json",
-        "reports/v1.0.1/host/family-rig/eight-animals.webp"
+        "reports/v1.0.1/host/family-rig/eight-animals.webp",
+        "docs/rig-interchange-and-reference-video-2027-01-01.md",
+        "reports/v1.0.1/host/control-interchange/Horse.gltf",
+        "reports/v1.0.1/host/control-interchange/six-readbacks.json"
       ]
     },
     {
@@ -113,7 +116,7 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。",
       "next": "默认不变：Dance头/躯干仍无可信重现，P95 5.07→7.34px；Walking误报6→11。完整跨域与盲评仍缺。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
@@ -134,7 +137,10 @@
         "reports/v1.0.1/host/temporal-bank/same-frame.webp",
         "docs/video-endpoint-tracking-2027-01-01.md",
         "reports/v1.0.1/host/endpoint-tracks/five-clips.json",
-        "reports/v1.0.1/host/endpoint-tracks/dance.webp"
+        "reports/v1.0.1/host/endpoint-tracks/dance.webp",
+        "docs/rig-interchange-and-reference-video-2027-01-01.md",
+        "reports/v1.0.1/host/camera-pair/frozen.json",
+        "reports/v1.0.1/host/camera-pair/result.json"
       ]
     },
     {
@@ -639,7 +645,7 @@
     {
       "id": "E",
       "scope": "case",
-      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。",
+      "hostResult": "相机/前景分离、锁键、遮挡拒绝、连续留出与导出 真实授权四足第二角色，按整段动作留出训练/编辑，9窗、360个隐藏关节帧与六份可独立重建的模型/安全回退补丁；无脚控轨时57/180足帧获支持，Run 0/60，保留足滑反例。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。",
       "next": "需独立视觉/盲评；无足压真值、跨域预训练及遮挡视频到任意3D角色完整重建未证。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "verdict": "PARTIAL",
@@ -656,7 +662,10 @@
         "reports/v1.0.1/host/fox-edit/report.json",
         "docs/video-endpoint-tracking-2027-01-01.md",
         "reports/v1.0.1/host/endpoint-tracks/five-clips.json",
-        "reports/v1.0.1/host/endpoint-tracks/dance.webp"
+        "reports/v1.0.1/host/endpoint-tracks/dance.webp",
+        "docs/rig-interchange-and-reference-video-2027-01-01.md",
+        "reports/v1.0.1/host/camera-pair/frozen.json",
+        "reports/v1.0.1/host/camera-pair/result.json"
       ]
     },
     {
@@ -991,7 +1000,12 @@
     "reports/v1.0.1/host/endpoint-tracks/five-clips.json": "cd965983f6073b9f57e91f0393ccaf67a35e11c21b4de1b1ee38306e9d0f9507",
     "reports/v1.0.1/host/family-rig/eight-animals.json": "a8d7e80fc8bea1fa088cb099d81f99d7075253a1ebd6ab431f198234d54b0e82",
     "reports/v1.0.1/host/family-rig/eight-animals.webp": "81f0b12b2be0db4ed9ee10be16efcfd7d17b22253f8c1bd7a2076b947bec7672",
-    "reports/v1.0.1/host/signal-corpus/slr1.json": "6a155d4e44334a65213b3c0a875d30a9b0cc483f8f072bf38eec4d0aa8758f18"
+    "reports/v1.0.1/host/signal-corpus/slr1.json": "6a155d4e44334a65213b3c0a875d30a9b0cc483f8f072bf38eec4d0aa8758f18",
+    "docs/rig-interchange-and-reference-video-2027-01-01.md": "5098973cbd0a81e241027e314601e27339213724af0e89028025ba0f081e4f23",
+    "reports/v1.0.1/host/control-interchange/Horse.gltf": "a80679fda5651e94ac9b4aeb64f36a7f55b4098a8f9f425f3bf1fa82043e6226",
+    "reports/v1.0.1/host/control-interchange/six-readbacks.json": "4ef97db7ab8ac22ed9fe7f200451213b73df01af298477053b870a6f87769b34",
+    "reports/v1.0.1/host/camera-pair/frozen.json": "351d4be99c069b67b51125791df6d15db622f34fa2c139689a8d5fa61bdc2da7",
+    "reports/v1.0.1/host/camera-pair/result.json": "4612c1823602b73fa8eb6dd36d3322d0eba548e571c434fa38a34f7f084b43be"
   },
   "independent": {
     "devices": [],

@@ -1,0 +1,60 @@
+{
+  "inputPins": 158,
+  "withGT": 152,
+  "gtUnknown": 6,
+  "referenceSHA256": "f57359dd1a35907322f7a890a5e61bd0dd421aac89fd51ba0c71bf3a7e0a8890",
+  "frozenPredictionsSHA256": "351d4be99c069b67b51125791df6d15db622f34fa2c139689a8d5fa61bdc2da7",
+  "metrics": {
+    "confirmed": {
+      "available": {
+        "count": 152,
+        "mean": 0.1658217178823965,
+        "median": 0.03952981692918274,
+        "p95": 0.6548206250673654,
+        "overOne": 6
+      },
+      "common": {
+        "count": 152,
+        "mean": 0.1658217178823965,
+        "median": 0.03952981692918274,
+        "p95": 0.6548206250673654,
+        "overOne": 6
+      },
+      "unknownGTEmissions": 6
+    },
+    "online": {
+      "available": {
+        "count": 152,
+        "mean": 0.1462617902101778,
+        "median": 0.043274172220124425,
+        "p95": 0.6597708098779594,
+        "overOne": 5
+      },
+      "common": {
+        "count": 152,
+        "mean": 0.1462617902101778,
+        "median": 0.043274172220124425,
+        "p95": 0.6597708098779594,
+        "overOne": 5
+      },
+      "unknownGTEmissions": 6
+    },
+    "zero-motion-control": {
+      "available": {
+        "count": 152,
+        "mean": 1.2243134174074415,
+        "median": 1.2451302514313531,
+        "p95": 1.721684209059938,
+        "overOne": 117
+      },
+      "common": {
+        "count": 152,
+        "mean": 1.2243134174074415,
+        "median": 1.2451302514313531,
+        "p95": 1.721684209059938,
+        "overOne": 117
+      },
+      "unknownGTEmissions": 6
+    }
+  }
+}

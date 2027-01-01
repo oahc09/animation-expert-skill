@@ -1,0 +1,226 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "animation-expert-skill editable control layout"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "AnimationRig",
+      "extras": {
+        "role": "virtualRoot"
+      },
+      "children": [
+        1,
+        5,
+        8,
+        11,
+        14
+      ]
+    },
+    {
+      "name": "pelvis",
+      "translation": [
+        -6.42106151518674e-07,
+        3.004607092940487,
+        -1.4420308314269186
+      ],
+      "extras": {
+        "stableId": "pelvis",
+        "role": "deform"
+      },
+      "children": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "name": "chest",
+      "translation": [
+        2.3759695256381945e-09,
+        -0.38439259943283544,
+        1.5504090819696168
+      ],
+      "extras": {
+        "stableId": "chest",
+        "role": "deform"
+      },
+      "children": [
+        9,
+        12
+      ]
+    },
+    {
+      "name": "hindMinusUpper",
+      "translation": [
+        -0.44239432566104486,
+        0.010358168259215983,
+        0.3072144052072503
+      ],
+      "extras": {
+        "stableId": "hindMinusUpper",
+        "role": "deform"
+      },
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "hindMinusBend",
+      "translation": [
+        -0.008987237335125242,
+        -0.8118199084296647,
+        0.39945474292630745
+      ],
+      "extras": {
+        "stableId": "hindMinusBend",
+        "role": "deform"
+      }
+    },
+    {
+      "name": "hindMinusTip",
+      "translation": [
+        -0.44282849548605346,
+        0.3636297616747145,
+        -1.8156929204399228
+      ],
+      "extras": {
+        "stableId": "hindMinusTip",
+        "role": "control",
+        "targetFor": "hindMinusBend"
+      }
+    },
+    {
+      "name": "hindPlusUpper",
+      "translation": [
+        0.44239189096937775,
+        0.01037678540102327,
+        0.3072613746282282
+      ],
+      "extras": {
+        "stableId": "hindPlusUpper",
+        "role": "deform"
+      },
+      "children": [
+        7
+      ]
+    },
+    {
+      "name": "hindPlusBend",
+      "translation": [
+        0.008988658056865662,
+        -0.8118283241920707,
+        0.3994095045353008
+      ],
+      "extras": {
+        "stableId": "hindPlusBend",
+        "role": "deform"
+      }
+    },
+    {
+      "name": "hindPlusTip",
+      "translation": [
+        0.442828027070873,
+        0.3636297616747145,
+        -1.8156925294194375
+      ],
+      "extras": {
+        "stableId": "hindPlusTip",
+        "role": "control",
+        "targetFor": "hindPlusBend"
+      }
+    },
+    {
+      "name": "foreMinusUpper",
+      "translation": [
+        -0.4100217225246117,
+        -0.2060778299432755,
+        1.2276401440997213
+      ],
+      "extras": {
+        "stableId": "foreMinusUpper",
+        "role": "deform"
+      },
+      "children": [
+        10
+      ]
+    },
+    {
+      "name": "foreMinusBend",
+      "translation": [
+        0.0031673709732676913,
+        -1.1243383118574617,
+        0.1395170377460131
+      ],
+      "extras": {
+        "stableId": "foreMinusBend",
+        "role": "deform"
+      }
+    },
+    {
+      "name": "foreMinusTip",
+      "translation": [
+        -0.4117517135040248,
+        0.3636297616747145,
+        1.3448443744964325
+      ],
+      "extras": {
+        "stableId": "foreMinusTip",
+        "role": "control",
+        "targetFor": "foreMinusBend"
+      }
+    },
+    {
+      "name": "forePlusUpper",
+      "translation": [
+        0.41002035164503425,
+        -0.20607474737374432,
+        1.227646185503409
+      ],
+      "extras": {
+        "stableId": "forePlusUpper",
+        "role": "deform"
+      },
+      "children": [
+        13
+      ]
+    },
+    {
+      "name": "forePlusBend",
+      "translation": [
+        -0.003165280197456599,
+        -1.1243392113419879,
+        0.13951108180937744
+      ],
+      "extras": {
+        "stableId": "forePlusBend",
+        "role": "deform"
+      }
+    },
+    {
+      "name": "forePlusTip",
+      "translation": [
+        0.41175043317525817,
+        0.3636297616747145,
+        1.3448451711596523
+      ],
+      "extras": {
+        "stableId": "forePlusTip",
+        "role": "control",
+        "targetFor": "forePlusBend"
+      }
+    }
+  ],
+  "extras": {
+    "authoringFamily": "Quaternius Ultimate Animals",
+    "scope": "editable node and control layout only; no deforming mesh or solver exported"
+  }
+}

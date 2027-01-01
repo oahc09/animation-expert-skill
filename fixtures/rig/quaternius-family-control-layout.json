@@ -1,0 +1,66 @@
+{
+  "family": "Quaternius Ultimate Animals",
+  "source": "Original Deer rig; the four IK* nodes are direct children of AnimalArmature. Stable end/bend map is explicitly authored.",
+  "roles": {
+    "pelvis": {
+      "role": "deform",
+      "parent": null
+    },
+    "chest": {
+      "role": "deform",
+      "parent": "pelvis"
+    },
+    "forePlusUpper": {
+      "role": "deform",
+      "parent": "chest"
+    },
+    "forePlusBend": {
+      "role": "deform",
+      "parent": "forePlusUpper"
+    },
+    "forePlusTip": {
+      "role": "control",
+      "parent": null,
+      "targetFor": "forePlusBend"
+    },
+    "foreMinusUpper": {
+      "role": "deform",
+      "parent": "chest"
+    },
+    "foreMinusBend": {
+      "role": "deform",
+      "parent": "foreMinusUpper"
+    },
+    "foreMinusTip": {
+      "role": "control",
+      "parent": null,
+      "targetFor": "foreMinusBend"
+    },
+    "hindPlusUpper": {
+      "role": "deform",
+      "parent": "pelvis"
+    },
+    "hindPlusBend": {
+      "role": "deform",
+      "parent": "hindPlusUpper"
+    },
+    "hindPlusTip": {
+      "role": "control",
+      "parent": null,
+      "targetFor": "hindPlusBend"
+    },
+    "hindMinusUpper": {
+      "role": "deform",
+      "parent": "pelvis"
+    },
+    "hindMinusBend": {
+      "role": "deform",
+      "parent": "hindMinusUpper"
+    },
+    "hindMinusTip": {
+      "role": "control",
+      "parent": null,
+      "targetFor": "hindMinusBend"
+    }
+  }
+}

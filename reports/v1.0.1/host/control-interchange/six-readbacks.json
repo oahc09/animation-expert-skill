@@ -1,0 +1,266 @@
+{
+  "Alpaca": {
+    "nodes": 14,
+    "independentControls": 4,
+    "deformEdges": [
+      [
+        "chest",
+        "pelvis"
+      ],
+      [
+        "hindMinusUpper",
+        "pelvis"
+      ],
+      [
+        "hindMinusBend",
+        "hindMinusUpper"
+      ],
+      [
+        "hindPlusUpper",
+        "pelvis"
+      ],
+      [
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      [
+        "foreMinusUpper",
+        "chest"
+      ],
+      [
+        "foreMinusBend",
+        "foreMinusUpper"
+      ],
+      [
+        "forePlusUpper",
+        "chest"
+      ],
+      [
+        "forePlusBend",
+        "forePlusUpper"
+      ]
+    ],
+    "worldReadbackMaxError": 4.163336342344337e-17,
+    "textureOrNetworkRequests": 0
+  },
+  "Donkey": {
+    "nodes": 14,
+    "independentControls": 4,
+    "deformEdges": [
+      [
+        "chest",
+        "pelvis"
+      ],
+      [
+        "hindMinusUpper",
+        "pelvis"
+      ],
+      [
+        "hindMinusBend",
+        "hindMinusUpper"
+      ],
+      [
+        "hindPlusUpper",
+        "pelvis"
+      ],
+      [
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      [
+        "foreMinusUpper",
+        "chest"
+      ],
+      [
+        "foreMinusBend",
+        "foreMinusUpper"
+      ],
+      [
+        "forePlusUpper",
+        "chest"
+      ],
+      [
+        "forePlusBend",
+        "forePlusUpper"
+      ]
+    ],
+    "worldReadbackMaxError": 1.3877787807814457e-17,
+    "textureOrNetworkRequests": 0
+  },
+  "Horse": {
+    "nodes": 14,
+    "independentControls": 4,
+    "deformEdges": [
+      [
+        "chest",
+        "pelvis"
+      ],
+      [
+        "hindMinusUpper",
+        "pelvis"
+      ],
+      [
+        "hindMinusBend",
+        "hindMinusUpper"
+      ],
+      [
+        "hindPlusUpper",
+        "pelvis"
+      ],
+      [
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      [
+        "foreMinusUpper",
+        "chest"
+      ],
+      [
+        "foreMinusBend",
+        "foreMinusUpper"
+      ],
+      [
+        "forePlusUpper",
+        "chest"
+      ],
+      [
+        "forePlusBend",
+        "forePlusUpper"
+      ]
+    ],
+    "worldReadbackMaxError": 4.163336342344337e-17,
+    "textureOrNetworkRequests": 0
+  },
+  "Husky": {
+    "nodes": 14,
+    "independentControls": 4,
+    "deformEdges": [
+      [
+        "chest",
+        "pelvis"
+      ],
+      [
+        "hindMinusUpper",
+        "pelvis"
+      ],
+      [
+        "hindMinusBend",
+        "hindMinusUpper"
+      ],
+      [
+        "hindPlusUpper",
+        "pelvis"
+      ],
+      [
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      [
+        "foreMinusUpper",
+        "chest"
+      ],
+      [
+        "foreMinusBend",
+        "foreMinusUpper"
+      ],
+      [
+        "forePlusUpper",
+        "chest"
+      ],
+      [
+        "forePlusBend",
+        "forePlusUpper"
+      ]
+    ],
+    "worldReadbackMaxError": 5.551115123125783e-17,
+    "textureOrNetworkRequests": 0
+  },
+  "ShibaInu": {
+    "nodes": 14,
+    "independentControls": 4,
+    "deformEdges": [
+      [
+        "chest",
+        "pelvis"
+      ],
+      [
+        "hindMinusUpper",
+        "pelvis"
+      ],
+      [
+        "hindMinusBend",
+        "hindMinusUpper"
+      ],
+      [
+        "hindPlusUpper",
+        "pelvis"
+      ],
+      [
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      [
+        "foreMinusUpper",
+        "chest"
+      ],
+      [
+        "foreMinusBend",
+        "foreMinusUpper"
+      ],
+      [
+        "forePlusUpper",
+        "chest"
+      ],
+      [
+        "forePlusBend",
+        "forePlusUpper"
+      ]
+    ],
+    "worldReadbackMaxError": 0,
+    "textureOrNetworkRequests": 0
+  },
+  "Wolf": {
+    "nodes": 14,
+    "independentControls": 4,
+    "deformEdges": [
+      [
+        "chest",
+        "pelvis"
+      ],
+      [
+        "hindMinusUpper",
+        "pelvis"
+      ],
+      [
+        "hindMinusBend",
+        "hindMinusUpper"
+      ],
+      [
+        "hindPlusUpper",
+        "pelvis"
+      ],
+      [
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      [
+        "foreMinusUpper",
+        "chest"
+      ],
+      [
+        "foreMinusBend",
+        "foreMinusUpper"
+      ],
+      [
+        "forePlusUpper",
+        "chest"
+      ],
+      [
+        "forePlusBend",
+        "forePlusUpper"
+      ]
+    ],
+    "worldReadbackMaxError": 2.7755575615628914e-17,
+    "textureOrNetworkRequests": 0
+  }
+}
