@@ -1,0 +1,93 @@
+{
+  "sampleStepsMs": [
+    1,
+    7,
+    16,
+    50,
+    120
+  ],
+  "completed": [
+    "blur/ready/0/1",
+    "blur/start/0/1",
+    "scale/ready/0/1",
+    "scale/start/0/1",
+    "blur/end/100000/1",
+    "scale/end/100000/1",
+    "frameReady/ready/112000/1",
+    "frameReady/start/112000/1",
+    "frameReady/end/112000/1",
+    "show/ready/112000/1",
+    "show/start/112000/1",
+    "show/end/152000/1"
+  ],
+  "rollback": {
+    "terminal": "cancel",
+    "values": {
+      "blur": 0,
+      "scale": 1,
+      "opacity": 0
+    },
+    "discarded": [
+      "blur",
+      "scale",
+      "frameReady",
+      "show"
+    ]
+  },
+  "clockComposedAtBigEpoch": "-666266",
+  "subclockReversed": [
+    {
+      "id": "back/childB",
+      "at": "3000",
+      "action": "start"
+    },
+    {
+      "id": "back/childB",
+      "at": "6000",
+      "action": "end"
+    },
+    {
+      "id": "back/childB",
+      "at": "6000",
+      "action": "ready"
+    },
+    {
+      "id": "back/childA",
+      "at": "6000",
+      "action": "start"
+    },
+    {
+      "id": "back/childA",
+      "at": "15000",
+      "action": "end"
+    },
+    {
+      "id": "back/childA",
+      "at": "15000",
+      "action": "ready"
+    }
+  ],
+  "replaySegments": [
+    [
+      "childA/end/6000/1",
+      "childB/ready/6000/1",
+      "childB/start/6000/1"
+    ],
+    [
+      "childB/start/6000/-1",
+      "childB/ready/6000/-1",
+      "childA/end/6000/-1",
+      "childA/start/0/-1",
+      "childA/ready/0/-1"
+    ]
+  ],
+  "durationUs": {
+    "serial": "300000",
+    "parallel": "100000",
+    "stagger": "150000",
+    "short": "60000",
+    "generator": "75000"
+  },
+  "cyclePath": "cycle: a -> b -> c -> a",
+  "occupiedWriterConflictRejected": true
+}

@@ -2,6 +2,7 @@
 export class ClockMap {
     private parent=0n; private local=0n; private n=1n; private d=1n;
     revision=0;
+    anchor(){return {parent:this.parent,local:this.local,revision:this.revision};}
     sample(parent: bigint): bigint {return this.local+(parent-this.parent)*this.n/this.d;}
     setRate(parent: bigint,n: bigint,d=1n) {
         if(d<=0n) throw new RangeError("rate denominator");
