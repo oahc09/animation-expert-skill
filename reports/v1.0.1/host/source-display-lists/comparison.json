@@ -1,0 +1,1103 @@
+{
+  "source": "07615912ecb360437bc2eb7506cce46f49347094",
+  "scope": "official model slots, clean-room JSON compiler and C++ SlotResolver.draw; no atlas or GPU parity claimed",
+  "cases": [
+    {
+      "kind": "advance",
+      "frame": 0,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 1.5,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 2.99,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 3.125,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 4.5,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 5.99,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 6.125,
+      "slots": 4,
+      "visible": [
+        "eyes",
+        "body"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 2,
+      "nativeDraw": [
+        {
+          "attachment": "default/eyes/1/closed",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 7,
+      "slots": 4,
+      "visible": [
+        "eyes",
+        "body"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 2,
+      "nativeDraw": [
+        {
+          "attachment": "default/eyes/1/closed",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 8.99,
+      "slots": 4,
+      "visible": [
+        "eyes",
+        "body"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 2,
+      "nativeDraw": [
+        {
+          "attachment": "default/eyes/1/closed",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 9.125,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 10,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "advance",
+      "frame": 11.99,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "seek",
+      "frame": 7,
+      "slots": 4,
+      "visible": [
+        "eyes",
+        "body"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 2,
+      "nativeDraw": [
+        {
+          "attachment": "default/eyes/1/closed",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        }
+      ]
+    },
+    {
+      "kind": "seek",
+      "frame": 4,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "seek",
+      "frame": 1,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "seek",
+      "frame": 10,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "seek",
+      "frame": 3.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "seek",
+      "frame": 6.75,
+      "slots": 4,
+      "visible": [
+        "eyes",
+        "body"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 2,
+      "nativeDraw": [
+        {
+          "attachment": "default/eyes/1/closed",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        }
+      ]
+    },
+    {
+      "kind": "seek",
+      "frame": 9.5,
+      "slots": 4,
+      "visible": [
+        "body",
+        "cape",
+        "eyes"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/cape/0/short",
+          "slot": "cape"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "winter",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter"
+      ],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "winter/cape/1/hood",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "back",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter",
+        "default"
+      ],
+      "excluded": [],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [
+        "cape"
+      ],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "winter",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter"
+      ],
+      "excluded": [
+        "cape"
+      ],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "back",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter",
+        "default"
+      ],
+      "excluded": [
+        "cape"
+      ],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [
+        "charm"
+      ],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "winter",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter"
+      ],
+      "excluded": [
+        "charm"
+      ],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "winter/cape/1/hood",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "back",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter",
+        "default"
+      ],
+      "excluded": [
+        "charm"
+      ],
+      "override": false,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "winter",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter"
+      ],
+      "excluded": [],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "winter/cape/1/hood",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "back",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter",
+        "default"
+      ],
+      "excluded": [],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [
+        "cape"
+      ],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "winter",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter"
+      ],
+      "excluded": [
+        "cape"
+      ],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "back",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter",
+        "default"
+      ],
+      "excluded": [
+        "cape"
+      ],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [],
+      "excluded": [
+        "charm"
+      ],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "winter",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter"
+      ],
+      "excluded": [
+        "charm"
+      ],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "winter/cape/1/hood",
+          "slot": "cape"
+        }
+      ]
+    },
+    {
+      "kind": "back",
+      "frame": 4.25,
+      "slots": 4,
+      "visible": [
+        "body",
+        "eyes",
+        "cape"
+      ],
+      "skins": [
+        "winter",
+        "default"
+      ],
+      "excluded": [
+        "charm"
+      ],
+      "override": true,
+      "nativeDrawableCount": 3,
+      "nativeDraw": [
+        {
+          "attachment": "default/body/0/wool",
+          "slot": "body"
+        },
+        {
+          "attachment": "default/eyes/0/open",
+          "slot": "eyes"
+        },
+        {
+          "attachment": "default/cape/1/long",
+          "slot": "cape"
+        }
+      ]
+    }
+  ],
+  "stoppedZeroStep": [
+    {
+      "frame": 7,
+      "agrees": false
+    },
+    {
+      "frame": 4,
+      "agrees": false
+    },
+    {
+      "frame": 1,
+      "agrees": true
+    },
+    {
+      "frame": 10,
+      "agrees": true
+    },
+    {
+      "frame": 3.25,
+      "agrees": false
+    },
+    {
+      "frame": 6.75,
+      "agrees": false
+    },
+    {
+      "frame": 9.5,
+      "agrees": true
+    }
+  ],
+  "sourceSlotComparisons": 148,
+  "nativeDrawableComparisons": 106
+}

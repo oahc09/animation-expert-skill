@@ -20,6 +20,10 @@ def main():
     evaluation.add_argument('--units',type=int,default=37);evaluation.add_argument('--questions',type=int,default=111)
     evaluation.add_argument('--manifest',type=Path,default=Path('release-manifest.v1.0.1.json'))
     lab=commands.add_parser('lab-check');lab.add_argument('--suite',required=True);lab.add_argument('--out',type=Path,default=Path('out/v101-lab'))
+    sl=commands.add_parser('sample-slots',help='sample authored DragonBones 5.5 logical display lists; no texture decoding')
+    sl.add_argument('input',type=Path);sl.add_argument('--animation',required=True);sl.add_argument('--frame',type=float,required=True)
+    sl.add_argument('--skin',action='append',default=[]);sl.add_argument('--exclude',action='append',default=[])
+    sl.add_argument('--override',action='store_true');sl.add_argument('--out',type=Path,required=True)
     diag=commands.add_parser('diagnose')
     diag.add_argument('domain',choices=['frame','2d','3d'])
     diag.add_argument('query')
@@ -73,6 +77,13 @@ def main():
     capability_advisor.register(commands)
     rig_commands.register(commands)
     args = cli.parse_args()
+    if args.command=='sample-slots':
+        from tools.db_display_lists import compile_slots
+        try:
+            program=compile_slots(json.loads(args.input.read_text('utf8')),args.animation)
+            result=program.sample(args.frame,args.skin,args.exclude,args.override)
+        except (ValueError,TypeError,KeyError) as e:cli.error(str(e))
+        args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');return 0
     if args.command=='capability':return capability_advisor.run(args)
     if args.command in rig_commands.COMMANDS:
         if args.command in rig_commands.BINDING:

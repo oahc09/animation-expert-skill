@@ -1,0 +1,180 @@
+{
+  "version": "5.5",
+  "compatibleVersion": "5.5",
+  "name": "wardrobe",
+  "frameRate": 24,
+  "armature": [
+    {
+      "name": "lamb",
+      "type": "Armature",
+      "frameRate": 24,
+      "bone": [
+        {
+          "name": "root"
+        }
+      ],
+      "slot": [
+        {
+          "name": "body",
+          "parent": "root",
+          "displayIndex": 0
+        },
+        {
+          "name": "cape",
+          "parent": "root",
+          "displayIndex": 0
+        },
+        {
+          "name": "eyes",
+          "parent": "root",
+          "displayIndex": 0
+        },
+        {
+          "name": "charm",
+          "parent": "root",
+          "displayIndex": 0
+        }
+      ],
+      "skin": [
+        {
+          "name": "default",
+          "slot": [
+            {
+              "name": "body",
+              "display": [
+                {
+                  "name": "wool",
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "name": "cape",
+              "display": [
+                {
+                  "name": "short",
+                  "type": "image"
+                },
+                {
+                  "name": "long",
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "name": "eyes",
+              "display": [
+                {
+                  "name": "open",
+                  "type": "image"
+                },
+                {
+                  "name": "closed",
+                  "type": "image"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "winter",
+          "slot": [
+            {
+              "name": "cape",
+              "display": [
+                {
+                  "name": "knit",
+                  "type": "image"
+                },
+                {
+                  "name": "hood",
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "name": "charm",
+              "display": [
+                {
+                  "name": "bell",
+                  "type": "image"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animation": [
+        {
+          "name": "turn",
+          "duration": 12,
+          "playTimes": 1,
+          "slot": [
+            {
+              "name": "cape",
+              "displayFrame": [
+                {
+                  "duration": 3,
+                  "value": 0
+                },
+                {
+                  "duration": 3,
+                  "value": 1
+                },
+                {
+                  "duration": 3,
+                  "value": -1
+                },
+                {
+                  "duration": 3,
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "eyes",
+              "displayFrame": [
+                {
+                  "duration": 6,
+                  "value": 0
+                },
+                {
+                  "duration": 3,
+                  "value": 1
+                },
+                {
+                  "duration": 3,
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "zOrder": {
+            "frame": [
+              {
+                "duration": 3
+              },
+              {
+                "duration": 3,
+                "zOrder": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "duration": 3,
+                "zOrder": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "duration": 3
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

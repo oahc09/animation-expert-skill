@@ -137,20 +137,36 @@
     {
       "id": "SK03",
       "scope": "unit",
-      "hostResult": "C++ 实例：附着身份、FFD owner/拓扑、隐藏、逆向随机采样",
-      "next": "跨来源逐槽真值与可视化",
+      "hostResult": "C++ 实例：附着身份、FFD owner/拓扑、隐藏、逆向随机采样；官方 DragonBones 四槽多显示列表、离散切换和隐藏、逐帧换装排除/清空，148 个模型状态与 106 个原生可绘对象，37 幅浏览器像素对照。",
+      "next": "已分开从原点推进与源库停止后零步长的 4 处差异；未证明所有来源/实际资源的像素与独立签收。",
       "record": "reports/v1.0.1/host/wardrobe-manifest.json",
       "rerun": "ctest --test-dir out/cpu --output-on-failure -R '^rig$'",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/source-display-lists/comparison.json",
+        "reports/v1.0.1/host/source-display-lists/oracle.json",
+        "reports/v1.0.1/host/source-display-lists/pixels.json",
+        "reports/v1.0.1/host/source-display-lists/slots.webp",
+        "reports/v1.0.1/host/source-display-lists/legacy-input.json",
+        "docs/source-display-lists-2027-01-01.md"
+      ]
     },
     {
       "id": "SK04",
       "scope": "unit",
-      "hostResult": "C++ 已解析单附件：按旧资产身份、叠层、默认回退、排除、手动锁、原子失败",
-      "next": "已另跑四季×双角色×三动作 24 张主机截图；独立视觉签收未做",
+      "hostResult": "C++ 已解析单附件：按旧资产身份、叠层、默认回退、排除、手动锁、原子失败；官方 DragonBones 四槽多显示列表、离散切换和隐藏、逐帧换装排除/清空，148 个模型状态与 106 个原生可绘对象，37 幅浏览器像素对照。",
+      "next": "已覆盖龙骨多显示列表和四季围巾24图；跨来源资源依赖、UV/复杂换装与独立签收仍未完成。",
       "record": "reports/v1.0.1/host/wardrobe-manifest.json",
       "rerun": "python -m tools.wardrobe --out out/capability/SK04",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "reports/v1.0.1/host/source-display-lists/comparison.json",
+        "reports/v1.0.1/host/source-display-lists/oracle.json",
+        "reports/v1.0.1/host/source-display-lists/pixels.json",
+        "reports/v1.0.1/host/source-display-lists/slots.webp",
+        "reports/v1.0.1/host/source-display-lists/legacy-input.json",
+        "docs/source-display-lists-2027-01-01.md"
+      ]
     },
     {
       "id": "SK05",
@@ -636,7 +652,13 @@
     "reports/v1.0.1/host/visible-tracks/wave-surface.json": "2d4b0944abb581ffbb73df113112ee0f417df5795582a0e3d0b5c3c9257184bb",
     "reports/v1.0.1/host/visible-tracks/dance-surface.json": "f190bd66950f5dc14311c91a8f217de2f78c1fefd7e994b4e89dae98c7b3b992",
     "reports/v1.0.1/host/visible-tracks/wave-surface.webp": "4a05d48540a19db0b5533bfd0a0d9d6bb6dedeed3dc12fb93dd1fb95fd0d38d0",
-    "reports/v1.0.1/host/visible-tracks/dance-surface.webp": "5c8f9484a51dd157a1d75c8a32dba9467491ed5f4b44d762c1cca3bd1a15edf3"
+    "reports/v1.0.1/host/visible-tracks/dance-surface.webp": "5c8f9484a51dd157a1d75c8a32dba9467491ed5f4b44d762c1cca3bd1a15edf3",
+    "reports/v1.0.1/host/source-display-lists/comparison.json": "3e4a702d87eb680e66107d84d77952e7f1fbf23ef965d048c4df4d0db466395a",
+    "reports/v1.0.1/host/source-display-lists/oracle.json": "c153a9669ba734e32807e3a9fa9bf001a0f4500e20120dbbbb9ab045959b4195",
+    "reports/v1.0.1/host/source-display-lists/pixels.json": "a2432888f6c7dcb202525f30dcb4d6a759827e727383d5dad469cea5cadd7fbc",
+    "reports/v1.0.1/host/source-display-lists/slots.webp": "55e2b8fcdb40dc930a4a8611ade101377132a7106e5f7d3ca109f877006786f1",
+    "reports/v1.0.1/host/source-display-lists/legacy-input.json": "0b8d1e1e45e61918cda9f976ed0c2f366132f66af5136c9648412a6fa5ec6118",
+    "docs/source-display-lists-2027-01-01.md": "041c1cd4a3f963703bc60121b5f8c2e4e377ec37135d05d162e8a9e25d1d5192"
   },
   "independent": {
     "devices": [],

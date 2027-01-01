@@ -1,0 +1,270 @@
+{
+  "browser": "159.0.8154.112",
+  "count": 37,
+  "size": [
+    72,
+    64
+  ],
+  "scope": "original pixel-art controls, source-model order on Pillow vs native SlotResolver.draw() output to Chromium Canvas2D, not DragonBones renderer or hardware",
+  "rows": [
+    {
+      "i": 0,
+      "kind": "advance",
+      "t": 0,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 1,
+      "kind": "advance",
+      "t": 1.5,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 2,
+      "kind": "advance",
+      "t": 2.99,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 3,
+      "kind": "advance",
+      "t": 3.125,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 4,
+      "kind": "advance",
+      "t": 4.5,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 5,
+      "kind": "advance",
+      "t": 5.99,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 6,
+      "kind": "advance",
+      "t": 6.125,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 28
+    },
+    {
+      "i": 7,
+      "kind": "advance",
+      "t": 7,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 28
+    },
+    {
+      "i": 8,
+      "kind": "advance",
+      "t": 8.99,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 28
+    },
+    {
+      "i": 9,
+      "kind": "advance",
+      "t": 9.125,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 10,
+      "kind": "advance",
+      "t": 10,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 11,
+      "kind": "advance",
+      "t": 11.99,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 12,
+      "kind": "seek",
+      "t": 7,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 28
+    },
+    {
+      "i": 13,
+      "kind": "seek",
+      "t": 4,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 14,
+      "kind": "seek",
+      "t": 1,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 15,
+      "kind": "seek",
+      "t": 10,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 16,
+      "kind": "seek",
+      "t": 3.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 17,
+      "kind": "seek",
+      "t": 6.75,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 28
+    },
+    {
+      "i": 18,
+      "kind": "seek",
+      "t": 9.5,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 342
+    },
+    {
+      "i": 19,
+      "kind": "original",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 20,
+      "kind": "winter",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 731
+    },
+    {
+      "i": 21,
+      "kind": "back",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 22,
+      "kind": "original",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 23,
+      "kind": "winter",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 24,
+      "kind": "back",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 25,
+      "kind": "original",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 26,
+      "kind": "winter",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 731
+    },
+    {
+      "i": 27,
+      "kind": "back",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 28,
+      "kind": "original",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 29,
+      "kind": "winter",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 731
+    },
+    {
+      "i": 30,
+      "kind": "back",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 31,
+      "kind": "original",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 32,
+      "kind": "winter",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 33,
+      "kind": "back",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 34,
+      "kind": "original",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    },
+    {
+      "i": 35,
+      "kind": "winter",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 731
+    },
+    {
+      "i": 36,
+      "kind": "back",
+      "t": 4.25,
+      "differentPixels": 0,
+      "reversedOrderDifferences": 392
+    }
+  ]
+}

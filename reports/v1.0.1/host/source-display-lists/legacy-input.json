@@ -1,0 +1,48 @@
+[
+  {
+    "input": "fixtures/wardrobe/dragonbones-display-lists.json",
+    "profile": "dragonbones",
+    "coverage": [
+      {
+        "path": "/frameRate",
+        "status": "exact"
+      },
+      {
+        "path": "/armature/0/animation",
+        "status": "converted"
+      },
+      {
+        "path": "/armature/0/frameRate",
+        "status": "exact"
+      },
+      {
+        "path": "/version",
+        "status": "exact"
+      },
+      {
+        "path": "/compatibleVersion",
+        "status": "exact"
+      },
+      {
+        "path": "/name",
+        "status": "exact"
+      },
+      {
+        "path": "/armature",
+        "status": "converted"
+      },
+      {
+        "path": "/armature/0/name",
+        "status": "exact"
+      },
+      {
+        "path": "/armature/0/type",
+        "status": "unsupported"
+      }
+    ],
+    "sha256": "4b4138f1f42927b5cfa14aaf56c1277e55572eed438ec0b04c3a7ba75a3b7533",
+    "format": "JSON",
+    "status": "FAIL",
+    "error": "/armature/0/type: outside setup-pose JSON profile; original not changed"
+  }
+]

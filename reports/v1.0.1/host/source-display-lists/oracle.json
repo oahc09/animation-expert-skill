@@ -1,0 +1,1666 @@
+{
+  "source": "07615912ecb360437bc2eb7506cce46f49347094",
+  "renderer": "headless identity, not pixels",
+  "rows": [
+    {
+      "ord": "advance",
+      "t": 0,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 1.5,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 2.99,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 3.125,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 4.5,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 5.99,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 6.125,
+      "slots": [
+        {
+          "slot": "cape",
+          "index": -1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "eyes",
+          "index": 1,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "closed"
+        },
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 7,
+      "slots": [
+        {
+          "slot": "cape",
+          "index": -1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "eyes",
+          "index": 1,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "closed"
+        },
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 8.99,
+      "slots": [
+        {
+          "slot": "cape",
+          "index": -1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "eyes",
+          "index": 1,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "closed"
+        },
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 9.125,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 10,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "advance",
+      "t": 11.99,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 7,
+      "slots": [
+        {
+          "slot": "cape",
+          "index": -1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "eyes",
+          "index": 1,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "closed"
+        },
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 4,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 1,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 10,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 3.25,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 6.75,
+      "slots": [
+        {
+          "slot": "cape",
+          "index": -1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "eyes",
+          "index": 1,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "closed"
+        },
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 9.5,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "override": false,
+      "excluded": [],
+      "ok1": true,
+      "ok2": true,
+      "original": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "winter": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [
+            "bell"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "knit",
+            "hood"
+          ],
+          "visible": "hood"
+        }
+      ],
+      "back": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [
+            "bell"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "override": false,
+      "excluded": [
+        "cape"
+      ],
+      "ok1": true,
+      "ok2": true,
+      "original": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "winter": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [
+            "bell"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "back": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [
+            "bell"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "override": false,
+      "excluded": [
+        "charm"
+      ],
+      "ok1": true,
+      "ok2": true,
+      "original": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "winter": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "knit",
+            "hood"
+          ],
+          "visible": "hood"
+        }
+      ],
+      "back": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "override": true,
+      "excluded": [],
+      "ok1": true,
+      "ok2": true,
+      "original": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "winter": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [
+            "bell"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "knit",
+            "hood"
+          ],
+          "visible": "hood"
+        }
+      ],
+      "back": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "override": true,
+      "excluded": [
+        "cape"
+      ],
+      "ok1": true,
+      "ok2": true,
+      "original": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "winter": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [
+            "bell"
+          ],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "back": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    },
+    {
+      "override": true,
+      "excluded": [
+        "charm"
+      ],
+      "ok1": true,
+      "ok2": true,
+      "original": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ],
+      "winter": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "knit",
+            "hood"
+          ],
+          "visible": "hood"
+        }
+      ],
+      "back": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        },
+        {
+          "slot": "cape",
+          "index": 1,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "long"
+        }
+      ]
+    }
+  ],
+  "stopped": [
+    {
+      "ord": "seek",
+      "t": 7,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 4,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 1,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 10,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 3.25,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 6.75,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "ord": "seek",
+      "t": 9.5,
+      "slots": [
+        {
+          "slot": "body",
+          "index": 0,
+          "raw": [
+            "wool"
+          ],
+          "visible": "wool"
+        },
+        {
+          "slot": "cape",
+          "index": 0,
+          "raw": [
+            "short",
+            "long"
+          ],
+          "visible": "short"
+        },
+        {
+          "slot": "eyes",
+          "index": 0,
+          "raw": [
+            "open",
+            "closed"
+          ],
+          "visible": "open"
+        },
+        {
+          "slot": "charm",
+          "index": -1,
+          "raw": [],
+          "visible": null
+        }
+      ]
+    }
+  ]
+}
