@@ -7,6 +7,8 @@ import re
 import subprocess
 import threading
 import time
+import sys
+from tools.device_privacy import redact, short_id
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--serial',required=True)
@@ -14,6 +16,8 @@ parser.add_argument('--cycles',type=int,default=100)
 parser.add_argument('--recreates',type=int,default=20)
 parser.add_argument('--out',type=Path,required=True)
 args = parser.parse_args()
+if not args.serial:
+    parser.error('empty device serial')
 if min(args.cycles,args.recreates)<0:
     parser.error('cycle counts must be nonnegative')
 adb = ['adb','-s',args.serial]
@@ -31,14 +35,14 @@ def run():
     if not pid.isdecimal():
         raise RuntimeError('No live app process')
     width,height = map(int,re.findall(r'(\d+)x(\d+)',shell('wm','size'))[-1])
-    info = dict(serial=args.serial,model=shell('getprop','ro.product.model'),
+    info = dict(deviceId=short_id(args.serial),model=redact(shell('getprop','ro.product.model'),args.serial),
                 emulator=shell('getprop','ro.kernel.qemu')=='1' or args.serial.startswith('emulator-'),
                 pid=pid,switches=0,resumes=0,recreates=0,created=0,released=0,draws=0,destroys=0)
     start = time.monotonic()
     lines = queue.Queue()
     args.out.parent.mkdir(parents=True,exist_ok=True)
     log = subprocess.Popen(adb+['logcat','--pid='+pid,'-v','raw','-s','AnimLab:I','AndroidRuntime:E'],
-                           stdout=subprocess.PIPE,text=True,encoding='utf8',errors='replace')
+                           stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf8',errors='replace')
     def follow():
         for line in log.stdout:
             lines.put(line.strip())
@@ -51,7 +55,7 @@ def run():
                     line=lines.get(timeout=max(0,deadline-time.monotonic()))
                 except queue.Empty:
                     raise RuntimeError('missing '+pattern) from None
-                print(line,file=stream,flush=True)
+                print(redact(line,args.serial),file=stream,flush=True)
                 if re.search('FATAL|FAILED|failed|Exception',line):
                     raise RuntimeError(line)
                 if line.startswith('destroy '):
@@ -70,7 +74,7 @@ def run():
             wait(r'release generation=\d+ glObjects=0')
             info['released']+=1
         try:
-            info['feedback']=wait(r'feedback uniform\+texture .*')[0]
+            info['feedback']=redact(wait(r'feedback uniform\+texture .*')[0],args.serial)
             frame()
             for i in range(args.cycles):
                 if not shell("dumpsys window displays | grep 'mCurrentFocus.*org.animlab/'"):
@@ -112,4 +116,8 @@ def run():
 
 
 if __name__ == '__main__':
-    run()
+    try:
+        run()
+    except Exception as error:
+        print(redact(str(error),args.serial),file=sys.stderr)
+        raise SystemExit(1) from None

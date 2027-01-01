@@ -1,0 +1,69 @@
+{
+  "scope": "HOST_ONLY_SYNTHETIC_DEVICE_EVIDENCE_PRIVACY",
+  "base": "db6f6d3416577e106162099dff94b0a332077057",
+  "method": "Real Python CLI subprocesses. PATH points only the adb command to a generated fixture that checks the original identifier. The suite also uses a synthetic child and a path containing the fixture identifier.",
+  "before": [
+    "FAIL: test_actual_stress_cli_with_fake_adb (test_device_evidence_privacy.DeviceEvidencePrivacy.test_actual_stress_cli_with_fake_adb) (mode='pass')",
+    "FAIL: test_actual_stress_cli_with_fake_adb (test_device_evidence_privacy.DeviceEvidencePrivacy.test_actual_stress_cli_with_fake_adb) (mode='failure-log')",
+    "FAIL: test_actual_stress_cli_with_fake_adb (test_device_evidence_privacy.DeviceEvidencePrivacy.test_actual_stress_cli_with_fake_adb) (mode='failure-preflight')",
+    "FAIL: test_suite_child_gets_identifier_but_exports_do_not (test_device_evidence_privacy.DeviceEvidencePrivacy.test_suite_child_gets_identifier_but_exports_do_not) (child_exit=0)",
+    "FAIL: test_suite_child_gets_identifier_but_exports_do_not (test_device_evidence_privacy.DeviceEvidencePrivacy.test_suite_child_gets_identifier_but_exports_do_not) (child_exit=7)",
+    "FAILED (failures=5)"
+  ],
+  "after": {
+    "privacy": [
+      "test_actual_stress_cli_with_fake_adb (test_device_evidence_privacy.DeviceEvidencePrivacy.test_actual_stress_cli_with_fake_adb) ... ok",
+      "test_suite_child_gets_identifier_but_exports_do_not (test_device_evidence_privacy.DeviceEvidencePrivacy.test_suite_child_gets_identifier_but_exports_do_not) ... ok",
+      "Ran 2 tests in 0.403s",
+      "OK"
+    ],
+    "existingCandidateGates": [
+      "test_fake_cache_hit_fails_even_with_updated_digest (test_candidate_release.CandidateReleaseTests.test_fake_cache_hit_fails_even_with_updated_digest) ... ok",
+      "test_missing_clause_and_changed_file (test_candidate_release.CandidateReleaseTests.test_missing_clause_and_changed_file) ... ok",
+      "test_missing_device_and_duplicate_study_fail (test_candidate_release.CandidateReleaseTests.test_missing_device_and_duplicate_study_fail) ... ok",
+      "test_ready_for_review_is_not_a_release_and_checks_real_budget (test_candidate_release.CandidateReleaseTests.test_ready_for_review_is_not_a_release_and_checks_real_budget) ... ok",
+      "test_tampered_owner_fails_even_with_updated_digest (test_candidate_release.CandidateReleaseTests.test_tampered_owner_fails_even_with_updated_digest) ... ok",
+      "test_unsigned_manifest_is_blocked_not_pass (test_candidate_release.CandidateReleaseTests.test_unsigned_manifest_is_blocked_not_pass) ... ok",
+      "Ran 6 tests in 0.175s",
+      "OK"
+    ],
+    "releaseIntegrity": [
+      "test_evidence_integrity (test_release.ReleaseTest.test_evidence_integrity) ... ok",
+      "Ran 1 test in 0.012s",
+      "OK"
+    ]
+  },
+  "doctor": [
+    "assets 552 matched missing [] changed []",
+    "S01 MATCH",
+    "S02 MATCH",
+    "S03 MATCH",
+    "S04 MATCH",
+    "S05 MATCH",
+    "S06 MATCH",
+    "S07 MATCH",
+    "S08 MATCH",
+    "S09 MATCH",
+    "S10 MATCH",
+    "S11 MATCH",
+    "S12 MATCH",
+    "S13 MATCH",
+    "S14 MATCH",
+    "S15 MATCH",
+    "S16 MATCH",
+    "S17 MATCH",
+    "S18 MATCH",
+    "S19 MATCH",
+    "S20 MATCH",
+    "S21 MATCH",
+    "S22 MATCH",
+    "S23 MATCH",
+    "S24 MATCH"
+  ],
+  "unchanged": "Actual child argv, ordinary counters, failure/block exit state and byte hashes of completed (redacted) report files. Candidate manifest, frozen reports and gate thresholds were not edited.",
+  "notAcceptance": [
+    "No real APK or device was used.",
+    "A short device pseudonym is linkable, not anonymous; custodian originals remain private, reviewers receive a separate A/B packet.",
+    "No blind, visual, device, or release signoff."
+  ]
+}
