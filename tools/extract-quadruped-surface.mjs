@@ -35,4 +35,6 @@ let faces=[],bones=[];const v=new Vector3();gl.scene.traverse(obj=>{
 });
 fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'unlabeled-surface.json'),JSON.stringify(faces));
 fs.writeFileSync(path.join(dir,'authored-pivots.score-only.json'),JSON.stringify(bones));
+const human=json.extensions?.VRMC_vrm?.humanoid?.humanBones;
+if(human){const record={};for(const [k,{node}] of Object.entries(human)){const o=await gl.parser.getDependency('node',node);record[k]={name:o.name,world:o.getWorldPosition(v).toArray()}}fs.writeFileSync(path.join(dir,'humanoid-roles.score-only.json'),JSON.stringify(record))}
 console.log(JSON.stringify({triangles:faces.length,authoredJoints:bones.length}));

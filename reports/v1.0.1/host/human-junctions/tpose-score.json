@@ -1,0 +1,58 @@
+{
+  "scope": "input shape observed when designing the horizontal mode; author-humanoid poses/roles opened only after prediction frozen; not a blind human evaluator",
+  "predictionSHA256": "4cc46903023a9c545e62bb87fa86fae739b4f94a4b78c9274b1e25b7dc1c43ee",
+  "triangleCount": 36470,
+  "mappedRoles": {
+    "body": "hips",
+    "chest": "upperChest",
+    "neck": "neck",
+    "head": "head",
+    "plusHip": "leftUpperLeg",
+    "plusKnee": "leftLowerLeg",
+    "plusAnkle": "leftFoot",
+    "plusArm": "leftUpperArm",
+    "plusElbow": "leftLowerArm",
+    "minusHip": "rightUpperLeg",
+    "minusKnee": "rightLowerLeg",
+    "minusAnkle": "rightFoot",
+    "minusArm": "rightUpperArm",
+    "minusElbow": "rightLowerArm"
+  },
+  "truthEdges": 13,
+  "scores": {
+    "PCK05": 1.0,
+    "acceptedJoints": 14,
+    "directedSpatialEdgeF1": 1.0,
+    "acceptedEdges": 13,
+    "needsCorrection": [],
+    "errorOverDiagonal": {
+      "body": 0.01662432609047254,
+      "chest": 0.014333499846997435,
+      "minusHip": 0.01682622245624217,
+      "plusHip": 0.01969325941263,
+      "neck": 0.019671886485428555,
+      "minusKnee": 0.0225076641856275,
+      "minusArm": 0.014926615674268364,
+      "plusKnee": 0.021890529379256805,
+      "plusArm": 0.013658470081372534,
+      "head": 0.02052869612905716,
+      "minusAnkle": 0.006704643109332579,
+      "minusElbow": 0.02940174748022507,
+      "plusAnkle": 0.004189578574826338,
+      "plusElbow": 0.02518662528964446
+    }
+  },
+  "rejected": {
+    "lossOfOneArm": {
+      "removedTriangles": 1632,
+      "reason": "requires visibly extended bilateral arms"
+    },
+    "lossOfOneShin": {
+      "removedTriangles": 1312,
+      "reason": "not enough separate leg history before merge"
+    },
+    "CesiumManWrongPose": "horizontal arm trace is absent",
+    "RiggedFigureWrongPose": "horizontal arm trace is absent"
+  },
+  "uniformTransformWorldDrift": 3.6758131435223555e-16
+}

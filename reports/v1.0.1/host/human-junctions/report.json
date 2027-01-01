@@ -1,0 +1,267 @@
+{
+  "rows": [
+    {
+      "asset": "CesiumMan",
+      "triangles": 4672,
+      "revisionSHA256": "75e64d94573eae0bcc04aa256d33fdf2fa820197925654595c128d2089f130c5",
+      "decision": "CANDIDATE",
+      "reason": null,
+      "scope": "initial predictions frozen before opening bone positions; geometry-junction refinement developed on these same two related source rigs",
+      "scores": {
+        "cartoon": {
+          "status": "REVIEW",
+          "reason": null,
+          "freezeSHA256": "3a24d22d33a25aa9f627603904e4cef32532245406cfe93c9625d2363a5bb8a5",
+          "score": {
+            "PCK05": 0.35714285714285715,
+            "acceptedJoints": 5,
+            "directedSpatialEdgeF1": 0.15384615384615385,
+            "acceptedEdges": 2,
+            "needsCorrection": [
+              "body",
+              "chest",
+              "minusArm",
+              "minusElbow",
+              "minusHip",
+              "neck",
+              "plusArm",
+              "plusElbow",
+              "plusHip"
+            ],
+            "errorOverDiagonal": {
+              "body": 0.07805560559192368,
+              "chest": 0.16768276290796907,
+              "plusHip": 0.051366141766122614,
+              "minusHip": 0.05670576284030705,
+              "neck": 0.0702684378969918,
+              "plusArm": 0.10490372118896969,
+              "minusArm": 0.11229350047279352,
+              "plusKnee": 0.047919038039025474,
+              "minusKnee": 0.04231500722527026,
+              "head": 0.03529718335649214,
+              "plusElbow": 0.09689716654283333,
+              "minusElbow": 0.10354570695844496,
+              "plusAnkle": 0.023167890087165834,
+              "minusAnkle": 0.031754739451738526
+            }
+          }
+        },
+        "fixed": {
+          "status": "CANDIDATE",
+          "reason": null,
+          "freezeSHA256": "dad9e848c8f2a65d1bad244cef1a2240001e365b32f65cc9fb87d21e511e51b9",
+          "score": {
+            "PCK05": 0.5,
+            "acceptedJoints": 7,
+            "directedSpatialEdgeF1": 0.15384615384615385,
+            "acceptedEdges": 2,
+            "needsCorrection": [
+              "body",
+              "head",
+              "minusArm",
+              "minusHip",
+              "neck",
+              "plusArm",
+              "plusHip"
+            ],
+            "errorOverDiagonal": {
+              "body": 0.0554912612918187,
+              "chest": 0.020588894357843498,
+              "minusHip": 0.07569401855776421,
+              "plusHip": 0.07807891582954293,
+              "neck": 0.07817110976763887,
+              "minusKnee": 0.030016379532688497,
+              "minusArm": 0.06431392057541102,
+              "plusKnee": 0.030175100300067932,
+              "plusArm": 0.06406692691384239,
+              "head": 0.08385694075075607,
+              "minusAnkle": 0.005563637205062716,
+              "minusElbow": 0.02830011425665756,
+              "plusAnkle": 0.005542945459456656,
+              "plusElbow": 0.020306520095412835
+            }
+          }
+        },
+        "firstJunction": {
+          "status": "REVIEW",
+          "reason": "no isolated neck bottleneck above shoulder",
+          "freezeSHA256": "010252bd6223c00eb7b887fcd23282907655f334c13851cf7c2d7feb8f27fe6b",
+          "score": null
+        },
+        "sustained": {
+          "status": "CANDIDATE",
+          "reason": null,
+          "freezeSHA256": "75e64d94573eae0bcc04aa256d33fdf2fa820197925654595c128d2089f130c5",
+          "score": {
+            "PCK05": 1.0,
+            "acceptedJoints": 14,
+            "directedSpatialEdgeF1": 1.0,
+            "acceptedEdges": 13,
+            "needsCorrection": [],
+            "errorOverDiagonal": {
+              "body": 0.023094249648546738,
+              "chest": 0.020588894357843498,
+              "minusHip": 0.01695675484745817,
+              "plusHip": 0.01843164454579548,
+              "neck": 0.014497449037732812,
+              "minusKnee": 0.014399334873532182,
+              "minusArm": 0.04721892075819677,
+              "plusKnee": 0.014727937548219869,
+              "plusArm": 0.03960561426203412,
+              "head": 0.03147322688413281,
+              "minusAnkle": 0.005563637205062716,
+              "minusElbow": 0.02830011425665756,
+              "plusAnkle": 0.005542945459456656,
+              "plusElbow": 0.020306520095412835
+            }
+          }
+        }
+      },
+      "missingPart": {
+        "oneLeg": [
+          408,
+          "missing support"
+        ],
+        "oneArm": [
+          248,
+          "cannot verify limb-to-trunk junctions"
+        ]
+      }
+    },
+    {
+      "asset": "RiggedFigure",
+      "triangles": 256,
+      "revisionSHA256": "d7585c8379fd82505b5dc676f480d97bc0832165b0e0f7d8bdadd664366a2e37",
+      "decision": "CANDIDATE",
+      "reason": null,
+      "scope": "initial predictions frozen before opening bone positions; geometry-junction refinement developed on these same two related source rigs",
+      "scores": {
+        "cartoon": {
+          "status": "REVIEW",
+          "reason": null,
+          "freezeSHA256": "c79a6c2495ad928bd1159b8703189431447f0b82d74de6b98552f5f75a99d6e2",
+          "score": {
+            "PCK05": 0.2857142857142857,
+            "acceptedJoints": 4,
+            "directedSpatialEdgeF1": 0.07692307692307693,
+            "acceptedEdges": 1,
+            "needsCorrection": [
+              "body",
+              "chest",
+              "minusArm",
+              "minusElbow",
+              "minusHip",
+              "minusKnee",
+              "neck",
+              "plusArm",
+              "plusElbow",
+              "plusHip"
+            ],
+            "errorOverDiagonal": {
+              "body": 0.09191148693652833,
+              "chest": 0.16952699964793552,
+              "plusHip": 0.07775424023984462,
+              "minusHip": 0.08832765722869672,
+              "neck": 0.08486674415664823,
+              "plusArm": 0.11460945236362974,
+              "minusArm": 0.1149616049716193,
+              "plusKnee": 0.04148021948998878,
+              "minusKnee": 0.05364667866309186,
+              "head": 0.012778665198702924,
+              "plusElbow": 0.0959715363846197,
+              "minusElbow": 0.09630080892444862,
+              "plusAnkle": 0.04280018746649017,
+              "minusAnkle": 0.019970089715115283
+            }
+          }
+        },
+        "fixed": {
+          "status": "CANDIDATE",
+          "reason": null,
+          "freezeSHA256": "ac9ef34e0eee51797b75d24d2f938dc8d9e9d2adad138ce64131383b1cf3f13c",
+          "score": {
+            "PCK05": 0.7142857142857143,
+            "acceptedJoints": 10,
+            "directedSpatialEdgeF1": 0.5384615384615384,
+            "acceptedEdges": 7,
+            "needsCorrection": [
+              "body",
+              "head",
+              "minusHip",
+              "plusHip"
+            ],
+            "errorOverDiagonal": {
+              "body": 0.054072478919418056,
+              "chest": 0.041932271564932906,
+              "minusHip": 0.07601223299037482,
+              "plusHip": 0.07608386298317166,
+              "neck": 0.04414893286976896,
+              "minusKnee": 0.03643293899693133,
+              "minusArm": 0.024920068296533673,
+              "plusKnee": 0.03644326888411085,
+              "plusArm": 0.024749132345722437,
+              "head": 0.05665504539977903,
+              "minusAnkle": 0.005364169002945874,
+              "minusElbow": 0.027269920491440943,
+              "plusAnkle": 0.005495479766592257,
+              "plusElbow": 0.026903697710163193
+            }
+          }
+        },
+        "firstJunction": {
+          "status": "REVIEW",
+          "reason": "no isolated neck bottleneck above shoulder",
+          "freezeSHA256": "2e82f035abc88eb5dc8d111ec71be6532319ffe8807bd06be0e4193b0f84e1cf",
+          "score": null
+        },
+        "sustained": {
+          "status": "CANDIDATE",
+          "reason": null,
+          "freezeSHA256": "d7585c8379fd82505b5dc676f480d97bc0832165b0e0f7d8bdadd664366a2e37",
+          "score": {
+            "PCK05": 1.0,
+            "acceptedJoints": 14,
+            "directedSpatialEdgeF1": 1.0,
+            "acceptedEdges": 13,
+            "needsCorrection": [],
+            "errorOverDiagonal": {
+              "body": 0.010460377623997815,
+              "chest": 0.026445180976086093,
+              "minusHip": 0.031347180005830984,
+              "plusHip": 0.01726939328482382,
+              "neck": 0.028807334909707268,
+              "minusKnee": 0.00597097103677868,
+              "minusArm": 0.0313557381937606,
+              "plusKnee": 0.0060334080299667475,
+              "plusArm": 0.03098743786723421,
+              "head": 0.025857915466534175,
+              "minusAnkle": 0.005364169002945874,
+              "minusElbow": 0.027269920491440943,
+              "plusAnkle": 0.005495479766592257,
+              "plusElbow": 0.026903697710163193
+            }
+          }
+        }
+      },
+      "missingPart": {
+        "oneLeg": [
+          38,
+          "missing support"
+        ],
+        "oneArm": [
+          30,
+          "cannot verify limb-to-trunk junctions"
+        ]
+      }
+    },
+    {
+      "asset": "OfficialVRM",
+      "triangles": 36470,
+      "revisionSHA256": "bb6cb6a5c15612a8d3466d7f598e031d10e883d09162a75b4e53161cf7b1d1b2",
+      "decision": "REVIEW",
+      "reason": "cannot verify limb-to-trunk junctions",
+      "scope": "previously used for expression/spring tests, not used for this upright-A-pose algorithm; measured refusal, no landmark scores"
+    }
+  ],
+  "normalization": "source AABB diagonal, PCK .05; directed matched hierarchy and both spatial endpoints for edge F1"
+}

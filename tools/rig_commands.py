@@ -2,9 +2,12 @@
 from pathlib import Path
 
 BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform','fit-silhouette','fit-mesh-rig')
-COMMANDS=('atlas-region','apply-correctives','fit-four-foot-rig','bind-accessory','sample-slots','character-contact','vector-ops','import-check','inspect-slot',*BINDING)
+COMMANDS=('fit-human-rig','atlas-region','apply-correctives','fit-four-foot-rig','bind-accessory','sample-slots','character-contact','vector-ops','import-check','inspect-slot',*BINDING)
 
 def register(commands):
+    human=commands.add_parser('fit-human-rig',help='Upright human A or T pose: use separately measured limb, torso and neck sections; decline ambiguous inputs')
+    human.add_argument('--pose',choices=['a','t'],default='a',help='explicit upright pose contract; A and horizontal T use different section evidence')
+    human.add_argument('--geometry',type=Path,required=True);human.add_argument('--resolution',type=int,default=48);human.add_argument('--pins',type=Path);human.add_argument('--out',type=Path,required=True)
     region=commands.add_parser('atlas-region',help='rebuild an authored, untrimmed DragonBones image from a named atlas bank')
     region.add_argument('manifest',type=Path);region.add_argument('--bank',required=True);region.add_argument('--name',required=True)
     region.add_argument('--auto-search',action='store_true');region.add_argument('--out',type=Path,required=True)
@@ -58,6 +61,12 @@ def register(commands):
 def run(args,cli):
     import json
     try:
+        if args.command=='fit-human-rig':
+            from tools.human_junctions import predict
+            if args.pose=='t':from tools.human_horizontal_pose import predict
+            r=predict(json.loads(args.geometry.read_bytes()),args.resolution,pins=json.loads(args.pins.read_bytes()) if args.pins else None)
+            args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(r,indent=2)+'\n')
+            return 0 if r['decision']=='CANDIDATE' else 3
         if args.command=='atlas-region':
             from tools.db_atlas import extract
             img=extract(args.manifest,args.bank,args.name,args.auto_search);args.out.parent.mkdir(parents=True,exist_ok=True);img.save(args.out,format='PNG');return 0

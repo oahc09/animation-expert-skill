@@ -6,7 +6,7 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。 CesiumMan/RiggedFigure（同类骨架）从固定比例7/14与10/14，改进至开发集各14/14和13/13边；两者缺肢共4/4拒绝；未用作该次调参的pixiv有衣物样本拒绝，没计通过。 同一带衣物 pixiv 角色上另行开发明确 T 姿势几何模式：冻结预测后按 VRMC_vrm 对照，14/14 关节、13/13 空间边，最差 2.94%；两种缺肢与两个错误姿势均拒绝。仅单角色、非独立盲测。",
       "next": "已见8模型全部形成候选，新含牛的全样本微平均空间边F1 0.806，仍低于0.90；待跨作者盲测与后腿校正。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
@@ -34,7 +34,12 @@
         "reports/v1.0.1/host/control-interchange/Horse.gltf",
         "reports/v1.0.1/host/control-interchange/six-readbacks.json",
         "docs/compound-hooves-and-wind-2027-01-01.md",
-        "reports/v1.0.1/host/compound-hooves/eight.json"
+        "reports/v1.0.1/host/compound-hooves/eight.json",
+        "docs/human-surface-junctions-2027-01-01.md",
+        "reports/v1.0.1/host/human-junctions/report.json",
+        "reports/v1.0.1/host/human-junctions/overlay.webp",
+        "reports/v1.0.1/host/human-junctions/tpose-score.json",
+        "reports/v1.0.1/host/human-junctions/tpose-overlay.webp"
       ]
     },
     {
@@ -1038,7 +1043,12 @@
     "reports/v1.0.1/host/guide-edit/result.json": "4c3dae115547dac3f335c8d86bd62f51a7c103ad71c104aa00dd6cd47fd1477a",
     "reports/v1.0.1/host/guide-edit/compare.webp": "e9a92d44a25a07b740c2cf203a0ec038609121dea70081979ea4ca14832f115e",
     "reports/v1.0.1/host/guide-edit/observed.gltf": "40066087670b1b338db502130047255c5f767690e35a87c44e3cc61e4bcf1978",
-    "reports/v1.0.1/host/guide-edit/authored.gltf": "70f6f045cd1efc681878d114e0947841a3280a843f005b034ee88f0cb229f118"
+    "reports/v1.0.1/host/guide-edit/authored.gltf": "70f6f045cd1efc681878d114e0947841a3280a843f005b034ee88f0cb229f118",
+    "docs/human-surface-junctions-2027-01-01.md": "9ffca8fe4e386efca941ba830571924f73451b6ada7d22604b6d597a672506aa",
+    "reports/v1.0.1/host/human-junctions/report.json": "4c38882df6166040c34cd654fc622b58eee64a93fd64198993f7808bbd223d16",
+    "reports/v1.0.1/host/human-junctions/overlay.webp": "4608e173867e41308961e40fc2b95e421eab9402486f514a9fc607d57370ff7f",
+    "reports/v1.0.1/host/human-junctions/tpose-score.json": "4bb865858feeb782aab666a99e748f9cd0d46910321a8eae67a285ce8bfb2b8a",
+    "reports/v1.0.1/host/human-junctions/tpose-overlay.webp": "93a45187d959dc77194e5ae4a5c6c929dff1e3a291d0ff47455315fea14aecbb"
   },
   "independent": {
     "devices": [],
