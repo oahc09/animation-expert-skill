@@ -1,0 +1,31 @@
+{
+  "frameCount": 601,
+  "scales": [
+    0.88,
+    1.12
+  ],
+  "arcSpeedRelativeError": 2.265831711389943e-05,
+  "contactSlipMetres": 1.1102230246251565e-16,
+  "rootDuplicateError": 9.992007221626409e-16,
+  "legResidualMetres": 0.0,
+  "unreachableArmResidualMetres": 0.3391949859469432,
+  "boneLengthErrorMetres": 4.440892098500626e-16,
+  "torsoPeakRadians": 1.1028224488413616,
+  "torsoFinal": -9.793607206150143e-06,
+  "maxJointSingleStepMetres": 0.05912497359305881,
+  "cameraWallHits": 250,
+  "minCameraWallClearanceMetres": 0.10337379094085342,
+  "cutVelocityMetresPerSecond": 0.0,
+  "screenMarkers": "all articulated joints on both figures",
+  "normalizedSafeBox": [
+    [
+      0.3246534895941544,
+      0.09999999999999981
+    ],
+    [
+      0.6767890439870169,
+      0.9000000000000001
+    ]
+  ],
+  "limits": "Two analytic legs+arms and one bounded motor hinge, not full 3D dynamic ragdoll or general full-body IK."
+}
