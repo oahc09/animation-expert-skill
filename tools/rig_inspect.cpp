@@ -17,6 +17,18 @@ static Json bones(const Rig& r,const std::vector<Mat>& w) {
     return list;
 }
 int main(int argc,char** argv) try {
+    if(argc==3 && std::string(argv[1])=="--order") {
+        auto arm=Rig2D::parse(read(argv[2]));
+        Json report={{"schema",1},{"space","world"},{"operations",Json::array()},{"trace",Json::array()}};
+        const auto& ops=arm.updatePlan->ops;
+        for(std::size_t i=0;i<ops.size();++i) {
+            std::vector<std::string> reads;
+            for(auto dep:ops[i].read) reads.push_back(ops[dep].id);
+            report["operations"].push_back({{"output",ops[i].id},{"reads",reads},{"revision",arm.instance.revisions[i]}});
+        }
+        for(const auto& op:arm.instance.trace) report["trace"].push_back({{"id",op.id},{"causes",op.changed}});
+        report["bones"]=bones(arm.bones,arm.world);std::cout<<report.dump(2)<<"\n";return 0;
+    }
     if(argc!=3) throw std::invalid_argument("rig_inspect rig.json model.gltf");
     auto arm=Rig2D::parse(read(argv[1]));
     auto asset=GltfAdapter::read(read(argv[2]));

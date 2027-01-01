@@ -51,12 +51,16 @@
       "path": "spine-ts/spine-core/src/Skin.ts",
       "lines": [
         191,
-        211
+        210
       ],
       "expectedPrefix": "8eb2d506aff0",
       "topic": "旧皮肤匹配",
       "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
-      "blob": "8eb2d506aff0eb6f570db3209edb984bac2b67ca"
+      "blob": "8eb2d506aff0eb6f570db3209edb984bac2b67ca",
+      "planLines": [
+        191,
+        211
+      ]
     },
     {
       "id": "R05",
@@ -135,12 +139,16 @@
       "path": "spine-ts/spine-core/src/TransformConstraint.ts",
       "lines": [
         110,
-        293
+        292
       ],
       "expectedPrefix": "76b51df19751",
       "topic": "四类变换约束",
       "commit": "0cc0803ea7003a51a1939b87262c8bedb4986494",
-      "blob": "76b51df19751d92f7c8922f4612aa961f9fc8d80"
+      "blob": "76b51df19751d92f7c8922f4612aa961f9fc8d80",
+      "planLines": [
+        110,
+        293
+      ]
     },
     {
       "id": "R11",
@@ -695,12 +703,16 @@
       "path": "src/bones/weight.cpp",
       "lines": [
         49,
-        89
+        88
       ],
       "expectedPrefix": "3f7bd0b55775",
       "topic": "权重字节解码",
       "commit": "b54941983daf40b74ab4645605c107b55e20054d",
-      "blob": "3f7bd0b557754043e8e6aef7e5173c8ba1904b27"
+      "blob": "3f7bd0b557754043e8e6aef7e5173c8ba1904b27",
+      "planLines": [
+        49,
+        89
+      ]
     },
     {
       "id": "R51",

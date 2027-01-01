@@ -4,7 +4,7 @@ if(POLICY CMP0135)
   cmake_policy(SET CMP0135 NEW)
 endif()
 add_library(animation STATIC reference/cpp/time.cpp reference/cpp/frame.cpp reference/cpp/images.cpp
-  reference/cpp/curve.cpp reference/cpp/rig.cpp reference/cpp/rig2d.cpp reference/cpp/gltf.cpp
+  reference/cpp/curve.cpp reference/cpp/rig.cpp reference/cpp/rig2d.cpp reference/cpp/rig_update.cpp reference/cpp/gltf.cpp
   reference/cpp/motion.cpp reference/cpp/deform.cpp reference/cpp/dynamics.cpp reference/cpp/optimize.cpp)
 include(cmake/images.cmake)
 include(cmake/rig.cmake)

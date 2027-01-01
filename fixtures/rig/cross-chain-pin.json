@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "bones": [
+    {
+      "id": "tip",
+      "parent": "arm",
+      "x": 2
+    },
+    {
+      "id": "goal",
+      "x": 10
+    },
+    {
+      "id": "arm",
+      "parent": "root",
+      "x": 2
+    },
+    {
+      "id": "root"
+    },
+    {
+      "id": "island",
+      "x": 9
+    }
+  ],
+  "slots": [],
+  "constraints": [
+    {
+      "id": "land",
+      "type": "world-translation",
+      "bone": "arm",
+      "target": "goal",
+      "mix": 0.5
+    }
+  ]
+}

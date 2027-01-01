@@ -52,7 +52,15 @@ Rig2D Rig2D::parse(const std::string& text) {
     for(std::size_t i=0;i<names.size();++i)
         for(auto& id:constraints[i].value("after",std::vector<std::string>{}))
             deps[i].push_back(lookup(names,id));
-    for(auto i:sortDependencies(names,deps)) result.constraints.push_back(names[i]);
+    std::vector<WorldPin2D> pins;
+    for(auto i:sortDependencies(names,deps)) {
+        result.constraints.push_back(names[i]);
+        auto& c=constraints[i];
+        if(!c.contains("type")) continue; // legacy constraint-order-only records
+        if(c.at("type")!="world-translation") throw std::invalid_argument("unknown 2D constraint type "+names[i]);
+        pins.push_back({names[i],lookup(rig.ids,c.at("bone")),lookup(rig.ids,c.at("target")),c.value("mix",1.)});
+    }
+    result.updatePlan=std::make_shared<const UpdatePlan2D>(UpdatePlan2D::compile(rig,pins));
     result.update(rig.rest);
     return result;
 }

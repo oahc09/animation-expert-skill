@@ -135,7 +135,44 @@ void slotRuntime() {
     CHECK(r.slots[0].attachment=="face-link" && r.slots[1].attachment=="trim");
 }
 
+void versionedUpdate() {
+    auto a=Rig2D::parse(R"({"version":1,
+      "bones":[{"id":"tip","parent":"arm","x":2},{"id":"goal","x":10},{"id":"arm","parent":"root","x":2},{"id":"root"},{"id":"island","x":9}],
+      "slots":[],"constraints":[{"id":"land","type":"world-translation","bone":"arm","target":"goal","mix":0.5}]})");
+    // setup arm x=2; constrain to halfway to 10, then recompute tip from 6.
+    CHECK(a.world[2][3].x==6 && a.world[0][3].x==8);
+    std::vector<Rig2D> population(100,a);
+    auto pose=a.bones.rest;pose[1].t.x=14;
+    population[37].update(pose);
+    auto& live=population[37];CHECK(live.world[0][3].x==10 && live.world[2][3].x==8);
+    for(std::size_t i=0;i<population.size();++i) {
+        CHECK(population[i].updatePlan==a.updatePlan);
+        if(i!=37) CHECK(population[i].world==a.world && population[i].instance.revisions==a.instance.revisions);
+    }
+    bool sawPin=false,sawRecompute=false;
+    for(auto& item:live.instance.trace) {
+        if(item.id=="arm@land") {sawPin=true;CHECK(item.changed==std::vector<std::string>{"goal@setup"});}
+        if(item.id=="tip@land") {sawRecompute=true;CHECK(item.changed==std::vector<std::string>{"arm@land"});}
+        CHECK(item.id!="island@setup");
+    }
+    CHECK(sawPin && sawRecompute);
+    auto old=live.instance.revisions;live.update(pose);
+    CHECK(live.instance.trace.empty() && live.instance.revisions==old);
+    for(int i=-30;i<=30;++i) {
+        pose[1].t={double(i),double(2*i),0};pose[3].r=glm::angleAxis(i*.01,V3(0,0,1));live.update(pose);
+        auto base=live.bones.fk(pose);auto constrained=base[2];
+        constrained[3]=(base[2][3]+base[1][3])*.5;
+        auto expected=constrained*pose[0].matrix();
+        CHECK(glm::distance(V3(live.world[0][3]),V3(expected[3]))<1e-12);
+        UpdateState2D fresh;CHECK(live.world==fresh.evaluate(*a.updatePlan,pose,true));
+    }
+    rejects([]{Rig2D::parse(R"({"version":1,"bones":[{"id":"parent"},{"id":"child","parent":"parent"}],
+        "slots":[],"constraints":[{"id":"pin","type":"world-translation","bone":"parent","target":"child"}]})");},
+        "pin -> child -> parent -> pin");
+    rejects([]{Rig2D::parse(R"({"version":1,"bones":[{"id":"a"}],"slots":[],
+        "constraints":[{"id":"A","after":["B"]},{"id":"B","after":["A"]}]})");},"A -> B -> A");
+}
 int main(int argc,char** argv) try {
     CHECK(argc==2);
-    arm(argv[1]);skin();solver();slotRuntime();
+    arm(argv[1]);skin();solver();slotRuntime();versionedUpdate();
 } catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 1;}

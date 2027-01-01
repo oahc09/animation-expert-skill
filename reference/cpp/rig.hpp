@@ -3,6 +3,7 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/quaternion.hpp>
 #include <map>
+#include <memory>
 #include <optional>
 #include <string>
 
@@ -71,13 +72,35 @@ struct SlotResolver {
     void change(const std::string& id,const std::string& attachment);
     std::vector<Slot> draw() const;
 };
+// Immutable versioned read/write plan; instance caches and pose never enter this asset.
+struct WorldPin2D {std::string id;std::size_t bone,target;double mix;};
+struct UpdateOp2D {
+    enum class Kind { Local, Compose, Pin } kind;
+    std::string id;std::size_t bone;Order read;double mix=0;
+};
+struct UpdatePlan2D {
+    std::vector<UpdateOp2D> ops;
+    Order outputs;
+    static UpdatePlan2D compile(const Rig& rig,const std::vector<WorldPin2D>& ordered);
+};
+struct UpdateTrace2D {std::string id;std::vector<std::string> changed;};
+struct UpdateState2D {
+    std::vector<Mat> values;
+    std::vector<std::uint64_t> revisions;
+    std::vector<UpdateTrace2D> trace;
+    std::vector<Mat> evaluate(const UpdatePlan2D& plan,const Pose& pose,bool force=false);
+private:
+    const UpdatePlan2D* lastPlan=nullptr;
+};
 struct Rig2D {
     Rig bones;
     SlotResolver layers;
     std::vector<Mat> world;
     std::vector<std::string> constraints;
     static Rig2D parse(const std::string& json);
-    void update(const Pose& pose) { world=bones.fk(pose); }
+    std::shared_ptr<const UpdatePlan2D> updatePlan;
+    UpdateState2D instance;
+    void update(const Pose& pose) { world=updatePlan?instance.evaluate(*updatePlan,pose):bones.fk(pose); }
 };
 struct LocalInfluence { std::size_t bone; V2 point,offset; double weight; };
 struct Mesh2D {
