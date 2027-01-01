@@ -6,7 +6,7 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。 显式控制布局：六份可编辑glTF由Three独立读回，4个IK控制/角色不混作变形骨，空间F1 0.727→0.889；非完整蒙皮传递。 可选分趾双向截面在已见8只上全部形成候选；98/112点、58/72变形边；去掉单足后8/8拒绝。",
       "next": "仍缺跨作者独立盲测、牛的拒识、泛化。类型化导出在已见6角色空间边F1 0.889，尚低于0.90。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
@@ -32,7 +32,9 @@
         "reports/v1.0.1/host/family-rig/eight-animals.webp",
         "docs/rig-interchange-and-reference-video-2027-01-01.md",
         "reports/v1.0.1/host/control-interchange/Horse.gltf",
-        "reports/v1.0.1/host/control-interchange/six-readbacks.json"
+        "reports/v1.0.1/host/control-interchange/six-readbacks.json",
+        "docs/compound-hooves-and-wind-2027-01-01.md",
+        "reports/v1.0.1/host/compound-hooves/eight.json"
       ]
     },
     {
@@ -532,14 +534,17 @@
     {
       "id": "T19",
       "scope": "unit",
-      "hostResult": "真实 FFT/谱通量、姿态融合、K 的事件及拒绝权限触摸回退，合成信号 原版OpenSLR 60段单人真实讲话经产品SignalBus检测，吹气误触0/60；设备未知、8kHz、没有阳性样本。",
+      "hostResult": "真实 FFT/谱通量、姿态融合、K 的事件及拒绝权限触摸回退，合成信号 原版OpenSLR 60段单人真实讲话经产品SignalBus检测，吹气误触0/60；设备未知、8kHz、没有阳性样本。 真实RWTH风噪经PCM去重后6条、零误报；同一研究、无阳性、非真机。",
       "next": "真实语音/风噪/吹气多录制者、物理端延迟",
       "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
       "rerun": "npm --prefix adapters/web run build && node adapters/web/check-face-signals.mjs",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "docs/speech-negative-controls-2027-01-01.md",
-        "reports/v1.0.1/host/signal-corpus/slr1.json"
+        "reports/v1.0.1/host/signal-corpus/slr1.json",
+        "docs/compound-hooves-and-wind-2027-01-01.md",
+        "reports/v1.0.1/host/signal-corpus/rwth-intake.json",
+        "reports/v1.0.1/host/signal-corpus/rwth-result.json"
       ]
     },
     {
@@ -722,13 +727,16 @@
     {
       "id": "K",
       "scope": "case",
-      "hostResult": "合成声学/IMU、触摸降级、原生姿态与主机成图 原版OpenSLR 60段单人真实讲话经产品SignalBus检测，吹气误触0/60；设备未知、8kHz、没有阳性样本。",
+      "hostResult": "合成声学/IMU、触摸降级、原生姿态与主机成图 原版OpenSLR 60段单人真实讲话经产品SignalBus检测，吹气误触0/60；设备未知、8kHz、没有阳性样本。 真实RWTH风噪经PCM去重后6条、零误报；同一研究、无阳性、非真机。",
       "next": "真实录制者分组、麦克风噪声环境、真机端到端延迟",
       "record": "reports/v1.0.1/host/responsive-lamb/manifest.json",
       "verdict": "PARTIAL",
       "additionalEvidence": [
         "docs/speech-negative-controls-2027-01-01.md",
-        "reports/v1.0.1/host/signal-corpus/slr1.json"
+        "reports/v1.0.1/host/signal-corpus/slr1.json",
+        "docs/compound-hooves-and-wind-2027-01-01.md",
+        "reports/v1.0.1/host/signal-corpus/rwth-intake.json",
+        "reports/v1.0.1/host/signal-corpus/rwth-result.json"
       ]
     },
     {
@@ -1005,7 +1013,11 @@
     "reports/v1.0.1/host/control-interchange/Horse.gltf": "a80679fda5651e94ac9b4aeb64f36a7f55b4098a8f9f425f3bf1fa82043e6226",
     "reports/v1.0.1/host/control-interchange/six-readbacks.json": "4ef97db7ab8ac22ed9fe7f200451213b73df01af298477053b870a6f87769b34",
     "reports/v1.0.1/host/camera-pair/frozen.json": "351d4be99c069b67b51125791df6d15db622f34fa2c139689a8d5fa61bdc2da7",
-    "reports/v1.0.1/host/camera-pair/result.json": "4612c1823602b73fa8eb6dd36d3322d0eba548e571c434fa38a34f7f084b43be"
+    "reports/v1.0.1/host/camera-pair/result.json": "4612c1823602b73fa8eb6dd36d3322d0eba548e571c434fa38a34f7f084b43be",
+    "docs/compound-hooves-and-wind-2027-01-01.md": "f89daf553aa6ac0d77514c31d491f3fb2e97bffde323571dbc3b3a86f974f54f",
+    "reports/v1.0.1/host/compound-hooves/eight.json": "f1010c7fc53219c42a771c126b5a86e4ee3ad58ec7928c2cce025173ebada128",
+    "reports/v1.0.1/host/signal-corpus/rwth-intake.json": "4340c9974ae1f5277cedbec7dacfc63fe6cc1c48126b59aec101066d6ed416dd",
+    "reports/v1.0.1/host/signal-corpus/rwth-result.json": "290694f25e6e96d7ec23633ed5ec1ff5a7e985c0c5ea05849dc4c8b86f2bafbb"
   },
   "independent": {
     "devices": [],

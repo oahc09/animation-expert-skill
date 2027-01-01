@@ -1,0 +1,68 @@
+{
+  "clips": [
+    {
+      "id": "audio_booth-constant_wind-mic_dist_10cm-mic1_10cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "file": "audio_booth-constant_wind-mic_dist_10cm-mic1_10cm.wav"
+    },
+    {
+      "id": "audio_booth-constant_wind-mic_dist_10cm-mic2_10cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "file": "audio_booth-constant_wind-mic_dist_10cm-mic2_10cm.wav"
+    },
+    {
+      "id": "audio_booth-constant_wind-mic_dist_2cm-mic1_2cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "file": "audio_booth-constant_wind-mic_dist_2cm-mic1_2cm.wav"
+    },
+    {
+      "id": "audio_booth-constant_wind-mic_dist_2cm-mic2_2cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "file": "audio_booth-constant_wind-mic_dist_2cm-mic2_2cm.wav"
+    },
+    {
+      "id": "outdoors-wind_normal",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "file": "outdoors-wind_normal.wav"
+    },
+    {
+      "id": "outdoors-wind_strong",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "file": "outdoors-wind_strong.wav"
+    }
+  ],
+  "skippedExactDuplicates": [
+    {
+      "alias": "audio_booth/varying_wind/mic1_10cm.wav",
+      "identicalTo": "audio_booth/constant_wind/mic_dist_10cm/mic1_10cm.wav",
+      "pcmRateSHA256": "ee85f61fbf3e261007c10b1f1656617624f309400a61f1572c7f98195cea4d7a"
+    },
+    {
+      "alias": "audio_booth/varying_wind/mic1_2cm.wav",
+      "identicalTo": "audio_booth/constant_wind/mic_dist_2cm/mic1_2cm.wav",
+      "pcmRateSHA256": "afc9e4960b1c33f1057edbc400dbbb6a8ad381cfe43ec63bf60932ade5785623"
+    },
+    {
+      "alias": "audio_booth/varying_wind/mic2_10cm.wav",
+      "identicalTo": "audio_booth/constant_wind/mic_dist_10cm/mic2_10cm.wav",
+      "pcmRateSHA256": "9644c7cfc51b2aae7e1e749261c537119dadd9753dfa361861f7cab4db2a3470"
+    },
+    {
+      "alias": "audio_booth/varying_wind/mic2_2cm.wav",
+      "identicalTo": "audio_booth/constant_wind/mic_dist_2cm/mic2_2cm.wav",
+      "pcmRateSHA256": "d00ad1b3fb84c212b82ac484e269df3966a6d4383cef57629a66a19418e82309"
+    }
+  ]
+}

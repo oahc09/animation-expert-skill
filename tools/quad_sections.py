@@ -34,8 +34,8 @@ def stable_supports(tri):
     if min(center[2:,1])-max(center[:2,1])<.18*h or min(center[1,0]-center[0,0],center[3,0]-center[2,0])<.06*h:return base
     mid=np.median(pts,axis=0);return dict(decision='CANDIDATE',reason='three exact four-foot heights plus one matching height with transient adjacent small contours',landmarks={k:[p[0],lo[1]+.055*h,p[1]] for k,p in zip(('hindMinus','hindPlus','foreMinus','forePlus'),mid)})
 
-def predict(tri):
-    tri=np.asarray(tri,float);lo=tri.min((0,1));hi=tri.max((0,1));span=hi-lo;roi=stable_supports(tri)
+def predict(tri,*,support_detector=stable_supports):
+    tri=np.asarray(tri,float);lo=tri.min((0,1));hi=tri.max((0,1));span=hi-lo;roi=support_detector(tri)
     def reject(why):return dict(decision='REVIEW',reason=why,nodes=[],worldBounds=[lo.tolist(),hi.tolist()])
     if roi['decision']!='CANDIDATE':return reject(roi['reason'])
     feet={k:np.asarray(v) for k,v in roi['landmarks'].items()};groups={k:[] for k in feet}

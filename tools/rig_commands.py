@@ -11,7 +11,7 @@ def register(commands):
     correct=commands.add_parser('apply-correctives',help='apply a two-angle signed sparse corrective table to post-skin vertices')
     correct.add_argument('table',type=Path);correct.add_argument('pose',type=Path);correct.add_argument('--out',type=Path,required=True)
     quad=commands.add_parser('fit-four-foot-rig',help='Y-up +Z-forward standing quadruped: closed lower-leg contours and editable 14-joint proposal; absent support returns REVIEW')
-    quad.add_argument('--method',choices=['voxel','sections'],default='voxel')
+    quad.add_argument('--method',choices=['voxel','sections','compound-sections'],default='voxel')
     quad.add_argument('--geometry',type=Path,required=True);quad.add_argument('--resolution',type=int,default=48);quad.add_argument('--pins',type=Path);quad.add_argument('--out',type=Path,required=True)
     cloth=commands.add_parser('bind-accessory',help='transfer from named donor surface groups; abstain on missing, distant or ambiguous surfaces')
     cloth.add_argument('input',type=Path);cloth.add_argument('--out',type=Path,required=True)
@@ -68,9 +68,10 @@ def run(args,cli):
             return 3 if status=='OUTSIDE_AUTHORED_RANGE' else 0
         if args.command=='fit-four-foot-rig':
             geometry=json.loads(args.geometry.read_bytes())
-            if args.method=='sections':
+            if args.method in ('sections','compound-sections'):
                 import numpy as np
                 from tools.quad_sections import predict
+                if args.method=='compound-sections':from tools.compound_hoof import predict
                 if args.pins:raise ValueError('sections is a geometry-only proposal; use voxel to apply pins')
                 tri=np.asarray(geometry,dtype=float)
                 if tri.ndim!=3 or tri.shape[1:]!=(3,3) or len(tri)==0 or not np.isfinite(tri).all():raise ValueError('expected finite list of 3 XYZ vertices per triangle')

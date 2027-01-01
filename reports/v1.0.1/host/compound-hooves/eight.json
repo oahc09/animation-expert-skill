@@ -1,0 +1,480 @@
+{
+  "scope": "post-hoc, already inspected eight models in the single Deer donor author family; not blind or source-independent",
+  "rows": [
+    {
+      "id": "Alpaca",
+      "baselineState": "CANDIDATE",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "c4c8b3e78414b613c8b918d5e6445f2755e5e13b9c153b034f9954fbe2e7984d",
+      "jointHits": 14,
+      "jointN": 14,
+      "edgeHits": 9,
+      "edgeN": 9,
+      "edgeF1": 1.0,
+      "needsCorrection": [],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 4.163336342344337e-17,
+        "textureOrNetworkRequests": 0
+      }
+    },
+    {
+      "id": "Bull",
+      "baselineState": "REVIEW",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "f7631d94c248ef02bf2a1054d4f02faa861e4306a1ef60812ebda6f2a032aeff",
+      "jointHits": 10,
+      "jointN": 14,
+      "edgeHits": 5,
+      "edgeN": 9,
+      "edgeF1": 0.5555555555555556,
+      "needsCorrection": [
+        "hindMinusBend",
+        "hindMinusUpper",
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 4.440892098500626e-16,
+        "textureOrNetworkRequests": 0
+      }
+    },
+    {
+      "id": "Cow",
+      "baselineState": "REVIEW",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "53c3c829b3feb6989e6d46d6e6d04b7d0ce2f4e6f1adb9dace33e5e871cfcf61",
+      "jointHits": 10,
+      "jointN": 14,
+      "edgeHits": 5,
+      "edgeN": 9,
+      "edgeF1": 0.5555555555555556,
+      "needsCorrection": [
+        "hindMinusBend",
+        "hindMinusUpper",
+        "hindPlusBend",
+        "hindPlusUpper"
+      ],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 2.220446049250313e-16,
+        "textureOrNetworkRequests": 0
+      }
+    },
+    {
+      "id": "Donkey",
+      "baselineState": "CANDIDATE",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "b3e143edfb112721bc6149ae1006f4992b05e1a585efe305a4504436ada56ed6",
+      "jointHits": 14,
+      "jointN": 14,
+      "edgeHits": 9,
+      "edgeN": 9,
+      "edgeF1": 1.0,
+      "needsCorrection": [],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 1.3877787807814457e-17,
+        "textureOrNetworkRequests": 0
+      }
+    },
+    {
+      "id": "Horse",
+      "baselineState": "CANDIDATE",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "4802283d25adc9930a3966758887b3f6afaf34080a503cf2fcd5540f76c17ede",
+      "jointHits": 14,
+      "jointN": 14,
+      "edgeHits": 9,
+      "edgeN": 9,
+      "edgeF1": 1.0,
+      "needsCorrection": [],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 4.163336342344337e-17,
+        "textureOrNetworkRequests": 0
+      }
+    },
+    {
+      "id": "Husky",
+      "baselineState": "CANDIDATE",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "5df7f0502b326537ed032f0fe2d757a44cd6ef8ba7f566ab70ef4b7a679b0011",
+      "jointHits": 12,
+      "jointN": 14,
+      "edgeHits": 7,
+      "edgeN": 9,
+      "edgeF1": 0.7777777777777778,
+      "needsCorrection": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 5.551115123125783e-17,
+        "textureOrNetworkRequests": 0
+      }
+    },
+    {
+      "id": "ShibaInu",
+      "baselineState": "CANDIDATE",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "18a28edad91a491448c8f35eb459df2cbc13a0caea627f1a6f938b53900e54a4",
+      "jointHits": 12,
+      "jointN": 14,
+      "edgeHits": 7,
+      "edgeN": 9,
+      "edgeF1": 0.7777777777777778,
+      "needsCorrection": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 0,
+        "textureOrNetworkRequests": 0
+      }
+    },
+    {
+      "id": "Wolf",
+      "baselineState": "CANDIDATE",
+      "newState": "CANDIDATE",
+      "missingForefoot": "REVIEW",
+      "frozenSHA256": "933eb06754e42f471d5ac6976ec6011b0d5bc2ff8c8e069e2c0ea256daa18dab",
+      "jointHits": 12,
+      "jointN": 14,
+      "edgeHits": 7,
+      "edgeN": 9,
+      "edgeF1": 0.7777777777777778,
+      "needsCorrection": [
+        "foreMinusBend",
+        "forePlusBend"
+      ],
+      "parser": {
+        "nodes": 14,
+        "independentControls": 4,
+        "deformEdges": [
+          [
+            "chest",
+            "pelvis"
+          ],
+          [
+            "hindMinusUpper",
+            "pelvis"
+          ],
+          [
+            "hindMinusBend",
+            "hindMinusUpper"
+          ],
+          [
+            "hindPlusUpper",
+            "pelvis"
+          ],
+          [
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          [
+            "foreMinusUpper",
+            "chest"
+          ],
+          [
+            "foreMinusBend",
+            "foreMinusUpper"
+          ],
+          [
+            "forePlusUpper",
+            "chest"
+          ],
+          [
+            "forePlusBend",
+            "forePlusUpper"
+          ]
+        ],
+        "worldReadbackMaxError": 2.7755575615628914e-17,
+        "textureOrNetworkRequests": 0
+      }
+    }
+  ]
+}

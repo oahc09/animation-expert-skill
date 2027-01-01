@@ -1,0 +1,101 @@
+{
+  "scope": "single-clip microphone-event replay; no measured microphone or display latency; no automatic independent acceptance",
+  "window": 256,
+  "hop": 128,
+  "counts": {
+    "speech": {
+      "positive": 0,
+      "negative": 0
+    },
+    "blow": {
+      "positive": 0,
+      "negative": 0
+    },
+    "wind": {
+      "positive": 0,
+      "negative": 6
+    },
+    "silence": {
+      "positive": 0,
+      "negative": 0
+    },
+    "covered": {
+      "positive": 0,
+      "negative": 0
+    }
+  },
+  "positiveClips": 0,
+  "negativeClips": 6,
+  "missFraction": null,
+  "falseAlarmFraction": 0.0,
+  "unknownDeviceClips": 0,
+  "unknownGroupClips": 0,
+  "records": [
+    {
+      "id": "audio_booth-constant_wind-mic_dist_10cm-mic1_10cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "pcmRateSHA256": "ee85f61fbf3e261007c10b1f1656617624f309400a61f1572c7f98195cea4d7a",
+      "rateHz": 16000,
+      "seconds": 30.0,
+      "windows": 3749,
+      "blowTimes": []
+    },
+    {
+      "id": "audio_booth-constant_wind-mic_dist_10cm-mic2_10cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "pcmRateSHA256": "9644c7cfc51b2aae7e1e749261c537119dadd9753dfa361861f7cab4db2a3470",
+      "rateHz": 16000,
+      "seconds": 30.0,
+      "windows": 3749,
+      "blowTimes": []
+    },
+    {
+      "id": "audio_booth-constant_wind-mic_dist_2cm-mic1_2cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "pcmRateSHA256": "afc9e4960b1c33f1057edbc400dbbb6a8ad381cfe43ec63bf60932ade5785623",
+      "rateHz": 16000,
+      "seconds": 30.0,
+      "windows": 3749,
+      "blowTimes": []
+    },
+    {
+      "id": "audio_booth-constant_wind-mic_dist_2cm-mic2_2cm",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "pcmRateSHA256": "d00ad1b3fb84c212b82ac484e269df3966a6d4383cef57629a66a19418e82309",
+      "rateHz": 16000,
+      "seconds": 30.0,
+      "windows": 3749,
+      "blowTimes": []
+    },
+    {
+      "id": "outdoors-wind_normal",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "pcmRateSHA256": "958e0ea558dc061ac928a42d0361541bb995285843dbc2aeed0c6e9b581adf90",
+      "rateHz": 16000,
+      "seconds": 107.5001875,
+      "windows": 13436,
+      "blowTimes": []
+    },
+    {
+      "id": "outdoors-wind_strong",
+      "label": "wind",
+      "group": "RWTH-2014-mock-phone-study",
+      "device": "lab-mock-phone",
+      "pcmRateSHA256": "34b5ae2e72043d3df8d64067fd5599853c357c75550012bb9a8524a9e1980f6d",
+      "rateHz": 48000,
+      "seconds": 113.17683333333333,
+      "windows": 42440,
+      "blowTimes": []
+    }
+  ]
+}
