@@ -1,0 +1,271 @@
+{
+  "models": "biped/quadruped procedural; visual contact, not balanced physics",
+  "layers": {
+    "biped": {
+      "contacts": 20,
+      "supportSlipMetres": 4.440892098500626e-16,
+      "penetrationMetres": 5.551115123125783e-17,
+      "phaseRecoveryTicks": 121,
+      "speedAtFullStop": 0.0,
+      "allFeetSettled": true,
+      "speedAfterRestart": 0.88
+    },
+    "quadruped": {
+      "contacts": 40,
+      "supportSlipMetres": 4.440892098500626e-16,
+      "penetrationMetres": 5.551115123125783e-17,
+      "phaseRecoveryTicks": 121,
+      "speedAtFullStop": 0.0,
+      "allFeetSettled": true,
+      "speedAfterRestart": 0.88
+    },
+    "uncoupledControl": {
+      "contacts": 40,
+      "supportSlipMetres": 8.881784197001252e-16,
+      "penetrationMetres": 5.551115123125783e-17,
+      "phaseRecoveryTicks": null,
+      "speedAtFullStop": 0.0,
+      "allFeetSettled": true,
+      "speedAfterRestart": 0.88
+    },
+    "unlockControl": {
+      "contacts": 40,
+      "supportSlipMetres": 0.38333333333333197,
+      "penetrationMetres": 1.1102230246251565e-16,
+      "phaseRecoveryTicks": 121,
+      "speedAtFullStop": 0.0,
+      "allFeetSettled": true,
+      "speedAfterRestart": 0.88
+    }
+  },
+  "search": {
+    "count": 39,
+    "exactIndexedAgreement": 39,
+    "evaluatedPairs": 1713,
+    "queries": [
+      {
+        "queryTick": 24,
+        "selectedTick": 124,
+        "cost": 3.2447573232460654
+      },
+      {
+        "queryTick": 42,
+        "selectedTick": 360,
+        "cost": 7.151495165525684
+      },
+      {
+        "queryTick": 60,
+        "selectedTick": 372,
+        "cost": 3.595663650437692
+      },
+      {
+        "queryTick": 78,
+        "selectedTick": 512,
+        "cost": 2.5056259944422488
+      },
+      {
+        "queryTick": 96,
+        "selectedTick": 526,
+        "cost": 1.4379901739298642
+      },
+      {
+        "queryTick": 114,
+        "selectedTick": 544,
+        "cost": 2.840560042674703
+      },
+      {
+        "queryTick": 132,
+        "selectedTick": 562,
+        "cost": 2.99926758401423
+      },
+      {
+        "queryTick": 150,
+        "selectedTick": 730,
+        "cost": 1.5621007306869221
+      },
+      {
+        "queryTick": 168,
+        "selectedTick": 312,
+        "cost": 0.9112617344461615
+      },
+      {
+        "queryTick": 186,
+        "selectedTick": 258,
+        "cost": 0.594653061545513
+      },
+      {
+        "queryTick": 204,
+        "selectedTick": 272,
+        "cost": 1.401036464450912
+      },
+      {
+        "queryTick": 222,
+        "selectedTick": 292,
+        "cost": 0.9288725350646755
+      },
+      {
+        "queryTick": 240,
+        "selectedTick": 310,
+        "cost": 1.423102889574845
+      },
+      {
+        "queryTick": 258,
+        "selectedTick": 186,
+        "cost": 0.5941353046349063
+      },
+      {
+        "queryTick": 276,
+        "selectedTick": 792,
+        "cost": 0.9455917989385831
+      },
+      {
+        "queryTick": 294,
+        "selectedTick": 222,
+        "cost": 0.9601421324952263
+      },
+      {
+        "queryTick": 312,
+        "selectedTick": 168,
+        "cost": 0.910294380708675
+      },
+      {
+        "queryTick": 330,
+        "selectedTick": 616,
+        "cost": 0.6386672281034858
+      },
+      {
+        "queryTick": 348,
+        "selectedTick": 636,
+        "cost": 1.4998026835085998
+      },
+      {
+        "queryTick": 366,
+        "selectedTick": 58,
+        "cost": 3.2586593219918623
+      },
+      {
+        "queryTick": 384,
+        "selectedTick": 506,
+        "cost": 5.42922059028151
+      },
+      {
+        "queryTick": 402,
+        "selectedTick": 60,
+        "cost": 8.39448561680106
+      },
+      {
+        "queryTick": 420,
+        "selectedTick": 434,
+        "cost": 3.024914247424461e-05
+      },
+      {
+        "queryTick": 438,
+        "selectedTick": 410,
+        "cost": 3.024914247424461e-05
+      },
+      {
+        "queryTick": 456,
+        "selectedTick": 410,
+        "cost": 3.024914247424461e-05
+      },
+      {
+        "queryTick": 474,
+        "selectedTick": 410,
+        "cost": 0.007718293456564623
+      },
+      {
+        "queryTick": 492,
+        "selectedTick": 478,
+        "cost": 0.5630580659178475
+      },
+      {
+        "queryTick": 510,
+        "selectedTick": 78,
+        "cost": 2.672270204031098
+      },
+      {
+        "queryTick": 528,
+        "selectedTick": 98,
+        "cost": 1.510135587317846
+      },
+      {
+        "queryTick": 546,
+        "selectedTick": 116,
+        "cost": 3.067640280224505
+      },
+      {
+        "queryTick": 564,
+        "selectedTick": 718,
+        "cost": 1.5295941801832662
+      },
+      {
+        "queryTick": 582,
+        "selectedTick": 736,
+        "cost": 0.9205686059818551
+      },
+      {
+        "queryTick": 600,
+        "selectedTick": 754,
+        "cost": 0.741335481222952
+      },
+      {
+        "queryTick": 618,
+        "selectedTick": 696,
+        "cost": 0.33904157410826286
+      },
+      {
+        "queryTick": 636,
+        "selectedTick": 712,
+        "cost": 0.4065699986758983
+      },
+      {
+        "queryTick": 654,
+        "selectedTick": 730,
+        "cost": 0.07887364148407665
+      },
+      {
+        "queryTick": 672,
+        "selectedTick": 750,
+        "cost": 0.21944465921909415
+      },
+      {
+        "queryTick": 690,
+        "selectedTick": 766,
+        "cost": 0.3353588617333071
+      },
+      {
+        "queryTick": 708,
+        "selectedTick": 632,
+        "cost": 0.40506640793463516
+      }
+    ]
+  },
+  "interruptions": [
+    {
+      "at": 0,
+      "positionJump": 0.0,
+      "velocityJump": 0.0,
+      "linearVelocityJump": 1.4814814814814814
+    },
+    {
+      "at": 0.45,
+      "positionJump": 0.0,
+      "velocityJump": 0.0,
+      "linearVelocityJump": 2.1479763227566955
+    },
+    {
+      "at": 1.05,
+      "positionJump": 0.0,
+      "velocityJump": 0.0,
+      "linearVelocityJump": 3.7289382591206186
+    },
+    {
+      "at": 1.16,
+      "positionJump": 0.0,
+      "velocityJump": 0.0,
+      "linearVelocityJump": 5.076131077994319
+    }
+  ],
+  "perturbTick": 240,
+  "eventSHA256": "52831b8e3287df95520a8e64768b3325dda0ab3777e8bddc378b15d230c8f05a"
+}
