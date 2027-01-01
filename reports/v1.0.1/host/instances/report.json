@@ -1,0 +1,215 @@
+{
+  "backend": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "physical": false,
+  "viewport": [
+    256,
+    256
+  ],
+  "draws": 48,
+  "records": [
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 1,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "1-sync-live",
+      "pixels": [
+        5408,
+        5408,
+        5341,
+        5408
+      ],
+      "motionPeakCodesFromNeutral": 35
+    },
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 1,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "1-sync-bake",
+      "pixels": [
+        5408,
+        5408,
+        5341,
+        5408
+      ],
+      "motionPeakCodesFromNeutral": 35
+    },
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 1,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "1-stagger-live",
+      "pixels": [
+        5408,
+        5408,
+        5341,
+        5408
+      ],
+      "motionPeakCodesFromNeutral": 35
+    },
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 1,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "1-stagger-bake",
+      "pixels": [
+        5408,
+        5408,
+        5341,
+        5408
+      ],
+      "motionPeakCodesFromNeutral": 35
+    },
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 16,
+      "hits": 30,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "16-sync-live",
+      "pixels": [
+        5504,
+        5504,
+        5363,
+        5504
+      ],
+      "motionPeakCodesFromNeutral": 9
+    },
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 16,
+      "hits": 30,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "16-sync-bake",
+      "pixels": [
+        5504,
+        5504,
+        5363,
+        5504
+      ],
+      "motionPeakCodesFromNeutral": 9
+    },
+    {
+      "budget": 40960,
+      "builders": 32,
+      "count": 16,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 32,
+      "peakPayload": 1280,
+      "id": "16-stagger-live",
+      "pixels": [
+        5444,
+        5444,
+        5358,
+        5444
+      ],
+      "motionPeakCodesFromNeutral": 9
+    },
+    {
+      "budget": 40960,
+      "builders": 32,
+      "count": 16,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 32,
+      "peakPayload": 1280,
+      "id": "16-stagger-bake",
+      "pixels": [
+        5444,
+        5444,
+        5358,
+        5444
+      ],
+      "motionPeakCodesFromNeutral": 9
+    },
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 64,
+      "hits": 126,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "64-sync-live",
+      "pixels": [
+        4608,
+        4608,
+        5330,
+        4608
+      ],
+      "motionPeakCodesFromNeutral": 5
+    },
+    {
+      "budget": 40960,
+      "builders": 2,
+      "count": 64,
+      "hits": 126,
+      "maxLiveVsBake": 0.0,
+      "misses": 2,
+      "peakPayload": 80,
+      "id": "64-sync-bake",
+      "pixels": [
+        4608,
+        4608,
+        5330,
+        4608
+      ],
+      "motionPeakCodesFromNeutral": 5
+    },
+    {
+      "budget": 40960,
+      "builders": 128,
+      "count": 64,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 128,
+      "peakPayload": 5120,
+      "id": "64-stagger-live",
+      "pixels": [
+        4564,
+        4564,
+        5410,
+        4564
+      ],
+      "motionPeakCodesFromNeutral": 8
+    },
+    {
+      "budget": 40960,
+      "builders": 128,
+      "count": 64,
+      "hits": 0,
+      "maxLiveVsBake": 0.0,
+      "misses": 128,
+      "peakPayload": 5120,
+      "id": "64-stagger-bake",
+      "pixels": [
+        4564,
+        4564,
+        5410,
+        4564
+      ],
+      "motionPeakCodesFromNeutral": 8
+    }
+  ]
+}
