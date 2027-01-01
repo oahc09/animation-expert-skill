@@ -123,7 +123,7 @@
     {
       "id": "T08",
       "scope": "unit",
-      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。 24具名点摄像机补偿、ARAP、精确保留手动锁、两个可编辑glTF由Three真正重放。120个隐藏槽全未猜；单独艺术轨道补5个点键，绝不计入观察。",
+      "hostResult": "原创 61 帧实图分离相机与主体，连续 16 帧留出、纯色/遮挡拒绝；授权 3237 面原角色、背景分离、24 锚点/3 层、相似+ARAP、挡住后拒绝及重新定位；新增等亮异色遮挡、持续遮挡、曝光变化及重现控制；两份源动作按连续射线深度绑定、逐帧核验。 新增首帧特征局部相似变换和两路确认；在 Wave、Dance、ThumbsUp 和 Yes 相同深度真值上记录覆盖、假阳性与连续留出误差。 可选时序贴图库在Dance遮挡后首次取得6个真实可见手部观测；Walking严格限29个源帧，比对确认组和新组。 可选 RGB 双端点编辑：五段源动作，末端人工标注由精确取整坐标模拟，Jump 留出，遮挡后0→33/68，误报0；Walking 误报0→5。 Middlebury RubberWhale实拍相邻帧：158个纹理点，152个有GT，在线/双路平均端点误差0.146/0.166px，不移动对照1.224px。 24具名点摄像机补偿、ARAP、精确保留手动锁、两个可编辑glTF由Three真正重放。120个隐藏槽全未猜；单独艺术轨道补5个点键，绝不计入观察。 拟合/选择/评分三段严格分开，200px 平移在最后 16 帧 RMSE 0.264px；真实 Wave 24锚点中9条连续可评，RGB自吻合 0.557px 时原作者实际表面仍可相差 4.711px；退化区间不补作观测。",
       "next": "默认不变：Dance头/躯干仍无可信重现，P95 5.07→7.34px；Walking误报6→11。完整跨域与盲评仍缺。",
       "record": "reports/v1.0.1/host/reference-edit/report.json",
       "rerun": "python -m tools.reference_edit --out out/capability/T08",
@@ -154,7 +154,10 @@
         "reports/v1.0.1/host/guide-edit/result.json",
         "reports/v1.0.1/host/guide-edit/compare.webp",
         "reports/v1.0.1/host/guide-edit/observed.gltf",
-        "reports/v1.0.1/host/guide-edit/authored.gltf"
+        "reports/v1.0.1/host/guide-edit/authored.gltf",
+        "docs/contiguous-forecast-audit-2027-01-01.md",
+        "reports/v1.0.1/host/parameter-audit/frozen.json",
+        "reports/v1.0.1/host/parameter-audit/audit.json"
       ]
     },
     {
@@ -1048,7 +1051,10 @@
     "reports/v1.0.1/host/human-junctions/report.json": "4c38882df6166040c34cd654fc622b58eee64a93fd64198993f7808bbd223d16",
     "reports/v1.0.1/host/human-junctions/overlay.webp": "4608e173867e41308961e40fc2b95e421eab9402486f514a9fc607d57370ff7f",
     "reports/v1.0.1/host/human-junctions/tpose-score.json": "4bb865858feeb782aab666a99e748f9cd0d46910321a8eae67a285ce8bfb2b8a",
-    "reports/v1.0.1/host/human-junctions/tpose-overlay.webp": "93a45187d959dc77194e5ae4a5c6c929dff1e3a291d0ff47455315fea14aecbb"
+    "reports/v1.0.1/host/human-junctions/tpose-overlay.webp": "93a45187d959dc77194e5ae4a5c6c929dff1e3a291d0ff47455315fea14aecbb",
+    "docs/contiguous-forecast-audit-2027-01-01.md": "d0560c2037dcb3aed44a05261e88fe53ea8b64d31b2f43dc1de01c2316d18e03",
+    "reports/v1.0.1/host/parameter-audit/frozen.json": "6fe522ca22bad0f78405df430c63495cc34c9db3336953ab9363c39264b58f31",
+    "reports/v1.0.1/host/parameter-audit/audit.json": "28a1631788104b49528a0ce16d726071750585fcf3b9143d3178cde4c2bb857f"
   },
   "independent": {
     "devices": [],

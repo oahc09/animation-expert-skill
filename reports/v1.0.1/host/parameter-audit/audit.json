@@ -1,0 +1,297 @@
+{
+  "frozenSHA256": "6fe522ca22bad0f78405df430c63495cc34c9db3336953ab9363c39264b58f31",
+  "observedScores": {
+    "translation": {
+      "decision": "SCORED",
+      "fromUs": 750000,
+      "toUs": 1000000,
+      "count": 16,
+      "rmsePx": 0.26357584297502346,
+      "maxPx": 0.3334000000000117
+    },
+    "head00": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head01": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head02": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head03": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.5570302765850125,
+      "maxPx": 0.8749004195737171
+    },
+    "head04": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head05": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.7999987939844047,
+      "maxPx": 1.1264551884121698
+    },
+    "head06": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head07": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.9856483091970875,
+      "maxPx": 1.2131702158095639
+    },
+    "torso08": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "torso09": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "torso10": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "torso11": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.6461089958990844,
+      "maxPx": 0.9495920282456741
+    },
+    "torso12": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.39247671419348157,
+      "maxPx": 0.5303553277754082
+    },
+    "torso13": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.4639025362515079,
+      "maxPx": 0.6844530536012365
+    },
+    "torso14": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.3593973913913111,
+      "maxPx": 0.4960726309452431
+    },
+    "torso15": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands16": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands17": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands18": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands19": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands20": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.17153571317531793,
+      "maxPx": 0.25655570345493534
+    },
+    "hands21": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.20049971436653646,
+      "maxPx": 0.2507447433174679
+    },
+    "hands22": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands23": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    }
+  },
+  "separateSurfaceScores": {
+    "head00": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head01": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head02": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head03": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 4.710493430263832,
+      "maxPx": 5.010773494139413
+    },
+    "head04": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head05": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 2.1349881420713808,
+      "maxPx": 2.436663411929434
+    },
+    "head06": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "head07": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 1.1813638450582034,
+      "maxPx": 1.4726727607089085
+    },
+    "torso08": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "torso09": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "torso10": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "torso11": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 1.7571655254674516,
+      "maxPx": 2.061284308571704
+    },
+    "torso12": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.6205934874996802,
+      "maxPx": 0.8177877619622294
+    },
+    "torso13": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.7385378624940008,
+      "maxPx": 0.9530299595728691
+    },
+    "torso14": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.619243983038626,
+      "maxPx": 0.8151011112287234
+    },
+    "torso15": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands16": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands17": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands18": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands19": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands20": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.7005257600448683,
+      "maxPx": 0.9090709743951452
+    },
+    "hands21": {
+      "decision": "SCORED",
+      "fromUs": 933333,
+      "toUs": 1100000,
+      "count": 6,
+      "rmsePx": 0.5936481320178646,
+      "maxPx": 0.7707409914284866
+    },
+    "hands22": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    },
+    "hands23": {
+      "decision": "UNSCORED",
+      "reason": "unknown observed point inside training/selection interval"
+    }
+  },
+  "causalTrackSHA256": "0a91cd64a5d2a40044643d9824629e009cc12879303f800a3a00356ca1dbbde2",
+  "flat": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "discontinuousPriorWindow": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "unseenRevisedLabelsNegativeControl": {
+    "decision": "SCORED",
+    "fromUs": 750000,
+    "toUs": 1000000,
+    "count": 16,
+    "rmsePx": 60.00057893241531,
+    "maxPx": 60.33339999999998
+  },
+  "scope": "Wave RGB observations are causal (first frame only), separately compared with original triangle/ray world coordinates on six subsequent frames. Occlusion makes one continuous window unscoreable; no missing samples counted as predictions."
+}

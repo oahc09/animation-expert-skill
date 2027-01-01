@@ -1,0 +1,402 @@
+{
+  "translation": {
+    "decision": "FORECAST",
+    "model": "constant-velocity",
+    "originUs": 483333,
+    "lastSelectionUs": 733333,
+    "trainCount": 12,
+    "selectionCount": 4,
+    "intercept": [
+      96.6666,
+      0.0
+    ],
+    "velocityPxPerSec": [
+      200.0,
+      0.0
+    ],
+    "candidateVelocity": [
+      200.0,
+      0.0
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        198.57114693958016,
+        0.0
+      ],
+      [
+        198.99980200039596,
+        0.0
+      ]
+    ],
+    "deletedBlockCount": 4,
+    "selectedRMSEPx": 0.28873286962172556,
+    "linearSelectionRMSEPx": 0.28873286962172556,
+    "stillSelectionRMSEPx": 9.5
+  },
+  "head00": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "head01": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "head02": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "head03": {
+    "decision": "FORECAST",
+    "model": "hold-last-observation",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      182.65980529785156,
+      106.47095203399658
+    ],
+    "velocityPxPerSec": [
+      0.0,
+      0.0
+    ],
+    "candidateVelocity": [
+      26.389424050490504,
+      15.754623413085938
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        20.517780711877688,
+        10.469188796328966
+      ],
+      [
+        32.876422531949835,
+        17.759367837682294
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.7010679379752452,
+    "linearSelectionRMSEPx": 3.6236851041187284,
+    "stillSelectionRMSEPx": 0.7010679379752452
+  },
+  "head04": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "head05": {
+    "decision": "FORECAST",
+    "model": "hold-last-observation",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      153.08470153808594,
+      105.87455463409424
+    ],
+    "velocityPxPerSec": [
+      0.0,
+      0.0
+    ],
+    "candidateVelocity": [
+      24.409759607542224,
+      -6.751193849296872
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        21.349762025603933,
+        -9.79052893584409
+      ],
+      [
+        25.341670166649166,
+        -4.385640150656668
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.5518140712044657,
+    "linearSelectionRMSEPx": 2.5477790696349496,
+    "stillSelectionRMSEPx": 0.5518140712044657
+  },
+  "head06": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "head07": {
+    "decision": "FORECAST",
+    "model": "hold-last-observation",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      154.56515502929688,
+      111.62256336212158
+    ],
+    "velocityPxPerSec": [
+      0.0,
+      0.0
+    ],
+    "candidateVelocity": [
+      21.165313720703125,
+      -8.263138457243592
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        17.673251477492613,
+        -12.279263135239498
+      ],
+      [
+        21.734739348764194,
+        -5.820836526920881
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.5673284000705279,
+    "linearSelectionRMSEPx": 2.34057587077021,
+    "stillSelectionRMSEPx": 0.5673284000705279
+  },
+  "torso08": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "torso09": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "torso10": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "torso11": {
+    "decision": "FORECAST",
+    "model": "hold-last-observation",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      205.16249084472656,
+      169.64003467559814
+    ],
+    "velocityPxPerSec": [
+      0.0,
+      0.0
+    ],
+    "candidateVelocity": [
+      0.9771403797036156,
+      4.02130126953125
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        1.3806083313333433,
+        3.572212477987903
+      ],
+      [
+        1.401665354954475,
+        4.270627603160812
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.29066806596917694,
+    "linearSelectionRMSEPx": 0.6860490909000704,
+    "stillSelectionRMSEPx": 0.29066806596917694
+  },
+  "torso12": {
+    "decision": "FORECAST",
+    "model": "constant-velocity",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      210.99718091531764,
+      208.028619983902
+    ],
+    "velocityPxPerSec": [
+      -0.0936122028374233,
+      -1.2543487548828125
+    ],
+    "candidateVelocity": [
+      -0.0936122028374233,
+      -1.2543487548828125
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        0.08789018554907226,
+        -2.205193937714393
+      ],
+      [
+        0.24902219238903803,
+        -0.7121050515352891
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.07454243871660543,
+    "linearSelectionRMSEPx": 0.07454243871660543,
+    "stillSelectionRMSEPx": 0.14981314334704496
+  },
+  "torso13": {
+    "decision": "FORECAST",
+    "model": "constant-velocity",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      204.01868075427103,
+      203.0343562850492
+    ],
+    "velocityPxPerSec": [
+      -0.7270449694678924,
+      -1.1214749903846695
+    ],
+    "candidateVelocity": [
+      -0.7270449694678924,
+      -1.1214749903846695
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        -0.940928522896448,
+        -1.9458721142063233
+      ],
+      [
+        -0.0020599262238063807,
+        -0.6024712002904828
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.21037677903958735,
+    "linearSelectionRMSEPx": 0.21037677903958735,
+    "stillSelectionRMSEPx": 0.289397826586085
+  },
+  "torso14": {
+    "decision": "FORECAST",
+    "model": "constant-velocity",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      211.00253291709922,
+      198.0359948440298
+    ],
+    "velocityPxPerSec": [
+      -0.08377033310145948,
+      -1.2733586270657398
+    ],
+    "candidateVelocity": [
+      -0.08377033310145948,
+      -1.2733586270657398
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        -0.1872244056748466,
+        -1.9779154110210893
+      ],
+      [
+        0.09223891868821905,
+        -0.6260459115184892
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.05027794228437124,
+    "linearSelectionRMSEPx": 0.05027794228437124,
+    "stillSelectionRMSEPx": 0.15476391044865595
+  },
+  "torso15": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "hands16": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "hands17": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "hands18": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "hands19": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "hands20": {
+    "decision": "FORECAST",
+    "model": "constant-velocity",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      203.01946894686375,
+      245.03210533476278
+    ],
+    "velocityPxPerSec": [
+      -0.63399000574676,
+      -1.175872358338291
+    ],
+    "candidateVelocity": [
+      -0.63399000574676,
+      -1.175872358338291
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        -1.1691225723558882,
+        -2.2601253036825635
+      ],
+      [
+        -0.21514785004199977,
+        -0.4834532406927809
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.10773819331807968,
+    "linearSelectionRMSEPx": 0.10773819331807968,
+    "stillSelectionRMSEPx": 0.1919968322931805
+  },
+  "hands21": {
+    "decision": "FORECAST",
+    "model": "constant-velocity",
+    "originUs": 600000,
+    "lastSelectionUs": 900000,
+    "trainCount": 6,
+    "selectionCount": 4,
+    "intercept": [
+      230.00187151657104,
+      199.06890816322326
+    ],
+    "velocityPxPerSec": [
+      -0.684661865234375,
+      -1.5845489501953125
+    ],
+    "candidateVelocity": [
+      -0.684661865234375,
+      -1.5845489501953125
+    ],
+    "deletedBlockVelocityEnvelope": [
+      [
+        -1.330254579195854,
+        -1.8836165661090638
+      ],
+      [
+        -0.17646701317274663,
+        -0.2573191174571471
+      ]
+    ],
+    "deletedBlockCount": 2,
+    "selectedRMSEPx": 0.14198612333633884,
+    "linearSelectionRMSEPx": 0.14198612333633884,
+    "stillSelectionRMSEPx": 0.17699966931735567
+  },
+  "hands22": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  },
+  "hands23": {
+    "decision": "UNKNOWN",
+    "reason": "unknown observed point inside training/selection interval"
+  }
+}
