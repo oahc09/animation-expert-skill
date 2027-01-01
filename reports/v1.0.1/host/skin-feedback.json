@@ -1,0 +1,38 @@
+{
+  "vendor": "Mesa",
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "seed": 42,
+  "vertices": 64,
+  "path": "EGL/GLES transform feedback (not a screenshot)",
+  "cases": [
+    {
+      "width": 2,
+      "samples": 64,
+      "maxCoordinateError": 6.792256721510626e-07,
+      "first": [
+        2.0039217472076416,
+        0.9960784316062927
+      ]
+    },
+    {
+      "width": 4,
+      "samples": 64,
+      "maxCoordinateError": 7.31056444713829e-07,
+      "first": [
+        2.0039217472076416,
+        0.9960784316062927
+      ]
+    },
+    {
+      "width": 8,
+      "samples": 64,
+      "maxCoordinateError": 4.495956318351091e-07,
+      "first": [
+        2.0039217472076416,
+        0.9960784316062927
+      ]
+    }
+  ],
+  "status": "PASS"
+}

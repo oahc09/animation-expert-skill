@@ -28,10 +28,6 @@ metadata:
 
 依次输出结论、约束、候选比较、算法与源码、验证命令、风险、尚缺证据。纯渲染问题只交接数据格式和同步需求。
 
-## v1.0.1 候选能力
-
-输入是 Spine 或 DragonBones JSON 时，先问清源版本、用途和是否只有 setup pose。使用 `animctl import-check` 输出字段覆盖，不支持的字段不能以默认值掩盖。分层角色先用 `inspect-mask`/ `propose-rig` 说明哪些父子关系来自作者；只有轮廓时使用 `--input-mask`，列出孔、孤岛和短支，不能从中直接认定膝盖或骨树。近邻两肢串扰先比图距离与 BBW；极姿折面再看 ARAP、面积符号与固定区域漂移。遇到换装抽动，先区分附件 ID、FFD owner、拓扑和显示名，才考虑平滑或改动作。具体输入、阈值和未验边界见 [v1.0.1 证据表](docs/v1.0.1-implementation-status-2027-01-01.md)。
-
 ## 可执行入口
 
 用 `python animctl doctor --check sources,toolchain,assets` 复核固定来源、构建前置条件和已登记资源。分发前查 [依赖与许可清单](licenses/README.md)，按实际构建核对 APK 内的声明。
@@ -44,3 +40,7 @@ metadata:
 - [表情、毛发、步态与环境交互](knowledge/studio/README.md) 使用 `python animctl studio --case B` 观察眼神、风场和落地反馈，使用 `--case C` 对比不同腿长的走跑切换。跟随镜头下按世界坐标测脚滑，分开核对动作和事件。
 - [四个综合案例与签收](cases/README.md) 使用 `python animctl replay --case all --seed 42`。本机回放与独立真值、真机测量分开记录。
 - [验证](knowledge/verification/README.md) 使用 `python animctl verify --case all`。先用 `python animctl capture` 在专用 Android 设备采集 D，再运行 `python animctl benchmark --target android`。真机或呈现时间缺失时保留 BLOCKED。
+
+## v1.0.1 候选能力
+
+输入是 Spine 或 DragonBones JSON 时，先问清源版本、用途和是否只有 setup pose。使用 `animctl import-check` 输出字段覆盖，不支持的字段不能以默认值掩盖。分层角色先用 `inspect-mask`/ `propose-rig` 说明哪些父子关系来自作者；只有轮廓时使用 `--input-mask`，列出孔、孤岛和短支，不能从中直接认定膝盖或骨树。近邻两肢串扰先比图距离与 BBW；极姿折面再看 ARAP、面积符号与固定区域漂移。遇到换装抽动，先区分附件 ID、FFD owner、拓扑和显示名，才考虑平滑或改动作。具体输入、阈值和未验边界见 [v1.0.1 证据表](docs/v1.0.1-implementation-status-2027-01-01.md)。
