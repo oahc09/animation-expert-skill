@@ -1,4 +1,5 @@
 #include "rig_checks.hpp"
+#include "deform.hpp"
 #include <glm/gtc/matrix_transform.hpp>
 #include <limits>
 using namespace anim;
@@ -172,7 +173,40 @@ void versionedUpdate() {
     rejects([]{Rig2D::parse(R"({"version":1,"bones":[{"id":"a"}],"slots":[],
         "constraints":[{"id":"A","after":["B"]},{"id":"B","after":["A"]}]})");},"A -> B -> A");
 }
+void deformSpaces() {
+    auto grid=ParameterGrid::build({{{0,0},{0,0}},{{1,0},{2,0}},{{0,1},{4,0}},{{1,1},{6,0}}});
+    bool missing=true;
+    CHECK(grid.sample({.5,.5},GridBounds::Clamp,&missing)==V2(3,0) && !missing);
+    CHECK(grid.sample({2,.5})==V2(4,0) && grid.sample({2,.5},GridBounds::Extrapolate)==V2(6,0));
+    auto sparseGrid=ParameterGrid::build({{{0,0},{0,0}},{{1,0},{2,0}},{{0,1},{4,0}}});
+    CHECK(sparseGrid.sample({1,1},GridBounds::Clamp,&missing)==V2(4,0) && missing);
+    rejects([]{ParameterGrid::build({{{0,0},{0,0}},{{0,0},{1,1}}});},"duplicate");
+    auto m=shift(10,20);CHECK(transformDelta(m,{3,4})==V2(3,4));
+    auto turn=m*glm::rotate(Mat(1),glm::radians(90.),V3(0,0,1));
+    CHECK(glm::distance(transformDelta(turn,{3,0}),V2(0,3))<1e-10);
+    std::vector<V2> bind{{0,0},{1,0},{0,1}};std::vector<std::vector<LocalInfluence>> noWeights(3);
+    Slot s{"head","head-old",0};Attachment2D face{"head-old","face","face","tri",3,true};
+    auto abs=DeformBuffer::unpack(DeformSpace::AbsoluteBind,"face","tri",bind,{{1,{{2,0}}}});
+    CHECK((abs.evaluate(s,face,{m},bind,noWeights)==std::vector<V2>{{10,20},{12,20},{10,21}}));
+    auto dense=DeformBuffer::unpack(DeformSpace::AbsoluteBind,"face","tri",bind,{{0,{{0,0},{2,0},{0,1}}}});
+    CHECK(abs.values==dense.values);abs.requireOwner("face","tri");
+    rejects([&]{abs.requireOwner("newFace","tri");},"stale");
+    rejects([&]{DeformBuffer::unpack(DeformSpace::WorldCorrection,"a","t",bind,{{0,{{1,0},{2,0}}},{1,{{0,0}}}});},"overlapping");
+    auto different=face;different.id="head-new";different.owner="newFace";
+    s.attachment=different.id;
+    rejects([&]{abs.evaluate(s,different,{m},bind,noWeights);},"stale deform owner");
+    rejects([&]{abs.evaluate(s,face,{m},bind,noWeights);},"stale or unready");
+    s.attachment=face.id;face.pointCount=1;
+    std::vector<std::vector<LocalInfluence>> weights{{{0,{1,0},{0,0},.25},{1,{1,0},{0,0},.75}}};
+    auto local=DeformBuffer::unpack(DeformSpace::InfluenceLocalDelta,"face","tri",std::vector<V2>(2),{{1,{{2,0}}}});
+    V2 weighted=local.evaluate(s,face,{m,turn},{{1,0}},weights)[0];
+    CHECK(glm::distance(weighted,V2(10.25,22.25))<1e-10);
+    auto post=DeformBuffer::unpack(DeformSpace::WorldCorrection,"face","tri",{{1,0}},{{0,{{2,0}}}});
+    CHECK(glm::distance(post.evaluate(s,face,{m,turn},{{1,0}},weights)[0],V2(12.25,20.75))<1e-10);
+    rejects([&]{dense.evaluate(s,face,{m},{{1,0}},weights);},"count");
+    rejects([&]{local.evaluate(s,face,{m},{{1,0}},{ { } });},"influence count");
+}
 int main(int argc,char** argv) try {
     CHECK(argc==2);
-    arm(argv[1]);skin();solver();slotRuntime();versionedUpdate();
+    arm(argv[1]);skin();solver();slotRuntime();versionedUpdate();deformSpaces();
 } catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 1;}

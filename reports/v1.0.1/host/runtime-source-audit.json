@@ -1,0 +1,501 @@
+{
+  "mode": "immutable-bytes",
+  "status": "PASS",
+  "networkVerified": true,
+  "uniqueFiles": 65,
+  "results": [
+    {
+      "id": "R01",
+      "status": "MATCH",
+      "actualBlob": "1d23b8a537fc8f216fdcc259223c702b5918be18",
+      "error": null
+    },
+    {
+      "id": "R02",
+      "status": "MATCH",
+      "actualBlob": "ac5dcb4d661348ba90a3cfef8b4daa0e53d7d47f",
+      "error": null
+    },
+    {
+      "id": "R03",
+      "status": "MATCH",
+      "actualBlob": "1d88d7d8692d2393d106f36f57543f1977cb3d3f",
+      "error": null
+    },
+    {
+      "id": "R04",
+      "status": "MATCH",
+      "actualBlob": "8eb2d506aff0eb6f570db3209edb984bac2b67ca",
+      "error": null
+    },
+    {
+      "id": "R05",
+      "status": "MATCH",
+      "actualBlob": "ffff260da349068298b0202dd01153ecf7b9da9a",
+      "error": null
+    },
+    {
+      "id": "R06",
+      "status": "MATCH",
+      "actualBlob": "3d55a9ca6f29c412913137d554692b149982128d",
+      "error": null
+    },
+    {
+      "id": "R07",
+      "status": "MATCH",
+      "actualBlob": "3d55a9ca6f29c412913137d554692b149982128d",
+      "error": null
+    },
+    {
+      "id": "R08",
+      "status": "MATCH",
+      "actualBlob": "3d55a9ca6f29c412913137d554692b149982128d",
+      "error": null
+    },
+    {
+      "id": "R09",
+      "status": "MATCH",
+      "actualBlob": "4f8f0837741b6c17242567d8e0c96b4731d25657",
+      "error": null
+    },
+    {
+      "id": "R10",
+      "status": "MATCH",
+      "actualBlob": "76b51df19751d92f7c8922f4612aa961f9fc8d80",
+      "error": null
+    },
+    {
+      "id": "R11",
+      "status": "MATCH",
+      "actualBlob": "eb60da02cdb254869edd11fe4dc75f309b677f8f",
+      "error": null
+    },
+    {
+      "id": "R12",
+      "status": "MATCH",
+      "actualBlob": "957e3c3cd632ceee82be2d07748be55acba007ea",
+      "error": null
+    },
+    {
+      "id": "R13",
+      "status": "MATCH",
+      "actualBlob": "1784e59adf65ff85bc186fac5c10cc5839518e37",
+      "error": null
+    },
+    {
+      "id": "R14",
+      "status": "MATCH",
+      "actualBlob": "1784e59adf65ff85bc186fac5c10cc5839518e37",
+      "error": null
+    },
+    {
+      "id": "R15",
+      "status": "MATCH",
+      "actualBlob": "8785ce208355281fd14ba1ff1aafe21f1b6de0c4",
+      "error": null
+    },
+    {
+      "id": "R16",
+      "status": "MATCH",
+      "actualBlob": "b463b5a04a267cdb49ce2664768d06be00282707",
+      "error": null
+    },
+    {
+      "id": "R17",
+      "status": "MATCH",
+      "actualBlob": "4f2cf1114b4b65797525d711737635146ac66789",
+      "error": null
+    },
+    {
+      "id": "R18",
+      "status": "MATCH",
+      "actualBlob": "517ff9fbf9225923c6f37b18a864255989dd7f3b",
+      "error": null
+    },
+    {
+      "id": "R19",
+      "status": "MATCH",
+      "actualBlob": "f0ff50c90895ef7518c21f46d928ceeed733f17f",
+      "error": null
+    },
+    {
+      "id": "R20",
+      "status": "MATCH",
+      "actualBlob": "81f808c21c0ad2773125244dcb1f04e6ba782fdd",
+      "error": null
+    },
+    {
+      "id": "R21",
+      "status": "MATCH",
+      "actualBlob": "63b67e894bd0ce63245249256ca260d8b025f555",
+      "error": null
+    },
+    {
+      "id": "R22",
+      "status": "MATCH",
+      "actualBlob": "378cacd2201ea057f123a52cd16c9c5333d2e913",
+      "error": null
+    },
+    {
+      "id": "R23",
+      "status": "MATCH",
+      "actualBlob": "931fb4a3c3192557df5edef1c32e59a4cfe8e1e4",
+      "error": null
+    },
+    {
+      "id": "R24",
+      "status": "MATCH",
+      "actualBlob": "931fb4a3c3192557df5edef1c32e59a4cfe8e1e4",
+      "error": null
+    },
+    {
+      "id": "R25",
+      "status": "MATCH",
+      "actualBlob": "fda76b534af218802f82aa70dc64e7ae339f2aa5",
+      "error": null
+    },
+    {
+      "id": "R26",
+      "status": "MATCH",
+      "actualBlob": "fda76b534af218802f82aa70dc64e7ae339f2aa5",
+      "error": null
+    },
+    {
+      "id": "R27",
+      "status": "MATCH",
+      "actualBlob": "05642fdf5f79f0aabf6cd150b2f1ffb876d32fa7",
+      "error": null
+    },
+    {
+      "id": "R28",
+      "status": "MATCH",
+      "actualBlob": "05642fdf5f79f0aabf6cd150b2f1ffb876d32fa7",
+      "error": null
+    },
+    {
+      "id": "R29",
+      "status": "MATCH",
+      "actualBlob": "cca8d71b3814aca1285749e7241c540f93bc6fe5",
+      "error": null
+    },
+    {
+      "id": "R30",
+      "status": "MATCH",
+      "actualBlob": "9a527c768baf13f33f1a7f4ec83734142a4eb7d1",
+      "error": null
+    },
+    {
+      "id": "R31",
+      "status": "MATCH",
+      "actualBlob": "a132a5b62b9e7cd33e80f8304283cc28e6ea7c02",
+      "error": null
+    },
+    {
+      "id": "R32",
+      "status": "MATCH",
+      "actualBlob": "20e86e757643967c29634df1380c76f3232cbb0a",
+      "error": null
+    },
+    {
+      "id": "R33",
+      "status": "MATCH",
+      "actualBlob": "77621ebd5b05febecdccbeabedd581bcfd14ee73",
+      "error": null
+    },
+    {
+      "id": "R34",
+      "status": "MATCH",
+      "actualBlob": "77621ebd5b05febecdccbeabedd581bcfd14ee73",
+      "error": null
+    },
+    {
+      "id": "R35",
+      "status": "MATCH",
+      "actualBlob": "11efd583ba8a26da7cf2123a163b0131a8d340d2",
+      "error": null
+    },
+    {
+      "id": "R36",
+      "status": "MATCH",
+      "actualBlob": "ebf52d7de0004a5a614e325bc36a1ad233722fe5",
+      "error": null
+    },
+    {
+      "id": "R37",
+      "status": "MATCH",
+      "actualBlob": "baa38eb07c7820a061e8da48843d78e5ab88c17c",
+      "error": null
+    },
+    {
+      "id": "R38",
+      "status": "MATCH",
+      "actualBlob": "985d022249fb02760569fd2332fd32ff3c1be5b4",
+      "error": null
+    },
+    {
+      "id": "R39",
+      "status": "MATCH",
+      "actualBlob": "0fa446a7197425947d34b8265093badad008d2fc",
+      "error": null
+    },
+    {
+      "id": "R40",
+      "status": "MATCH",
+      "actualBlob": "702f85a1a4057dc695eba47088f9338409937bce",
+      "error": null
+    },
+    {
+      "id": "R41",
+      "status": "MATCH",
+      "actualBlob": "a0c6e931b67a987555a59e191073b83ebeaed22e",
+      "error": null
+    },
+    {
+      "id": "R42",
+      "status": "MATCH",
+      "actualBlob": "a0c6e931b67a987555a59e191073b83ebeaed22e",
+      "error": null
+    },
+    {
+      "id": "R43",
+      "status": "MATCH",
+      "actualBlob": "24b45ca8a006be5fd79579e0df43beb5e097a156",
+      "error": null
+    },
+    {
+      "id": "R44",
+      "status": "MATCH",
+      "actualBlob": "c6c0f7f09a753e229339ab6c7140e5945889d81d",
+      "error": null
+    },
+    {
+      "id": "R45",
+      "status": "MATCH",
+      "actualBlob": "5b425da655d87903cc26b5e2e3a734ade09a9ffb",
+      "error": null
+    },
+    {
+      "id": "R46",
+      "status": "MATCH",
+      "actualBlob": "40ced8e6bbef2888c14fce34464cbb8fe6943999",
+      "error": null
+    },
+    {
+      "id": "R47",
+      "status": "MATCH",
+      "actualBlob": "4f3aed70451df24ccc71a6e1031b57b6d22181c4",
+      "error": null
+    },
+    {
+      "id": "R48",
+      "status": "MATCH",
+      "actualBlob": "ea1a5207b4b09e774c239f56f0fcb64de71d21db",
+      "error": null
+    },
+    {
+      "id": "R49",
+      "status": "MATCH",
+      "actualBlob": "79a74ed643bf4dba60bf9b30908f8ee60f1c2bc7",
+      "error": null
+    },
+    {
+      "id": "R50",
+      "status": "MATCH",
+      "actualBlob": "3f7bd0b557754043e8e6aef7e5173c8ba1904b27",
+      "error": null
+    },
+    {
+      "id": "R51",
+      "status": "MATCH",
+      "actualBlob": "3ad168ebbe86df873b67ef4d6b34e3021402f164",
+      "error": null
+    },
+    {
+      "id": "R52",
+      "status": "MATCH",
+      "actualBlob": "a02690b3892ba44e901b24d8e64f2f1538a28cea",
+      "error": null
+    },
+    {
+      "id": "R53",
+      "status": "MATCH",
+      "actualBlob": "dada8e53dcae2bc231dc07553d26947e9bc5aa65",
+      "error": null
+    },
+    {
+      "id": "R54",
+      "status": "MATCH",
+      "actualBlob": "dada8e53dcae2bc231dc07553d26947e9bc5aa65",
+      "error": null
+    },
+    {
+      "id": "R55",
+      "status": "MATCH",
+      "actualBlob": "47561c026a9b14a0fbe4340c8accb620eabddc6e",
+      "error": null
+    },
+    {
+      "id": "R56",
+      "status": "MATCH",
+      "actualBlob": "57bf619378c5241ad52fa95920920ab2aff433a8",
+      "error": null
+    },
+    {
+      "id": "R57",
+      "status": "MATCH",
+      "actualBlob": "493f3da0b0bda012dadb20012adb9edc997c4868",
+      "error": null
+    },
+    {
+      "id": "R58",
+      "status": "MATCH",
+      "actualBlob": "22adba2af89e6427685ea06eab3e0f087cbc8a74",
+      "error": null
+    },
+    {
+      "id": "R59",
+      "status": "MATCH",
+      "actualBlob": "bce59249fdc7e06b5f0854d7e90ec13a5fc8099a",
+      "error": null
+    },
+    {
+      "id": "R60",
+      "status": "MATCH",
+      "actualBlob": "bce59249fdc7e06b5f0854d7e90ec13a5fc8099a",
+      "error": null
+    },
+    {
+      "id": "R61",
+      "status": "MATCH",
+      "actualBlob": "bc4924a01e8a3a2fdd13f80e2dacaac3ab57eb09",
+      "error": null
+    },
+    {
+      "id": "R62",
+      "status": "MATCH",
+      "actualBlob": "a7b12864a2fe6eb83bf8cb42ebb664d2f1db34cf",
+      "error": null
+    },
+    {
+      "id": "R63",
+      "status": "MATCH",
+      "actualBlob": "18752ea270aabc0495779c9301928e3d7448cc55",
+      "error": null
+    },
+    {
+      "id": "R64",
+      "status": "MATCH",
+      "actualBlob": "18752ea270aabc0495779c9301928e3d7448cc55",
+      "error": null
+    },
+    {
+      "id": "R65",
+      "status": "MATCH",
+      "actualBlob": "6ded4ae5bd55e2f7f3db4180f8d14a9e84a8191c",
+      "error": null
+    },
+    {
+      "id": "R66",
+      "status": "MATCH",
+      "actualBlob": "ac23b44cf358fdac4f7561cef352755b0bda0759",
+      "error": null
+    },
+    {
+      "id": "R67",
+      "status": "MATCH",
+      "actualBlob": "ac23b44cf358fdac4f7561cef352755b0bda0759",
+      "error": null
+    },
+    {
+      "id": "R68",
+      "status": "MATCH",
+      "actualBlob": "9de4d66264a19f64f9d2f2ca18723d586ec02ea0",
+      "error": null
+    },
+    {
+      "id": "R69",
+      "status": "MATCH",
+      "actualBlob": "9de4d66264a19f64f9d2f2ca18723d586ec02ea0",
+      "error": null
+    },
+    {
+      "id": "R70",
+      "status": "MATCH",
+      "actualBlob": "9de4d66264a19f64f9d2f2ca18723d586ec02ea0",
+      "error": null
+    },
+    {
+      "id": "R71",
+      "status": "MATCH",
+      "actualBlob": "128282e6c0923b4a0568fde09e1296ce81d5a8b6",
+      "error": null
+    },
+    {
+      "id": "LICENSE:cocos/cocos-engine:v3.8.6",
+      "status": "MATCH",
+      "actualBlob": "bc24fb9700aa43adf14d65a2ed53cafe6cd90f10",
+      "error": null
+    },
+    {
+      "id": "LICENSE:DragonBones/DragonBonesJS:master",
+      "status": "MATCH",
+      "actualBlob": "985d022249fb02760569fd2332fd32ff3c1be5b4",
+      "error": null
+    },
+    {
+      "id": "LICENSE:EsotericSoftware/spine-runtimes:4.2",
+      "status": "MATCH",
+      "actualBlob": "517ff9fbf9225923c6f37b18a864255989dd7f3b",
+      "error": null
+    },
+    {
+      "id": "LICENSE:godotengine/godot:master",
+      "status": "MATCH",
+      "actualBlob": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+      "error": null
+    },
+    {
+      "id": "LICENSE:Inochi2D/inochi2d:main",
+      "status": "MATCH",
+      "actualBlob": "d99b267f67cf405a3257eeb333ef5df8ed5dd0b7",
+      "error": null
+    },
+    {
+      "id": "LICENSE:Inochi2D/inochi2d:v0.8.5",
+      "status": "MATCH",
+      "actualBlob": "a85cca725d656f0f8b08599fa3db5515965e95e7",
+      "error": null
+    },
+    {
+      "id": "LICENSE:kestrelm/Creature_WebGL:master",
+      "status": "MATCH",
+      "actualBlob": "008b00bfd5bff7804134bc9411c629ff55db31a3",
+      "error": null
+    },
+    {
+      "id": "LICENSE:Live2D/CubismNativeFramework:develop",
+      "status": "MATCH",
+      "actualBlob": "3c7bb930d5652db41f0495457753307810b658ab",
+      "error": null
+    },
+    {
+      "id": "LICENSE:needle-mirror/com.unity.2d.animation:master",
+      "status": "MATCH",
+      "actualBlob": "a7b12864a2fe6eb83bf8cb42ebb664d2f1db34cf",
+      "error": null
+    },
+    {
+      "id": "LICENSE:pixijs-userland/spine:master",
+      "status": "MATCH",
+      "actualBlob": "cc862c144833dfe36b56432ffd985deb055d3165",
+      "error": null
+    },
+    {
+      "id": "LICENSE:rive-app/rive-runtime:main",
+      "status": "MATCH",
+      "actualBlob": "b4fb898d3e839091574e8ac28b7c10224d3ea88a",
+      "error": null
+    }
+  ],
+  "fixtureIssues": []
+}
