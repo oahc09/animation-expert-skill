@@ -1,7 +1,7 @@
 """Shared CLI contract for the repository and the isolated installable advisor."""
 from pathlib import Path
 
-BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives')
+BINDING=('inspect-mask','propose-rig','solve-weights','deform-sweep','bake-correctives','solve-volume','compare-deform')
 COMMANDS=('import-check','inspect-slot',*BINDING)
 
 def register(commands):
@@ -20,6 +20,9 @@ def register(commands):
             sub.add_argument('--methods',default='graph,heat,bbw' if name!='bake-correctives' else 'bbw')
         if name in ('deform-sweep','bake-correctives'):
             sub.add_argument('--angles',default='20,50,80')
+    for name in ('solve-volume','compare-deform'):
+        sub=commands.add_parser(name,help='run authored volume/planar cases; write report and comparison')
+        sub.add_argument('--out',type=Path,required=True)
     diag=commands.add_parser('inspect-slot',help='diagnose evidence on both sides of one attachment transition')
     diag.add_argument('trace',type=Path)
     diag.add_argument('--out',type=Path,required=True)
@@ -27,6 +30,11 @@ def register(commands):
 
 def run(args,cli):
     try:
+        if args.command in ('solve-volume','compare-deform'):
+            if args.command=='solve-volume':from tools.volume_case import run
+            else:from tools.deform_portfolio import run
+            run(args.out)
+            return 0
         if args.command=='import-check':
             from tools.rig_import import run as target
             if args.input and ',' in args.profiles:cli.error('--input needs exactly one profile')

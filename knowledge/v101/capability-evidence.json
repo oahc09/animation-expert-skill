@@ -13,7 +13,7 @@
   "T02": {
     "scope": "host-slice",
     "date": "2027-01-01",
-    "record": "reports/v1.0.1/host/skin-feedback.json",
+    "record": "reports/v1.0.1/host/volume/report.json",
     "recordMeaning": "Adjacent witness; does not imply the unit is fully accepted.",
     "physical": false,
     "independent": false,

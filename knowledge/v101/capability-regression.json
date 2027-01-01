@@ -6,10 +6,10 @@
     "knownGap": "分叉不唯一时保留人工锁定树；三维/学习候选及六类角色未齐。"
   },
   "T02": {
-    "entry": "tests/test_planar_binding.py",
-    "command": "python -m unittest discover -s tests -p test_planar_binding.py",
+    "entry": "tools/volume_case.py",
+    "command": "python animctl solve-volume --out out/volume",
     "check": "比较跨侧权重、锚点和非负分割统一性；对 2/4/8 影响分别做误差图。",
-    "knownGap": "孤立分量回到人工锚点；二维结果不推广到体素。"
+    "knownGap": "两档封闭原创实体已验证；复杂角色薄壳、非水密模型自动体素修补和真实皮肤盲审未验。"
   },
   "T03": {
     "entry": "tools/deform_portfolio.py",
