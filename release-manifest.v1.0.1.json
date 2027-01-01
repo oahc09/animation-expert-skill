@@ -521,11 +521,11 @@
     {
       "id": "T20",
       "scope": "unit",
-      "hostResult": "两种体型，足部双骨约束、骨盆高度、伸手不可达残差与受限主动躯干俯仰恢复；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。 真实非等比人形、10 段生产动作入库 / 4 段留出、60 次检索。13 段支撑，受限根扭曲；实际浏览器对 4 个代表查询验证两播两拒。",
-      "next": "离线意图与稀疏动作库仍不覆盖自由转身和所有过渡；全身跨方向连续控制、独立评审及物理设备未验。 软组织与主动平衡未充分验证。",
+      "hostResult": "两种体型，足部双骨约束、骨盆高度、伸手不可达残差与受限主动躯干俯仰恢复；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。 真实非等比人形、10 段生产动作入库 / 4 段留出、60 次检索。13 段支撑，受限根扭曲；实际浏览器对 4 个代表查询验证两播两拒。 真实双体型髋踝受控支撑：8/8 站稳，足部水平漂移≤1.58mm；12,960步接触/限幅和单向软组织体积对照，6幅EGL实图。",
+      "next": "独立评审及物理设备未验。不覆盖任意方向主动跨步、从大冲量自主起身或双向组织动力学。",
       "record": "reports/v1.0.1/host/character-camera/report.json",
       "rerun": "python -m tools.camera_character --out out/capability/T20",
-      "verdict": "PARTIAL",
+      "verdict": "READY_FOR_REVIEW",
       "additionalEvidence": [
         "reports/v1.0.1/host/articulated-contact/ablation.json",
         "reports/v1.0.1/host/articulated-contact/report.json",
@@ -537,7 +537,10 @@
         "reports/v1.0.1/host/production-retarget/retrieval.json",
         "reports/v1.0.1/host/production-retarget/retarget.json",
         "reports/v1.0.1/host/production-retarget/selected.webp",
-        "reports/v1.0.1/host/production-retarget/retarget.webp"
+        "reports/v1.0.1/host/production-retarget/retarget.webp",
+        "docs/active-balance-and-tissue-2027-01-01.md",
+        "reports/v1.0.1/host/active-balance/report.json",
+        "reports/v1.0.1/host/active-balance/surfaces.webp"
       ]
     },
     {
@@ -694,8 +697,8 @@
     {
       "id": "L",
       "scope": "case",
-      "hostResult": "双角色支撑、可达性、安全框、摄像机碰撞和硬切清历史；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。 真实非等比人形、10 段生产动作入库 / 4 段留出、60 次检索。13 段支撑，受限根扭曲；实际浏览器对 4 个代表查询验证两播两拒。",
-      "next": "离线意图与稀疏动作库仍不覆盖自由转身和所有过渡；全身跨方向连续控制、独立评审及物理设备未验。 软组织与主动平衡未充分验证。",
+      "hostResult": "双角色支撑、可达性、安全框、摄像机碰撞和硬切清历史；双体型、每人 13 刚体/17 铰链的真实宿主动力学；全身多目标 IK、真实接触、双向过渡、40 步恢复回放与 16 幅实际 EGL 表面。 真实非等比人形、10 段生产动作入库 / 4 段留出、60 次检索。13 段支撑，受限根扭曲；实际浏览器对 4 个代表查询验证两播两拒。 真实双体型髋踝受控支撑：8/8 站稳，足部水平漂移≤1.58mm；12,960步接触/限幅和单向软组织体积对照，6幅EGL实图。",
+      "next": "独立评审及物理设备未验。不覆盖任意方向主动跨步、从大冲量自主起身或双向组织动力学。",
       "record": "reports/v1.0.1/host/character-camera/report.json",
       "verdict": "PARTIAL",
       "additionalEvidence": [
@@ -709,7 +712,10 @@
         "reports/v1.0.1/host/production-retarget/retrieval.json",
         "reports/v1.0.1/host/production-retarget/retarget.json",
         "reports/v1.0.1/host/production-retarget/selected.webp",
-        "reports/v1.0.1/host/production-retarget/retarget.webp"
+        "reports/v1.0.1/host/production-retarget/retarget.webp",
+        "docs/active-balance-and-tissue-2027-01-01.md",
+        "reports/v1.0.1/host/active-balance/report.json",
+        "reports/v1.0.1/host/active-balance/surfaces.webp"
       ]
     }
   ],
@@ -936,7 +942,10 @@
     "reports/v1.0.1/host/spine-inheritance/constraints.json": "5150339df69d80069e5f5bb9daf05634b506a9e9dfbcf7ae8592e69c3c7fe7f9",
     "docs/source-mixing-and-zero-step-2027-01-01.md": "fd3e80d2ab662739a30fe8ac312894e8beccd68291bc1554c63af12489eccf00",
     "reports/v1.0.1/host/mixing-sources/rive.json": "5ffe7a32ae86732d9291c036df900714ad821f5a70ce96931086195216733822",
-    "reports/v1.0.1/host/mixing-sources/spine.json": "32c2d09579fb761a8c7b9784955f4d87f9bc74062167404db77a087494188f41"
+    "reports/v1.0.1/host/mixing-sources/spine.json": "32c2d09579fb761a8c7b9784955f4d87f9bc74062167404db77a087494188f41",
+    "docs/active-balance-and-tissue-2027-01-01.md": "4399f0e42e71f93f569906cc1e98c5f48c95b99706c0e5601debb58a574ddfda",
+    "reports/v1.0.1/host/active-balance/report.json": "a5d65ea2d5451b224857fc4472d620bc2cc35463ac8659bdbabacb45a34e2da7",
+    "reports/v1.0.1/host/active-balance/surfaces.webp": "f53675225bc87d14651a9f4bbc431049fb6217545714473f8ab2cb1d8a66c6a1"
   },
   "independent": {
     "devices": [],

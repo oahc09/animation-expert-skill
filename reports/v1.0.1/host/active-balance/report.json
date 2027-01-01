@@ -1,0 +1,2450 @@
+{
+  "frameLayout": "720 consecutive rows at 240Hz: Base64(ZLIB(little endian <BBI>)): floor-contact bit mask (left=1/right=2); saturated motors /17; largest planted foot planar distance from last contact origin (micrometres, 0 if unsupported). SHA256 of uncompressed rows.",
+  "scope": "MuJoCo 3.3.7 at 240 Hz; original rigs, sagittal standing impulse, bounded joint motors only, one-way signed-volume tetra tip; not unrestricted stepping, clinical tissue or physical device",
+  "trials": [
+    {
+      "build": "A",
+      "pushMS": 0.2,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9967871881273266,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0009157157385474325,
+      "maxDoubleSupportFootMotionM": 0.0015770208673861058,
+      "patchMaxVolumeError": 0.016362813731142012,
+      "looseMaxVolumeError": 0.29313221677541934,
+      "peakTipVsRigidM": 0.008471803360661641,
+      "settledTipVsRigidPerScale": 2.406401215203064e-06,
+      "trace": [
+        {
+          "step": 0,
+          "rootZ": 0.70888,
+          "floorFeet": 0,
+          "comY": 0.001063,
+          "ankleNm": 0,
+          "tip": [
+            0.0,
+            0.12615,
+            0.92203
+          ],
+          "rigidTip": [
+            0.0,
+            0.12615,
+            0.92203
+          ]
+        },
+        {
+          "step": 12,
+          "rootZ": 0.706967,
+          "floorFeet": 2,
+          "comY": 0.001111,
+          "ankleNm": 5.10229,
+          "tip": [
+            -0.0,
+            0.126444,
+            0.920767
+          ],
+          "rigidTip": [
+            -0.0,
+            0.126447,
+            0.919833
+          ]
+        },
+        {
+          "step": 24,
+          "rootZ": 0.706975,
+          "floorFeet": 2,
+          "comY": 0.001631,
+          "ankleNm": 4.26976,
+          "tip": [
+            -0.0,
+            0.127588,
+            0.918848
+          ],
+          "rigidTip": [
+            -0.0,
+            0.127596,
+            0.919017
+          ]
+        },
+        {
+          "step": 36,
+          "rootZ": 0.70697,
+          "floorFeet": 2,
+          "comY": 0.002858,
+          "ankleNm": 3.31832,
+          "tip": [
+            -0.0,
+            0.129473,
+            0.918008
+          ],
+          "rigidTip": [
+            0.0,
+            0.129485,
+            0.918361
+          ]
+        },
+        {
+          "step": 48,
+          "rootZ": 0.706978,
+          "floorFeet": 2,
+          "comY": 0.004574,
+          "ankleNm": 2.53087,
+          "tip": [
+            0.0,
+            0.131877,
+            0.917923
+          ],
+          "rigidTip": [
+            0.0,
+            0.131883,
+            0.917876
+          ]
+        },
+        {
+          "step": 60,
+          "rootZ": 0.70698,
+          "floorFeet": 2,
+          "comY": 0.006584,
+          "ankleNm": 1.87554,
+          "tip": [
+            0.0,
+            0.134591,
+            0.917736
+          ],
+          "rigidTip": [
+            0.0,
+            0.134592,
+            0.917446
+          ]
+        },
+        {
+          "step": 72,
+          "rootZ": 0.706971,
+          "floorFeet": 2,
+          "comY": 0.008727,
+          "ankleNm": 1.34668,
+          "tip": [
+            0.0,
+            0.137448,
+            0.917208
+          ],
+          "rigidTip": [
+            0.0,
+            0.13745,
+            0.917001
+          ]
+        },
+        {
+          "step": 84,
+          "rootZ": 0.706954,
+          "floorFeet": 2,
+          "comY": 0.010879,
+          "ankleNm": 0.9276,
+          "tip": [
+            0.0,
+            0.140319,
+            0.916604
+          ],
+          "rigidTip": [
+            0.0,
+            0.140323,
+            0.916517
+          ]
+        },
+        {
+          "step": 96,
+          "rootZ": 0.706929,
+          "floorFeet": 2,
+          "comY": 0.012956,
+          "ankleNm": 0.60325,
+          "tip": [
+            0.0,
+            0.1431,
+            0.916098
+          ],
+          "rigidTip": [
+            0.0,
+            0.143103,
+            0.916005
+          ]
+        },
+        {
+          "step": 108,
+          "rootZ": 0.7069,
+          "floorFeet": 2,
+          "comY": 0.014895,
+          "ankleNm": 0.36226,
+          "tip": [
+            0.0,
+            0.145707,
+            0.91563
+          ],
+          "rigidTip": [
+            0.0,
+            0.145707,
+            0.915487
+          ]
+        },
+        {
+          "step": 120,
+          "rootZ": 0.706919,
+          "floorFeet": 2,
+          "comY": 0.016657,
+          "ankleNm": -10.40115,
+          "tip": [
+            0.0,
+            0.148584,
+            0.915109
+          ],
+          "rigidTip": [
+            0.0,
+            0.148872,
+            0.915039
+          ]
+        },
+        {
+          "step": 132,
+          "rootZ": 0.707107,
+          "floorFeet": 2,
+          "comY": 0.026028,
+          "ankleNm": -8.7624,
+          "tip": [
+            0.0,
+            0.159931,
+            0.914631
+          ],
+          "rigidTip": [
+            0.0,
+            0.159957,
+            0.914994
+          ]
+        },
+        {
+          "step": 144,
+          "rootZ": 0.707567,
+          "floorFeet": 2,
+          "comY": 0.03323,
+          "ankleNm": -8.05421,
+          "tip": [
+            0.0,
+            0.168474,
+            0.914732
+          ],
+          "rigidTip": [
+            0.0,
+            0.168483,
+            0.914739
+          ]
+        },
+        {
+          "step": 156,
+          "rootZ": 0.707676,
+          "floorFeet": 2,
+          "comY": 0.038456,
+          "ankleNm": -7.08948,
+          "tip": [
+            0.0,
+            0.174877,
+            0.914587
+          ],
+          "rigidTip": [
+            0.0,
+            0.174852,
+            0.91401
+          ]
+        },
+        {
+          "step": 168,
+          "rootZ": 0.707414,
+          "floorFeet": 2,
+          "comY": 0.041843,
+          "ankleNm": -5.87867,
+          "tip": [
+            0.0,
+            0.179263,
+            0.913567
+          ],
+          "rigidTip": [
+            0.0,
+            0.179213,
+            0.912723
+          ]
+        },
+        {
+          "step": 180,
+          "rootZ": 0.706843,
+          "floorFeet": 2,
+          "comY": 0.043508,
+          "ankleNm": -4.41096,
+          "tip": [
+            0.0,
+            0.181687,
+            0.911783
+          ],
+          "rigidTip": [
+            0.0,
+            0.181631,
+            0.911015
+          ]
+        },
+        {
+          "step": 192,
+          "rootZ": 0.705984,
+          "floorFeet": 2,
+          "comY": 0.043523,
+          "ankleNm": -2.64473,
+          "tip": [
+            0.0,
+            0.182189,
+            0.909718
+          ],
+          "rigidTip": [
+            0.0,
+            0.182127,
+            0.909002
+          ]
+        },
+        {
+          "step": 204,
+          "rootZ": 0.706018,
+          "floorFeet": 2,
+          "comY": 0.042307,
+          "ankleNm": -1.55644,
+          "tip": [
+            0.0,
+            0.181019,
+            0.907914
+          ],
+          "rigidTip": [
+            0.0,
+            0.181035,
+            0.908196
+          ]
+        },
+        {
+          "step": 216,
+          "rootZ": 0.706122,
+          "floorFeet": 2,
+          "comY": 0.040535,
+          "ankleNm": -0.67762,
+          "tip": [
+            0.0,
+            0.178941,
+            0.90749
+          ],
+          "rigidTip": [
+            -0.0,
+            0.178989,
+            0.908151
+          ]
+        },
+        {
+          "step": 228,
+          "rootZ": 0.706221,
+          "floorFeet": 2,
+          "comY": 0.038397,
+          "ankleNm": 0.07751,
+          "tip": [
+            -0.0,
+            0.17633,
+            0.908237
+          ],
+          "rigidTip": [
+            -0.0,
+            0.176345,
+            0.908515
+          ]
+        },
+        {
+          "step": 240,
+          "rootZ": 0.706318,
+          "floorFeet": 2,
+          "comY": 0.036074,
+          "ankleNm": 0.6858,
+          "tip": [
+            0.001363,
+            0.174164,
+            0.909057
+          ],
+          "rigidTip": [
+            -0.0,
+            0.173408,
+            0.909065
+          ]
+        },
+        {
+          "step": 252,
+          "rootZ": 0.706413,
+          "floorFeet": 2,
+          "comY": 0.033729,
+          "ankleNm": 1.14042,
+          "tip": [
+            0.008376,
+            0.17039,
+            0.90967
+          ],
+          "rigidTip": [
+            -0.0,
+            0.170385,
+            0.909679
+          ]
+        },
+        {
+          "step": 264,
+          "rootZ": 0.706501,
+          "floorFeet": 2,
+          "comY": 0.031464,
+          "ankleNm": 1.50098,
+          "tip": [
+            0.001966,
+            0.167406,
+            0.910136
+          ],
+          "rigidTip": [
+            -0.0,
+            0.167413,
+            0.910326
+          ]
+        },
+        {
+          "step": 276,
+          "rootZ": 0.706576,
+          "floorFeet": 2,
+          "comY": 0.029339,
+          "ankleNm": 1.778,
+          "tip": [
+            -0.003382,
+            0.164585,
+            0.910756
+          ],
+          "rigidTip": [
+            -0.0,
+            0.164594,
+            0.910967
+          ]
+        },
+        {
+          "step": 288,
+          "rootZ": 0.706639,
+          "floorFeet": 2,
+          "comY": 0.027397,
+          "ankleNm": 1.97734,
+          "tip": [
+            -0.001994,
+            0.161999,
+            0.911455
+          ],
+          "rigidTip": [
+            -0.0,
+            0.162002,
+            0.911569
+          ]
+        },
+        {
+          "step": 300,
+          "rootZ": 0.706691,
+          "floorFeet": 2,
+          "comY": 0.025666,
+          "ankleNm": 2.10543,
+          "tip": [
+            0.00099,
+            0.159687,
+            0.912057
+          ],
+          "rigidTip": [
+            -0.0,
+            0.159687,
+            0.912112
+          ]
+        },
+        {
+          "step": 312,
+          "rootZ": 0.706731,
+          "floorFeet": 2,
+          "comY": 0.024166,
+          "ankleNm": 2.17045,
+          "tip": [
+            0.001261,
+            0.157678,
+            0.912522
+          ],
+          "rigidTip": [
+            -0.0,
+            0.157678,
+            0.912586
+          ]
+        },
+        {
+          "step": 324,
+          "rootZ": 0.706763,
+          "floorFeet": 2,
+          "comY": 0.022903,
+          "ankleNm": 2.18201,
+          "tip": [
+            -7.9e-05,
+            0.155986,
+            0.912911
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155988,
+            0.912988
+          ]
+        },
+        {
+          "step": 336,
+          "rootZ": 0.706787,
+          "floorFeet": 2,
+          "comY": 0.021877,
+          "ankleNm": 2.15033,
+          "tip": [
+            -0.000626,
+            0.154612,
+            0.91326
+          ],
+          "rigidTip": [
+            -0.0,
+            0.154613,
+            0.913321
+          ]
+        },
+        {
+          "step": 348,
+          "rootZ": 0.706805,
+          "floorFeet": 2,
+          "comY": 0.021075,
+          "ankleNm": 2.08544,
+          "tip": [
+            -0.000158,
+            0.15354,
+            0.913554
+          ],
+          "rigidTip": [
+            -0.0,
+            0.15354,
+            0.913587
+          ]
+        },
+        {
+          "step": 360,
+          "rootZ": 0.706818,
+          "floorFeet": 2,
+          "comY": 0.020482,
+          "ankleNm": 1.99664,
+          "tip": [
+            0.000249,
+            0.152747,
+            0.913774
+          ],
+          "rigidTip": [
+            -0.0,
+            0.152747,
+            0.913792
+          ]
+        },
+        {
+          "step": 372,
+          "rootZ": 0.706826,
+          "floorFeet": 2,
+          "comY": 0.020077,
+          "ankleNm": 1.89219,
+          "tip": [
+            0.000153,
+            0.152205,
+            0.913928
+          ],
+          "rigidTip": [
+            -0.0,
+            0.152205,
+            0.913942
+          ]
+        },
+        {
+          "step": 384,
+          "rootZ": 0.706831,
+          "floorFeet": 2,
+          "comY": 0.019836,
+          "ankleNm": 1.77919,
+          "tip": [
+            -7.1e-05,
+            0.151883,
+            0.914035
+          ],
+          "rigidTip": [
+            -0.0,
+            0.151883,
+            0.914043
+          ]
+        },
+        {
+          "step": 396,
+          "rootZ": 0.706833,
+          "floorFeet": 2,
+          "comY": 0.019734,
+          "ankleNm": 1.66359,
+          "tip": [
+            -9.5e-05,
+            0.151747,
+            0.914102
+          ],
+          "rigidTip": [
+            -0.0,
+            0.151748,
+            0.914101
+          ]
+        },
+        {
+          "step": 408,
+          "rootZ": 0.706833,
+          "floorFeet": 2,
+          "comY": 0.019747,
+          "ankleNm": 1.55017,
+          "tip": [
+            4e-06,
+            0.151766,
+            0.914132
+          ],
+          "rigidTip": [
+            -0.0,
+            0.151766,
+            0.914122
+          ]
+        },
+        {
+          "step": 420,
+          "rootZ": 0.70683,
+          "floorFeet": 2,
+          "comY": 0.01985,
+          "ankleNm": 1.44267,
+          "tip": [
+            4.7e-05,
+            0.151905,
+            0.914128
+          ],
+          "rigidTip": [
+            -0.0,
+            0.151905,
+            0.914115
+          ]
+        },
+        {
+          "step": 432,
+          "rootZ": 0.706827,
+          "floorFeet": 2,
+          "comY": 0.020021,
+          "ankleNm": 1.34381,
+          "tip": [
+            1.3e-05,
+            0.152135,
+            0.9141
+          ],
+          "rigidTip": [
+            -0.0,
+            0.152135,
+            0.914084
+          ]
+        },
+        {
+          "step": 444,
+          "rootZ": 0.706822,
+          "floorFeet": 2,
+          "comY": 0.020239,
+          "ankleNm": 1.25548,
+          "tip": [
+            -1.8e-05,
+            0.152429,
+            0.914053
+          ],
+          "rigidTip": [
+            -0.0,
+            0.152429,
+            0.914036
+          ]
+        },
+        {
+          "step": 456,
+          "rootZ": 0.706816,
+          "floorFeet": 2,
+          "comY": 0.020488,
+          "ankleNm": 1.17875,
+          "tip": [
+            -1.2e-05,
+            0.152763,
+            0.913994
+          ],
+          "rigidTip": [
+            -0.0,
+            0.152763,
+            0.913976
+          ]
+        },
+        {
+          "step": 468,
+          "rootZ": 0.70681,
+          "floorFeet": 2,
+          "comY": 0.020751,
+          "ankleNm": 1.11407,
+          "tip": [
+            5e-06,
+            0.153117,
+            0.913927
+          ],
+          "rigidTip": [
+            -0.0,
+            0.153117,
+            0.913909
+          ]
+        },
+        {
+          "step": 480,
+          "rootZ": 0.706804,
+          "floorFeet": 2,
+          "comY": 0.021016,
+          "ankleNm": 1.06135,
+          "tip": [
+            7e-06,
+            0.153473,
+            0.913855
+          ],
+          "rigidTip": [
+            -0.0,
+            0.153472,
+            0.913838
+          ]
+        },
+        {
+          "step": 492,
+          "rootZ": 0.706798,
+          "floorFeet": 2,
+          "comY": 0.021272,
+          "ankleNm": 1.02007,
+          "tip": [
+            -0.0,
+            0.153817,
+            0.913783
+          ],
+          "rigidTip": [
+            -0.0,
+            0.153817,
+            0.913767
+          ]
+        },
+        {
+          "step": 504,
+          "rootZ": 0.706793,
+          "floorFeet": 2,
+          "comY": 0.021513,
+          "ankleNm": 0.98941,
+          "tip": [
+            -3e-06,
+            0.15414,
+            0.913713
+          ],
+          "rigidTip": [
+            -0.0,
+            0.15414,
+            0.913698
+          ]
+        },
+        {
+          "step": 516,
+          "rootZ": 0.706787,
+          "floorFeet": 2,
+          "comY": 0.021732,
+          "ankleNm": 0.9683,
+          "tip": [
+            -1e-06,
+            0.154434,
+            0.913647
+          ],
+          "rigidTip": [
+            -0.0,
+            0.154434,
+            0.913634
+          ]
+        },
+        {
+          "step": 528,
+          "rootZ": 0.706783,
+          "floorFeet": 2,
+          "comY": 0.021926,
+          "ankleNm": 0.95557,
+          "tip": [
+            1e-06,
+            0.154694,
+            0.913587
+          ],
+          "rigidTip": [
+            -0.0,
+            0.154694,
+            0.913576
+          ]
+        },
+        {
+          "step": 540,
+          "rootZ": 0.706779,
+          "floorFeet": 2,
+          "comY": 0.022092,
+          "ankleNm": 0.94996,
+          "tip": [
+            1e-06,
+            0.154917,
+            0.913534
+          ],
+          "rigidTip": [
+            -0.0,
+            0.154917,
+            0.913525
+          ]
+        },
+        {
+          "step": 552,
+          "rootZ": 0.706775,
+          "floorFeet": 2,
+          "comY": 0.022231,
+          "ankleNm": 0.95022,
+          "tip": [
+            -0.0,
+            0.155103,
+            0.913488
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155103,
+            0.913481
+          ]
+        },
+        {
+          "step": 564,
+          "rootZ": 0.706772,
+          "floorFeet": 2,
+          "comY": 0.022343,
+          "ankleNm": 0.95513,
+          "tip": [
+            -1e-06,
+            0.155253,
+            0.91345
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155253,
+            0.913444
+          ]
+        },
+        {
+          "step": 576,
+          "rootZ": 0.70677,
+          "floorFeet": 2,
+          "comY": 0.022429,
+          "ankleNm": 0.96355,
+          "tip": [
+            0.0,
+            0.155368,
+            0.913419
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155368,
+            0.913415
+          ]
+        },
+        {
+          "step": 588,
+          "rootZ": 0.706769,
+          "floorFeet": 2,
+          "comY": 0.022491,
+          "ankleNm": 0.97445,
+          "tip": [
+            0.0,
+            0.155452,
+            0.913395
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155451,
+            0.913393
+          ]
+        },
+        {
+          "step": 600,
+          "rootZ": 0.706768,
+          "floorFeet": 2,
+          "comY": 0.022533,
+          "ankleNm": 0.98692,
+          "tip": [
+            0.0,
+            0.155507,
+            0.913378
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155507,
+            0.913377
+          ]
+        },
+        {
+          "step": 612,
+          "rootZ": 0.706767,
+          "floorFeet": 2,
+          "comY": 0.022556,
+          "ankleNm": 1.00018,
+          "tip": [
+            -0.0,
+            0.155538,
+            0.913367
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155538,
+            0.913367
+          ]
+        },
+        {
+          "step": 624,
+          "rootZ": 0.706767,
+          "floorFeet": 2,
+          "comY": 0.022564,
+          "ankleNm": 1.01358,
+          "tip": [
+            -0.0,
+            0.155548,
+            0.913361
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155548,
+            0.913361
+          ]
+        },
+        {
+          "step": 636,
+          "rootZ": 0.706767,
+          "floorFeet": 2,
+          "comY": 0.022559,
+          "ankleNm": 1.02659,
+          "tip": [
+            0.0,
+            0.155542,
+            0.913358
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155542,
+            0.91336
+          ]
+        },
+        {
+          "step": 648,
+          "rootZ": 0.706768,
+          "floorFeet": 2,
+          "comY": 0.022544,
+          "ankleNm": 1.03882,
+          "tip": [
+            0.0,
+            0.155522,
+            0.91336
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155522,
+            0.913361
+          ]
+        },
+        {
+          "step": 660,
+          "rootZ": 0.706768,
+          "floorFeet": 2,
+          "comY": 0.022523,
+          "ankleNm": 1.04997,
+          "tip": [
+            0.0,
+            0.155493,
+            0.913364
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155493,
+            0.913366
+          ]
+        },
+        {
+          "step": 672,
+          "rootZ": 0.706769,
+          "floorFeet": 2,
+          "comY": 0.022496,
+          "ankleNm": 1.05986,
+          "tip": [
+            -0.0,
+            0.155457,
+            0.91337
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155457,
+            0.913372
+          ]
+        },
+        {
+          "step": 684,
+          "rootZ": 0.70677,
+          "floorFeet": 2,
+          "comY": 0.022467,
+          "ankleNm": 1.06838,
+          "tip": [
+            -0.0,
+            0.155418,
+            0.913377
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155418,
+            0.913379
+          ]
+        },
+        {
+          "step": 696,
+          "rootZ": 0.70677,
+          "floorFeet": 2,
+          "comY": 0.022436,
+          "ankleNm": 1.0755,
+          "tip": [
+            0.0,
+            0.155377,
+            0.913385
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155377,
+            0.913387
+          ]
+        },
+        {
+          "step": 708,
+          "rootZ": 0.706771,
+          "floorFeet": 2,
+          "comY": 0.022406,
+          "ankleNm": 1.08124,
+          "tip": [
+            0.0,
+            0.155335,
+            0.913394
+          ],
+          "rigidTip": [
+            -0.0,
+            0.155335,
+            0.913396
+          ]
+        }
+      ],
+      "frameCount": 720,
+      "frameSHA256": "2f47dce523c7ab1a9d187af95b8d6cab9b0629c772b675427bd3f3794d79e1bd",
+      "frames": "eJzt1FdsjXEcxvEOq5qqEdSo2KuCqCCIXaqUUEHR2KNCbQ6qajQikUokRCNExB5F1V5FuXRj0ypVjlV7VM2c7+viSf55m6NHhMS5+FycnLzn/3t+z//18irq4/vTUuiD3vJNGfTHQKyEQVgL62NTbIltsROGYV+MwmE4GmNxOjowEZNwJa7C1bgG1+J63IAbcTNuwW24A3fhHtyH+/EgHsJ0PIJH8TiewJN4Gs/gWczAc+J5vCBmihcNL3mg+bSLxj/qSc6LeuYMmeiszGjNe0o8KZlY+RyTxKz0DovpknCaZH4AU2Uje2VHu2VrO2WP23ErNpGuBmMb7I+TcAmmyMat3LLwjdVwb5qMoRiOMTgDkzAF92IGXkEnFmKAj8va2ArDcChOxnhMxs2Yhpl4DZ1YgH6+LqtjCHbESIzBOEzAZNyEqXgGL+NdzMevGFDCZU0MwQ4YgdEYiw5cgetwGx7GTLyCufgGvUu6rIC1sQk2x1Bsi+2xE3bFMAzHPtgPB+AgHILROAJH4mgcixNwEk7GKRiH03EmzsI5OBcdOB8XYjwuwgRcjIm4RFyKywyX25hko93vzScvFfUkieJiMUFmiRetSRfI7A5xnuRjZTVb0rOSnCHZTpO0p0r+1i5iZTsTZV/jcRyOkZ2Oki3HyN6H4zAcKt0YLG2JwoHSov7Sq0hpWgT2xl7YE3tgd+yGXbCztLcjdpBWt5Oet8HW0v9W2BJboHU7mmEINsXG2AgbYgOsh3WxDlp3rRYGY02sgdUwCKtiFayMlbAiWje3PAZiOQxAfyyLflgGS2MpLIkl0Bd90HozeOF33hXf8Ct+wc9YiJ/EAvyIH/A9vsO3ovUWeo2vxJf4AvPF5/hMfIpPxMfoFB+JDzFPfCDmivfFe2KOeNcwW8wyvGN42/CWjTdtvFGk1932mgde/Qv05Pym7uemFr0LU7udmtq1QjW7ZKfZQ1OzvabZbmveFNMct73ntvfdNvcXfVAs84rlQ4999Ft1/nEf//ef8wdunefE"
+    },
+    {
+      "build": "A",
+      "pushMS": -0.2,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.996761950397203,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0009157157385474325,
+      "maxDoubleSupportFootMotionM": 0.0014200217287485065,
+      "patchMaxVolumeError": 0.016263031991656574,
+      "looseMaxVolumeError": 0.2847205800192798,
+      "peakTipVsRigidM": 0.00847180154620657,
+      "settledTipVsRigidPerScale": 0.0003344646880137491,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "4ab385e3081419400f15b466a4bb2b87c9ef521ecb62c2dd2378bfd2951a9b6d",
+      "frames": "eJyl02tM1mUcxnHOkKiogBAiJELKQaWoKEoL06g8FKkZmCVRpmZMi0o6aSY1Rh6ykaTkiJQQiRAREZGzjIJpWmZimgXJDBIMkjw3vrS6tntPb3pefF482///v3/X77qtrP7rZ/u3DmiD1vKPEzqjC7qiJ/qgPwZhKIbjBJyMU3EGxmIcLsQluAxXYDKm4Hu4FtdjGqbjJvwYMzELt+JnuA234+f4Be7AnViExbgb92Ap7sV9WI4VWIlVYjXWiLXifsO6/6H5tv3GF/Uk1aKeuVImqpAZ++YtE/dKJn35lEhifentEosk4ULJvADzZSN5sqNc2VqO7DEbt/T1zbrXCIzGGFyEL+JKXI0bMRt3Yjk24FFswU68jE42vbqhLwZjOE7EaRiD8ZiASbgK12A6ZmEeFmMF1uNhbMJmbMduvIL2tr0OQHf0Rn8MxjCMwEiMwuk4C+dgHC7ABEzEV3E5JmMqrsMPcRNm4lbcjgW4C/dgOdZgPTbiITyCTXgSm7EV27ADu7AHL+E1tLXr1RGd0QVd0QO90Af9MAADMQRDMQzDMQLHYyROwiicgtMxGmfibIzFuTgP43E+LsTFmIBLMRFfwSR8HZfjW7gK38EUTMU1uA7XYxpuwI8wAzdjJmbhFszGHMzFPMzHAizEIizGEizFMtyHFViFNViLdViPX2IDNuIBPIiH8DB+i0fwKH6Px/A4/oAn8Ec8hT9hM7bgL3gaW/EM/opt2I6/4VnswE48h79jF3bjH3gee/BPvIAX8RJexit4Fa+JVva9WqMN2qKdaI8O6Cg64XXYT3TG/uIAHCi64CBxMA4RXUU3dBeHih6iJ14veonDRG9xuOhj6CveII4Q/QxHiv6GAeKNhqMMR4uBhkGGwYYhhmMsONZwnGGoBW8yvNmCYYa3WPBWw9ssGG7B2w3vsGCE4Z0WvMtwvOEEw7steI9hpDjR8F7DSYaTxfsMo8T7xQfEB8Up4lRxmjhdfEh8WIzGR8QZOFOchY+Ks/ExjBFjcQ4+jnPFJ/BJnIdx+BTG49P4DM7HZ3EBLsLncDE+jwm4BJfiC5iIL+HLuAyT8DV8A9/EFbgS38ZkfBdTMBVX41p8Hz/ANNyAGzEDN+Mn+Clm4zbMw3zcgUW4G0uxHKuwFuuxAQ/iN/gdNuFJbMZWbMNO7MYLeBVtHXp1wgE4BD3RB0diIIYajsOxOAZDMEieGo2jMAD95c1+OAJ95bvD0RuHoZeczQOHoju6oatMMRgH4UCZsT86Yz9JwBEd0B7t0Aat0crh3/Su4CW8KNn24HnJvAvPYQeexXbZ0RnZ2mlswZ/xlOz3BB7HY3gUj0grDuHXeAAb8SvpUp20qxorpXtl0sYSLJauFmKBNLmv1bmYI53fglmYKbcjQ25NutyjtH/u11/ZKVuC"
+    },
+    {
+      "build": "A",
+      "pushMS": 0.2,
+      "feedback": 0,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9960411235990598,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0009028881903544415,
+      "maxDoubleSupportFootMotionM": 0.001047724158404463,
+      "patchMaxVolumeError": 0.01615746786880856,
+      "looseMaxVolumeError": 0.2695387885254321,
+      "peakTipVsRigidM": 0.008471903175567749,
+      "settledTipVsRigidPerScale": 0.0004116172316690732,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "999f19c7c44903ffe55ba6392aa6307aefb55918eb8a4c42e3043bc08ff6128d",
+      "frames": "eJzV1VmI1WUYB+DJGXXczdHMFsXGfU1LM21qNM2mzNzTNJc0tSnXcZ00xz2LFovKohKjxMBIMLBVJKRFSiQxEmyTJCMLJVsQw5rn6+KFwwynoIvOxXN7vv+7/N6cnOp+uX+bz/OYx5rBvAxrZlgrw9pVmJ+FdbK2bhbWy8L61dogCxtWa6NqbZyF52dhkywsyNqmWdvsH3rBv7J5cAbLWM5V3MCN3MTN3Mrt3Mk3uZt7+RH38yA/5xF+zW95nCd4kj/zV57hH6xcqtycXNZiPuuxIRuzgM14IS/ipWzF1mzDduzAzuzK7uzBK9mbfdiPRSzmAA7kYJZwCIdyOEdyDMdxPCdyCqdxBks5i3NZxsUs53Ku5Bo+wIf4KB/nU3yGz3MLX+I2budr3MldfJu7+R7f5z7u56c8xMP8gt/wGL/njzzF0/ydZ5lTo9I85rM+G7OAzXkxW7GQ7dmJ3diTvdmXRezPQSzhEA7jKI7leE7iVE5nKWdzHhdyKZexgqu5ng/yEW7kk9zE57iZL3IrX+Gr3MGd3MW3+C73cC8/4D5+wgM8yM94mEf4FY/yGI/zB/7EUzzN33iGZ3mONXIrrcnarMsGbMQmbMrmbMFL2JKtWci27MBO7MLu7MEr2ItX8Wr247Us5gBez0EczBLezFt4K4dxBEdxNG/jON7OCbyDkziZUziV03gXZ3Am72Yp7+UszuYczuU8zmcZF3BhcBEXcwmXBst5X3BZcDnvz3BFsCK4MsNVGa6uwjVVuLYK12Xt+v+V2XxRVTVZW20lq6p8Zo8y+1iR4YoM44QszzDOVZy38mCczCXBxcFFwTjnC4JlwfnBtC9zg3OCab9mBdP23RMsDaY9nRlMWzw9mLZ7WjDt/p2cEpzMScGJTBkyITieKWfGBccyZdEYjg6mvBrJEcHhTMmWUm5oMKXfEKY8vIklwRuZkvMGpiwdGEwZm/K2P4t5HVMmFwWvYUrsvkwZ3oe9mRI+pX1PpvxPt6AbuzLdiM5MV6Mj0x1pH2zHtsE2wcLgZRm2/s/M/K/4kvjC+PJ2wfbhezsGO4XKdAkV6xYqeXmobc9Q816hF/HO9g0dLApdLg4zkM3NHRrmc2SY5Hht0y6kTZnMtFnxqsZLmjY9pUHKjZQqKX9SUlUwZWPK2w18mI/xCT7NZ/kCt/BlbuN27uDrfIPvcA/38kN+zAM8xMP8kkf5HU/wJH/hGZ5jXl6lddiQBWzBlixkx7/8E7b6ENk="
+    },
+    {
+      "build": "A",
+      "pushMS": 0.2,
+      "feedback": 1,
+      "hipControl": true,
+      "status": "SUPPORT_LOST",
+      "heightRatio": 0.12919007147531514,
+      "doubleSupportSteps": 409,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.009850966463022769,
+      "maxDoubleSupportFootMotionM": 0.049033952894757246,
+      "patchMaxVolumeError": 0.055137413162419824,
+      "looseMaxVolumeError": 1.3343536788391717,
+      "peakTipVsRigidM": 0.040764527874831105,
+      "settledTipVsRigidPerScale": 4.045437088062072e-05,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "e5c1ae69aac33fcbf4ef55931e1de0fd6c58ee44203da5f544f2c935a5943f8d",
+      "frames": "eJzt1V1IU2Ecx/Ft52w6nc7U8m2lVkYXWQaBZN6kJVEURUVFRK+UUUgXmfRmZEIYZEgFvdwYGhpRYkYwclkQIkaDbiyhgsIQCpIKQwp7+X/ncsedTueiCGrn4rOdZ8/v/7yc7ZnFYnQpIzrRilEYi3GYgMmYih7Mxmk4A2djPhZiES7CZbgK1+NmLMUyLMdDeAxPYB2ew3pswha8hXewE/3Yg8+xHwdwKLBeqxiDSejBHJyFc7EYl+Ia3IK7sQKrsBbP42VsRR9242Psw3f4BV02MR2nYz6W4GrchnuxGs9iE3rxIb7EIXQr1MRi3IhHsRG78A0mqOIcXIeV2IBd+BaT7WIBbsLjeB17cBhzHHwHsAIv4QMcxKwocQlWYCM+wq+YGy3aneJWbMQX6IkR1+Jp9KMzlrVjJXrxA+a6xB1Yj72YGMd8sBp9+BHz4sWd2IDPMNUtrsRa7EZHgliER9CHn7FgnLgfvfgJ5yWKh7EDbUniQqxBPyYl87ywHvtx5nhxH3Zg9ARxBV7EV5iXIh7ETkxMFTfgFRzE+WniSezFqeniHryNjgxxOV7APsz1iOXYjspEcTHW4RPMmiRux2v4HvMzxQPow2EszGIPsQ1fY2Y2M8FKbEY/DqBrsjjluxaVYzGg/ScqZlXsAbtVbeVAe/hYOu2mx9JoDfFPXE4M3Y1AS9SoCi1KbCbv2+WUU8/IuaHukl+x2u76kbWF+FsvJbDb6j15UU0EQnYsmJV/DYtjtGXkCY5Y98vKwZ7e0Z62sZ+G1tTWLzWoH+yj4lO5sY+tr9f/lG5NvdFrdOesrZZiMH9ttQUG4ypqs4mxYkyPVWJ6jWW6PbXjpuF9uTHcYW3KGjbWXYM1arNXdXvqzb/KoGawT0ZYqtVEKj4sddNEyv1XU22RVCT1n6Vu/BOp8NMmkoqkjFLfACtVoFU="
+    },
+    {
+      "build": "A",
+      "pushMS": 1.5,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "SUPPORT_LOST",
+      "heightRatio": 0.12706455980877393,
+      "doubleSupportSteps": 377,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.009758342718360805,
+      "maxDoubleSupportFootMotionM": 0.4393731645327209,
+      "patchMaxVolumeError": 0.09118143736190776,
+      "looseMaxVolumeError": 1.4164283905123356,
+      "peakTipVsRigidM": 0.06680741234868541,
+      "settledTipVsRigidPerScale": 8.187308846337324e-05,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "4551c7a888a3891bbcb9a61cfeecba0f81d78f3559dd08ca457dba81469ae91d",
+      "frames": "eJzt1FtIFGEUB/DdmZ2Z3VbdRFHDsAuCJXaFEoouEIGQ9lBElBCGRRSCET10oRAsMTAiIQwsKiu1tDQzu2ylaVpghT0UPUTQU/lgSVH4JPn/77T7zcV1Qh962H347XC+s+f75pzZcbmifWRdlUrULUS81E8DNImm0QyaSbPpYppLV9P1NJ9uptvpTrqX7qeHaBk9SU/RKnqGVtNz9DytpRfpZVpHr9MGeoM20Vu0hd6hd2k77aD36UP6iAbpE/qUdtIu+kywm/YIPhfstdg3Ca3Vei07iifpFhTP3CXcUadwj6H7fSwYFHoS6s8DoWOh7t0TbBc63Cb0vJXeFibSLMzopjC1RmGO9dBzDarDMq7nKrCEVkKplrbQV/QHnaXCbfQqHaUlGvxOK71wpQ9q0xinv/0wPR4WJ8A3AbgjEaYkMScZSqmsMAPWpfM6g9XmQG8mXJsF27Jh0ULcV8FSWLqcnV8Bl62Br9fBsjyYVwBnb4LyVvitEH4qgm93c/r7OJ1S9vYgrDsMa47DqnJYXgmPnYZHquHRGsYvwLNX2PN6+KIJDrfCzA64K8gJdkF/HzzQDwcHeP73UPnIaX6GxV9gzhDUfsJfI3SUEcU95gI/HJo+9tbx8F3EV5IsnfDAJs6ikT2vYJ/z0zi7mS5T/qDMHE7QzfwG5m/gLD5kmPP7Wb/CZ47v4VPRGGeOx/EJecdnoCfZvDrC1eaAOf7VG44o0Lg6EN7dpURyZKnQH457xHhWvF2+niPm+3gtKHuFiNdeWaVabsrYl8a4KijUD0X0HbVxciQqC+dUIxF91W3O1CPWuFUt0oep/ch6Py/hiVJequFdpOj5yR5j5t94Ib6t0/RtRH0toBrvRV9Vil3GasaaueZVm/OsiuTYrC5yUCE9SgXxqZM9HttMY7UEBzlxDnLmOciZP0V1chzkLJkwx9irRAc1t0TJMWZm/dPu4lNkvbb+ym7HVMdnkxyezdm+/klWm6h+wGH9yXXP/j9ll+l2eB5n+078z4p1L9a9WPdi3Ruv/v/ZvT954qbn"
+    },
+    {
+      "build": "B",
+      "pushMS": 0.2,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9953094183077951,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0007131551467429026,
+      "maxDoubleSupportFootMotionM": 0.001191775568880643,
+      "patchMaxVolumeError": 0.016192488311853603,
+      "looseMaxVolumeError": 0.2737207481063988,
+      "peakTipVsRigidM": 0.011012097478374649,
+      "settledTipVsRigidPerScale": 3.7629643723203946e-06,
+      "trace": [
+        {
+          "step": 0,
+          "rootZ": 0.92078,
+          "floorFeet": 0,
+          "comY": 0.001373,
+          "ankleNm": 0,
+          "tip": [
+            0.0,
+            0.16385,
+            1.19763
+          ],
+          "rigidTip": [
+            0.0,
+            0.16385,
+            1.19763
+          ]
+        },
+        {
+          "step": 12,
+          "rootZ": 0.918284,
+          "floorFeet": 2,
+          "comY": 0.001526,
+          "ankleNm": 10.79887,
+          "tip": [
+            -0.0,
+            0.164194,
+            1.196229
+          ],
+          "rigidTip": [
+            -0.0,
+            0.164197,
+            1.194985
+          ]
+        },
+        {
+          "step": 24,
+          "rootZ": 0.918257,
+          "floorFeet": 2,
+          "comY": 0.00213,
+          "ankleNm": 9.98412,
+          "tip": [
+            -0.0,
+            0.165255,
+            1.193894
+          ],
+          "rigidTip": [
+            -0.0,
+            0.165262,
+            1.194005
+          ]
+        },
+        {
+          "step": 36,
+          "rootZ": 0.918237,
+          "floorFeet": 2,
+          "comY": 0.003095,
+          "ankleNm": 8.93365,
+          "tip": [
+            -0.0,
+            0.167069,
+            1.192652
+          ],
+          "rigidTip": [
+            -0.0,
+            0.167076,
+            1.192659
+          ]
+        },
+        {
+          "step": 48,
+          "rootZ": 0.918243,
+          "floorFeet": 2,
+          "comY": 0.004471,
+          "ankleNm": 7.66587,
+          "tip": [
+            -0.0,
+            0.169542,
+            1.191786
+          ],
+          "rigidTip": [
+            -0.0,
+            0.169537,
+            1.191195
+          ]
+        },
+        {
+          "step": 60,
+          "rootZ": 0.918266,
+          "floorFeet": 2,
+          "comY": 0.006283,
+          "ankleNm": 6.2222,
+          "tip": [
+            -0.0,
+            0.172559,
+            1.190404
+          ],
+          "rigidTip": [
+            -0.0,
+            0.172548,
+            1.189781
+          ]
+        },
+        {
+          "step": 72,
+          "rootZ": 0.918291,
+          "floorFeet": 2,
+          "comY": 0.008528,
+          "ankleNm": 4.65065,
+          "tip": [
+            -0.0,
+            0.176026,
+            1.188757
+          ],
+          "rigidTip": [
+            -0.0,
+            0.176027,
+            1.18853
+          ]
+        },
+        {
+          "step": 84,
+          "rootZ": 0.918306,
+          "floorFeet": 2,
+          "comY": 0.011178,
+          "ankleNm": 2.99934,
+          "tip": [
+            -0.0,
+            0.179886,
+            1.187473
+          ],
+          "rigidTip": [
+            -0.0,
+            0.179898,
+            1.187503
+          ]
+        },
+        {
+          "step": 96,
+          "rootZ": 0.918298,
+          "floorFeet": 2,
+          "comY": 0.01419,
+          "ankleNm": 1.31219,
+          "tip": [
+            -0.0,
+            0.184082,
+            1.186691
+          ],
+          "rigidTip": [
+            -0.0,
+            0.184093,
+            1.186712
+          ]
+        },
+        {
+          "step": 108,
+          "rootZ": 0.918258,
+          "floorFeet": 2,
+          "comY": 0.017505,
+          "ankleNm": -0.3737,
+          "tip": [
+            -0.0,
+            0.188541,
+            1.186165
+          ],
+          "rigidTip": [
+            -0.0,
+            0.18855,
+            1.186132
+          ]
+        },
+        {
+          "step": 120,
+          "rootZ": 0.918201,
+          "floorFeet": 2,
+          "comY": 0.021062,
+          "ankleNm": -19.90587,
+          "tip": [
+            -0.0,
+            0.19369,
+            1.18569
+          ],
+          "rigidTip": [
+            -0.0,
+            0.193979,
+            1.185692
+          ]
+        },
+        {
+          "step": 132,
+          "rootZ": 0.917812,
+          "floorFeet": 2,
+          "comY": 0.033091,
+          "ankleNm": -20.61829,
+          "tip": [
+            -0.0,
+            0.207709,
+            1.185079
+          ],
+          "rigidTip": [
+            -0.0,
+            0.20776,
+            1.185618
+          ]
+        },
+        {
+          "step": 144,
+          "rootZ": 0.917232,
+          "floorFeet": 2,
+          "comY": 0.043992,
+          "ankleNm": -21.8634,
+          "tip": [
+            -0.0,
+            0.21964,
+            1.185326
+          ],
+          "rigidTip": [
+            -0.0,
+            0.219688,
+            1.185933
+          ]
+        },
+        {
+          "step": 156,
+          "rootZ": 0.916521,
+          "floorFeet": 2,
+          "comY": 0.053378,
+          "ankleNm": -22.43747,
+          "tip": [
+            -0.0,
+            0.229916,
+            1.186132
+          ],
+          "rigidTip": [
+            -0.0,
+            0.229945,
+            1.1865
+          ]
+        },
+        {
+          "step": 168,
+          "rootZ": 0.915786,
+          "floorFeet": 2,
+          "comY": 0.061244,
+          "ankleNm": -22.5608,
+          "tip": [
+            -0.0,
+            0.238553,
+            1.18694
+          ],
+          "rigidTip": [
+            -0.0,
+            0.238567,
+            1.186984
+          ]
+        },
+        {
+          "step": 180,
+          "rootZ": 0.91509,
+          "floorFeet": 2,
+          "comY": 0.067721,
+          "ankleNm": -22.49478,
+          "tip": [
+            -0.0,
+            0.245736,
+            1.187357
+          ],
+          "rigidTip": [
+            -0.0,
+            0.245743,
+            1.187254
+          ]
+        },
+        {
+          "step": 192,
+          "rootZ": 0.91449,
+          "floorFeet": 2,
+          "comY": 0.072965,
+          "ankleNm": -22.24551,
+          "tip": [
+            -0.0,
+            0.25166,
+            1.18739
+          ],
+          "rigidTip": [
+            -0.0,
+            0.251665,
+            1.187271
+          ]
+        },
+        {
+          "step": 204,
+          "rootZ": 0.91401,
+          "floorFeet": 2,
+          "comY": 0.077104,
+          "ankleNm": -21.81803,
+          "tip": [
+            -0.0,
+            0.256486,
+            1.187185
+          ],
+          "rigidTip": [
+            -0.0,
+            0.256488,
+            1.187016
+          ]
+        },
+        {
+          "step": 216,
+          "rootZ": 0.913664,
+          "floorFeet": 2,
+          "comY": 0.080247,
+          "ankleNm": -21.21324,
+          "tip": [
+            -0.0,
+            0.260334,
+            1.186771
+          ],
+          "rigidTip": [
+            -0.0,
+            0.260331,
+            1.186498
+          ]
+        },
+        {
+          "step": 228,
+          "rootZ": 0.913457,
+          "floorFeet": 2,
+          "comY": 0.082481,
+          "ankleNm": -20.42458,
+          "tip": [
+            -0.0,
+            0.263288,
+            1.186099
+          ],
+          "rigidTip": [
+            -0.0,
+            0.263281,
+            1.185739
+          ]
+        },
+        {
+          "step": 240,
+          "rootZ": 0.913386,
+          "floorFeet": 2,
+          "comY": 0.083872,
+          "ankleNm": -19.43762,
+          "tip": [
+            0.001771,
+            0.266375,
+            1.185141
+          ],
+          "rigidTip": [
+            -0.0,
+            0.265392,
+            1.184768
+          ]
+        },
+        {
+          "step": 252,
+          "rootZ": 0.913446,
+          "floorFeet": 2,
+          "comY": 0.084467,
+          "ankleNm": -18.23084,
+          "tip": [
+            0.010879,
+            0.266711,
+            1.184048
+          ],
+          "rigidTip": [
+            -0.0,
+            0.266694,
+            1.183613
+          ]
+        },
+        {
+          "step": 264,
+          "rootZ": 0.913603,
+          "floorFeet": 2,
+          "comY": 0.084328,
+          "ankleNm": -16.96754,
+          "tip": [
+            0.002554,
+            0.267257,
+            1.182774
+          ],
+          "rigidTip": [
+            0.0,
+            0.267232,
+            1.182308
+          ]
+        },
+        {
+          "step": 276,
+          "rootZ": 0.913828,
+          "floorFeet": 2,
+          "comY": 0.083611,
+          "ankleNm": -15.79707,
+          "tip": [
+            -0.004392,
+            0.267148,
+            1.181401
+          ],
+          "rigidTip": [
+            0.0,
+            0.267121,
+            1.180966
+          ]
+        },
+        {
+          "step": 288,
+          "rootZ": 0.914091,
+          "floorFeet": 2,
+          "comY": 0.08247,
+          "ankleNm": -14.73223,
+          "tip": [
+            -0.00259,
+            0.266497,
+            1.180043
+          ],
+          "rigidTip": [
+            0.0,
+            0.266471,
+            1.179696
+          ]
+        },
+        {
+          "step": 300,
+          "rootZ": 0.914365,
+          "floorFeet": 2,
+          "comY": 0.081032,
+          "ankleNm": -13.7762,
+          "tip": [
+            0.001286,
+            0.265408,
+            1.178837
+          ],
+          "rigidTip": [
+            0.0,
+            0.265385,
+            1.178586
+          ]
+        },
+        {
+          "step": 312,
+          "rootZ": 0.914632,
+          "floorFeet": 2,
+          "comY": 0.079404,
+          "ankleNm": -12.9224,
+          "tip": [
+            0.001638,
+            0.263976,
+            1.177868
+          ],
+          "rigidTip": [
+            0.0,
+            0.263958,
+            1.177703
+          ]
+        },
+        {
+          "step": 324,
+          "rootZ": 0.914881,
+          "floorFeet": 2,
+          "comY": 0.077666,
+          "ankleNm": -12.15869,
+          "tip": [
+            -0.000102,
+            0.262287,
+            1.177167
+          ],
+          "rigidTip": [
+            0.0,
+            0.262275,
+            1.177081
+          ]
+        },
+        {
+          "step": 336,
+          "rootZ": 0.915106,
+          "floorFeet": 2,
+          "comY": 0.07588,
+          "ankleNm": -11.47108,
+          "tip": [
+            -0.000813,
+            0.260413,
+            1.176741
+          ],
+          "rigidTip": [
+            0.0,
+            0.260407,
+            1.17673
+          ]
+        },
+        {
+          "step": 348,
+          "rootZ": 0.915305,
+          "floorFeet": 2,
+          "comY": 0.074087,
+          "ankleNm": -10.84645,
+          "tip": [
+            -0.000205,
+            0.258419,
+            1.176581
+          ],
+          "rigidTip": [
+            0.0,
+            0.258418,
+            1.17663
+          ]
+        },
+        {
+          "step": 360,
+          "rootZ": 0.915482,
+          "floorFeet": 2,
+          "comY": 0.072317,
+          "ankleNm": -10.2743,
+          "tip": [
+            0.000324,
+            0.256358,
+            1.176655
+          ],
+          "rigidTip": [
+            0.0,
+            0.256362,
+            1.176743
+          ]
+        },
+        {
+          "step": 372,
+          "rootZ": 0.915638,
+          "floorFeet": 2,
+          "comY": 0.070589,
+          "ankleNm": -9.74753,
+          "tip": [
+            0.000199,
+            0.254277,
+            1.176914
+          ],
+          "rigidTip": [
+            0.0,
+            0.254282,
+            1.177021
+          ]
+        },
+        {
+          "step": 384,
+          "rootZ": 0.915776,
+          "floorFeet": 2,
+          "comY": 0.068919,
+          "ankleNm": -9.26238,
+          "tip": [
+            -9.2e-05,
+            0.252213,
+            1.177298
+          ],
+          "rigidTip": [
+            0.0,
+            0.252219,
+            1.17741
+          ]
+        },
+        {
+          "step": 396,
+          "rootZ": 0.915901,
+          "floorFeet": 2,
+          "comY": 0.067315,
+          "ankleNm": -8.81798,
+          "tip": [
+            -0.000124,
+            0.250199,
+            1.177753
+          ],
+          "rigidTip": [
+            0.0,
+            0.250204,
+            1.17786
+          ]
+        },
+        {
+          "step": 408,
+          "rootZ": 0.916014,
+          "floorFeet": 2,
+          "comY": 0.065787,
+          "ankleNm": -8.41546,
+          "tip": [
+            5e-06,
+            0.248263,
+            1.178232
+          ],
+          "rigidTip": [
+            0.0,
+            0.248267,
+            1.178326
+          ]
+        },
+        {
+          "step": 420,
+          "rootZ": 0.916117,
+          "floorFeet": 2,
+          "comY": 0.064343,
+          "ankleNm": -8.05707,
+          "tip": [
+            6.1e-05,
+            0.246428,
+            1.178699
+          ],
+          "rigidTip": [
+            0.0,
+            0.246431,
+            1.178776
+          ]
+        },
+        {
+          "step": 432,
+          "rootZ": 0.916212,
+          "floorFeet": 2,
+          "comY": 0.06299,
+          "ankleNm": -7.7452,
+          "tip": [
+            1.6e-05,
+            0.244713,
+            1.179126
+          ],
+          "rigidTip": [
+            0.0,
+            0.244714,
+            1.179185
+          ]
+        },
+        {
+          "step": 444,
+          "rootZ": 0.916299,
+          "floorFeet": 2,
+          "comY": 0.061735,
+          "ankleNm": -7.48173,
+          "tip": [
+            -2.4e-05,
+            0.243131,
+            1.179498
+          ],
+          "rigidTip": [
+            0.0,
+            0.243131,
+            1.17954
+          ]
+        },
+        {
+          "step": 456,
+          "rootZ": 0.916378,
+          "floorFeet": 2,
+          "comY": 0.060586,
+          "ankleNm": -7.26741,
+          "tip": [
+            -1.5e-05,
+            0.241693,
+            1.179808
+          ],
+          "rigidTip": [
+            0.0,
+            0.241692,
+            1.179836
+          ]
+        },
+        {
+          "step": 468,
+          "rootZ": 0.916449,
+          "floorFeet": 2,
+          "comY": 0.059548,
+          "ankleNm": -7.10163,
+          "tip": [
+            7e-06,
+            0.240404,
+            1.180059
+          ],
+          "rigidTip": [
+            0.0,
+            0.240403,
+            1.180077
+          ]
+        },
+        {
+          "step": 480,
+          "rootZ": 0.916512,
+          "floorFeet": 2,
+          "comY": 0.058625,
+          "ankleNm": -6.98234,
+          "tip": [
+            9e-06,
+            0.239265,
+            1.180256
+          ],
+          "rigidTip": [
+            0.0,
+            0.239264,
+            1.180268
+          ]
+        },
+        {
+          "step": 492,
+          "rootZ": 0.916567,
+          "floorFeet": 2,
+          "comY": 0.057818,
+          "ankleNm": -6.90611,
+          "tip": [
+            -0.0,
+            0.238276,
+            1.18041
+          ],
+          "rigidTip": [
+            0.0,
+            0.238275,
+            1.18042
+          ]
+        },
+        {
+          "step": 504,
+          "rootZ": 0.916613,
+          "floorFeet": 2,
+          "comY": 0.057128,
+          "ankleNm": -6.86845,
+          "tip": [
+            -5e-06,
+            0.23743,
+            1.180532
+          ],
+          "rigidTip": [
+            0.0,
+            0.23743,
+            1.180542
+          ]
+        },
+        {
+          "step": 516,
+          "rootZ": 0.916651,
+          "floorFeet": 2,
+          "comY": 0.056551,
+          "ankleNm": -6.86411,
+          "tip": [
+            -1e-06,
+            0.236722,
+            1.180632
+          ],
+          "rigidTip": [
+            0.0,
+            0.236722,
+            1.180644
+          ]
+        },
+        {
+          "step": 528,
+          "rootZ": 0.916681,
+          "floorFeet": 2,
+          "comY": 0.056082,
+          "ankleNm": -6.88744,
+          "tip": [
+            2e-06,
+            0.236142,
+            1.18072
+          ],
+          "rigidTip": [
+            0.0,
+            0.236143,
+            1.180734
+          ]
+        },
+        {
+          "step": 540,
+          "rootZ": 0.916703,
+          "floorFeet": 2,
+          "comY": 0.055715,
+          "ankleNm": -6.93274,
+          "tip": [
+            1e-06,
+            0.23568,
+            1.1808
+          ],
+          "rigidTip": [
+            0.0,
+            0.235681,
+            1.180818
+          ]
+        },
+        {
+          "step": 552,
+          "rootZ": 0.916719,
+          "floorFeet": 2,
+          "comY": 0.055439,
+          "ankleNm": -6.99455,
+          "tip": [
+            -0.0,
+            0.235325,
+            1.180879
+          ],
+          "rigidTip": [
+            0.0,
+            0.235327,
+            1.180899
+          ]
+        },
+        {
+          "step": 564,
+          "rootZ": 0.916729,
+          "floorFeet": 2,
+          "comY": 0.055247,
+          "ankleNm": -7.06792,
+          "tip": [
+            -1e-06,
+            0.235066,
+            1.180957
+          ],
+          "rigidTip": [
+            0.0,
+            0.235067,
+            1.180978
+          ]
+        },
+        {
+          "step": 576,
+          "rootZ": 0.916733,
+          "floorFeet": 2,
+          "comY": 0.055127,
+          "ankleNm": -7.14852,
+          "tip": [
+            0.0,
+            0.234891,
+            1.181035
+          ],
+          "rigidTip": [
+            0.0,
+            0.234892,
+            1.181057
+          ]
+        },
+        {
+          "step": 588,
+          "rootZ": 0.916733,
+          "floorFeet": 2,
+          "comY": 0.05507,
+          "ankleNm": -7.23274,
+          "tip": [
+            0.0,
+            0.234789,
+            1.181111
+          ],
+          "rigidTip": [
+            0.0,
+            0.23479,
+            1.181132
+          ]
+        },
+        {
+          "step": 600,
+          "rootZ": 0.916729,
+          "floorFeet": 2,
+          "comY": 0.055065,
+          "ankleNm": -7.3177,
+          "tip": [
+            0.0,
+            0.234749,
+            1.181183
+          ],
+          "rigidTip": [
+            0.0,
+            0.234751,
+            1.181203
+          ]
+        },
+        {
+          "step": 612,
+          "rootZ": 0.916723,
+          "floorFeet": 2,
+          "comY": 0.055103,
+          "ankleNm": -7.40122,
+          "tip": [
+            -0.0,
+            0.234762,
+            1.181249
+          ],
+          "rigidTip": [
+            0.0,
+            0.234763,
+            1.181266
+          ]
+        },
+        {
+          "step": 624,
+          "rootZ": 0.916714,
+          "floorFeet": 2,
+          "comY": 0.055175,
+          "ankleNm": -7.48172,
+          "tip": [
+            -0.0,
+            0.234818,
+            1.181307
+          ],
+          "rigidTip": [
+            0.0,
+            0.234819,
+            1.181321
+          ]
+        },
+        {
+          "step": 636,
+          "rootZ": 0.916705,
+          "floorFeet": 2,
+          "comY": 0.055273,
+          "ankleNm": -7.55813,
+          "tip": [
+            0.0,
+            0.234908,
+            1.181355
+          ],
+          "rigidTip": [
+            0.0,
+            0.234909,
+            1.181366
+          ]
+        },
+        {
+          "step": 648,
+          "rootZ": 0.916694,
+          "floorFeet": 2,
+          "comY": 0.05539,
+          "ankleNm": -7.62979,
+          "tip": [
+            0.0,
+            0.235026,
+            1.181392
+          ],
+          "rigidTip": [
+            0.0,
+            0.235027,
+            1.181399
+          ]
+        },
+        {
+          "step": 660,
+          "rootZ": 0.916683,
+          "floorFeet": 2,
+          "comY": 0.05552,
+          "ankleNm": -7.69633,
+          "tip": [
+            0.0,
+            0.235164,
+            1.181418
+          ],
+          "rigidTip": [
+            0.0,
+            0.235165,
+            1.181422
+          ]
+        },
+        {
+          "step": 672,
+          "rootZ": 0.916672,
+          "floorFeet": 2,
+          "comY": 0.055659,
+          "ankleNm": -7.75759,
+          "tip": [
+            -0.0,
+            0.235317,
+            1.181432
+          ],
+          "rigidTip": [
+            0.0,
+            0.235318,
+            1.181434
+          ]
+        },
+        {
+          "step": 684,
+          "rootZ": 0.91666,
+          "floorFeet": 2,
+          "comY": 0.055802,
+          "ankleNm": -7.81355,
+          "tip": [
+            -0.0,
+            0.235479,
+            1.181437
+          ],
+          "rigidTip": [
+            0.0,
+            0.23548,
+            1.181437
+          ]
+        },
+        {
+          "step": 696,
+          "rootZ": 0.91665,
+          "floorFeet": 2,
+          "comY": 0.055947,
+          "ankleNm": -7.86426,
+          "tip": [
+            0.0,
+            0.235646,
+            1.181434
+          ],
+          "rigidTip": [
+            0.0,
+            0.235646,
+            1.181432
+          ]
+        },
+        {
+          "step": 708,
+          "rootZ": 0.916639,
+          "floorFeet": 2,
+          "comY": 0.056089,
+          "ankleNm": -7.90983,
+          "tip": [
+            0.0,
+            0.235813,
+            1.181423
+          ],
+          "rigidTip": [
+            0.0,
+            0.235814,
+            1.18142
+          ]
+        }
+      ],
+      "frameCount": 720,
+      "frameSHA256": "59c27900498f14f7b84c84d5a02720c3647279ad7217718030366142d0910206",
+      "frames": "eJzt1X1IVXccx3E9N7M0zayW1azM1tKsLHNu2ZNpWvYwzaWmrezR7pw101LnU5p5NZ/Kuj3RoIjGKMYqFkQQwmhEEBFJtGAbFSVREbH1QBtr477PYB84u5e2sf21+8eLC+dw+J3f5/P7Hi8vTz/b7wahP/phAPbHEByKoTgcwzAcR+MYjMQoHI/RGIOxGIdTcCrOwARMwmSci/NwIaZhBmZiNubiMszDVbgW7ViA67EIS3AzlmMl1mAd1qMDt2MrtmMHOnEfHsBP8BAewaP4GR7Hz/EEnsLTeAbP4jnsxK/wPF7Ai3gJL+MV7MJreB1v4Lf4Pd7E23gHu/Ee3seH+Agf4w/4BJ/hc3yBP+Mv+NLsmLdLb7RhD+yJvtgb/dAfAzAQ+2IQBuMXPHm/JFItaZZJmub/Ysk9H5djlvTK7Ns06Wqk9Nw8BYHoIwbKVfPOsTgZp2MKpmMOrpb1lGItNv/RJYPmGMfwS6QDBokbV5E0jbtIRgZZGOy5wa4a7JgxBEdiJMZgPCZiKi7CHFyBdizCMqxBB7ahEw/iETyGJ/EMduLXeAm78AbexG58iD/iC/wVfQyX/hiMITgMwzECJ2AsxuNMTMb5mI5ZuBRXYj4W4kYsxSqsQwe2YAfuxYN4GD/F43gCT+NZ7MTzeBEvYxd+g9/hLezGB/gYn7r0+glfos3m0hf7YBAOwMEYimH4BkZgFEbjZIzDKTgdEzAJUzAVF2AaZmAmZmMuvo95uBLXYD7asQALcQMWYTFuws1YhuVYgVVYjTVYi3W4FeuxAR3YiE24XWzGFmzFNrEdd4g7xQ5xl7jbotOje/4TPa/B6Wbluy1vp3ZY3Glxh8V2i20WW8UWi82iptlksVF0iA3iNrFe3CrWibXiFrFGrBarxEqxQvxYel4uzTctFc1zsUksEc0TtFE0T9ZH4gZxPRaKH2KB+AHaxXWYL67FNeJqXCWa02AF5onLcZlozpClmCvm4BLMFrMwU1yM72GGuAjTMU18FxfiAnE+zsNUcS7OwRQxGWdjkpiIszBBnIkzRHMCT8OpYjyaU/od8W2ME9/CWNGc8zE4SZyI0eIEHC+OwyhxrBiJEeIYfFMcLZpfolFiuDgSw8QR4nBxmBgqvi4OFYeIg8UQcZD4mjjQ4gCxv8VgsZ/FIIt9xUCLAW7sY9HfjX4We3u0lxt9PdrzFfR5BXv8RW3/QONf0/t//5Z/vp+/AU2cAkI="
+    },
+    {
+      "build": "B",
+      "pushMS": -0.2,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9952200151312237,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0007131551467429026,
+      "maxDoubleSupportFootMotionM": 0.001067578617995113,
+      "patchMaxVolumeError": 0.01608163891218095,
+      "looseMaxVolumeError": 0.2595597681842703,
+      "peakTipVsRigidM": 0.011004310769210334,
+      "settledTipVsRigidPerScale": 4.48871520727488e-06,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "d0406b62d5af26ef917121817c190a24122b5c10b32ed02a4a63a2a23955e8c5",
+      "frames": "eJzN1WmwzXUYB3D7miVaSNcekq2LbPcmkUghSiJSiqQUSSlSRtEigxaF0kiUlCUlYykpo5FIZTSSVMhIohhZanz+vXhmTueOzJjpvvi8ujPnnOf3fb5Prlw5/eX9x5IsyiIsxtIsw3LMYAVWYhVWYw3WZC3WYT3WZ0M2YlNmsTlbsBVbsy3bsT07sjO7sCu7syd7sTf7sB/7cwAHcjCHcCiHcQRHchRH8wmO5ThO4LOcxBc5ldM4nTM4i7M5h3M5nwu5iIu5lMu5giu5iqu5hmu5jhv4FTdyEzdzC7dyG3/kdu7kLu7mHu7lPv7OAzzIQzzMozyWZCz3cXMzL/OxAAuyMIuwKIuxOEuwJEtxMhdyLb/nvuSz8vh/ZrAmG7ElO7A7+3Agh3MMJ/IlzuICLuNqbuAW7uR+HmOhvMctzQzWYCaz2Yad2IN9OYjDOJrjOYUzOY9LuIrruZk7+BuPsGA+M+S5rM5MZrMNr2YXdmNP9mZf3sG7eS+H8iGO5GN8kuM4kc9zMl/mdL7GN/gW53EhF3EJl3MFP+ZqruHn/IJfciO/4bf8jtv4E3fwZ+7mHu7lfv7BgzzEwzzKv5g7v7QzHwuwEAuzKIuxOEvydJbiGTyTZ7MMy/IclmMGy7MCK7ISK7MKq/I8VmP1YA2ez5q8IFiLtVknWJf1ghcyM1g/2CDYMNiYTdmMWcHs/2hWGpul2DTYJMXGwUa8KBi/f4OUX5oZphHnUzdMr3aYba0w7ZrhLWqEN6oWXrBqeNnK4cUrhiSUDwkpF5JTNiQqSddZIXWlQw6TTJYIWU1yexqLhFQXCmnPH/Kfh8le5OKxsDVH+GfYqWS/DoSNS7ZvX9jHX/lL2NZdYX93cnvY7h/Cvm8NDZC0webQD5tCY3wdOmQD13Nd6JnPQvN8GrpoFT/hSn7ED/kBl3FpaLbFfJ/v8V2+wwWcz7l8m3P4Jmfzdc7iTM7gq6FvX+G00MNTOSX08wucFHr7OT4T+nwCx4eef5pj+VS4Ao9zDEeHG/EoRzG5HY/wYY5gclmGcxgf5ANMrs/9vI9DmNymwbyHgziQyf26iwN4J5Pr1p+3s1/wNiZ3sA9v5S3B5FbezJvYK3gjk6vaI3gDu7Nb8Hp2DV7HLsFrg9ewc7BTMLnvHYMdgu2DVwWvDLYLXhFsG2yT4uXB1ilelmKrYMsUL01jixQvSWPzNF6cxuwczToBm52ATU/KJqfYxv97T/UEUj25l0rniWQjnSeSvXTmnOp0ptuRnE23cTn77/v7N/vGKmA="
+    },
+    {
+      "build": "B",
+      "pushMS": 0.2,
+      "feedback": 0,
+      "hipControl": true,
+      "status": "SUPPORT_LOST",
+      "heightRatio": 0.12694911557286184,
+      "doubleSupportSteps": 675,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.012178119041046404,
+      "maxDoubleSupportFootMotionM": 0.1903899099993145,
+      "patchMaxVolumeError": 0.09710514381802082,
+      "looseMaxVolumeError": 1.4925089410618062,
+      "peakTipVsRigidM": 0.02430993436768309,
+      "settledTipVsRigidPerScale": 0.0006615814587512238,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "fa71aa073f6bdbfc1555dc0ab093a632e5b211be4ecd7632aa73e8fd7cd02028",
+      "frames": "eJy91nusj2UcAPDXOQ7nHLfcknI7SDNOSO73rZYpUZIoxqSINLlfkpHScQkhErlGiNyOyzhTlOliZ2tSRq2skrJaY0jH8n5+zGOmDfH+8dm7932e532e7/e5vFH0X1fyeQswP1OZxoLB24QpV7DAVVrwBph6U0y7KabfMAv9Txa+DotcpUUv81H2YF8O5Ai+zHF8jRM5hdM4g7M4h3M5j+9yIRdzKZdxOVdwJT/gan7ItVzH9dzAjYHZ3BS4+QpuCbxSmbCd7OArGwLXB31L9HNN0PNVwYgSI13CRUFM5gWxSsTtLc7km5waRHsSs4JcjOfYIFMvBbkbykEcwP5BlnuzV5D9buzCTuzA9nyIrXk/W7EZG7Ee6zCT1VmVlViOZViSxZhYU4k9MB8Tu2haMHtLBHUT7WSwGmuwdtCTxmwZ9LlNMKKOwXi7B9HoG0RsCEcFcZ7AyUGO5gQ5XRrkfW0wi3K4i58xl/t5iId5lH/yJPMS0cgXW4jFeRsrshprsi4bsxVbsx0fZzf2Yj8O5EiO5eucxtlcwGVcw2zm8FN+yX08xJ94jCeYx5QkmWVpluedsUl3sz6b8wG2Z2f2ZD8O4RhO5Ewu4Epm82Pu5QH+wuNMSo4txvKsySZsw87sw+HM4lyuYg5z+SNPMDV/bDnW4n18gs9zHOdwDT/hQR5noZTYqmzKjuzPN/g+d/F7/s1bC8Q2YleO5Gxmcx/PsHLB2AfZj5O4mvuZlBqbyc4cz3X8hnmskRbbhVncyt9ZPj22Hccym0dZsVDsY8ziDp5ircKxvbmQB1i6iDY5kbuZXDS2JUdzG8+wcTH55WaeYsNbYodxC0+zUXHluZknWa9E7ItczV9ZpaQ4cCp38Tgrl4pty4GcxY3M5RHmsWjp2NuZwcosV/ri25NKfs2VQcuZ/NZ3B/OsHg7iPqOowIeNtKc4PClKdUXySPwrc279nLuPmHSEudZUGbNusXnyrDw+olZ3rS30xUplovPXhX/pjfF6iYbHcybaEZePusYlo4yysVUqRtd1XfhKh/Srr3Vtby8pk3Qtbx2GUXJBpmyPY5vyeXxkepIwWRPn5rndZpf128DKym+NtLciMsV/ETewF7d7+5GSw+NMRb+J/z1x7qKn4zxG0+Vljz08cYJPdJ/uee94d4reU3JnAblTd37qpWO88N+Yoe5cptr/+zAn6WKbbTmB23iUJX2rATtxECdzMTdzDw/wCE8w0s90luQdzOBdrMnavJcN2IhN2IzN2SKw5WVPWgQlE7WaBu0k2mzI+qzHuqzDWsxkDVYPeutEiCqzEisE4ypL6zEqxRIsxiJBNFKZwmTm41lx+4eneZJOpegv/sFjPBrE/Gce5g/8jgeD7OznPn7FXO7lF0E2d9PJGO3kDuZwG7dyEzdyPdfS2Rqt4gouT8xeLuEiLuB8vsO3OZuzOIPTOZVTOIlZnMBX+QrHcgxHcxRHcBiHcjAHcgBfYH/243NMrMFn2Is92YPd2Y1Pscs5/wVgPiSo"
+    },
+    {
+      "build": "B",
+      "pushMS": 0.2,
+      "feedback": 1,
+      "hipControl": true,
+      "status": "SUPPORT_LOST",
+      "heightRatio": 0.12532100454846107,
+      "doubleSupportSteps": 340,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.011028794673416956,
+      "maxDoubleSupportFootMotionM": 0.30773852876459146,
+      "patchMaxVolumeError": 0.04824773980071018,
+      "looseMaxVolumeError": 1.2296264812439714,
+      "peakTipVsRigidM": 0.09630538031443356,
+      "settledTipVsRigidPerScale": 6.750520578910493e-05,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "e3606bed322843173144e53db43addd8b2cf7c59f2ea5e3b2873df46e91bc983",
+      "frames": "eJzt1FlI1EEAx/Hd/ft31TItu8xyEzclzcwjqTCtrDQkoqjoIsiHLKwgosKKggK1wx7yaXuw0yLpNAqRguiCQDooIkqkIKzoIjsJivp9143dkljZhB72//DZZWb+85uZ/8xYLH97jA5NjMHB6MAETMRhmIwpmIajMAszMcOrJAfH4niciFOxGGfiXFyIS7AUV+IaLMctWIG7sAZduB+P4kk8hxfxKjbjPWzBp/gKP+A3DLXKKByICZiC2ZiHhTgLF2EprsZNWIk1WIv1eB4v4y1swRf4CQ2b7I0OTMNcLMYFuBzLsQpdeAybsBlbsR3thozHHGmbgWVYhfXYjG8wOkRm4mxcjy68gK1oNaUTC7EMd2MD3sevGB8qC3AZVktLA//L7fIKfsHhYXI+bsdGfI4DwuVUXIuH8S4aEcwCS3APXsb36Owh52IVNuFrTOgp5+AOvISfMT2SWeBBbMW4XowZXfgIHVFyKZ7Cr1gULffiWyzqLevQ3keuwoc4PUZex8K+8jaW9JPfsa6/nDdAaxs7ULbhxVi5b5DcGSe3DpbbhsjqeHnAQcuh8kmC7Jko85xy3TB5Nkl+TGavDpcVKfJeqkxKkxtGyjvpMjVDVmYykixZNFoez5F9xsiNY+WzcXJOrrw2Xo7JlycmSOckWVtA7WR5d8rPIx3ClefW9LkEu1frv9Ew3Z7UrjPD9TWN9ljPjAyv2RkdXtDptt3EVt6t7PFr7j4tI0zf9fGUH7H9XvJYN1LIA/VpZukeMN/ZPH12tDEXY6Ol86xvNt8s39rNRmflPiURGJat82u+1FkwmrSHjUPan0ZE4q/xuNO9dfdj+8P/7PGs5ArdeGabbgz76Z/3g8VOtdeMDLvbM/oi4Q81G6OLKSE39NPFdTC8VtLTzzQ/+/F+13ck+dauj8S3B/tfevC0iQw4JcqPlOSAU/r7kTIi4JRYP1LSA04Z5EfKqIBT4v6blIxgSjAlmBJMCaZ0U8oPl9aQkQ=="
+    },
+    {
+      "build": "B",
+      "pushMS": 1.5,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "SUPPORT_LOST",
+      "heightRatio": 0.11920909238266346,
+      "doubleSupportSteps": 475,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.008711756888718336,
+      "maxDoubleSupportFootMotionM": 0.9261523350984481,
+      "patchMaxVolumeError": 0.03931388581774864,
+      "looseMaxVolumeError": 0.8883951986831031,
+      "peakTipVsRigidM": 0.09922465914238104,
+      "settledTipVsRigidPerScale": 0.012918917856278632,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "0a46bf9a5cf54953b042c8d46e863c7867248a51af2cc1254a08f6878dd16140",
+      "frames": "eJyt1n1oVWUcwPF773nb7t7uNrNNV76EwzJtLbRco/XmYDl1FQ7NZuttUkNjZFESWMuaxGpoXdJEtLnCWpppogW5WKIGYkaFiMPCQpdJRJQrqtV+33t373mee875q/vHh+33/J7feV7Oec4JhYJ+RtIY5mAU87AYS3A8XoYTcBJegeU4Fa/Cq3EGVuB1OBOvxyqsxhq8BW/HWqzDuTgfG/BubMRFuASXYjM+iC34CLbiCmzDlfgkPo3P4GpsxzXYgS/hy9iF6zGOG/AN3IxbcRu+hduxF3fgLtyNe3E/foyfYB/240E8jJ/jUTyGx/Er/AZP4EkcwNP4HZ7BH/AsDuJ5vIA/4y/4K/6GF3EI/8S/8B8cTtxjYTGMBppoo4PZGMUczMN8LMCYaBZhviE2myNa3+J0S3wA14pGDz6OC/BmvA0X4hO4FU9gqS0uw0+x3BE3YlmWuBPvzBbtqHgc388R384V9+WJ3+eLM2LihkKqFYunxoj7x4r9JeLf48TWkQfMiBROFH+fLJaVi51XinXTxXuuFQ/OFF+pEvtqxKY5Yttc0bhLHL94ZANMHvKEEeWx/x81LHTuZ/2/Zn22sw6DMvfIqkvEZpljZMsE8cYp4uxp4mZm1HoDOyVzsVprxWPzxPaF4qtNotMiDq4Qa54SY+1ic6dY9br4Trf40c6RATEqPw0n4Xuyd84e2REnLmNzVsmonEdlPA4jcV6UMTiHHx7p4Lj77ikSh2UuznOyF87yBj1npeyvU1op3jtvtFXNWVSsxtXWNVzloSnera8VqBG1dYysv/Pj5UE5X+bqkfM5Qfn9US1iHZW9tuaXptbWcvXK/NttIp6d8DOMa+vg7ms4y0T7XfnH1qslc6x6PBcOee17ss4BOUnsaVaqTkLTXWe5nDN2d5baqtSxOVXsI3IX2c/GRjMNU6+mVDY3WamIOzNpoa3n77P1HNZeySnRImp+X6qC2qtRTjZzoEDPf8H2r6ZWqJNz0oznqfXVVeox1ZUxzKjlWT9Zc5b3+iRbTxrec7lV3gXm7mx9LusMPXMdb5ClzP1iNGPutA4wL1N21hzO1St0hfVe3amIMndzdUSszdjBf8N6zd5I0Kzj6frqrKnfY4UC1r8s7Fk56YWId+VTGXOs8ckcx4odcoKuMtUIaj0X2Nrlc91JXPcLR88PG3pkYmD9s9QZK28uszRXbz1N6ybuluocvXWLPrakFfT6KXBNOgJHVW36t6qZZipTjS/hiaiIqq1Kjl2vP01Ja+n7hzxNll/fOT59b6LvmaC+5hA5G+WrybqvaDTTb6Zq30P0fTPqVV+9QwbIPOCZOVpth8Ve5AbltHEaNOQH5dzBHVIv71yrJf029J0FX5XmrlhQzclZXqvhX/MDxzt+TZZ3/Hm5563HUuuv5CRP7BrGuS3jHTGknWle9Wf5jKczPZ6IO96b7R1vio5G1PjsqBrJzHF/oypfrYmvDqsxElJ3yuMqC9LPuBJf6xM/ko4rXybrtW+SZL7VkY4b7viHqUy1/qVaXG2tpO/edI47M+TONH3qR3zidmC1ap9elYG9yjxb1ZzF6RzX7z/Jt8Ts"
+    },
+    {
+      "build": "A",
+      "pushMS": -0.2,
+      "feedback": -1,
+      "hipControl": false,
+      "status": "SUPPORT_LOST",
+      "heightRatio": 0.12136446197871903,
+      "doubleSupportSteps": 671,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.015402652351585153,
+      "maxDoubleSupportFootMotionM": 0.21641595527137988,
+      "patchMaxVolumeError": 0.060936720587203674,
+      "looseMaxVolumeError": 1.6179640889989808,
+      "peakTipVsRigidM": 0.03649832804926716,
+      "settledTipVsRigidPerScale": 0.041952101206054214,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "8ef41824d0ddeb68ec18669800e0f7989aee8b57ca10d1babc3587d38e0c18a4",
+      "frames": "eJy11n9UzXccx/Hu91ZXCa3yq7L8KpZEstIijeVXJGuN9INE+qGoiH6oxDLM9WOHRrOV+VGOE4ZjOLIdbENjnOlkdhbDMRzZOB1j2Ho/45xP3eW/3T8e93ve93Pv9/19f17fe75mZq966V/YFg1ojbbogI7YHfugB3qhD/rhUAzEERiEY3AcTsCJOAnDMBwn4xScipEYjTE4HWNxBsbhLIzH2ZiAiZiEyTgHUzAV5+I8TMN0xQycjwswU3EhLlLMwmzFHMVcXKyYZ2K+YoGJS1qx8H+ztTOa9pZvonpd6lXnKqrzUeeWZTLbpmlb6cgkBmAwxuJcLMS1WIqVeAzPYi3exAf4HK00sSO6oDsOxgAcjaEYgbGYiGmYhQW4HI24AUtwK5ZjJR7AI3gcT+EZ/BEv4c9YhzfwNtbjQ3yET1GnFy3RGjugPXZBZ+yBruiOnuiNvuiPgfgOjsEJOAnDMQJjcAbGYxKmYjpmYjbmYSEW4Uo04nrciJtxC5bhdqzA3bgX9+MhPIJV+A2ewu/xLJ7Di3gJa/EK/orX8Abewjt4D+/jA2zAR/gEn+E/qJmL5mhAK2yL7dEW7dABO2FXdMJu6II9sBf2Rjfsi+7ogZ44AL3QGwejD/qiH/rjUAzA4RiII3AkBuEoHI1jcRwG43icgBMxFCfhuxiG72E4vo9TMAKnYiRGYTTGKE7D6RiLMzAOZ+IsjFecjQmYiEmYrDgHUzAV5yrOwzRMV8zA+bhAMRMX4iLFLMzGHMxVXIx5mI8FikuwEJfiMvwAi3A5fqi4AlfiKlyNRlyDa3EdrsePcQNuxGLchJuxBLfgZ1iKZfgFbsedWI67cDdW4l78Eg/gITyMR7EKv8YT+C2exmo8jxfxEtbiL1iH1/EW3sX7+BAf4VM0sxAt0Bo7oAM6ogu6Yj/0wiEYgEE4HsMwEuMwGTMwB5fhaizGUtyFB/E4nsEavIb1+AQNlnSLPXEgDscQjMYUzMM1WIb78RRexnuoM4id0ANH4lRMx1W4DavwMjagXRtxAIZgChpxD17EBnS0onOMRyN+hb9he2vRHxNxE57BZziorTgbP8datLcRJ6IRz6FtOzEcS/A69m8vZuNpdOwgpuJJ7GYrLsIa9HlN3IxmdmIS1uAoezKPAxzECnTrKO5Ej07iAQzsLF7AWV3E51jSVRzmSLdodCKNzuQcK7sx89eZiQuZx+ru4tYe5KGnGNtLHNubVLuKnm6kvQ/HfUW/N8RgdzrpJy73EPf2Z3c8ReeB4jQvkjyIbr3FqDfFEz7i4CHsvh/H/tSHktIAUhco7nubzkeyJki0HC3eHMM0xrEj49nBEPFaKN8No9twZj5ZPBhBZqLEzBixfrq4IE60iSf/CWJysuidKrZLE//KIJmZonk2e7SY/BeIZUvFv4vI4Urx7mqxYB1z2yDe/kQ89qm4o1Tcvo3dLxdv7BZ77xNzDrL+MFddJRpOiIe+Y4+qxcgLpLdGjLjCt67S/01Rf5er/oNcNYhFjxvVip+JWTpdo29ZiL+3ET+yET1txZ/sxcLO4jAn0dJFrOspVruJZ93Fq56itbc41rfxQbzxmVV+v8k78gSrzZR7WXssd5BmlJxrTpJVbUdjDpuvd5Z/YO1PuWe1k3K/aCu6tFzD/6d2tF3zevM1oW1a/9T0uLXKq+vNPjVX6spLb8WbQdG00qRe7f+cruUV/aBvWbGxaFl5YFKpsGxZCTa8PKO+6Yy68xYvz27qizX6AJNKrvZfc9Bre14xt6bKvzLka4I="
+    },
+    {
+      "build": "A",
+      "pushMS": 0.2,
+      "feedback": -1,
+      "hipControl": false,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9967819408941457,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0009164219436677765,
+      "maxDoubleSupportFootMotionM": 0.0011815283637192989,
+      "patchMaxVolumeError": 0.016371391442647987,
+      "looseMaxVolumeError": 0.2938971994579638,
+      "peakTipVsRigidM": 0.008473670047413126,
+      "settledTipVsRigidPerScale": 7.905961529995786e-06,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "defb0333f9c178b99bc8cec98c9995c7af439362229f23eba5ecaeaf0e0f6459",
+      "frames": "eJzd1GdI1WEYxmFNs2lZ2dJSs0UQRARB0KIIKoiKqKRFGZYtWzbMmWVDzZarvYdtbU8tizYtGlZWtC3aexr+TtANL+dwbELnw/X1vP/7uZ/HwcHWz+m7pbAYlkQ3dEcP9MG6WB8bYmNsgk2xJbbCNtgW22MH7IidsQt2xe7ohz2wJ/bGPtgX+6E/9scAHIADMRAH4WAcgkNxGAbhcByBI3GUOBqDcQyOFcfheDEEJ4ihYhiGixGGkWKU4UQrRv8xrf2j+bZIQ/0u/eowUfPR3EKMbC1pl8EWMv1JuByzMBc/oLtjgQ2wHfphAI7EcIzFFFyJ6ZiJpzAH7+MrdChSoBtWw7rYCJtjW+yCvTEQR2EoxmACpuIyTMMM3IvZeBIv4DW8jXn4At9jPro4FeiK7uiJvlgPG2BjbIatsT12wm7YC/0xEIMwGCdgFMZgHM7CJFyAS3EVrsNNuBV34T48iEfwOJ7Gc3gRczAXb+FdfICP8Sm+wNf4Dj/iZ8zHIs4FOqMLlsBS6IplsRyWR3eshJWxKnqgJ1ZHL/RGH6wh+mJNsZZYW6zzB6xtRX2Dvs1X1K/wEb1FL8mhmugpWXlIelUkT0u2FUVL5hVkCpaJuMmMysjUSsscS8pki2MxmXhR6YATOqKD84+efMUv0p9P0qj30rG3+Ea691La+ByfSUufSG8fYR4+lFbfk57fwdvS/5t4Q/biOl6VfbmCl/GSbNMFPC9bdhbPyPadwpN4QnbzGB6VnT2M2XhINjoLM/EA7pet34O75RrsxB24HbfJxcjAdNyCm+WqbMQNuF60XJ40XItrcLVcp5W4QlyOy+SOLcHF4iJcKBfP4nych6liCiaLlmuZKM7FOeJs0XJjZ4oJ4gwxXowTY8Xp4jRxquEUMcZwsuEkw2jDiVaMsmmkTSMKafh/bWHTiLAjYVPb81KtTVw1e2Jqtks122hqdlidYlNzO9RpdjjdprE2jbPDeDucYYcJdjjTDmfZ7exCOqeQzv0pE3/ZpN9q8j8y5a/5DZLic/k="
+    },
+    {
+      "build": "B",
+      "pushMS": -0.2,
+      "feedback": -1,
+      "hipControl": false,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9951019391675506,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0007155332285532778,
+      "maxDoubleSupportFootMotionM": 0.001222920859145285,
+      "patchMaxVolumeError": 0.016145759429885054,
+      "looseMaxVolumeError": 0.2675392732549646,
+      "peakTipVsRigidM": 0.011008000666239299,
+      "settledTipVsRigidPerScale": 4.663862024201158e-05,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "8e36fdfb54f3404886083e9c1dbe6cc50515fc754210460ce65080a9d2a28864",
+      "frames": "eJy113t0z3Ucx3GMdFMhUboq60o3JKdWoRVlRTIpa25rWpvbSLsPY4vFXGdznWEuM/fbcklCkmhKqETRRaWLlhNdzp4vf7zO+R37L388/rWz7+f9er1WpUpl/4LOWRdrYx1siI2xCTbDVhiCbTAU22MYdsTOGI7dsDtGYi/sg9EYg7HYDwdiPA7BoZiASZiCaZiOwzEDR2ImZuFoHIPZOBbHYQ6Oxwk4ESfhZJyCuTgV8zAfp5nTcYY5E2eZs80Ccw4WBjjXnGfON4vMBQEuNBeZiwMsNpeYJeZSc5m53FyBK81V5mpzDa411+F6sxTbVeXl4AjMwxLcgvvwGJZjzWoV1sdgbI5tsRNGYhwmYiZOwgIswVLcjmV4GE9gOVYNqrAWNsBG2ARbYmvsgOHYA2NwMKZgJuZgPhZiMa7GTbgD9+JBPIon8BSexerV+QmxHl6HwdgUW2AIhmIYdsEIjMJ+OAAHYTwOwaGYiMmYiuk4HDNwFGbhaMzGsZiDE3AiTsZcnIr5OA1n4EycjQU4BwtxHs7HIlyAC3ExFuMSLMGluAyX4wpciatwNa7BtbgO12Mpvo0bcCNuws34Dm7Bd3ErvofbcDvuwPdxJ36Au/BD3I0f4R7cix9jGe7DT3E/foYH8CAews/xSzyMX+ERPIrf4DE8jt/i9/gDnsCf8Gc8ib/gb/g7nsJy/BNP4194Bs/iP/gvVq1RYTUMwhp4AV6IF+HFeCnWwsvwCqyNdfFKrIf1sQFegw3xWrweb8CbsBHejI0xGG/D2/EOvAubYFO8B+/F+7AZNscW2BIfxFb4ED6MIfgoPoatsQ0+jqH4BD6J7fEpfBo74DP4LHbETvgcPo9dMBy74gvYDV/E7hiBL2Mk9sCe2At7Yx+MwlcwGvviqxiDr2EsxmE/7I8DcCAOwiH4BiZgEiZjiplqpp3H9Eod9j9Y+f+Yfp6fMzXAlACTzSQzMcAE+x3Koebrpn7bg814+xaD7OsMsK/W375jnH3fWPviMfYS+toLibY3E2Vvqbe9sZ729iLtTUbYW33JXm83e9Vd7bXr5esKOqPuQjeie9Ht6I7CUJelK9PdtUNdoq5SF6prbYu6X120rvsR1L3r9pUDygTlg7LiAVR6KE/uRyWM0kbJczcqkZROd6LyStl1KyrTlG+3oHJPGXgjKhWVkEpLJadS9GpUrl6Fyltlr3K4DiqfL0clttL7ElSqK+GV9jVRLVAd1QvqCPVFFVSP/G3NcsYa57Q1kVrpD+spddav1mUnrePUdz9aA6oTv7OWPG7tqSb92rr1iDWvWvgL6+VD1tcHrMf3W79/Yo1fZntgj+2E3bYfdtmu2Gl7Y4ftkG22T7babtlie2az7ZyN5gZbRKW2lLSatKC0prSstLK0uFaY2mPaZtpp2mzab8Wm1t0i1N7T9isytQy1EudioaklqVWphTnL1PLUCp1uap3mm3moBZtrTsHJ5iScaGoPjze1k8eZ2s9vmdnmGBxtvmlmmZk4yhxpZpgjzOHmMDPdTDNTzZQAK/6C+A/NEICc"
+    },
+    {
+      "build": "B",
+      "pushMS": 0.2,
+      "feedback": -1,
+      "hipControl": false,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9955124406730472,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0007155332285532778,
+      "maxDoubleSupportFootMotionM": 0.001074210988358762,
+      "patchMaxVolumeError": 0.01607823678267084,
+      "looseMaxVolumeError": 0.258628732367745,
+      "peakTipVsRigidM": 0.011003681196732696,
+      "settledTipVsRigidPerScale": 1.6494933011776435e-05,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "6e77b09add16a2de67b04066bc0d266b2eef9c5fc2be710b3d578b0caf844ae3",
+      "frames": "eJzN1GtMFlQcx3GJXOpcyiOpiCCKEIGIIgqCcpObCAhyvzzIVRFBEIScGYuyvJbiJeopiiINklDxRrqcq7G5mZvLdXdmq7GaWcuao2nU/NKL3zp7mi89Lz4vzqtz/r/fOSNG/N9y/NcJ6IQWdEUv9McgDMVwXIJxmIgpmIYZmI15aMUiLMVyrMC1WI01WIcbsBE34ibcjE34DDbjc/g8voDbcDvuxF34Iu7GPdiCe3Ef7scD+DK24iv4KtrwNXxdbMM3xDexXXxLfFvswHcMD4qHxHfFTrHL8D3xsNht+L7YIx4Rj4rHxF7xOJ4QT4qnxNPYJ36AZ8Sz0q5g9JQOj8RRsuOG3hiAIRgpRkuTkzBdeluCldLJ4QY+izukMzZJs0smM3yvc9iPn+AV/Aqv4wD+jLdwEIfwYYd7jsZx6Iwu6I6e6IP+GIjBGIaRGIMJmIxpmIm5aMViLMMKrMIarMdG3IRPYzNuwa24A1/CFtyPrWjDNmzHDjyEXdiNR7AXT+BpPIMf4nn8CPvxAl7ES3gZr+Dn+CV+g9fwOn6PA/gT3sBf8Df8HW/jn3gXh9DhIRLER3A0jsVxaEFnnIRT0A09cAZ6oQ/64Wyci/NwAS7ERRiB0RiL8ZiIyZiK6ZiFuViAhViMZbgaK7Eaa7EeG3AjPoVN2IxbcCtux124G/fiAWxFG7ZhO3bgQezEw9iDR/E4nsI+PIvn8Dx+jP14AS/iJbyMn+Jn+AV+jVfxW/wOf8AB/BFv4E38FW/hH3gbB/EO/oV/o4PjPR1xJI7CMTgWH8XxaEFnnIiT0QVd0Q2n4XT0xJnojT7oi37ojwE4BwMxCOdjMIZgKIbhYgzHCIzCaIzBWIzDeFyKibgMkzAFl2MqpuEKTMcMzMQszMYczMU8zMcCtGIhrsQiLBZLsBTLxHJchavFCnENVoprxSqsFteJNYa14nrDOsN6ww12bLBj43375APm/Z/c3t1Ve3MzJ1xvJ4s6O6mtN5KttZP+OsNqwypD7Vul4RqxwlBbvcqwXNR3USqWGOrLKhJXioWiVSwQ8w3zxFwxR8wWs8RMMUNMF1eIw/9PqrhcTBGTxSRxmZgoLhUTxHgxTowVY8Ql4vCvGyVGihFiuLhYXCSGiaHiQjFEDBYXiPPFIHGeGCjOFeeIAYazRX9xlugn+opPGPqIj4veopfhTNFTnGE4XfQwnCa6G7qJUw1dxSmGLoaTDSeJEw0fM3Q2nGBosaOT4fj/+A+amS4z"
+    },
+    {
+      "build": "A",
+      "pushMS": -0.15,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9967937762382515,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0009157157385474325,
+      "maxDoubleSupportFootMotionM": 0.0008027274122487105,
+      "patchMaxVolumeError": 0.01610459367396455,
+      "looseMaxVolumeError": 0.26363777666031774,
+      "peakTipVsRigidM": 0.008472234945840589,
+      "settledTipVsRigidPerScale": 1.579976137653719e-06,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "4d1a60b0f4586f5a4961f13f5d3a7f204665106f7701f67a01688afd5dfd6eab",
+      "frames": "eJzt1ElI1HEYxnEXsCIoqENBVJdA6JJ0KSKiSxTRoQjLtMUlS1vUdistsyxNyzItyzQz9313xlFHxxmDLh061jG6dejQLSL8/jo88OM/jEwRRR4+Bw8z83vf53kjIoL9Rf80BqMwUv4zHxfiYlyKy3EVrsG1GIcbcAtuw124FxMxBTMxB3OxAIuwBMuwHCuwCquxBmuxHhuwCVuwDTuwC3uwDwdwEIdxBN04ih4cxwn04iROiT6cFv1iwHImDO1PC1jfqL/EJ+pvnpQXeeWN5r1jokdmYubjkomZ6Q2JgzLhfpl5L3bLRjplR+2ytVbZYzM24oLIWVdgHG7CnRiPaZiNeViMlViPnehCP77F9/gJv+A3nBc16xJcibG4HjfjdtyDSZiOWZiLhViKlViHLdiLbvThG3yHH/Ajfsav+B1jomddhMtwNcbiOtyIW3EH7sYETMYMzMazeB4v4mW8ivl4HW/gTSzCO1iCpXgPy/EhPsIqfIzV+AyfYy2+wJfYgI3YhC3Yiu3YgV3YjT3Yh/04gIM4hCPoQjeOogfHcFycQC9OilPoE6dFvxgQZxx8/Ut1+paApd9SX6GvmxJ1Dl6Z0oQ1vTGZrUem7ZYtuGQvw7KpIdndgOy0T+yVvXdLHjrFDslMm6TIJKpZbJLUvZIcmkzWS0rrJLe1kuQayfZTSfsTyX+VWImmIxVoWvMATY/ui6ZfZWgadxdNB4tF083baNp6SzQtLkTT6wLR9P0a5ot5aC7DFdFcjFy8JJp7ckE0d+acaO7PGTFHNDcqSzwtnsKT4gkxU8wQj4vHxHTxqJhmmSqmWCaLRywPWx6yPOhgkoOJDh4IakII7g/ZfWEb/08Y/hycDH0XwQ1l704GT1RwnVIaik7JD0WnNoWi3c25avd9rto3JHyTf7P2Vfyzpv73r/MH4tdrDQ=="
+    },
+    {
+      "build": "A",
+      "pushMS": 0.15,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9967882690487317,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0009157157385474325,
+      "maxDoubleSupportFootMotionM": 0.000758347336338186,
+      "patchMaxVolumeError": 0.016310945670177768,
+      "looseMaxVolumeError": 0.2868237701002776,
+      "peakTipVsRigidM": 0.008472509954399274,
+      "settledTipVsRigidPerScale": 1.5628278707947623e-06,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "81405b9895653e18f8c7e3a8e5653bfa34f280224a7e3831513c7de7cec9e008",
+      "frames": "eJzt1FtMznEcx/EnJZVDKhGRKKeKQuTUQTw6S7gyF8wVc2GuuOJGm43ZNBszy0xOOUWEokLcmM2NjRuHQihCcsph3j+bz/bb81952Mx08bro4v/8fp/v5/tzuZz+fH/ojz3QR/4TgL0xGMMwAqMwFuMwCVMwDd2Yj4twCS7HlbgG1+FG3ISbcQtuw+24A3fibtyDe3EfluFBPIzleAxPYAWexko8i1V4Hi9gNV7ES1iLdVgvXsYr4lWxwfKaF9pfa7B+UU9yWdQz18mNauWO5r41YrVkYvI5J4mZ9M6IlZLwKcn8JB6XiRyVGR2RqR2SOR7A/dKlDJyK8RiN4Rgkre4rvTWNTcSZmCXfXIarcT0WYwmWyjmrJNubeAcbsRU78PtS+boCMRQjMQYTMBlT0Y35uBiX4gpchWtxPW7AYtyKJbgLS7EMy7ECq7AG6/E63sBbeBvv4j1swmZswTZsx/fYid+j93X5YS/sjf0wBAdgBA7BYRiNMTgKx2IcjsdEnIiTcQqm4HScibMwDdNxNmbiXHTjPMzCbMzBXMzDfLEA54uF4gLLIg8u/E16+n6Rh/MUWupdCiz17nlirpgj6WVLnlmSsFs0+c8RM2VGGWK6zNGYKvM1s54hmg5Mk1ZMlZ4Yk6U/k6RRSaJp2gTpXgLGSyfHiaarY3C0dDhWWj1SHCGdH45RaHZhKEaKZlMGo9mdQTgQw0WzX2EYiiFifwxGs5V9xT5odjYIA8UANHvtL/ZEP9EXe6CPaN6Hrz4//YKfxU7xE34UP8ibY3wndohvxXbxDb62fCW2iS/FF2KrZYv43PKZ5VPLZssnHnxs+cjRJkcbHX3YTR947f1/SO/T8GR35+JJ5+k769wrZ50b66zd/67raae6or2h3dXe+l/Tfk+81361/oQtf7H2q/7fv8tvRBbWnQ=="
+    },
+    {
+      "build": "B",
+      "pushMS": -0.15,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9952453769135463,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0007131551467429026,
+      "maxDoubleSupportFootMotionM": 0.0006191430253837879,
+      "patchMaxVolumeError": 0.016104814968621373,
+      "looseMaxVolumeError": 0.26025792556294425,
+      "peakTipVsRigidM": 0.01100364458119381,
+      "settledTipVsRigidPerScale": 4.391549027834536e-06,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "c97972d719355eb992558a0918b0c13bbf91be7a63470d3d0ca12aa093ec041a",
+      "frames": "eJzd1XlM13Ucx3EQ84BQhk4tdOK8CO8rS51omuY0kzQ88AyjUMMkExFartWabmrikUceRSqFJuJ94hlSapqZF6EjM/LKq8w8aj7f/fFa332/+9HGP/722+PP3/b7vF/v19vPz+sT8K8hGISBGIxVsAaGYS2sjXWwLjbACIzExtgUm2MrbINtsR12wCjsjF2xG/bAntgb+2BfjMEBGItDcTjGYTwm4GhMxHE4HidgCqbhO/guvocf4FSchjMwHefgPFyAi3ApZuAyzMQsXIXZmIPrcRNuwe2Yi7txL+ZhPh7AQ3gYj+IxPI4nsQAL8SwW4Tk8j8V4AS/hFbyK1/Em/oG38DbewXt43zLm/0B/DMCyWA7LY0UMxCAMxkpYGUMwFFNwNq7EXDyCRXgN/co88FEMxWoYhuFYHyOxGbbGp7EjPoPdsRdGYwzG4jAciQmYiEmYjKk4Gd/HKTgd03EuLsQlmIGZuBKzcR1uwm24E/fifjyAh/F7PI6n8QwW4Xm8gJfxGt7EW3gH76N/ANPE8hiIwRiCVbAaPoY1sTbWwXrYEJ/AxtgUW2ArfBKfwnbYAaOwM3bBZ7E79sCe+Dy+gH3wReyHMdgfB+IgHIxDcRiOwJcxDl/BeHwVE3AUjsYx+DqOxXE4HidgMk7EFJwkpoppLr79v3T7tVSHkxymiBPFZPlf5lvyf803MUlew3xDXilR3m2MvOco0V77NXn/eJlLnMzLZjdcpmmTHSKzjpUMDJBUWEJewr6Sn2hJVG9JWi/JnuXwOUmmpbSr5NYy3ElS3VFy3l6Sb1vQFm0vWqNtSktsjs2wCdpmNULbtQi07auPto910TY0HG1na6FtcRg+jjWwOtq+V0VrgFC0TqiMldC6IgitPSpiBSyHj6D1TABa89j3b2mku9JRf+Ft/FMa7HfptBt4XbruKv4mHXgJL0o3/orF+Is05894Dn+SXj0rTVuIP2KB9PApPIknpKV/EI9Jhx/F7/CINPy3eAgPSv9/I36N+XIj8vArcZ/ckT24W9wltyYXd4jb5R5tFbfgZtEu10ZxA64X7catFXNwjWjXcLX4pbhKtOuZJX4hfi5miivE5eIy8TMxQ/zU4SfiUnGJw8XiIocfO1zocIHD+S7Oc/iRi3NdnOPpbE9n+WC6z84soR+WmjMeCkvvfZyWdHbe+p4Zb33Jp5veyffWe6e8ddtTX3TbfV90NklJdeuo//oPtlh+cA=="
+    },
+    {
+      "build": "B",
+      "pushMS": 0.15,
+      "feedback": -1,
+      "hipControl": true,
+      "status": "UPRIGHT",
+      "heightRatio": 0.9952903452824093,
+      "doubleSupportSteps": 715,
+      "maxBaseForce": 0.0,
+      "maxFloorPenetrationM": 0.0007131551467429026,
+      "maxDoubleSupportFootMotionM": 0.0009383032947946346,
+      "patchMaxVolumeError": 0.016193164769849222,
+      "looseMaxVolumeError": 0.2735776216017314,
+      "peakTipVsRigidM": 0.011008966088874961,
+      "settledTipVsRigidPerScale": 1.9072752186081549e-06,
+      "trace": [],
+      "frameCount": 720,
+      "frameSHA256": "2232c3c199a812e3fa557893098f5baa7b842b8558f0cf5edf1eeaecaad6381b",
+      "frames": "eJzt1GtMjnEYx/GSOTUyxhhmDksOw3LakJSoRFKpJIkUJYcOSinpQImnkii2zJjNqTFjTDNmzJg1Y9ZszcwwMzPnMzPf2+a3/fc8i8wr94vP6/u+ru91Ozk5elx+2hVdsRN2xu7YC/tgP+yPA3AQuqMHDsMROBJH4xgchxNwIk5Gb/RBP5yBgRiEwRiCYRiBUbgAYzEO4zERk3AFrsJUzMBMzMZczMdCLMYSLEMbVmAV7sRa3IN1uA8P4EE8hEexHk/gSTyNZ/EcnscLeAkv41W8hjewEW/ibbyDTXgXm/Ee3scH+BAf4xN8is/wOb7AV/gG3+F7/Iif8St+sxpz/qEzumBbbIftsSN2QlfsjF3QDbtiN7wl0ziDx2W2R/CYzPmwzH+f7Kgay2W/BZiD6ZiCCVJXpHQYIN1aPXvicByMfbEHWpfVDp2xI1o3aN2adV9D0Lqg8eiF03EWhkv5Vu3JmCY9W19UKsXW4F6ZiTWrU9ggs70mRTVJOY+kjdf4yenXltvL7npgHxyIHjgKx+Ek9MEADMZwjMY4TMQUTMUszMNCLEUb7sBarMP9eAjr8SSewQa8iFfwOjbibWzCZryPD/EJPsOX+BY/4Bd0akP/2AFd0Q27YU/sjX2xPw5CdxyKI3AUeuJYnIAT0Qu90Rf90B8DMQiDMQRDMRwjMAqjMQZjMQ6X4FJMwGWYhMmYgitxNa7BNEzHDMzELFyH2bgeczEPN2A+bsQCLMQiLMZN4mYswVLcIpbhVnEb2sRysUKsFLeLVYY7xGrDnXbcZceaFljbCnf/VVvzJrUt/t4ahxNT7U3b3Eu1sTvV3HKVUcJ2o5NKo6IKo7Fyo0CblLnNKHarlFxmFL5FyrcsETcb6u0Ui0VioVggbhTzxQ1inpgrrhdzxGxxnZglZoprxQwxXUwTU0XrH7VaXCWuFFPEFWKymCQuF5eJiWKCuFSMF5eIi8U4cZEYKy4UY8QFYrQ43zBKjBQjDOeJ4WKYYajhXDHEcI5hsOFscZYdgwxnGgYaBtjR344z7Djdjn4OneZQX4f6tMCpLdD7N53yR3q12sn/xEn//Wd+Bz9rN98="
+    }
+  ],
+  "surfaceEvidence": {
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "frames": [
+      {
+        "build": "A",
+        "label": "controlled (+0.20 m/s)",
+        "step": 719,
+        "actualRasterChangePixels": 0
+      },
+      {
+        "build": "A",
+        "label": "inverted feedback",
+        "step": 719,
+        "actualRasterChangePixels": 0
+      },
+      {
+        "build": "A",
+        "label": "chest patch: actual / rigid",
+        "step": 244,
+        "actualRasterChangePixels": 633
+      },
+      {
+        "build": "B",
+        "label": "controlled (+0.20 m/s)",
+        "step": 719,
+        "actualRasterChangePixels": 0
+      },
+      {
+        "build": "B",
+        "label": "inverted feedback",
+        "step": 719,
+        "actualRasterChangePixels": 0
+      },
+      {
+        "build": "B",
+        "label": "chest patch: actual / rigid",
+        "step": 244,
+        "actualRasterChangePixels": 633
+      }
+    ],
+    "closeup": "orange connects actual deformed tip, violet marks rigid tip; cyan = pinned triangle"
+  }
+}
