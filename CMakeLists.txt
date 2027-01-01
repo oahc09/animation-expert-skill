@@ -3,7 +3,7 @@ project(animation_expert VERSION 1.0.0 LANGUAGES C CXX)
 if(POLICY CMP0135)
   cmake_policy(SET CMP0135 NEW)
 endif()
-add_library(animation STATIC reference/cpp/draw_packet.cpp reference/cpp/time.cpp reference/cpp/frame.cpp reference/cpp/images.cpp
+add_library(animation STATIC reference/cpp/pose_cache.cpp reference/cpp/draw_packet.cpp reference/cpp/time.cpp reference/cpp/frame.cpp reference/cpp/images.cpp
   reference/cpp/curve.cpp reference/cpp/rig.cpp reference/cpp/rig2d.cpp reference/cpp/rig_update.cpp reference/cpp/gltf.cpp
   reference/cpp/motion.cpp reference/cpp/deform.cpp reference/cpp/dynamics.cpp reference/cpp/optimize.cpp)
 include(cmake/images.cmake)
@@ -43,6 +43,9 @@ else()
   add_executable(packet_replay tools/packet_replay.cpp)
   target_include_directories(packet_replay PRIVATE "${RIG_JSON_INCLUDE}")
   target_link_libraries(packet_replay PRIVATE animation)
+  add_executable(pose_cache_test tests/pose_cache.cpp)
+  target_link_libraries(pose_cache_test PRIVATE animation)
+  add_test(NAME pose_cache COMMAND pose_cache_test)
   add_executable(packets_test tests/packets.cpp)
   target_link_libraries(packets_test PRIVATE animation)
   add_test(NAME packets COMMAND packets_test)
