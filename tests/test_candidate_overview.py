@@ -10,8 +10,13 @@ class LiveGates(unittest.TestCase):
    self.assertEqual(text.count('| '+g['id']+' |'),1)
    for x in g.get('additionalEvidence',[]):self.assertIn(x,doc['artifacts'])
  def test_local_controls_reject_broken_fixtures(self):
-  bad=[lambda v:v['rows'][0]['error'].update(root=.03),lambda v:v['ease-cubic']['rows'][0]['world'].__setitem__(4,100),
-       lambda v:v['roundTrip'].update(reimportPixelDifferences=1),lambda v:v['rows'][0].update(maxContactPenetrationMetres=.15),
-       lambda v:v['takes']['Obstacles']['metadata'].update(actorBounds=[0,-.01,1,1])]
-  for (p,fn),change in zip(CONTROLS.items(),bad,strict=True):
+  bad={'dragonbones-source/compare.json':lambda v:v['rows'][0]['error'].update(root=.03),
+       'dragonbones-source/motion.json':lambda v:v['ease-cubic']['rows'][0]['world'].__setitem__(4,100),
+       'rig-workbench/report.json':lambda v:v['roundTrip'].update(reimportPixelDifferences=1),
+       'articulated-contact/report.json':lambda v:v['rows'][0].update(maxContactPenetrationMetres=.15),
+       'camera-runtime/report.json':lambda v:v['takes']['Obstacles']['metadata'].update(actorBounds=[0,-.01,1,1]),
+       'shared-gesture/report.json':lambda v:v.update(sameOwnerPixels=1)}
+  self.assertEqual(set(bad),set(CONTROLS))
+  for p,fn in CONTROLS.items():
+   change=bad[p]
    doc=json.loads((Path('reports/v1.0.1/host')/p).read_text());self.assertTrue(fn(doc));change(doc);self.assertFalse(fn(doc),p)

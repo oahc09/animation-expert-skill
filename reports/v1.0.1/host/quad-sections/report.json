@@ -1,0 +1,435 @@
+{
+  "coverage": "Khronos Fox development case; interacting with Deer/Stag unlabeled contour defect before any reference scoring; separate Quaternius Fox holdout (same source family). Rigs and label provenance are not independent human review.",
+  "algorithmSHA256": "b94124ae301e97fe69bd236b64ae559b2ef35624dcacfefed04e71fe708a3b74",
+  "sources": {
+    "mirror": "parrisdigital/repo-magical-kingdom@214dec451d66358af7be4df42ad44c9bdf0a8cb8",
+    "official": "https://quaternius.com/packs/ultimateanimatedanimals.html"
+  },
+  "cases": [
+    {
+      "name": "Khronos Fox",
+      "triangles": 576,
+      "decision": "CANDIDATE",
+      "predictionBeforeScore": "3806603df7f1e12d814b4c37a45cfff61dee7580850e7ebb734d65e15f53d9b8",
+      "sectionCounts": {
+        "hindMinus": 18,
+        "hindPlus": 18,
+        "foreMinus": 17,
+        "forePlus": 17
+      },
+      "semantics": "Khronos 14 reduced joints",
+      "authoredComparableEdges": 13,
+      "authoredEdges": [
+        [
+          "chest",
+          "pelvis"
+        ],
+        [
+          "foreMinusBend",
+          "foreMinusUpper"
+        ],
+        [
+          "foreMinusTip",
+          "foreMinusBend"
+        ],
+        [
+          "foreMinusUpper",
+          "chest"
+        ],
+        [
+          "forePlusBend",
+          "forePlusUpper"
+        ],
+        [
+          "forePlusTip",
+          "forePlusBend"
+        ],
+        [
+          "forePlusUpper",
+          "chest"
+        ],
+        [
+          "hindMinusBend",
+          "hindMinusUpper"
+        ],
+        [
+          "hindMinusTip",
+          "hindMinusBend"
+        ],
+        [
+          "hindMinusUpper",
+          "pelvis"
+        ],
+        [
+          "hindPlusBend",
+          "hindPlusUpper"
+        ],
+        [
+          "hindPlusTip",
+          "hindPlusBend"
+        ],
+        [
+          "hindPlusUpper",
+          "pelvis"
+        ]
+      ],
+      "stats": {
+        "PCK05": 1.0,
+        "acceptedJoints": 14,
+        "directedSpatialEdgeF1": 1.0,
+        "acceptedEdges": 13,
+        "needsCorrection": [],
+        "errorOverDiagonal": {
+          "pelvis": 0.04081503365219419,
+          "chest": 0.03174511429131649,
+          "hindMinusUpper": 0.0072152037322976165,
+          "hindMinusBend": 0.0060692444732371046,
+          "hindMinusTip": 0.018671271048018523,
+          "hindPlusUpper": 0.007215441756749894,
+          "hindPlusBend": 0.006031012714436553,
+          "hindPlusTip": 0.018623467745800135,
+          "foreMinusUpper": 0.0038540145001316347,
+          "foreMinusBend": 0.014602864355464115,
+          "foreMinusTip": 0.01485349996557481,
+          "forePlusUpper": 0.0038721326520115644,
+          "forePlusBend": 0.01457036684495307,
+          "forePlusTip": 0.01482473409011849
+        }
+      },
+      "missingForefoot": "four closed contours absent at a low slice",
+      "baseline32": {
+        "PCK05": 0.8571428571428571,
+        "acceptedJoints": 12,
+        "directedSpatialEdgeF1": 0.6153846153846154,
+        "acceptedEdges": 8,
+        "needsCorrection": [
+          "chest",
+          "hindPlusUpper"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.014114452413259052,
+          "chest": 0.08642175146180973,
+          "hindMinusUpper": 0.04840015177987859,
+          "hindPlusUpper": 0.0610364393516113,
+          "hindMinusBend": 0.03984025556503741,
+          "hindPlusBend": 0.039580257129173055,
+          "foreMinusUpper": 0.03971531025639044,
+          "forePlusUpper": 0.04331095422227604,
+          "hindMinusTip": 0.024582273430901164,
+          "hindPlusTip": 0.02414705436200148,
+          "foreMinusBend": 0.02635441639811532,
+          "forePlusBend": 0.012841234144587635,
+          "foreMinusTip": 0.012415092633249141,
+          "forePlusTip": 0.011610197513041126
+        }
+      },
+      "assetSHA256": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7"
+    },
+    {
+      "name": "Quaternius Deer",
+      "triangles": 2098,
+      "decision": "CANDIDATE",
+      "predictionBeforeScore": "a12af20af3acca6cf6ef71eb05abdd569fd1bdc0d608789a6d665b7b6b254f53",
+      "sectionCounts": {
+        "hindMinus": 19,
+        "hindPlus": 19,
+        "foreMinus": 18,
+        "forePlus": 18
+      },
+      "semantics": {
+        "pelvis": "Back",
+        "chest": "Torso2",
+        "forePlusUpper": "FrontUpperLegL",
+        "forePlusBend": "FrontLowerLegL",
+        "forePlusTip": "IKFrontLegL",
+        "foreMinusUpper": "FrontUpperLegR",
+        "foreMinusBend": "FrontLowerLegR",
+        "foreMinusTip": "IKFrontLegR",
+        "hindPlusUpper": "BackLegL",
+        "hindPlusBend": "BackUpperLegL",
+        "hindPlusTip": "IKBackLegL",
+        "hindMinusUpper": "BackLegR",
+        "hindMinusBend": "BackUpperLegR",
+        "hindMinusTip": "IKBackLegR"
+      },
+      "authoredComparableEdges": 9,
+      "authoredEdges": [
+        [
+          "chest",
+          "pelvis"
+        ],
+        [
+          "foreMinusBend",
+          "foreMinusUpper"
+        ],
+        [
+          "foreMinusUpper",
+          "chest"
+        ],
+        [
+          "forePlusBend",
+          "forePlusUpper"
+        ],
+        [
+          "forePlusUpper",
+          "chest"
+        ],
+        [
+          "hindMinusBend",
+          "hindMinusUpper"
+        ],
+        [
+          "hindMinusUpper",
+          "pelvis"
+        ],
+        [
+          "hindPlusBend",
+          "hindPlusUpper"
+        ],
+        [
+          "hindPlusUpper",
+          "pelvis"
+        ]
+      ],
+      "stats": {
+        "PCK05": 0.5714285714285714,
+        "acceptedJoints": 8,
+        "directedSpatialEdgeF1": 0.2727272727272727,
+        "acceptedEdges": 3,
+        "needsCorrection": [
+          "foreMinusBend",
+          "foreMinusUpper",
+          "forePlusBend",
+          "forePlusUpper",
+          "hindMinusBend",
+          "hindPlusBend"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.021173281888010875,
+          "chest": 0.018887890101406277,
+          "hindMinusUpper": 0.04970735636197651,
+          "hindMinusBend": 0.11572770353790414,
+          "hindMinusTip": 0.01615168350032035,
+          "hindPlusUpper": 0.049713668968199724,
+          "hindPlusBend": 0.11572861643963517,
+          "hindPlusTip": 0.01615166850055672,
+          "foreMinusUpper": 0.0810276628436165,
+          "foreMinusBend": 0.06715829055908443,
+          "foreMinusTip": 0.015511153757022037,
+          "forePlusUpper": 0.08102763641829444,
+          "forePlusBend": 0.06715826977890349,
+          "forePlusTip": 0.015511143551435801
+        }
+      },
+      "missingForefoot": "four closed contours absent at a low slice",
+      "firstStrictContourVersion": {
+        "decision": "REVIEW",
+        "reason": "four closed contours absent at a low slice"
+      },
+      "strictMatchedSpatialEdgesAmongAuthored": 3,
+      "assetSHA256": "08756cf847d296df714c5d3f49bfd9ba95912d4f8d0294b6ba8fadf4817bc1e6"
+    },
+    {
+      "name": "Quaternius Stag",
+      "triangles": 3670,
+      "decision": "CANDIDATE",
+      "predictionBeforeScore": "fbe120fca21cee9445bb01f6b84ee9eb81f93cb1507d5284aa4b0172e8dead0f",
+      "sectionCounts": {
+        "hindMinus": 15,
+        "hindPlus": 15,
+        "foreMinus": 14,
+        "forePlus": 14
+      },
+      "semantics": {
+        "pelvis": "Back",
+        "chest": "Torso2",
+        "forePlusUpper": "FrontUpperLegL",
+        "forePlusBend": "FrontLowerLegL",
+        "forePlusTip": "IKFrontLegL",
+        "foreMinusUpper": "FrontUpperLegR",
+        "foreMinusBend": "FrontLowerLegR",
+        "foreMinusTip": "IKFrontLegR",
+        "hindPlusUpper": "BackLegL",
+        "hindPlusBend": "BackUpperLegL",
+        "hindPlusTip": "IKBackLegL",
+        "hindMinusUpper": "BackLegR",
+        "hindMinusBend": "BackUpperLegR",
+        "hindMinusTip": "IKBackLegR"
+      },
+      "authoredComparableEdges": 9,
+      "authoredEdges": [
+        [
+          "chest",
+          "pelvis"
+        ],
+        [
+          "foreMinusBend",
+          "foreMinusUpper"
+        ],
+        [
+          "foreMinusUpper",
+          "chest"
+        ],
+        [
+          "forePlusBend",
+          "forePlusUpper"
+        ],
+        [
+          "forePlusUpper",
+          "chest"
+        ],
+        [
+          "hindMinusBend",
+          "hindMinusUpper"
+        ],
+        [
+          "hindMinusUpper",
+          "pelvis"
+        ],
+        [
+          "hindPlusBend",
+          "hindPlusUpper"
+        ],
+        [
+          "hindPlusUpper",
+          "pelvis"
+        ]
+      ],
+      "stats": {
+        "PCK05": 0.5714285714285714,
+        "acceptedJoints": 8,
+        "directedSpatialEdgeF1": 0.2727272727272727,
+        "acceptedEdges": 3,
+        "needsCorrection": [
+          "foreMinusBend",
+          "foreMinusUpper",
+          "forePlusBend",
+          "forePlusUpper",
+          "hindMinusBend",
+          "hindPlusBend"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.032575248941629525,
+          "chest": 0.012407855517948466,
+          "hindMinusUpper": 0.04660269908282238,
+          "hindMinusBend": 0.10855879134838119,
+          "hindMinusTip": 0.0021145665798314446,
+          "hindPlusUpper": 0.04660259142278116,
+          "hindPlusBend": 0.10855835396048358,
+          "hindPlusTip": 0.002114580895201607,
+          "foreMinusUpper": 0.052445233466355566,
+          "foreMinusBend": 0.05065542120039371,
+          "foreMinusTip": 0.0040721163742250014,
+          "forePlusUpper": 0.05244513097479578,
+          "forePlusBend": 0.050655322523127946,
+          "forePlusTip": 0.004072108123162874
+        }
+      },
+      "missingForefoot": "four closed contours absent at a low slice",
+      "firstStrictContourVersion": {
+        "decision": "REVIEW",
+        "reason": "four closed contours absent at a low slice"
+      },
+      "strictMatchedSpatialEdgesAmongAuthored": 3,
+      "assetSHA256": "bb10ed690093f14788320264b19f1fcd378b82e0c97619248c0fc33e8b18ad18"
+    },
+    {
+      "name": "Quaternius Fox",
+      "triangles": 1848,
+      "decision": "CANDIDATE",
+      "predictionBeforeScore": "a8b0858fed91f28476b748d2559ed5251414a7f11780d231a268a2b110bb2d1b",
+      "sectionCounts": {
+        "hindMinus": 24,
+        "hindPlus": 24,
+        "foreMinus": 22,
+        "forePlus": 22
+      },
+      "semantics": {
+        "pelvis": "Back",
+        "chest": "Torso2",
+        "forePlusUpper": "FrontUpperLegL",
+        "forePlusBend": "FrontLowerLegL",
+        "forePlusTip": "IKFrontLegL",
+        "foreMinusUpper": "FrontUpperLegR",
+        "foreMinusBend": "FrontLowerLegR",
+        "foreMinusTip": "IKFrontLegR",
+        "hindPlusUpper": "BackLegL",
+        "hindPlusBend": "BackUpperLegL",
+        "hindPlusTip": "IKBackLegL",
+        "hindMinusUpper": "BackLegR",
+        "hindMinusBend": "BackUpperLegR",
+        "hindMinusTip": "IKBackLegR"
+      },
+      "authoredComparableEdges": 9,
+      "authoredEdges": [
+        [
+          "chest",
+          "pelvis"
+        ],
+        [
+          "foreMinusBend",
+          "foreMinusUpper"
+        ],
+        [
+          "foreMinusUpper",
+          "chest"
+        ],
+        [
+          "forePlusBend",
+          "forePlusUpper"
+        ],
+        [
+          "forePlusUpper",
+          "chest"
+        ],
+        [
+          "hindMinusBend",
+          "hindMinusUpper"
+        ],
+        [
+          "hindMinusUpper",
+          "pelvis"
+        ],
+        [
+          "hindPlusBend",
+          "hindPlusUpper"
+        ],
+        [
+          "hindPlusUpper",
+          "pelvis"
+        ]
+      ],
+      "stats": {
+        "PCK05": 0.7142857142857143,
+        "acceptedJoints": 10,
+        "directedSpatialEdgeF1": 0.2727272727272727,
+        "acceptedEdges": 3,
+        "needsCorrection": [
+          "foreMinusUpper",
+          "forePlusUpper",
+          "hindMinusBend",
+          "hindPlusBend"
+        ],
+        "errorOverDiagonal": {
+          "pelvis": 0.010172029423145256,
+          "chest": 0.007385036819466545,
+          "hindMinusUpper": 0.03786507518952246,
+          "hindMinusBend": 0.07478906073742282,
+          "hindMinusTip": 0.013568131496110112,
+          "hindPlusUpper": 0.03786506005746934,
+          "hindPlusBend": 0.07478891026744577,
+          "hindPlusTip": 0.01356817806818247,
+          "foreMinusUpper": 0.05643758592075815,
+          "foreMinusBend": 0.010090423134704396,
+          "foreMinusTip": 0.014647706024494403,
+          "forePlusUpper": 0.0564376321134094,
+          "forePlusBend": 0.010090207220694761,
+          "forePlusTip": 0.014647651902215269
+        }
+      },
+      "missingForefoot": "four closed contours absent at a low slice",
+      "strictMatchedSpatialEdgesAmongAuthored": 3,
+      "assetSHA256": "a807f59d861ece8f2100f51956fde224fcf5d2d099ae0d4be55e8abccc8c74a5"
+    }
+  ]
+}

@@ -40,6 +40,7 @@ class PortableRigTests(unittest.TestCase):
                     for name in names:self.assertTrue((p/'tools'/((name.replace('.','/'))+'.py')).is_file(),f'{mod.name} imports missing {name}')
             for cmd,args in [
                     ('fit-four-foot-rig',['--geometry','fixtures/mesh-rig/four-foot.json','--resolution','32','--out','feet.json']),
+                    ('fit-four-foot-rig',['--geometry','fixtures/mesh-rig/four-foot.json','--method','sections','--out','sections.json']),
                     ('atlas-region',['fixtures/wardrobe/atlas/pages.json','--bank','outfit','--name','hood','--out','hood.png']),
                     ('apply-correctives',['fixtures/binding/ribbon-table.json','fixtures/binding/ribbon-pose.json','--out','corrected.json']),
                     ('bind-accessory',['fixtures/binding/open-sleeve.json','--out','garment.json']),
@@ -56,6 +57,7 @@ class PortableRigTests(unittest.TestCase):
                 env=dict(os.environ);env.pop('PYTHONPATH',None)
                 subprocess.run([sys.executable,'-m','tools.advisor',cmd,*args],cwd=p,env=env,check=True)
             self.assertEqual(set(json.loads((p/'feet.json').read_bytes())['supportLandmarks']['landmarks']),{'hindMinus','hindPlus','foreMinus','forePlus'})
+            self.assertEqual(len(json.loads((p/'sections.json').read_bytes())['nodes']),14)
             from PIL import Image
             with Image.open(p/'hood.png') as im:self.assertEqual(im.size,(72,64));self.assertIsNotNone(im.getbbox())
             self.assertEqual(json.loads((p/'corrected.json').read_bytes())['status'],'APPLIED')

@@ -6,8 +6,8 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。",
-      "next": "四足胸部地标与空间边仍不准；更多体型或真实衣物遮挡和独立审查未完成。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。",
+      "next": "跨体型精度、真实遮挡和独立评审未达标；不将同族留出当成普适保证。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL",
@@ -23,7 +23,10 @@
         "docs/geometry-and-garment-2027-01-01.md",
         "reports/v1.0.1/host/quad-rig/report.json",
         "reports/v1.0.1/host/quad-rig/candidates.json",
-        "reports/v1.0.1/host/quad-rig/rig.webp"
+        "reports/v1.0.1/host/quad-rig/rig.webp",
+        "docs/sectioned-quadrupeds-2027-01-01.md",
+        "reports/v1.0.1/host/quad-sections/report.json",
+        "reports/v1.0.1/host/quad-sections/overlay.webp"
       ]
     },
     {
@@ -421,7 +424,12 @@
       "next": "物理 Android 的系统预测返回/窗口及实际呈现时间，而非 Chrome 宿主；独立验证",
       "record": "reports/v1.0.1/host/window-handoff/report.json",
       "rerun": "python -m tools.window_browser --chrome /path/to/chrome-headless-shell --out out/window-browser",
-      "verdict": "PARTIAL"
+      "verdict": "PARTIAL",
+      "additionalEvidence": [
+        "docs/window-shared-gesture-2027-01-01.md",
+        "reports/v1.0.1/host/shared-gesture/report.json",
+        "reports/v1.0.1/host/shared-gesture/handoff.webp"
+      ]
     },
     {
       "id": "T12",
@@ -643,19 +651,16 @@
     {
       "id": "G",
       "scope": "case",
-      "hostResult": "六种二维形变同约束对照与安全回退；另有实际体素蒙皮 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。",
-      "next": "已实测第二三维角色；空间边精度和人工改动仍需改善，盲评与独立重拓扑真值未完成。",
-      "record": "reports/v1.0.1/host/deform/report.json",
+      "hostResult": "真实浏览器共享卡片、图标开窗及回拖取消：三阶段双方向重定向、位置/速度多轨道连续，旧完成回调被拒；所有者切换无像素差，真实鼠标序列只发一次取消。",
+      "next": "Android 系统窗口及系统手势、物理呈现、独立签收未验；rAF 不是真机呈现。",
+      "record": "reports/v1.0.1/host/shared-gesture/report.json",
       "verdict": "PARTIAL",
       "additionalEvidence": [
-        "docs/skin3d-and-swept-deform-2027-01-01.md",
-        "reports/v1.0.1/host/swept-faces/report.json",
-        "reports/v1.0.1/host/swept-faces/timeline.webp",
-        "docs/geometry-and-garment-2027-01-01.md",
-        "reports/v1.0.1/host/quad-rig/report.json",
-        "reports/v1.0.1/host/quad-rig/candidates.json",
-        "reports/v1.0.1/host/quad-rig/rig.webp"
-      ]
+        "docs/window-shared-gesture-2027-01-01.md",
+        "reports/v1.0.1/host/shared-gesture/handoff.webp",
+        "reports/v1.0.1/host/window-handoff/report.json"
+      ],
+      "rerun": "python -m tools.shared_gesture_case --chrome /path/to/chrome-headless-shell --out out/shared-gesture"
     },
     {
       "id": "H",
@@ -945,7 +950,13 @@
     "reports/v1.0.1/host/mixing-sources/spine.json": "32c2d09579fb761a8c7b9784955f4d87f9bc74062167404db77a087494188f41",
     "docs/active-balance-and-tissue-2027-01-01.md": "4399f0e42e71f93f569906cc1e98c5f48c95b99706c0e5601debb58a574ddfda",
     "reports/v1.0.1/host/active-balance/report.json": "a5d65ea2d5451b224857fc4472d620bc2cc35463ac8659bdbabacb45a34e2da7",
-    "reports/v1.0.1/host/active-balance/surfaces.webp": "f53675225bc87d14651a9f4bbc431049fb6217545714473f8ab2cb1d8a66c6a1"
+    "reports/v1.0.1/host/active-balance/surfaces.webp": "f53675225bc87d14651a9f4bbc431049fb6217545714473f8ab2cb1d8a66c6a1",
+    "docs/sectioned-quadrupeds-2027-01-01.md": "f63d44358d5064660d35b967e9062bda2e2de99711aa5d0c99b28b354d7a7db4",
+    "reports/v1.0.1/host/quad-sections/report.json": "5e4fd24ba359da31b2cb3d96228a4620905f5bbfd48552c54e62a2c316a65a93",
+    "reports/v1.0.1/host/quad-sections/overlay.webp": "d57fea418f87a731a6795cf905d01a1c296802f96b49318e5707d88da2abe50a",
+    "docs/window-shared-gesture-2027-01-01.md": "16125a5853c9e5d0786270add6fe83ec7b169d4a0ec5b1015888aecf8a6300fb",
+    "reports/v1.0.1/host/shared-gesture/report.json": "90522d05aff1eda2996518bf1e06e1d8d7ec8fee403df47e73a73a3a5655d69b",
+    "reports/v1.0.1/host/shared-gesture/handoff.webp": "f31525ec48c70541bfd1c52447f6fd8824da38bcaeb7970c4c00a1d2167971ca"
   },
   "independent": {
     "devices": [],

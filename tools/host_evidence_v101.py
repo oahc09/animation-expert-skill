@@ -25,4 +25,12 @@ def camera(v):
   and all(min(r['metadata']['actorBounds'][:2])>=.08 and max(r['metadata']['actorBounds'][2:])<=.92 for r in rows.values())
   and rows['Obstacles']['metadata']['hit'] is not None and rows['Hard cut']['metadata']['velocity']==[0,0,0]
   and r0[0]['edgePixels']<r1[0]['edgePixels'] and r0[2]['edgePixels']>r1[2]['edgePixels'])
-CONTROLS={'dragonbones-source/compare.json':db_pose,'dragonbones-source/motion.json':db_motion,'rig-workbench/report.json':workbench,'articulated-contact/report.json':body,'camera-runtime/report.json':camera}
+def shared_handoff(v):
+ rows=v['cuts'];live=v['live'];ticks=live['ticks'];events=live['events'];kinds=[a for a,b in events]
+ return (len(rows)==6 and {(r['cut'],r['end']) for r in rows}=={(c,e) for c in (.15,.48,.8) for e in (False,True)} and
+  all(r['sameElement'] and r['stale'] is False and r['ok']==r['end'] and r['first']==('complete' if r['end'] else 'cancel') and
+   r['twice'] is None and max(abs(r[k]) for k in ('rectJump','velocityJump','radiusJump','radiusVelocityJump','progressJump'))<1e-8 for r in rows) and
+  v['sameOwnerPixels']==0 and not v['errors'] and live['identity'] and live['end']['terminal']=='cancel' and
+  kinds[0]=='down' and kinds[-2:]==['return','terminal'] and kinds.count('down')==kinds.count('return')==kinds.count('terminal')==1 and kinds.count('move')>=1 and
+  events[-1]==['terminal','cancel'] and len(ticks)>=5 and all(b>a for a,b in zip(ticks,ticks[1:])))
+CONTROLS={'shared-gesture/report.json':shared_handoff,'dragonbones-source/compare.json':db_pose,'dragonbones-source/motion.json':db_motion,'rig-workbench/report.json':workbench,'articulated-contact/report.json':body,'camera-runtime/report.json':camera}

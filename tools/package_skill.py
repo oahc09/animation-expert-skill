@@ -66,7 +66,7 @@ def build(out):
             'tools/swept_faces.py','tools/rig_connectors.py','tools/db_display_lists.py','fixtures/wardrobe/dragonbones-display-lists.json','tools/planar_binding.py','tools/planar_deform.py','tools/deform_portfolio.py','tools/volume_case.py','tools/volumetric_binding.py','tools/silhouette.py','tools/rig_embedding.py','tools/vector_shapes.py','fixtures/vector-ops/difference.json','tools/mesh_rig.py','fixtures/mesh-rig/box.json','fixtures/mesh-rig/tree.json','fixtures/binding/lamb.json',
             'fixtures/import/dragonbones-setup.json','fixtures/import/spine42-setup.json','fixtures/diagnosis/scarf-owner.json']
     files += ['tools/db_atlas.py','fixtures/wardrobe/atlas/pages.json',*['fixtures/wardrobe/atlas/'+v+'.png' for v in ('day-a','day-b','shared','local')]]
-    files += ['tools/pose_correctives.py','fixtures/binding/ribbon-table.json','fixtures/binding/ribbon-pose.json','tools/quad_template.py','tools/quad_landmarks.py','tools/garment_transfer.py','fixtures/binding/open-sleeve.json','fixtures/mesh-rig/four-foot.json']
+    files += ['tools/pose_correctives.py','fixtures/binding/ribbon-table.json','fixtures/binding/ribbon-pose.json','tools/quad_template.py','tools/quad_landmarks.py','tools/quad_sections.py','tools/garment_transfer.py','fixtures/binding/open-sleeve.json','fixtures/mesh-rig/four-foot.json']
     files += ['tools/capability_advisor.py','sources/v101-study-index.json']
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge/v101').glob('*.json'))
     files.extend(str(p.relative_to(ROOT)) for p in (ROOT/'knowledge').glob('*/README.md'))
