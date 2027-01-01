@@ -1,0 +1,431 @@
+{
+  "source": "https://github.com/trebeljahr/quaternius-showcase/tree/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb/animals_pack",
+  "donor": "Quaternius Deer, 14 original author joint positions; neither mesh nor pivots from an evaluation asset entered the prior",
+  "priorSHA256": "5ced670329b14918e7993c5700ab0336c6c74f8b12ee50e63c6796084520326d",
+  "acceptedAssets": 6,
+  "totalAssets": 8,
+  "targetLocks": 0,
+  "rows": [
+    {
+      "asset": "Alpaca",
+      "assetSHA256": "7af78b392e3ce2a03e1a6ed0cee090ab95fadfca55f05e2978c1a590b05f0796",
+      "baselineSHA256": "6942fd81eeeb29c31630b6cadde73b16e400b5aad9158f47c5378d27e1c21109",
+      "calibratedSHA256": "c4c8b3e78414b613c8b918d5e6445f2755e5e13b9c153b034f9954fbe2e7984d",
+      "triangles": 2060,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        {
+          "PCK05": 0.42857142857142855,
+          "acceptedJoints": 6,
+          "directedSpatialEdgeF1": 0.09090909090909091,
+          "acceptedEdges": 1,
+          "needsCorrection": [
+            "foreMinusBend",
+            "foreMinusUpper",
+            "forePlusBend",
+            "forePlusUpper",
+            "hindMinusBend",
+            "hindMinusUpper",
+            "hindPlusBend",
+            "hindPlusUpper"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.0174919395467386,
+            "chest": 0.006384544192863556,
+            "hindMinusUpper": 0.06054124350318542,
+            "hindMinusBend": 0.08844758388134383,
+            "hindMinusTip": 0.008160493578093727,
+            "hindPlusUpper": 0.06054115270330227,
+            "hindPlusBend": 0.08844738937831667,
+            "hindPlusTip": 0.00816035849428892,
+            "foreMinusUpper": 0.06850787548260565,
+            "foreMinusBend": 0.06102909124223284,
+            "foreMinusTip": 0.004840850359890259,
+            "forePlusUpper": 0.06850781282608975,
+            "forePlusBend": 0.06102920428595544,
+            "forePlusTip": 0.0048403855632020995
+          }
+        },
+        {
+          "PCK05": 1.0,
+          "acceptedJoints": 14,
+          "directedSpatialEdgeF1": 0.8181818181818182,
+          "acceptedEdges": 9,
+          "needsCorrection": [],
+          "errorOverDiagonal": {
+            "pelvis": 0.0033260154558461875,
+            "chest": 0.016802664856803352,
+            "hindMinusUpper": 0.01587166078150015,
+            "hindMinusBend": 0.015491941813590624,
+            "hindMinusTip": 0.016318456778781503,
+            "hindPlusUpper": 0.01586612933656429,
+            "hindPlusBend": 0.015492403183632767,
+            "hindPlusTip": 0.0163183812233244,
+            "foreMinusUpper": 0.008874634609867788,
+            "foreMinusBend": 0.01094140796138098,
+            "foreMinusTip": 0.010880477211751673,
+            "forePlusUpper": 0.008874469455068645,
+            "forePlusBend": 0.01094207038627596,
+            "forePlusTip": 0.01088044955101473
+          }
+        }
+      ],
+      "reject": null
+    },
+    {
+      "asset": "Bull",
+      "assetSHA256": "92cb51be2846adb2b0b66cac2e0f82e4d7ea5cdd183a4db4a61fb1a28e7c3ad7",
+      "baselineSHA256": "72615ab09c2a148bb43440c1a60f0b92b7e36ddabc86d426759bce31d78bdc6a",
+      "calibratedSHA256": "53b97eda4f1cfd2bd940a810a05be5abec60da6cdb561ca089e49444c9f75bbc",
+      "triangles": 2418,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        null,
+        null
+      ],
+      "reject": "four closed contours absent at a low slice"
+    },
+    {
+      "asset": "Cow",
+      "assetSHA256": "23f82a318dd3c05f94b8c4d377752a33d4dabefd244f6f4548102aee36be183e",
+      "baselineSHA256": "e24f69711202fedb503aa9aefafec82c15532d532b6d2beb71c77e85a7b3910d",
+      "calibratedSHA256": "9021511353309cf2738c7d16ebb5ecda2df42a65b1da854c2b124a2ef9efb7c3",
+      "triangles": 2450,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        null,
+        null
+      ],
+      "reject": "four closed contours absent at a low slice"
+    },
+    {
+      "asset": "Donkey",
+      "assetSHA256": "79cbb14d88a2ca416a858f72dbca81e4280d62e00245116deec28902a08d5cd3",
+      "baselineSHA256": "cf2c8bbd2a62560b6a31474aef6ba61264d3e3c5fa726bd31421e0be0cc2f29c",
+      "calibratedSHA256": "b3e143edfb112721bc6149ae1006f4992b05e1a585efe305a4504436ada56ed6",
+      "triangles": 2000,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        {
+          "PCK05": 0.5714285714285714,
+          "acceptedJoints": 8,
+          "directedSpatialEdgeF1": 0.2727272727272727,
+          "acceptedEdges": 3,
+          "needsCorrection": [
+            "foreMinusBend",
+            "foreMinusUpper",
+            "forePlusBend",
+            "forePlusUpper",
+            "hindMinusBend",
+            "hindPlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.02484371895309065,
+            "chest": 0.008060767418117046,
+            "hindMinusUpper": 0.013630817915353,
+            "hindMinusBend": 0.089429199118924,
+            "hindMinusTip": 0.014356484954304286,
+            "hindPlusUpper": 0.013630863492230093,
+            "hindPlusBend": 0.08942909609904605,
+            "hindPlusTip": 0.014356471164375993,
+            "foreMinusUpper": 0.05759369669410811,
+            "foreMinusBend": 0.06525745120521802,
+            "foreMinusTip": 0.0156797764067591,
+            "forePlusUpper": 0.05759361099684101,
+            "forePlusBend": 0.06525737114287386,
+            "forePlusTip": 0.015679686600788178
+          }
+        },
+        {
+          "PCK05": 1.0,
+          "acceptedJoints": 14,
+          "directedSpatialEdgeF1": 0.8181818181818182,
+          "acceptedEdges": 9,
+          "needsCorrection": [],
+          "errorOverDiagonal": {
+            "pelvis": 0.023165525259796812,
+            "chest": 0.017358355383267476,
+            "hindMinusUpper": 0.03639203687058636,
+            "hindMinusBend": 0.024681574519959622,
+            "hindMinusTip": 0.005463425834157448,
+            "hindPlusUpper": 0.036398231114325545,
+            "hindPlusBend": 0.024682259586540092,
+            "hindPlusTip": 0.005463461820208919,
+            "foreMinusUpper": 0.016678536395486013,
+            "foreMinusBend": 0.003990381203377342,
+            "foreMinusTip": 0.002192158811768493,
+            "forePlusUpper": 0.016678587646048418,
+            "forePlusBend": 0.003990587341332987,
+            "forePlusTip": 0.0021920077761045363
+          }
+        }
+      ],
+      "reject": null
+    },
+    {
+      "asset": "Horse",
+      "assetSHA256": "fbddb2c97179eca896ec69c985cd9cc74540484510776c400df64e088e9f2414",
+      "baselineSHA256": "632dfeb6ec7bb37d1578ac1f89941735fc06707569e7daaf85b63d916340ac37",
+      "calibratedSHA256": "4802283d25adc9930a3966758887b3f6afaf34080a503cf2fcd5540f76c17ede",
+      "triangles": 2182,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        {
+          "PCK05": 0.5714285714285714,
+          "acceptedJoints": 8,
+          "directedSpatialEdgeF1": 0.2727272727272727,
+          "acceptedEdges": 3,
+          "needsCorrection": [
+            "foreMinusBend",
+            "foreMinusUpper",
+            "forePlusBend",
+            "forePlusUpper",
+            "hindMinusBend",
+            "hindPlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.031146861166998763,
+            "chest": 0.016687763373181213,
+            "hindMinusUpper": 0.03554779464068618,
+            "hindMinusBend": 0.09334318168491862,
+            "hindMinusTip": 0.019688865552983104,
+            "hindPlusUpper": 0.03554776422115859,
+            "hindPlusBend": 0.09334331214439567,
+            "hindPlusTip": 0.019688874567567217,
+            "foreMinusUpper": 0.08559622789243104,
+            "foreMinusBend": 0.07859933235838827,
+            "foreMinusTip": 0.020526699530665223,
+            "forePlusUpper": 0.08559663104607845,
+            "forePlusBend": 0.07859928737759529,
+            "forePlusTip": 0.020526752529686124
+          }
+        },
+        {
+          "PCK05": 1.0,
+          "acceptedJoints": 14,
+          "directedSpatialEdgeF1": 0.8181818181818182,
+          "acceptedEdges": 9,
+          "needsCorrection": [],
+          "errorOverDiagonal": {
+            "pelvis": 0.017729932118109082,
+            "chest": 0.016718433161885374,
+            "hindMinusUpper": 0.016097406668644527,
+            "hindMinusBend": 0.029190457572141375,
+            "hindMinusTip": 0.005132474118875836,
+            "hindPlusUpper": 0.016103904708193888,
+            "hindPlusBend": 0.0291906210364925,
+            "hindPlusTip": 0.005132446335613194,
+            "foreMinusUpper": 0.007431195944773866,
+            "foreMinusBend": 0.017170414578494744,
+            "foreMinusTip": 0.005848810820480872,
+            "forePlusUpper": 0.007431310543220313,
+            "forePlusBend": 0.017170760032909144,
+            "forePlusTip": 0.005848915417623176
+          }
+        }
+      ],
+      "reject": null
+    },
+    {
+      "asset": "Husky",
+      "assetSHA256": "b2cb13fa470367cdfa3fb90184f13ccb65f256e009bd4dbc26121f0c541d0cda",
+      "baselineSHA256": "7c1a74ceb8001a0577233f685205e84af5b02866f9ab1cf6cfc868a6bb1d8a37",
+      "calibratedSHA256": "5df7f0502b326537ed032f0fe2d757a44cd6ef8ba7f566ab70ef4b7a679b0011",
+      "triangles": 1920,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        {
+          "PCK05": 0.7142857142857143,
+          "acceptedJoints": 10,
+          "directedSpatialEdgeF1": 0.2727272727272727,
+          "acceptedEdges": 3,
+          "needsCorrection": [
+            "foreMinusUpper",
+            "forePlusUpper",
+            "hindMinusBend",
+            "hindPlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.008438252622194152,
+            "chest": 0.005522058850110356,
+            "hindMinusUpper": 0.043369822499582614,
+            "hindMinusBend": 0.08125699673612014,
+            "hindMinusTip": 0.008331608357165638,
+            "hindPlusUpper": 0.04336983109928383,
+            "hindPlusBend": 0.08125700994404432,
+            "hindPlusTip": 0.008331707006686818,
+            "foreMinusUpper": 0.08642556119884502,
+            "foreMinusBend": 0.021052623280750898,
+            "foreMinusTip": 0.019608761566269155,
+            "forePlusUpper": 0.08642492076582416,
+            "forePlusBend": 0.021052729081240278,
+            "forePlusTip": 0.019608964785167812
+          }
+        },
+        {
+          "PCK05": 0.8571428571428571,
+          "acceptedJoints": 12,
+          "directedSpatialEdgeF1": 0.6363636363636364,
+          "acceptedEdges": 7,
+          "needsCorrection": [
+            "foreMinusBend",
+            "forePlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.013710884792461192,
+            "chest": 0.020336796021021335,
+            "hindMinusUpper": 0.03324828768854677,
+            "hindMinusBend": 0.03559339930111706,
+            "hindMinusTip": 0.00821615575975582,
+            "hindPlusUpper": 0.0332529918975751,
+            "hindPlusBend": 0.035594378239905106,
+            "hindPlusTip": 0.008216175268670299,
+            "foreMinusUpper": 0.016262794324573678,
+            "foreMinusBend": 0.06407052174713553,
+            "foreMinusTip": 0.014181514052956484,
+            "forePlusUpper": 0.01626195025490009,
+            "forePlusBend": 0.06407095119715153,
+            "forePlusTip": 0.014181751156757828
+          }
+        }
+      ],
+      "reject": null
+    },
+    {
+      "asset": "ShibaInu",
+      "assetSHA256": "4c8d4d9361a3abd4ef08a9a09aeabf1eb5d4cbddfd4ce271aacf64a254f1dbc1",
+      "baselineSHA256": "6e99fdfdd470005747818554be47eac5cd91783298857ab670116e6dd398420f",
+      "calibratedSHA256": "18a28edad91a491448c8f35eb459df2cbc13a0caea627f1a6f938b53900e54a4",
+      "triangles": 1950,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        {
+          "PCK05": 0.7142857142857143,
+          "acceptedJoints": 10,
+          "directedSpatialEdgeF1": 0.2727272727272727,
+          "acceptedEdges": 3,
+          "needsCorrection": [
+            "foreMinusUpper",
+            "forePlusUpper",
+            "hindMinusBend",
+            "hindPlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.015557879443110424,
+            "chest": 0.01021794996879396,
+            "hindMinusUpper": 0.04292938645570032,
+            "hindMinusBend": 0.08623508766728881,
+            "hindMinusTip": 0.0061744171060299875,
+            "hindPlusUpper": 0.042929422993405665,
+            "hindPlusBend": 0.08623515331650565,
+            "hindPlusTip": 0.00617438278093869,
+            "foreMinusUpper": 0.0759890643753969,
+            "foreMinusBend": 0.020237711763385204,
+            "foreMinusTip": 0.025312714255535784,
+            "forePlusUpper": 0.07598907535915095,
+            "forePlusBend": 0.020237689865045122,
+            "forePlusTip": 0.02531263219905107
+          }
+        },
+        {
+          "PCK05": 0.8571428571428571,
+          "acceptedJoints": 12,
+          "directedSpatialEdgeF1": 0.6363636363636364,
+          "acceptedEdges": 7,
+          "needsCorrection": [
+            "foreMinusBend",
+            "forePlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.02152921279524055,
+            "chest": 0.0268167885012639,
+            "hindMinusUpper": 0.020842690652244988,
+            "hindMinusBend": 0.02707193762980845,
+            "hindMinusTip": 0.009095931256200323,
+            "hindPlusUpper": 0.02084700717585783,
+            "hindPlusBend": 0.027072685860519533,
+            "hindPlusTip": 0.009095848196817137,
+            "foreMinusUpper": 0.015509494312481987,
+            "foreMinusBend": 0.06533298113608002,
+            "foreMinusTip": 0.019461743388726197,
+            "forePlusUpper": 0.015509617644594485,
+            "forePlusBend": 0.06533301166014012,
+            "forePlusTip": 0.019461690948074227
+          }
+        }
+      ],
+      "reject": null
+    },
+    {
+      "asset": "Wolf",
+      "assetSHA256": "8382f3d3b97e2338d2fd26190ddcc095d34d642d0e97105bda807ec87ccfd534",
+      "baselineSHA256": "77536785d1c3f156f612d4d1df2db8641bcdc55d8e50817f40b5cb285c09866c",
+      "calibratedSHA256": "933eb06754e42f471d5ac6976ec6011b0d5bc2ff8c8e069e2c0ea256daa18dab",
+      "triangles": 1962,
+      "targetJoints": 14,
+      "comparableDeformEdges": 9,
+      "scores": [
+        {
+          "PCK05": 0.8571428571428571,
+          "acceptedJoints": 12,
+          "directedSpatialEdgeF1": 0.6363636363636364,
+          "acceptedEdges": 7,
+          "needsCorrection": [
+            "hindMinusBend",
+            "hindPlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.030196844548718228,
+            "chest": 0.026683651230581022,
+            "hindMinusUpper": 0.03653992098585826,
+            "hindMinusBend": 0.09163077618251707,
+            "hindMinusTip": 0.014671493358872228,
+            "hindPlusUpper": 0.036539860844865,
+            "hindPlusBend": 0.0916308357076247,
+            "hindPlusTip": 0.014671613670472395,
+            "foreMinusUpper": 0.04770871026818987,
+            "foreMinusBend": 0.02203069864377943,
+            "foreMinusTip": 0.015556321541849322,
+            "forePlusUpper": 0.047709253161940995,
+            "forePlusBend": 0.022030692770695713,
+            "forePlusTip": 0.015556297005240267
+          }
+        },
+        {
+          "PCK05": 0.8571428571428571,
+          "acceptedJoints": 12,
+          "directedSpatialEdgeF1": 0.6363636363636364,
+          "acceptedEdges": 7,
+          "needsCorrection": [
+            "foreMinusBend",
+            "forePlusBend"
+          ],
+          "errorOverDiagonal": {
+            "pelvis": 0.03344836426368993,
+            "chest": 0.03677978883833975,
+            "hindMinusUpper": 0.013301052869957239,
+            "hindMinusBend": 0.007337263163923753,
+            "hindMinusTip": 0.004672354013073372,
+            "hindPlusUpper": 0.013304813696864742,
+            "hindPlusBend": 0.007337386704374029,
+            "hindPlusTip": 0.004672494286887229,
+            "foreMinusUpper": 0.020270976274191554,
+            "foreMinusBend": 0.07228812032933096,
+            "foreMinusTip": 0.00473076189999299,
+            "forePlusUpper": 0.020272294525589277,
+            "forePlusBend": 0.072288136848818,
+            "forePlusTip": 0.0047307291150088335
+          }
+        }
+      ],
+      "reject": null
+    }
+  ]
+}

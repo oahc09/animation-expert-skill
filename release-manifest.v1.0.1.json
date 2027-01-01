@@ -6,8 +6,8 @@
     {
       "id": "T01",
       "scope": "unit",
-      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。",
-      "next": "跨体型精度、真实遮挡和独立评审未达标；不将同族留出当成普适保证。",
+      "hostResult": "具名二维骨树：六组独立姿态、编辑锁与局部骨段无效化，按类输出 PCK、父子边 F1、拒绝与所需纠正数；真实 3237 面网格具名 3D 骨树、独立源关节评分、世界坐标锁点；显式机械接缝在同一 3,237 面开发样本上将 48 级关节/边由 12/14、11/13 修正至 14/14、13/13，32 级为 13/14、10/13；连续体反例不编辑。 在第二真实角色 Fox 的576面上无权重/关节输入用几何截面与通用模板拟合14节点。缺29面前足时拒绝生造骨树；32级命中12/14、8/13边，48级11/14、7/13边，仍不达标。 新可选截面法：Khronos Fox开发样本14/14点、13/13边；Deer/Stag均8/14点，冻结后另一个Fox为10/14点，三者仅3/9可比空间边。 冻结一只鹿的14枢轴家族先验，8个新四足角色先生成候选、后计分；6/8产出，PCK54/84→78/84，可比空间边20/54→48/54，牛/公牛双拒。",
+      "next": "仍缺跨作者独立盲测、牛的拒识和控制骨/变形骨语义；全部提议边F1仅0.727，不将可比边命中率冒充F1。",
       "record": "reports/v1.0.1/host/rig-embedding/manifest.json",
       "rerun": "python -m tools.rig_embedding_case --out out/rig-embedding",
       "verdict": "PARTIAL",
@@ -26,7 +26,10 @@
         "reports/v1.0.1/host/quad-rig/rig.webp",
         "docs/sectioned-quadrupeds-2027-01-01.md",
         "reports/v1.0.1/host/quad-sections/report.json",
-        "reports/v1.0.1/host/quad-sections/overlay.webp"
+        "reports/v1.0.1/host/quad-sections/overlay.webp",
+        "docs/author-family-rig-calibration-2027-01-01.md",
+        "reports/v1.0.1/host/family-rig/eight-animals.json",
+        "reports/v1.0.1/host/family-rig/eight-animals.webp"
       ]
     },
     {
@@ -980,7 +983,15 @@
     "docs/acceptance/v101-independent-review-2027-01-01.md": "c237bdb1cbee652ace2c09ef5fecd5e82618f089f2c1261aeca6b202a52b74c5",
     "docs/acceptance/v101-clause-index-2027-01-01.md": "0e455aeb3a518a6dddf3de70404e525a0fd8b0b864ba6e781e0bf4f3d8c7c01e",
     "reports/v1.0.1/host/review-material/stimulus-inventory.json": "deada53947d4da34df415610e18160282b96291fa49366e52ecc67d4f5854e63",
-    "reports/v1.0.1/host/review-material/viewer-check.json": "9177c5ae6875a960403f2d1e76c5e4b3a8006988678e4b37b695504bc05f085e"
+    "reports/v1.0.1/host/review-material/viewer-check.json": "9177c5ae6875a960403f2d1e76c5e4b3a8006988678e4b37b695504bc05f085e",
+    "docs/author-family-rig-calibration-2027-01-01.md": "7e9ed29bb962cca55a7a88ef9034eacdf4b1e25dfd609b77d49f3e232f4a06b7",
+    "docs/speech-negative-controls-2027-01-01.md": "1c8ddb1b50a8430b0c0aabc27702495eea2a531e90bd75f94536545f2ba38a01",
+    "docs/video-endpoint-tracking-2027-01-01.md": "c6a5ffdf14827142c58d092ba8ef57c1fc52707246cfdc74d67e18d761a5da50",
+    "reports/v1.0.1/host/endpoint-tracks/dance.webp": "3dcfb8c9a42d23e81be0d49d85c30064f7dc7da2ced556bb0ea2a969db18db76",
+    "reports/v1.0.1/host/endpoint-tracks/five-clips.json": "cd965983f6073b9f57e91f0393ccaf67a35e11c21b4de1b1ee38306e9d0f9507",
+    "reports/v1.0.1/host/family-rig/eight-animals.json": "a8d7e80fc8bea1fa088cb099d81f99d7075253a1ebd6ab431f198234d54b0e82",
+    "reports/v1.0.1/host/family-rig/eight-animals.webp": "81f0b12b2be0db4ed9ee10be16efcfd7d17b22253f8c1bd7a2076b947bec7672",
+    "reports/v1.0.1/host/signal-corpus/slr1.json": "6a155d4e44334a65213b3c0a875d30a9b0cc483f8f072bf38eec4d0aa8758f18"
   },
   "independent": {
     "devices": [],
